@@ -1,0 +1,225 @@
+{
+  "main": {
+    "id": "c1c9ce86c9bdb997",
+    "type": "split",
+    "children": [
+      {
+        "id": "ce4bfe0e580e6ed4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b30f30d4674dcd7c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "cd4-t-cells.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "cd4-t-cells"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "68c744c2899aaa3d",
+    "type": "split",
+    "children": [
+      {
+        "id": "d631e50a7b2fb71c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "534a52a72a39bc8c",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "c8b49991b5492336",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "387c737acabe430d",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "452ca7c87d7df574",
+    "type": "split",
+    "children": [
+      {
+        "id": "b24c5dace040bbf6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9034b462bbf650d8",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "cd4-t-cells.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for cd4-t-cells"
+            }
+          },
+          {
+            "id": "0566eef49ede1c81",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "cd4-t-cells.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from cd4-t-cells"
+            }
+          },
+          {
+            "id": "a4e40d84920f9137",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "7ee6324a408ac1db",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "c7a4a66d975b388b",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "cd4-t-cells.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of cd4-t-cells"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "b30f30d4674dcd7c",
+  "lastOpenFiles": [
+    "causes.md",
+    "INDEX.md.tmp.7257.1775787552221",
+    "iron-deficiency-anaemia.md",
+    "iron-deficiency-anaemia.md.tmp.7257.1775787521918",
+    "small-intestine.md",
+    "small-intestine.md.tmp.7257.1775787507169",
+    "intestinal-permeability.md",
+    "intestinal-permeability.md.tmp.7257.1775787488689",
+    "tolerance-induction.md",
+    "tolerance-induction.md.tmp.7257.1775787469809",
+    "il-15-inhibitors.md",
+    "il-15-inhibitors.md.tmp.7257.1775787448837",
+    "larazotide-acetate.md",
+    "larazotide-acetate.md.tmp.7257.1775787429754",
+    "glutenases.md",
+    "glutenases.md.tmp.7257.1775787408083",
+    "gluten-ataxia.md",
+    "gluten-ataxia.md.tmp.7257.1775787384397",
+    "peripheral-neuropathy-coeliac.md",
+    "peripheral-neuropathy-coeliac.md.tmp.7257.1775787367970",
+    "coeliac-hepatitis.md",
+    "osteoporosis-coeliac.md",
+    "sibo.md",
+    "ncgs.md",
+    "dermatitis-herpetiformis.md",
+    "eatl.md",
+    "refractory-coeliac.md",
+    "non-responsive-coeliac.md",
+    "gluten-free-diet.md",
+    "gluten-challenge.md",
+    "endoscopy-biopsy.md",
+    "marsh-classification.md",
+    "ttg-iga-test.md",
+    "iga-and-iga-deficiency.md",
+    "autoantibodies-coeliac.md",
+    "cytokines-coeliac.md"
+  ]
+}

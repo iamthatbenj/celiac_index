@@ -32,7 +32,7 @@ Almost all coeliac patients carry **HLA-DQ2** or, less commonly, **HLA-DQ8**:
 - Frequency varies geographically; more common in areas with long wheat-eating history
 
 ### Why These Alleles Matter Mechanistically
-HLA-DQ is part of the MHC class II antigen-presenting system. DQ2/DQ8 variants bind gluten-derived peptides with unusually high affinity (especially after modification by tissue transglutaminase), facilitating T cell activation. See [[mechanism]].
+[[glossary#HLA (Human Leukocyte Antigen)|HLA]]-DQ is part of the [[glossary#MHC class II|MHC class II]] [[glossary#Antigen-presenting cell (APC)|antigen-presenting]] system. DQ2/DQ8 variants bind gluten-derived peptides with unusually high affinity (especially after modification by [[glossary#Tissue transglutaminase (tTG / TG2)|tissue transglutaminase]]), facilitating [[glossary#T cells (T lymphocytes)|T cell]] activation. See [[mechanism]].
 
 ## Environmental Risk Modifiers
 

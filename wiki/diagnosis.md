@@ -8,14 +8,14 @@ Diagnosis is based on **symptoms + blood tests + intestinal biopsy**. A key chal
 - Patient must be **eating gluten** (at least several weeks prior)
 - Those already on GFD must undergo a **gluten challenge** (>10g/day for 3 months, or until TG2 IgA becomes positive) before testing is reliable
 
-## Step 1: Blood Tests (Serology)
+## Step 1: Blood Tests ([[glossary#Serology / serological test|Serology]])
 
 ### First-Line: TTG IgA
 **Tissue transglutaminase IgA (TTG IgA / TG2 IgA)**
-- Sensitivity: 92.8% | Specificity: 97.9%
+- [[glossary#Sensitivity vs specificity|Sensitivity]]: 92.8% | [[glossary#Sensitivity vs specificity|Specificity]]: 97.9%
 - Cost-efficient, widely available
 - Severity of intestinal damage correlates with TTG IgA levels
-- **Test simultaneously for IgA deficiency** — more common in coeliac (~1 in 40 patients vs ~1 in 500 general pop)
+- **Test simultaneously for [[glossary#IgA deficiency|IgA deficiency]]** — more common in coeliac (~1 in 40 patients vs ~1 in 500 general pop)
 
 ### If IgA Deficient: IgG-Based Tests
 - **DGP IgG** (deamidated gliadin peptide)
@@ -33,7 +33,7 @@ Diagnosis is based on **symptoms + blood tests + intestinal biopsy**. A key chal
 - Antireticulin antibodies (ARA)
 — superseded by more accurate tests
 
-### Paediatric Shortcut (ESPGHAN 2020)
+### Paediatric Shortcut ([[glossary#ESPGHAN|ESPGHAN]] 2020)
 Biopsy can be **avoided in children** if all three are present:
 1. Symptoms of coeliac disease
 2. TTG IgA ≥10× upper normal limit
@@ -49,7 +49,7 @@ Biopsy can be **avoided in children** if all three are present:
 
 ### Marsh-Oberhuber Classification (Histology)
 
-| Type | Increased IELs (>40/100 enterocytes) | Crypt Hyperplasia | Villous Atrophy |
+| Type | Increased [[glossary#Intraepithelial lymphocytes (IELs)\|IELs]] (>40/100 [[glossary#Enterocytes\|enterocytes]]) | Crypt Hyperplasia | [[glossary#Villous atrophy\|Villous Atrophy]] |
 |---|---|---|---|
 | 0 (normal) | No | No | No |
 | 1 (infiltrative) | Yes | No | No |
@@ -64,7 +64,7 @@ Biopsy can be **avoided in children** if all three are present:
 
 **HLA-DQ2 / HLA-DQ8 typing**
 - Not needed for routine diagnosis
-- Useful to **rule out** coeliac when borderline results (high negative predictive value — if neither DQ2 nor DQ8, coeliac is very unlikely)
+- Useful to **rule out** coeliac when borderline results ([[glossary#Negative predictive value|high negative predictive value]] — if neither DQ2 nor DQ8, coeliac is very unlikely)
 - Helps decide whether to perform gluten challenge in those already on GFD
 
 ## Differential Diagnosis
@@ -82,8 +82,8 @@ Conditions that can mimic coeliac disease histologically or serologically:
 | Drug-induced (azathioprine, methotrexate, olmesartan, NSAIDs, PPIs) | |
 | Whipple disease, Giardiasis, tuberculosis | |
 | Zollinger–Ellison syndrome, HIV enteropathy | |
-| SIBO, collagenous sprue | |
-| CVID, autoimmune enteropathy | |
+| [[glossary#SIBO (Small intestinal bacterial overgrowth)\|SIBO]], collagenous sprue | |
+| [[glossary#CVID\|CVID]], autoimmune enteropathy | |
 
 ### Non-Coeliac Gluten Sensitivity (NCGS)
 - Intestinal + extraintestinal symptoms triggered by gluten
@@ -91,7 +91,7 @@ Conditions that can mimic coeliac disease histologically or serologically:
 - Diagnosed by **exclusion**: rule out coeliac and wheat allergy, then confirm resolution on GFD
 - No autoimmune markers; no villous atrophy
 
-## NICE Testing Indications
+## [[glossary#NICE|NICE]] Testing Indications
 
 **Recommended:**
 - Persistent unexplained GI symptoms
@@ -101,7 +101,7 @@ Conditions that can mimic coeliac disease histologically or serologically:
 - Unexplained iron, B12, or folate deficiency
 - Type 1 diabetes (at diagnosis)
 - Autoimmune thyroid disease (at diagnosis)
-- IBS in adults
+- [[glossary#IBS|IBS]] in adults
 - First-degree relatives of coeliac patients
 
 **Considered:**

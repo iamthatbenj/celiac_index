@@ -53,7 +53,7 @@ Many patients need supplementation at diagnosis due to accumulated deficiencies:
 - Symptom control and GFD adherence
 - **TTG IgA** — rising levels suggest gluten exposure (though negative TTG ≠ perfect adherence)
 - Complete blood count, iron panel, liver enzymes, thyroid, vitamin D
-- **DEXA scan** — bone mineral density (osteoporosis risk)
+- **[[glossary#DEXA scan|DEXA scan]]** — bone mineral density (osteoporosis risk)
 - Comorbid autoimmune disease surveillance
 
 ### Vaccinations
@@ -67,9 +67,9 @@ Many patients need supplementation at diagnosis due to accumulated deficiencies:
 **Most common cause:** Unintentional gluten ingestion
 
 **Other causes to exclude:**
-- SIBO (small intestinal bacterial overgrowth)
+- [[glossary#SIBO (Small intestinal bacterial overgrowth)|SIBO]] (small intestinal bacterial overgrowth)
 - Giardiasis
-- Disaccharide / FODMAP intolerance
+- Disaccharide / [[glossary#FODMAP|FODMAP]] intolerance
 - Fructose intolerance
 - Crohn's disease
 - Pancreatic insufficiency
@@ -91,7 +91,7 @@ Many patients need supplementation at diagnosis due to accumulated deficiencies:
 ## Outlook / Cancer Risk
 
 - Increased risk of GI cancers: oropharynx, oesophagus, small intestine
-- **Enteropathy-associated T-cell lymphoma (EATL)** — most common cancer complication; poor prognosis
+- **[[glossary#EATL (Enteropathy-associated T-cell lymphoma)|Enteropathy-associated T-cell lymphoma (EATL)]]** — most common cancer complication; poor prognosis
 - Strict GFD adherence reduces (but does not eliminate) cancer risk
 - Overall mortality increase is inconsistent across studies
 

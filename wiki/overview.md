@@ -2,7 +2,7 @@
 
 **Other names:** Coeliac sprue, nontropical sprue, endemic sprue, gluten enteropathy, celiac disease (US spelling)
 
-Coeliac disease is a **chronic autoimmune disease** primarily affecting the **small intestine**, caused by an abnormal immune response to **gluten** — a protein complex found in wheat, barley, rye, and related grains. In genetically predisposed individuals, eating gluten triggers intestinal inflammation that damages the mucosal lining and leads to **malabsorption**.
+Coeliac disease is a **chronic [[glossary#Autoimmune disease|autoimmune]] disease** primarily affecting the **[[glossary#Small intestine|small intestine]]**, caused by an abnormal immune response to **gluten** — a protein complex found in wheat, barley, rye, and related grains. In genetically predisposed individuals, eating gluten triggers intestinal inflammation that damages the mucosal lining and leads to **[[glossary#Malabsorption|malabsorption]]**.
 
 ## Quick-Reference Card
 

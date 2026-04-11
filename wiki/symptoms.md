@@ -13,7 +13,7 @@ Most characteristic in young children, but can affect any age.
 - Bloating and abdominal distension
 - Mouth ulcers
 - Weight loss / failure to thrive
-- Malabsorption
+- [[glossary#Malabsorption|Malabsorption]]
 - Lactose intolerance (can develop secondary to bowel damage)
 
 ## Extraintestinal (Non-Classic)
@@ -24,7 +24,7 @@ Coeliac is a **systemic disorder** — these arise from malabsorption or systemi
 - Headaches
 - Fatigue, brain fog
 - Muscle pain, joint pain
-- **Peripheral neuropathy**
+- **[[glossary#Peripheral neuropathy|Peripheral neuropathy]]**
 - Epilepsy
 - Gluten ataxia (cerebellar)
 
@@ -51,10 +51,10 @@ Coeliac is a **systemic disorder** — these arise from malabsorption or systemi
 - Associated with **type 1 diabetes** and **autoimmune thyroid disease**
 
 ### Hepatic
-- **Coeliac hepatitis** — mildly elevated transaminases, no other cause; resolves on GFD
+- **Coeliac hepatitis** — mildly elevated [[glossary#Transaminases (ALT / AST)|transaminases]], no other cause; resolves on GFD
 
 ### Skin
-- **Dermatitis herpetiformis** — blistering rash, pathognomonic for gluten sensitivity
+- **[[glossary#Dermatitis herpetiformis|Dermatitis herpetiformis]]** — blistering rash, [[glossary#Pathognomonic|pathognomonic]] for gluten sensitivity
 
 ### Rare Manifestations
 - Psoriasis
@@ -68,7 +68,7 @@ Coeliac is a **systemic disorder** — these arise from malabsorption or systemi
 - Osteoporosis
 - Infertility
 - Cancers (oropharynx, oesophagus, small intestine lymphoma)
-- Enteropathy-associated T-cell lymphoma (EATL) — rare but serious
+- [[glossary#EATL (Enteropathy-associated T-cell lymphoma)|Enteropathy-associated T-cell lymphoma (EATL)]] — rare but serious
 
 ## Backlinks
 [[overview]] | [[terminology]] | [[causes]] | [[mechanism]] | [[diagnosis]] | [[management]]

@@ -7,21 +7,21 @@ Coeliac disease is multifactorial: multiple genetic and environmental factors mu
 ```
 Dietary gluten ingestion
         ↓
-Prolamins (gliadin, hordein, secalin) resist gut proteases
+[[glossary#Prolamins|Prolamins]] (gliadin, hordein, secalin) resist gut proteases
         ↓
-Cross-intestinal epithelial barrier (zonulin / larazotide-sensitive)
+Cross-intestinal [[glossary#Epithelium / epithelial barrier|epithelial barrier]] ([[glossary#Zonulin|zonulin]] / larazotide-sensitive)
         ↓
-Tissue transglutaminase (tTG/TG2) modifies gliadin peptides
+[[glossary#Tissue transglutaminase (tTG / TG2)|Tissue transglutaminase (tTG/TG2)]] modifies gliadin peptides
   → Deamidation: glutamine → glutamate (higher charge = better HLA binding)
-  → Transamidation: gliadin cross-links to tTG → new epitopes → anti-tTG antibodies
+  → Transamidation: gliadin cross-links to tTG → new [[glossary#Epitope|epitopes]] → anti-tTG [[glossary#B cells and antibodies|antibodies]]
         ↓
-HLA-DQ2/DQ8 on antigen-presenting cells (APCs) binds modified peptides
+[[glossary#HLA-DQ2 / HLA-DQ8|HLA-DQ2/DQ8]] on [[glossary#Antigen-presenting cell (APC)|antigen-presenting cells (APCs)]] binds modified peptides
         ↓
-T lymphocyte (CD4+) activation → adaptive immune response
+[[glossary#T cells (T lymphocytes)|T lymphocyte (CD4+)]] activation → [[glossary#Innate vs adaptive immunity|adaptive immune response]]
         ↓
-Cytokine release (IFN-γ, IL-18, IL-21, IL-6, etc.)
+[[glossary#Cytokines|Cytokine]] release (IFN-γ, IL-18, IL-21, IL-6, etc.)
         ↓
-Villous atrophy + crypt hyperplasia → malabsorption
+[[glossary#Villous atrophy|Villous atrophy]] + [[glossary#Crypts of Lieberkühn|crypt hyperplasia]] → [[glossary#Malabsorption|malabsorption]]
 ```
 
 ## Key Molecular Players
@@ -51,9 +51,9 @@ IL-15 released in the intestinal epithelium activates the **innate immune system
 ## Intestinal Damage: Villous Atrophy
 
 The inflammatory cascade leads to:
-- **Intraepithelial lymphocytosis** — elevated IEL count (>25–40 per 100 enterocytes)
-- **Crypt hyperplasia** — elongated crypts of Lieberkühn
-- **Villous atrophy** — shortening or complete absence of villi → drastically reduced absorptive surface area → **malabsorption**
+- **Intraepithelial lymphocytosis** — elevated [[glossary#Intraepithelial lymphocytes (IELs)|IEL]] count (>25–40 per 100 [[glossary#Enterocytes|enterocytes]])
+- **Crypt hyperplasia** — elongated [[glossary#Crypts of Lieberkühn|crypts of Lieberkühn]]
+- **[[glossary#Villous atrophy|Villous atrophy]]** — shortening or complete absence of [[glossary#Villi|villi]] → drastically reduced absorptive surface area → **[[glossary#Malabsorption|malabsorption]]**
 
 This damage is graded by the **Marsh-Oberhuber classification** (see [[diagnosis]]).
 

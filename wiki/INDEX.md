@@ -21,6 +21,84 @@
 | [[history]] | Discovery timeline from ancient Greece to 1960s | Gee, Dicke, villous atrophy, wheat-famine link |
 | [[research]] | Emerging diagnostics and treatments | glutenases, larazotide, immunomodulation |
 | [[society]] | Psychosocial burden, religion, GF food economics | anxiety, Eucharist, Passover, cross-contamination |
+| [[research_plan]] | Structured plan to fill research gaps — 8 priority areas, search queries, sources to acquire | glutenases, immunotherapy, IL-15, HLA blocking, RCD, microbiome |
+| [[glossary]] | Plain-English definitions for key terms, biology concepts, and full acronym table | HLA, IEL, tTG, EATL, SIBO, FODMAP, villi, cytokines, serology |
+
+---
+
+## Concept Pages
+
+### Gut Anatomy & Pathology
+| Page | Core Idea |
+|---|---|
+| [[small-intestine]] | Anatomy of the three segments; why duodenum/jejunum are hit hardest |
+| [[villi]] | Finger-like projections; the absorptive surface destroyed in coeliac |
+| [[enterocytes]] | The absorptive cells; brush border; rapid turnover; role in gliadin processing |
+| [[villous-atrophy]] | The central structural damage; graded by Marsh; drives malabsorption |
+| [[crypt-hyperplasia]] | The gut's failed repair attempt; elongated crypts |
+| [[malabsorption]] | Nutrient absorption failure; downstream cascade of deficiencies |
+| [[tight-junctions]] | Molecular seals between gut cells; loosened by zonulin; drug target |
+| [[intestinal-permeability]] | How open/closed the barrier is; the leaky gut mechanism |
+
+### Key Proteins & Molecules
+| Page | Core Idea |
+|---|---|
+| [[prolamins]] | The disease-causing grain storage proteins; resistant to digestion |
+| [[gliadin]] | The primary wheat prolamin; the 33-mer peptide; most immunogenic |
+| [[tissue-transglutaminase]] | Repair enzyme that modifies gluten AND becomes autoimmune target |
+| [[deamidation]] | tTG's chemical conversion of gliadin → 100× stronger HLA binding |
+| [[zonulin]] | Gliadin-triggered protein that opens tight junctions |
+
+### Immune System & Genetics
+| Page | Core Idea |
+|---|---|
+| [[hla-dq2-dq8]] | The genetic lock; necessary but not sufficient; 40% of population carries these |
+| [[cd4-t-cells]] | The commanders of the immune attack; activated by HLA-gluten complex |
+| [[il-15]] | Innate immune alarm; drives IEL proliferation; central to RCD type 2 |
+| [[cytokines-coeliac]] | IFN-γ, IL-15, IL-21 etc.; the chemical signals coordinating damage |
+| [[intraepithelial-lymphocytes]] | Immune sentinels in the epithelium; earliest histological marker |
+| [[autoantibodies-coeliac]] | Anti-tTG antibodies; both disease driver and diagnostic marker |
+| [[iga-and-iga-deficiency]] | Why coeliac tests use IgA; why IgA deficiency causes false negatives |
+
+### Diagnosis
+| Page | Core Idea |
+|---|---|
+| [[ttg-iga-test]] | First-line blood test; 92.8% sensitivity; correlates with disease activity |
+| [[marsh-classification]] | 0–3c histological grading scale for biopsy damage |
+| [[endoscopy-biopsy]] | Procedure; why multiple samples; endoscopic features; capsule alternative |
+| [[gluten-challenge]] | Re-introducing gluten before testing; when it's needed; protocol |
+
+### Treatment & Management
+| Page | Core Idea |
+|---|---|
+| [[gluten-free-diet]] | The only proven treatment; what to eliminate; cross-contamination; recovery timeline |
+| [[non-responsive-coeliac]] | Symptoms persist on GFD; usually SIBO/FODMAP/inadvertent gluten, not RCD |
+| [[refractory-coeliac]] | True treatment failure; type 1 vs type 2; aberrant IELs; EATL risk |
+
+### Complications
+| Page | Core Idea |
+|---|---|
+| [[eatl]] | The most feared cancer complication; pre-malignant continuum from RCD type 2 |
+| [[dermatitis-herpetiformis]] | Skin form of gluten sensitivity; IgA deposits; pathognomonic |
+| [[osteoporosis-coeliac]] | Multiple mechanisms of bone loss; often silent; DEXA monitoring |
+| [[coeliac-hepatitis]] | Mildly elevated liver enzymes; resolves on GFD |
+| [[peripheral-neuropathy-coeliac]] | Nerve damage from deficiency + autoimmunity |
+| [[gluten-ataxia]] | Cerebellar autoimmune damage from anti-TG6 antibodies |
+| [[iron-deficiency-anaemia]] | Most common extraintestinal presentation; frequently the only clue |
+
+### Related Conditions
+| Page | Core Idea |
+|---|---|
+| [[ncgs]] | Gluten symptoms without coeliac markers; faster onset/offset; mechanism unclear |
+| [[sibo]] | Bacterial overgrowth mimicking coeliac; most common cause of NRCD after unintentional ingestion |
+
+### Emerging Treatments
+| Page | Core Idea |
+|---|---|
+| [[glutenases]] | Enzyme therapy to digest gluten before immune system sees it; most advanced pipeline |
+| [[larazotide-acetate]] | Tight junction drug; blocks zonulin; Phase 3 missed primary endpoint |
+| [[il-15-inhibitors]] | AMG 714 and others; targets innate immune arm; most relevant for RCD |
+| [[tolerance-induction]] | Re-training T cells to ignore gluten; Nexvax2 failed; KAN-101 in Phase 2 |
 
 ---
 

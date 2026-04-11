@@ -1,0 +1,49 @@
+# Larazotide Acetate (AT-1001)
+
+> A peptide drug that tightens the gut's leaky junctions — targeting the entry point of gluten rather than gluten itself.
+
+Larazotide acetate (developmental name AT-1001) is a synthetic octapeptide (8 amino acids) that works by blocking the action of [[zonulin]], thereby tightening [[tight-junctions]] in the intestinal epithelium. Rather than degrading [[gliadin]] (like [[glutenases]]) or suppressing the immune response (like immunotherapies), larazotide acts at the physical barrier — preventing gluten peptides from crossing into the tissue where they trigger an immune cascade.
+
+## Mechanism
+
+1. [[Gliadin]] normally triggers release of [[zonulin]] from enterocytes
+2. Zonulin loosens tight junctions → paracellular gaps open → gluten peptides cross
+3. **Larazotide** binds to the same receptor that zonulin acts on, competitively blocking zonulin's tight junction-loosening effect
+4. Result: tighter epithelial barrier → less gluten crosses → reduced immune activation
+
+It can be thought of as "plugging the gate" rather than removing the trigger or suppressing the alarm.
+
+## Development History
+
+Developed by Alba Therapeutics, later acquired by 9 Meters Biopharma.
+
+- **Phase 1/2** — positive signals: reduced symptoms in patients on an incomplete GFD; reduced intestinal permeability markers
+- **Phase 2b (2013)** — met some endpoints; symptoms reduced; intestinal permeability improved
+- **Phase 3 (CeliacShield trial, ~2018–2020)** — **did not meet the primary endpoint** (symptom reduction vs placebo over 24 weeks); development paused
+- Post-hoc analyses suggested benefit in subgroups; debate continues about whether endpoints were appropriate
+
+## Why Phase 3 Failed (Hypotheses)
+
+- The primary endpoint (GI symptom reduction) may have been too subjective and variable
+- The trial may have included too many patients with good GFD adherence (reducing the treatment effect)
+- Tight junction modulation may need to be combined with other approaches to show clinical benefit
+- The drug may work better as protection against acute gluten exposure than as chronic disease management
+
+## Current Status
+
+As of the knowledge cutoff (mid-2025), larazotide is not approved for coeliac disease. Research interest continues — particularly for combination approaches or for a redefined patient population (e.g., NRCD patients with confirmed permeability issues).
+
+## Where It Fits in the Treatment Landscape
+
+| Treatment Type | Goal |
+|---|---|
+| [[Glutenases]] | Destroy gluten before it crosses |
+| **Larazotide** | Block gluten from crossing |
+| [[Il-15-inhibitors\|IL-15 inhibitors]] | Suppress innate immune response after crossing |
+| [[Tolerance-induction]] | Teach T cells to ignore gluten |
+
+## Related Concepts
+[[zonulin]] | [[tight-junctions]] | [[gliadin]] | [[glutenases]] | [[il-15-inhibitors]] | [[tolerance-induction]] | [[non-responsive-coeliac]]
+
+## Referenced In
+[[research]] | [[research_plan]] | [[mechanism]] | [[glossary]]
