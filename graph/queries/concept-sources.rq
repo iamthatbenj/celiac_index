@@ -1,0 +1,29 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX cel: <https://benjosefson.net/ontology/celiac/>
+PREFIX kb: <https://benjosefson.net/kb/celiac/>
+
+# Educational use: "Which sources talk about this concept?"
+# Change the VALUES target below.
+
+SELECT DISTINCT ?source ?sourceTitle ?identifier ?year
+WHERE {
+  VALUES ?concept { kb:latiglutenase }
+
+  {
+    ?concept ?predicate ?other ;
+             dcterms:source ?source .
+    FILTER(STRSTARTS(STR(?predicate), STR(cel:)))
+  }
+  UNION
+  {
+    ?other ?predicate ?concept ;
+           dcterms:source ?source .
+    FILTER(STRSTARTS(STR(?predicate), STR(cel:)))
+  }
+
+  OPTIONAL { ?source dcterms:title ?sourceTitle . }
+  OPTIONAL { ?source dcterms:identifier ?identifier . }
+  OPTIONAL { ?source dcterms:date ?year . }
+}
+ORDER BY DESC(?year) ?sourceTitle

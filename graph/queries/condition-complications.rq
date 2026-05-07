@@ -1,0 +1,20 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX cel: <https://benjosefson.net/ontology/celiac/>
+PREFIX kb: <https://benjosefson.net/kb/celiac/>
+
+# Educational use: "What complications are linked to this condition?"
+# Default is coeliac disease.
+
+SELECT DISTINCT ?complication ?complicationLabel ?sourceTitle ?identifier
+WHERE {
+  VALUES ?condition { kb:coeliac-disease }
+
+  ?condition cel:hasComplication ?complication ;
+             dcterms:source ?source .
+
+  OPTIONAL { ?complication skos:prefLabel ?complicationLabel . }
+  OPTIONAL { ?source dcterms:title ?sourceTitle . }
+  OPTIONAL { ?source dcterms:identifier ?identifier . }
+}
+ORDER BY ?complicationLabel ?complication

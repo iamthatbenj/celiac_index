@@ -1,0 +1,22 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX cel: <https://benjosefson.net/ontology/celiac/>
+PREFIX kb: <https://benjosefson.net/kb/celiac/>
+PREFIX src: <https://benjosefson.net/source/celiac/>
+
+# More serious use: "What assertions came from this source?"
+# Change the VALUES source record.
+
+SELECT DISTINCT ?subject ?predicate ?object ?subjectLabel ?objectLabel
+WHERE {
+  VALUES ?source { src:paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury }
+
+  ?subject ?predicate ?object ;
+           dcterms:source ?source .
+
+  FILTER(STRSTARTS(STR(?predicate), STR(cel:)))
+
+  OPTIONAL { ?subject skos:prefLabel ?subjectLabel . }
+  OPTIONAL { ?object skos:prefLabel ?objectLabel . }
+}
+ORDER BY ?subject ?predicate ?object

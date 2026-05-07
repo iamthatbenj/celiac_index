@@ -1,0 +1,12 @@
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX kb: <https://benjosefson.net/kb/celiac/>
+
+# UI-oriented: top-level concept clusters for a home / map page.
+
+SELECT DISTINCT ?topConcept ?label ?definition
+WHERE {
+  kb:scheme skos:hasTopConcept ?topConcept .
+  OPTIONAL { ?topConcept skos:prefLabel ?label . }
+  OPTIONAL { ?topConcept skos:definition ?definition . }
+}
+ORDER BY ?label

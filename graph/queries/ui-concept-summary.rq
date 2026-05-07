@@ -1,0 +1,20 @@
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX cel: <https://benjosefson.net/ontology/celiac/>
+PREFIX kb: <https://benjosefson.net/kb/celiac/>
+
+# UI-oriented: header summary for a concept detail page.
+# Change the VALUES concept.
+
+SELECT DISTINCT ?label ?altLabel ?definition ?type
+WHERE {
+  VALUES ?concept { kb:latiglutenase }
+
+  OPTIONAL { ?concept skos:prefLabel ?label . }
+  OPTIONAL { ?concept skos:altLabel ?altLabel . }
+  OPTIONAL { ?concept skos:definition ?definition . }
+  OPTIONAL {
+    ?concept a ?type .
+    FILTER(STRSTARTS(STR(?type), STR(cel:)))
+  }
+}
+ORDER BY ?type ?altLabel

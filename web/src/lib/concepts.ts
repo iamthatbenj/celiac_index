@@ -1,0 +1,104 @@
+import { getBinding, humanizeTerm, runNamedQuery, shortForm, unique } from "@/lib/sparql";
+
+export type ConceptSummary = {
+  slug: string;
+  iri: string;
+  label: string;
+  definition?: string;
+  aliases: string[];
+  types: string[];
+};
+
+export type ContextRow = {
+  section: string;
+  predicate: string;
+  neighbor: string;
+  neighborLabel?: string;
+  sourceTitle?: string;
+  identifier?: string;
+};
+
+export type SourceCardData = {
+  source: string;
+  title: string;
+  identifier?: string;
+  date?: string;
+  description?: string;
+};
+
+function kbCurie(slug: string) {
+  return `kb:${slug}`;
+}
+
+export async function getConceptSummary(slug: string): Promise<ConceptSummary> {
+  try {
+    const data = await runNamedQuery("ui-concept-summary.rq", { concept: kbCurie(slug) });
+    const rows = data.results.bindings;
+    const label = rows.map((r) => getBinding(r, "label")).find(Boolean) ?? humanizeTerm(slug);
+    const definition = rows.map((r) => getBinding(r, "definition")).find(Boolean);
+    const aliases = unique(rows.map((r) => getBinding(r, "altLabel")).filter(Boolean) as string[]);
+    const types = unique(rows.map((r) => getBinding(r, "type")).filter(Boolean).map(humanizeTerm));
+    return { slug, iri: kbCurie(slug), label, definition, aliases, types };
+  } catch {
+    return {
+      slug,
+      iri: kbCurie(slug),
+      label: humanizeTerm(slug),
+      definition: "Fuseki not connected or no concept summary found.",
+      aliases: [],
+      types: [],
+    };
+  }
+}
+
+export async function getConceptContext(slug: string): Promise<ContextRow[]> {
+  try {
+    const data = await runNamedQuery("ui-page-context.rq", { concept: kbCurie(slug) });
+    return data.results.bindings.map((r) => ({
+      section: getBinding(r, "section") ?? "related",
+      predicate: humanizeTerm(getBinding(r, "predicate") ?? "relatedConcept"),
+      neighbor: shortForm(getBinding(r, "neighbor") ?? ""),
+      neighborLabel: getBinding(r, "neighborLabel") ?? undefined,
+      sourceTitle: getBinding(r, "sourceTitle") ?? undefined,
+      identifier: getBinding(r, "identifier") ?? undefined,
+    }));
+  } catch {
+    return [];
+  }
+}
+
+export async function getConceptSources(slug: string): Promise<SourceCardData[]> {
+  try {
+    const data = await runNamedQuery("ui-source-cards-for-concept.rq", { concept: kbCurie(slug) });
+    const bySource = new Map<string, SourceCardData>();
+    for (const row of data.results.bindings) {
+      const source = getBinding(row, "source") ?? "unknown";
+      if (!bySource.has(source)) {
+        bySource.set(source, {
+          source: shortForm(source),
+          title: getBinding(row, "sourceTitle") ?? shortForm(source),
+          identifier: getBinding(row, "identifier") ?? undefined,
+          date: getBinding(row, "date") ?? undefined,
+          description: getBinding(row, "description") ?? undefined,
+        });
+      }
+    }
+    return Array.from(bySource.values());
+  } catch {
+    return [];
+  }
+}
+
+export async function getConceptAssertions(slug: string) {
+  try {
+    const data = await runNamedQuery("concept-assertions.rq", { concept: kbCurie(slug) });
+    return data.results.bindings.map((r) => ({
+      predicate: humanizeTerm(getBinding(r, "predicate") ?? "relatedConcept"),
+      target: shortForm(getBinding(r, "target") ?? ""),
+      targetLabel: getBinding(r, "targetLabel") ?? undefined,
+      sourceTitle: getBinding(r, "sourceTitle") ?? undefined,
+    }));
+  } catch {
+    return [];
+  }
+}

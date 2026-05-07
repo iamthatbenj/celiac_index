@@ -1,0 +1,29 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX cel: <https://benjosefson.net/ontology/celiac/>
+PREFIX kb: <https://benjosefson.net/kb/celiac/>
+
+# UI-oriented: source cards for a concept page.
+# Change the VALUES concept.
+
+SELECT DISTINCT ?source ?sourceTitle ?identifier ?date ?description
+WHERE {
+  VALUES ?concept { kb:latiglutenase }
+
+  {
+    ?concept ?predicate ?other ;
+             dcterms:source ?source .
+    FILTER(STRSTARTS(STR(?predicate), STR(cel:)))
+  }
+  UNION
+  {
+    ?other ?predicate ?concept ;
+           dcterms:source ?source .
+    FILTER(STRSTARTS(STR(?predicate), STR(cel:)))
+  }
+
+  OPTIONAL { ?source dcterms:title ?sourceTitle . }
+  OPTIONAL { ?source dcterms:identifier ?identifier . }
+  OPTIONAL { ?source dcterms:date ?date . }
+  OPTIONAL { ?source dcterms:description ?description . }
+}
+ORDER BY DESC(?date) ?sourceTitle

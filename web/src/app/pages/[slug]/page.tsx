@@ -1,0 +1,39 @@
+import { notFound } from "next/navigation";
+import { Layout } from "@/components/Layout";
+import { MarkdownPage } from "@/components/MarkdownPage";
+import { ConceptSidebar } from "@/components/ConceptSidebar";
+import { MiniGraph } from "@/components/MiniGraph";
+import { getWikiPage } from "@/lib/pages";
+import { getPageConceptEntry } from "@/lib/pageConceptMap";
+import { getConceptContext, getConceptSources, getConceptSummary } from "@/lib/concepts";
+
+export default async function WikiPage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  try {
+    const page = await getWikiPage(slug);
+    const map = getPageConceptEntry(slug);
+    const primary = map?.primaryConcepts?.[0]?.replace(/^kb:/, "") ?? slug;
+    const [summary, rows, sources] = await Promise.all([
+      getConceptSummary(primary),
+      getConceptContext(primary),
+      getConceptSources(primary),
+    ]);
+
+    return (
+      <Layout
+        aside={
+          <>
+            <ConceptSidebar title={summary.label} summary={summary.definition} rows={rows} sources={sources} />
+            <MiniGraph />
+          </>
+        }
+      >
+        <div className="kicker">Wiki page</div>
+        <h1 className="title">{summary.label}</h1>
+        <MarkdownPage content={page.content} />
+      </Layout>
+    );
+  } catch {
+    notFound();
+  }
+}

@@ -1,0 +1,27 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX cel: <https://benjosefson.net/ontology/celiac/>
+PREFIX kb: <https://benjosefson.net/kb/celiac/>
+
+# UI-oriented: local edge list for graph rendering around one concept.
+# Change the VALUES concept.
+
+SELECT DISTINCT ?from ?predicate ?to ?sourceTitle
+WHERE {
+  VALUES ?concept { kb:gliadin }
+
+  {
+    ?concept ?predicate ?to ;
+             dcterms:source ?source .
+    BIND(?concept AS ?from)
+  }
+  UNION
+  {
+    ?from ?predicate ?concept ;
+          dcterms:source ?source .
+    BIND(?concept AS ?to)
+  }
+
+  FILTER(STRSTARTS(STR(?predicate), STR(cel:)))
+  OPTIONAL { ?source dcterms:title ?sourceTitle . }
+}
+ORDER BY ?from ?predicate ?to

@@ -1,0 +1,42 @@
+{
+  "overview": {
+    "primaryConcepts": ["kb:coeliac-disease"],
+    "secondaryConcepts": []
+  },
+  "mechanism": {
+    "primaryConcepts": ["kb:pathogenesis"],
+    "secondaryConcepts": ["kb:gliadin", "kb:tissue-transglutaminase", "kb:hla-dq2-dq8", "kb:cd4-t-cells", "kb:villous-atrophy"]
+  },
+  "diagnosis": {
+    "primaryConcepts": ["kb:diagnosis"],
+    "secondaryConcepts": ["kb:serology", "kb:ttg-iga", "kb:endoscopy-biopsy", "kb:marsh-classification", "kb:gluten-challenge"]
+  },
+  "management": {
+    "primaryConcepts": ["kb:management"],
+    "secondaryConcepts": ["kb:gluten-free-diet", "kb:non-responsive-coeliac", "kb:refractory-coeliac"]
+  },
+  "glutenases": {
+    "primaryConcepts": ["kb:glutenases"],
+    "secondaryConcepts": ["kb:latiglutenase", "kb:an-pep", "kb:ep-b2", "kb:sc-pep", "kb:kuma030"]
+  },
+  "coeliac-serology": {
+    "primaryConcepts": ["kb:serology"],
+    "secondaryConcepts": ["kb:ttg-iga", "kb:iga-deficiency"]
+  },
+  "antigen-presentation": {
+    "primaryConcepts": ["kb:antigen-presentation"],
+    "secondaryConcepts": ["kb:deamidation", "kb:hla-dq2-dq8", "kb:cd4-t-cells"]
+  },
+  "gluten-related-disorders": {
+    "primaryConcepts": ["kb:gluten-related-disorders"],
+    "secondaryConcepts": ["kb:ncgs", "kb:wheat-allergy", "kb:dermatitis-herpetiformis", "kb:gluten-ataxia", "kb:sibo"]
+  },
+  "oats": {
+    "primaryConcepts": ["kb:oats"],
+    "secondaryConcepts": ["kb:prolamins", "kb:gluten-free-diet"]
+  },
+  "wheat-allergy": {
+    "primaryConcepts": ["kb:wheat-allergy"],
+    "secondaryConcepts": []
+  }
+}

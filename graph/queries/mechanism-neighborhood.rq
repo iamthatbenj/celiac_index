@@ -1,0 +1,30 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX cel: <https://benjosefson.net/ontology/celiac/>
+PREFIX kb: <https://benjosefson.net/kb/celiac/>
+
+# Educational use: "What sits immediately around this mechanism node?"
+# Good for grasping local causal structure.
+
+SELECT DISTINCT ?direction ?predicate ?neighbor ?neighborLabel ?sourceTitle
+WHERE {
+  VALUES ?concept { kb:gliadin }
+
+  {
+    ?concept ?predicate ?neighbor ;
+             dcterms:source ?source .
+    BIND("outgoing" AS ?direction)
+  }
+  UNION
+  {
+    ?neighbor ?predicate ?concept ;
+              dcterms:source ?source .
+    BIND("incoming" AS ?direction)
+  }
+
+  FILTER(STRSTARTS(STR(?predicate), STR(cel:)))
+
+  OPTIONAL { ?neighbor skos:prefLabel ?neighborLabel . }
+  OPTIONAL { ?source dcterms:title ?sourceTitle . }
+}
+ORDER BY ?direction ?predicate ?neighborLabel ?neighbor
