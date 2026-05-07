@@ -1,0 +1,9 @@
+# Local Obsidian state
+wiki/.obsidian/workspace.json
+
+# Nested clone / accidental checkout artifacts
+celiac_index/
+
+# Python
+__pycache__/
+*.pyc
