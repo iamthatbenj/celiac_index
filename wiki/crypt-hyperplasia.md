@@ -8,16 +8,16 @@ The crypts of Lieberkühn are gland-like pits nestled between [[villi]] in the i
 
 Crypt hyperplasia is one of the three histological features graded by the [[marsh-classification]]:
 - Crypts become elongated — sometimes 2–3× their normal depth
-- The crypt-to-villus ratio (normally ~1:3) inverts as villi shrink and crypts enlarge
+- The crypt-to-villus ratio (normally ~1:3) inverts as [[villi|villi]] shrink and crypts enlarge
 - Increased mitotic activity visible in crypt cells (cells dividing rapidly)
 
 It appears in Marsh stages 2, 3a, 3b, and 3c — meaning it accompanies the full range of villous damage but is absent in the earliest infiltrative stage (Marsh 1) where only [[intraepithelial-lymphocytes|IEL count]] is elevated.
 
 ## Why It Matters
 
-Crypt hyperplasia is a **marker of disease activity**, not an independent problem — it reflects the body's response to damage rather than causing damage itself. It reverses on a [[gluten-free-diet]] as inflammation resolves and villi regenerate.
+Crypt hyperplasia is a **marker of disease activity**, not an independent problem — it reflects the body's response to damage rather than causing damage itself. It reverses on a [[gluten-free-diet]] as inflammation resolves and [[villi|villi]] regenerate.
 
-Its presence alongside elevated [[intraepithelial-lymphocytes|IELs]] distinguishes coeliac-related pathology from some other conditions that cause IEL elevation without crypt changes.
+Its presence alongside elevated [[intraepithelial-lymphocytes|IELs]] distinguishes coeliac-related pathology from some other conditions that cause [[intraepithelial-lymphocytes|IEL]] elevation without crypt changes.
 
 ## Related Concepts
 [[villi]] | [[villous-atrophy]] | [[intraepithelial-lymphocytes]] | [[marsh-classification]] | [[enterocytes]] | [[gluten-free-diet]]

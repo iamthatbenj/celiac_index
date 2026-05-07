@@ -1,0 +1,414 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+
+kb:scheme a skos:ConceptScheme ;
+  dcterms:title "Celiac Disease Knowledge Base Lexicon" ;
+  dcterms:description "A SKOS lexicon distilled from the current celiac/coeliac corpus in this repository." ;
+  skos:prefLabel "Celiac disease lexicon"@en ;
+  skos:hasTopConcept kb:coeliac-disease, kb:pathogenesis, kb:diagnosis, kb:management, kb:complications, kb:gluten-related-disorders, kb:therapeutics-research .
+
+kb:coeliac-disease a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:topConceptOf kb:scheme ;
+  skos:prefLabel "coeliac disease"@en ;
+  skos:altLabel "celiac disease"@en, "coeliac sprue"@en, "gluten enteropathy"@en ;
+  skos:definition "A chronic autoimmune enteropathy triggered by dietary gluten in genetically predisposed individuals."@en ;
+  skos:related kb:small-intestine, kb:gluten-free-diet, kb:hla-dq2-dq8 .
+
+kb:pathogenesis a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:topConceptOf kb:scheme ;
+  skos:prefLabel "pathogenesis"@en ;
+  skos:definition "The mechanistic chain from gluten exposure to intestinal injury and systemic manifestations."@en ;
+  skos:narrower kb:prolamins, kb:gliadin, kb:tissue-transglutaminase, kb:deamidation, kb:zonulin, kb:antigen-presentation, kb:hla-dq2-dq8, kb:cd4-t-cells, kb:intraepithelial-lymphocytes, kb:cytokines, kb:il-15, kb:villous-atrophy, kb:crypt-hyperplasia, kb:malabsorption .
+
+kb:diagnosis a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:topConceptOf kb:scheme ;
+  skos:prefLabel "diagnosis"@en ;
+  skos:definition "Diagnostic workflow built from serology, biopsy, genetics, and gluten exposure context."@en ;
+  skos:narrower kb:serology, kb:ttg-iga, kb:iga-deficiency, kb:endoscopy-biopsy, kb:marsh-classification, kb:gluten-challenge .
+
+kb:management a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:topConceptOf kb:scheme ;
+  skos:prefLabel "management"@en ;
+  skos:definition "Clinical management anchored by a lifelong gluten-free diet plus monitoring for persistence, deficiency, and complications."@en ;
+  skos:narrower kb:gluten-free-diet, kb:non-responsive-coeliac, kb:refractory-coeliac .
+
+kb:complications a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:topConceptOf kb:scheme ;
+  skos:prefLabel "complications"@en ;
+  skos:definition "Major extraintestinal or malignant outcomes associated with celiac disease."@en ;
+  skos:narrower kb:dermatitis-herpetiformis, kb:eatl, kb:osteoporosis, kb:iron-deficiency-anaemia, kb:peripheral-neuropathy, kb:gluten-ataxia .
+
+kb:gluten-related-disorders a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:topConceptOf kb:scheme ;
+  skos:prefLabel "gluten-related disorders"@en ;
+  skos:definition "The boundary region around celiac disease including mimics, adjacent disorders, and partial overlaps."@en ;
+  skos:narrower kb:ncgs, kb:wheat-allergy, kb:sibo, kb:dermatitis-herpetiformis, kb:gluten-ataxia .
+
+kb:therapeutics-research a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:topConceptOf kb:scheme ;
+  skos:prefLabel "therapeutics research"@en ;
+  skos:definition "Experimental strategies intended to supplement or replace strict dietary treatment."@en ;
+  skos:narrower kb:glutenases, kb:latiglutenase, kb:an-pep, kb:ep-b2, kb:sc-pep, kb:kuma030, kb:larazotide-acetate, kb:tolerance-induction, kb:il-15-inhibitors .
+
+kb:small-intestine a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "small intestine"@en ;
+  skos:definition "Primary target organ, especially duodenum and jejunum."@en ;
+  skos:broader kb:coeliac-disease ;
+  skos:related kb:villi, kb:enterocytes, kb:endoscopy-biopsy .
+
+kb:villi a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "villi"@en ;
+  skos:definition "Finger-like absorptive projections of the small-intestinal mucosa."@en ;
+  skos:broader kb:pathogenesis ;
+  skos:related kb:villous-atrophy, kb:malabsorption .
+
+kb:enterocytes a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "enterocytes"@en ;
+  skos:definition "Absorptive epithelial cells lining the small intestine."@en ;
+  skos:broader kb:pathogenesis ;
+  skos:related kb:intraepithelial-lymphocytes, kb:villi .
+
+kb:villous-atrophy a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "villous atrophy"@en ;
+  skos:definition "Flattening or loss of villi that drives malabsorption."@en ;
+  skos:broader kb:pathogenesis ;
+  skos:related kb:crypt-hyperplasia, kb:marsh-classification, kb:malabsorption .
+
+kb:crypt-hyperplasia a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "crypt hyperplasia"@en ;
+  skos:definition "Elongation of intestinal crypts as part of the injury-response pattern in celiac disease."@en ;
+  skos:broader kb:pathogenesis ;
+  skos:related kb:villous-atrophy, kb:marsh-classification .
+
+kb:malabsorption a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "malabsorption"@en ;
+  skos:definition "Failure of nutrient absorption secondary to mucosal injury."@en ;
+  skos:broader kb:pathogenesis ;
+  skos:related kb:iron-deficiency-anaemia, kb:osteoporosis, kb:peripheral-neuropathy .
+
+kb:prolamins a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "prolamins"@en ;
+  skos:definition "Proline- and glutamine-rich grain storage proteins that resist digestion."@en ;
+  skos:broader kb:pathogenesis ;
+  skos:related kb:gliadin, kb:glutenases .
+
+kb:gliadin a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "gliadin"@en ;
+  skos:definition "The most immunogenic wheat prolamin fraction in celiac disease."@en ;
+  skos:broader kb:prolamins ;
+  skos:related kb:deamidation, kb:zonulin, kb:tissue-transglutaminase .
+
+kb:tissue-transglutaminase a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "tissue transglutaminase"@en ;
+  skos:altLabel "tTG"@en, "TG2"@en ;
+  skos:definition "Host enzyme that modifies gluten peptides and becomes the dominant autoantigen."@en ;
+  skos:broader kb:pathogenesis ;
+  skos:related kb:deamidation, kb:ttg-iga, kb:autoantibodies .
+
+kb:deamidation a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "deamidation"@en ;
+  skos:definition "tTG-mediated conversion that increases gluten peptide affinity for HLA-DQ2/DQ8."@en ;
+  skos:broader kb:pathogenesis ;
+  skos:related kb:hla-dq2-dq8, kb:tissue-transglutaminase .
+
+kb:zonulin a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "zonulin"@en ;
+  skos:definition "Barrier-regulating protein implicated in gliadin-driven tight-junction opening."@en ;
+  skos:broader kb:pathogenesis ;
+  skos:related kb:larazotide-acetate, kb:intestinal-permeability .
+
+kb:intestinal-permeability a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "intestinal permeability"@en ;
+  skos:altLabel "leaky gut"@en ;
+  skos:definition "The degree to which the epithelial barrier permits passage of luminal contents into tissue."@en ;
+  skos:broader kb:pathogenesis ;
+  skos:related kb:zonulin, kb:tight-junctions .
+
+kb:tight-junctions a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "tight junctions"@en ;
+  skos:definition "Intercellular seals between epithelial cells that regulate paracellular passage."@en ;
+  skos:broader kb:pathogenesis ;
+  skos:related kb:zonulin, kb:intestinal-permeability, kb:larazotide-acetate .
+
+kb:antigen-presentation a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "antigen presentation"@en ;
+  skos:definition "The adaptive immune bridge in which gluten-derived peptides are displayed on HLA molecules to T cells."@en ;
+  skos:broader kb:pathogenesis ;
+  skos:related kb:deamidation, kb:hla-dq2-dq8, kb:cd4-t-cells .
+
+kb:hla-dq2-dq8 a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "HLA-DQ2 / HLA-DQ8"@en ;
+  skos:altLabel "HLA-DQ2"@en, "HLA-DQ8"@en ;
+  skos:definition "MHC class II variants that present deamidated gluten peptides to CD4+ T cells."@en ;
+  skos:broader kb:pathogenesis ;
+  skos:related kb:antigen-presentation, kb:deamidation, kb:cd4-t-cells, kb:gluten-challenge .
+
+kb:cd4-t-cells a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "CD4+ T cells"@en ;
+  skos:definition "Adaptive immune cells activated by HLA-DQ2/DQ8-bound gluten epitopes."@en ;
+  skos:broader kb:pathogenesis ;
+  skos:related kb:cytokines, kb:autoantibodies .
+
+kb:intraepithelial-lymphocytes a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "intraepithelial lymphocytes"@en ;
+  skos:altLabel "IELs"@en, "IEL"@en ;
+  skos:definition "Immune cells embedded in the epithelium; their expansion is an early histological marker."@en ;
+  skos:broader kb:pathogenesis ;
+  skos:related kb:il-15, kb:marsh-classification, kb:refractory-coeliac .
+
+kb:cytokines a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "cytokines"@en ;
+  skos:definition "Signaling proteins coordinating inflammation in the celiac lesion."@en ;
+  skos:broader kb:pathogenesis ;
+  skos:related kb:il-15, kb:cd4-t-cells, kb:osteoporosis .
+
+kb:il-15 a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "IL-15"@en ;
+  skos:definition "Innate immune cytokine central to epithelial stress, IEL activation, and refractory disease."@en ;
+  skos:broader kb:cytokines ;
+  skos:related kb:il-15-inhibitors, kb:refractory-coeliac .
+
+kb:serology a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "serology"@en ;
+  skos:definition "Antibody-based blood testing used in celiac diagnosis and monitoring."@en ;
+  skos:broader kb:diagnosis ;
+  skos:related kb:ttg-iga, kb:iga-deficiency, kb:autoantibodies .
+
+kb:autoantibodies a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "autoantibodies"@en ;
+  skos:altLabel "anti-tTG antibodies"@en ;
+  skos:definition "Self-reactive antibodies generated in the celiac response, especially against tTG."@en ;
+  skos:broader kb:pathogenesis ;
+  skos:related kb:ttg-iga, kb:serology, kb:tissue-transglutaminase .
+
+kb:ttg-iga a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "TTG IgA"@en ;
+  skos:altLabel "tTG IgA"@en, "TG2 IgA"@en ;
+  skos:definition "First-line blood test for active celiac disease."@en ;
+  skos:broader kb:diagnosis ;
+  skos:related kb:iga-deficiency, kb:endoscopy-biopsy, kb:gluten-free-diet .
+
+kb:iga-deficiency a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "IgA deficiency"@en ;
+  skos:definition "An immunoglobulin deficiency that can produce false-negative IgA-based celiac serology."@en ;
+  skos:broader kb:diagnosis ;
+  skos:related kb:ttg-iga, kb:serology .
+
+kb:endoscopy-biopsy a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "endoscopy and biopsy"@en ;
+  skos:altLabel "duodenal biopsy"@en ;
+  skos:definition "Upper endoscopy with multiple duodenal biopsies for histological confirmation."@en ;
+  skos:broader kb:diagnosis ;
+  skos:related kb:marsh-classification, kb:small-intestine .
+
+kb:marsh-classification a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "Marsh classification"@en ;
+  skos:altLabel "Marsh-Oberhuber classification"@en ;
+  skos:definition "Histological grading scheme for the celiac lesion."@en ;
+  skos:broader kb:diagnosis ;
+  skos:related kb:villous-atrophy, kb:crypt-hyperplasia, kb:intraepithelial-lymphocytes .
+
+kb:gluten-challenge a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "gluten challenge"@en ;
+  skos:definition "Reintroduction of gluten before testing when a patient has already started a gluten-free diet."@en ;
+  skos:broader kb:diagnosis ;
+  skos:related kb:ttg-iga, kb:hla-dq2-dq8, kb:ncgs .
+
+kb:gluten-free-diet a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "gluten-free diet"@en ;
+  skos:altLabel "GFD"@en ;
+  skos:definition "The only established treatment for celiac disease."@en ;
+  skos:broader kb:management ;
+  skos:related kb:non-responsive-coeliac, kb:ttg-iga, kb:oats .
+
+kb:oats a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "oats"@en ;
+  skos:altLabel "avenin-containing oats"@en ;
+  skos:definition "A clinically ambiguous grain: often tolerated if pure, but complicated by contamination and avenin immunoreactivity."@en ;
+  skos:related kb:prolamins, kb:gluten-free-diet, kb:ncgs .
+
+kb:non-responsive-coeliac a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "non-responsive coeliac disease"@en ;
+  skos:altLabel "NRCD"@en ;
+  skos:definition "Persistent symptoms despite an attempted gluten-free diet, usually due to causes other than refractory disease."@en ;
+  skos:broader kb:management ;
+  skos:related kb:sibo, kb:refractory-coeliac, kb:gluten-free-diet .
+
+kb:refractory-coeliac a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "refractory coeliac disease"@en ;
+  skos:altLabel "RCD"@en ;
+  skos:definition "Persistent villous atrophy and malabsorption despite a strict gluten-free diet."@en ;
+  skos:broader kb:management ;
+  skos:related kb:intraepithelial-lymphocytes, kb:il-15, kb:eatl .
+
+kb:dermatitis-herpetiformis a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "dermatitis herpetiformis"@en ;
+  skos:definition "Cutaneous manifestation of gluten sensitivity marked by IgA deposition in skin."@en ;
+  skos:broader kb:complications ;
+  skos:related kb:autoantibodies, kb:gluten-free-diet .
+
+kb:eatl a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "enteropathy-associated T-cell lymphoma"@en ;
+  skos:altLabel "EATL"@en ;
+  skos:definition "Aggressive intestinal lymphoma associated especially with refractory celiac disease."@en ;
+  skos:broader kb:complications ;
+  skos:related kb:refractory-coeliac, kb:il-15 .
+
+kb:osteoporosis a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "osteoporosis"@en ;
+  skos:definition "Bone loss driven by malabsorption, endocrine disruption, and inflammation."@en ;
+  skos:broader kb:complications ;
+  skos:related kb:malabsorption, kb:cytokines, kb:gluten-free-diet .
+
+kb:iron-deficiency-anaemia a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "iron-deficiency anaemia"@en ;
+  skos:definition "Common extraintestinal presentation produced by proximal small-bowel malabsorption."@en ;
+  skos:broader kb:complications ;
+  skos:related kb:malabsorption, kb:small-intestine .
+
+kb:peripheral-neuropathy a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "peripheral neuropathy"@en ;
+  skos:definition "Neurological manifestation linked to deficiency and immune-mediated injury."@en ;
+  skos:broader kb:complications ;
+  skos:related kb:malabsorption, kb:gluten-ataxia .
+
+kb:gluten-ataxia a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "gluten ataxia"@en ;
+  skos:definition "Cerebellar autoimmune manifestation associated with gluten sensitivity."@en ;
+  skos:broader kb:complications ;
+  skos:related kb:peripheral-neuropathy, kb:gluten-related-disorders .
+
+kb:ncgs a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "non-coeliac gluten sensitivity"@en ;
+  skos:altLabel "NCGS"@en ;
+  skos:definition "Symptomatic response to gluten without the autoimmune and histological hallmarks of celiac disease."@en ;
+  skos:broader kb:gluten-related-disorders ;
+  skos:related kb:wheat-allergy, kb:gluten-challenge, kb:gluten-free-diet, kb:sibo .
+
+kb:wheat-allergy a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "wheat allergy"@en ;
+  skos:definition "An allergic, typically IgE-mediated response to wheat that can mimic dietary gluten sensitivity without autoimmune enteropathy."@en ;
+  skos:broader kb:gluten-related-disorders ;
+  skos:related kb:ncgs, kb:coeliac-disease .
+
+kb:sibo a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "small intestinal bacterial overgrowth"@en ;
+  skos:altLabel "SIBO"@en ;
+  skos:definition "Important mimic and common explanation for persistent symptoms after gluten withdrawal."@en ;
+  skos:broader kb:gluten-related-disorders ;
+  skos:related kb:non-responsive-coeliac, kb:malabsorption .
+
+kb:glutenases a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "glutenases"@en ;
+  skos:definition "Exogenous enzymes designed to digest immunogenic gluten peptides before they trigger disease."@en ;
+  skos:broader kb:therapeutics-research ;
+  skos:related kb:prolamins, kb:gliadin .
+
+kb:latiglutenase a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "latiglutenase"@en ;
+  skos:altLabel "ALV003"@en ;
+  skos:definition "A clinically studied combination glutenase composed of EP-B2 and SC-PEP."@en ;
+  skos:broader kb:glutenases ;
+  skos:related kb:ep-b2, kb:sc-pep, kb:gliadin .
+
+kb:an-pep a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "AN-PEP"@en ;
+  skos:altLabel "Aspergillus niger prolyl endoprotease"@en ;
+  skos:definition "A fungal prolyl endopeptidase active under acidic gastric conditions."@en ;
+  skos:broader kb:glutenases ;
+  skos:related kb:gliadin, kb:prolamins .
+
+kb:ep-b2 a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "EP-B2"@en ;
+  skos:altLabel "ALV001"@en ;
+  skos:definition "A barley-derived glutamine-specific cysteine endoprotease studied in glutenase combinations."@en ;
+  skos:broader kb:glutenases ;
+  skos:related kb:latiglutenase, kb:prolamins .
+
+kb:sc-pep a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "SC-PEP"@en ;
+  skos:altLabel "ALV002"@en ;
+  skos:definition "A bacterial prolyl endopeptidase used as a component of latiglutenase."@en ;
+  skos:broader kb:glutenases ;
+  skos:related kb:latiglutenase, kb:gliadin .
+
+kb:kuma030 a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "Kuma030"@en ;
+  skos:altLabel "TAK-062"@en, "KumaMax"@en, "Kuma010"@en ;
+  skos:definition "An engineered acid-active synthetic glutenase designed to degrade key immunogenic gliadin peptides."@en ;
+  skos:broader kb:glutenases ;
+  skos:related kb:gliadin, kb:prolamins .
+
+kb:larazotide-acetate a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "larazotide acetate"@en ;
+  skos:definition "Experimental tight-junction modulator targeting gliadin-driven barrier dysfunction."@en ;
+  skos:broader kb:therapeutics-research ;
+  skos:related kb:zonulin, kb:tight-junctions, kb:intestinal-permeability .
+
+kb:tolerance-induction a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "tolerance induction"@en ;
+  skos:definition "Experimental effort to retrain the adaptive immune system to tolerate gluten epitopes."@en ;
+  skos:broader kb:therapeutics-research ;
+  skos:related kb:cd4-t-cells, kb:hla-dq2-dq8 .
+
+kb:il-15-inhibitors a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "IL-15 inhibitors"@en ;
+  skos:definition "Therapeutic approaches targeting the innate IL-15 axis, especially for refractory disease."@en ;
+  skos:broader kb:therapeutics-research ;
+  skos:related kb:il-15, kb:refractory-coeliac .

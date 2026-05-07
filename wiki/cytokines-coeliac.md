@@ -7,10 +7,10 @@ Cytokines are small signalling proteins released by immune cells to communicate 
 ## Key Cytokines and Their Roles
 
 **IFN-γ (Interferon-gamma)**
-The dominant pro-inflammatory cytokine in coeliac disease. Released by activated [[cd4-t-cells|CD4+ T cells]] after encountering [[gliadin]]-[[hla-dq2-dq8|HLA]] complexes. IFN-γ activates macrophages, increases intestinal permeability, stimulates [[tissue-transglutaminase]] expression, and drives [[villous-atrophy]]. Also contributes to [[osteoporosis-coeliac|bone resorption]] by activating osteoclasts.
+The dominant pro-inflammatory cytokine in coeliac disease. Released by activated [[cd4-t-cells|CD4+ T cells]] after encountering [[gliadin]]-[[hla-dq2-dq8|HLA]] complexes. IFN-γ activates macrophages, increases [[intestinal-permeability|intestinal permeability]], stimulates [[tissue-transglutaminase]] expression, and drives [[villous-atrophy]]. Also contributes to [[osteoporosis-coeliac|bone resorption]] by activating osteoclasts.
 
 **[[il-15|IL-15]] (Interleukin-15)**
-The innate immune alarm signal. Produced by epithelial cells in response to the gliadin p31–43/49 fragment. Drives [[intraepithelial-lymphocytes|IEL]] proliferation and activation. Critical in [[refractory-coeliac|RCD type 2]] where it drives aberrant IEL transformation.
+The innate immune alarm signal. Produced by epithelial cells in response to the [[gliadin|gliadin]] p31–43/49 fragment. Drives [[intraepithelial-lymphocytes|IEL]] proliferation and activation. Critical in [[refractory-coeliac|RCD type 2]] where it drives aberrant [[intraepithelial-lymphocytes|IEL]] transformation.
 
 **IL-21 (Interleukin-21)**
 Amplifies the T cell response and supports B cell differentiation into antibody-producing cells. Contributes to sustained [[autoantibodies-coeliac|anti-tTG antibody]] production.
@@ -34,7 +34,7 @@ Because [[tissue-transglutaminase]] is expressed systemically, cytokine-driven i
 ## Cytokines as Drug Targets
 
 The cytokine network in coeliac is increasingly studied as a therapeutic target — particularly for patients who don't respond to a [[gluten-free-diet]]:
-- IL-15 blockade: [[il-15-inhibitors|AMG 714]]
+- [[il-15|IL-15]] blockade: [[il-15-inhibitors|AMG 714]]
 - JAK inhibitors: block intracellular signalling downstream of multiple cytokines simultaneously; studied in [[refractory-coeliac|RCD]]
 
 ## Related Concepts

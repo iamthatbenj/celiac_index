@@ -9,13 +9,13 @@ Villi (singular: villus) are microscopic projections, roughly 0.5–1.6mm tall, 
 Each villus contains:
 - A core of connective tissue and blood vessels (capillaries and lymphatics)
 - A surface layer of [[enterocytes]] — absorptive cells that do the actual work of transporting nutrients into the bloodstream
-- Interspersed [[intraepithelial-lymphocytes]] (IELs) — immune sentinel cells
+- Interspersed [[intraepithelial-lymphocytes]] ([[intraepithelial-lymphocytes|IELs]]) — immune sentinel cells
 
-At the base of each villus, the [[crypt-hyperplasia|crypts of Lieberkühn]] continuously produce new enterocytes to replace those shed from the villus tips (normal turnover is ~2–5 days).
+At the base of each villus, the [[crypt-hyperplasia|crypts of Lieberkühn]] continuously produce new [[enterocytes|enterocytes]] to replace those shed from the villus tips (normal turnover is ~2–5 days).
 
 ## In Coeliac Disease
 
-The immune attack on the intestinal lining progressively damages and destroys villi — a process called [[villous-atrophy]]. As villi flatten, absorptive surface area plummets. The loss drives [[malabsorption]] of virtually all nutrients, since the entire proximal small intestine (duodenum and jejunum) is the primary absorption zone and is hardest hit.
+The immune attack on the intestinal lining progressively damages and destroys villi — a process called [[villous-atrophy]]. As villi flatten, absorptive surface area plummets. The loss drives [[malabsorption]] of virtually all nutrients, since the entire proximal [[small-intestine|small intestine]] (duodenum and jejunum) is the primary absorption zone and is hardest hit.
 
 On a [[gluten-free-diet]], villi gradually regenerate. Full recovery can take months to years and is a key monitoring target in [[management]].
 

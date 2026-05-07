@@ -8,9 +8,9 @@ Coeliac hepatitis refers to the hepatic (liver) manifestation of coeliac disease
 
 The liver connection in coeliac has two likely drivers:
 
-1. **Increased intestinal permeability** — a "leaky gut" ([[tight-junctions|disrupted tight junctions]]) allows bacterial products and antigens from the gut to enter the portal circulation and reach the liver, triggering low-grade hepatic inflammation
+1. **Increased [[intestinal-permeability|intestinal permeability]]** — a "leaky gut" ([[tight-junctions|disrupted tight junctions]]) allows bacterial products and antigens from the gut to enter the portal circulation and reach the liver, triggering low-grade hepatic inflammation
 
-2. **[[Autoantibodies-coeliac|Anti-tTG antibody]] deposition** — [[tissue-transglutaminase]] is expressed in hepatic stellate cells; anti-tTG IgA deposits may cause localised immune-mediated damage
+2. **[[Autoantibodies-coeliac|Anti-tTG antibody]] deposition** — [[tissue-transglutaminase]] is expressed in hepatic stellate cells; anti-[[ttg-iga-test|tTG IgA]] deposits may cause localised immune-mediated damage
 
 ## Distinguishing Features
 

@@ -1,0 +1,145 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+cel:CeliacOntology a owl:Ontology ;
+  dcterms:title "Celiac Disease Domain Ontology Scaffold"@en ;
+  dcterms:description "A lightweight ontology scaffold for structuring the celiac disease knowledge base into graph-ready concepts and relations."@en .
+
+# -----------------------------------------------------------------------------
+# Core classes
+# -----------------------------------------------------------------------------
+
+cel:Condition a rdfs:Class ;
+  rdfs:label "condition"@en .
+
+cel:Complication a rdfs:Class ;
+  rdfs:label "complication"@en ;
+  rdfs:subClassOf cel:Condition .
+
+cel:Therapy a rdfs:Class ;
+  rdfs:label "therapy"@en .
+
+cel:DiagnosticMethod a rdfs:Class ;
+  rdfs:label "diagnostic method"@en .
+
+cel:Biomarker a rdfs:Class ;
+  rdfs:label "biomarker"@en .
+
+cel:Protein a rdfs:Class ;
+  rdfs:label "protein"@en .
+
+cel:ImmuneEntity a rdfs:Class ;
+  rdfs:label "immune entity"@en .
+
+cel:ResearchTarget a rdfs:Class ;
+  rdfs:label "research target"@en .
+
+cel:AnatomicalStructure a rdfs:Class ;
+  rdfs:label "anatomical structure"@en .
+
+cel:SourceRecord a rdfs:Class ;
+  rdfs:label "source record"@en ;
+  rdfs:comment "A bibliographic or extraction-level provenance record for graph assertions."@en ;
+  rdfs:subClassOf dcterms:BibliographicResource .
+
+# -----------------------------------------------------------------------------
+# Lightweight constraints / expectations
+# -----------------------------------------------------------------------------
+
+cel:Condition rdfs:subClassOf [
+  a owl:Restriction ;
+  owl:onProperty cel:diagnosedBy ;
+  owl:allValuesFrom skos:Concept
+] .
+
+cel:Condition rdfs:subClassOf [
+  a owl:Restriction ;
+  owl:onProperty cel:treatedBy ;
+  owl:allValuesFrom skos:Concept
+] .
+
+cel:Therapy rdfs:subClassOf [
+  a owl:Restriction ;
+  owl:onProperty cel:targets ;
+  owl:allValuesFrom skos:Concept
+] .
+
+cel:DiagnosticMethod rdfs:subClassOf [
+  a owl:Restriction ;
+  owl:onProperty cel:usesBiomarker ;
+  owl:allValuesFrom skos:Concept
+] .
+
+# -----------------------------------------------------------------------------
+# Typed source records
+# -----------------------------------------------------------------------------
+
+src:wiki-core a cel:SourceRecord .
+src:wiki-mechanism a cel:SourceRecord .
+src:wiki-diagnosis a cel:SourceRecord .
+src:wiki-management a cel:SourceRecord .
+src:test-extraction-01 a cel:SourceRecord .
+src:test-extraction-02 a cel:SourceRecord .
+src:paper-extraction-test-paper a cel:SourceRecord .
+src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease a cel:SourceRecord .
+src:paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury a cel:SourceRecord .
+
+# -----------------------------------------------------------------------------
+# Typed concepts
+# -----------------------------------------------------------------------------
+
+kb:coeliac-disease a skos:Concept, cel:Condition .
+kb:ncgs a skos:Concept, cel:Condition .
+kb:wheat-allergy a skos:Concept, cel:Condition .
+kb:refractory-coeliac a skos:Concept, cel:Condition .
+kb:non-responsive-coeliac a skos:Concept, cel:Condition .
+kb:sibo a skos:Concept, cel:Condition .
+kb:eatl a skos:Concept, cel:Complication .
+kb:dermatitis-herpetiformis a skos:Concept, cel:Complication .
+kb:gluten-ataxia a skos:Concept, cel:Complication .
+kb:osteoporosis a skos:Concept, cel:Complication .
+kb:iron-deficiency-anaemia a skos:Concept, cel:Complication .
+
+kb:gliadin a skos:Concept, cel:Protein, cel:ResearchTarget .
+kb:prolamins a skos:Concept, cel:Protein, cel:ResearchTarget .
+kb:tissue-transglutaminase a skos:Concept, cel:Protein, cel:ResearchTarget .
+kb:zonulin a skos:Concept, cel:Protein, cel:ResearchTarget .
+
+kb:hla-dq2-dq8 a skos:Concept, cel:ImmuneEntity, cel:ResearchTarget .
+kb:cd4-t-cells a skos:Concept, cel:ImmuneEntity, cel:ResearchTarget .
+kb:intraepithelial-lymphocytes a skos:Concept, cel:ImmuneEntity .
+kb:cytokines a skos:Concept, cel:ImmuneEntity .
+kb:il-15 a skos:Concept, cel:ImmuneEntity, cel:ResearchTarget .
+kb:autoantibodies a skos:Concept, cel:Biomarker, cel:ImmuneEntity .
+
+kb:small-intestine a skos:Concept, cel:AnatomicalStructure .
+kb:villi a skos:Concept, cel:AnatomicalStructure .
+kb:enterocytes a skos:Concept, cel:AnatomicalStructure .
+kb:villous-atrophy a skos:Concept, cel:Condition .
+kb:crypt-hyperplasia a skos:Concept, cel:Condition .
+kb:malabsorption a skos:Concept, cel:Condition .
+kb:intestinal-permeability a skos:Concept, cel:Condition .
+
+kb:ttg-iga a skos:Concept, cel:Biomarker .
+kb:serology a skos:Concept, cel:DiagnosticMethod .
+kb:endoscopy-biopsy a skos:Concept, cel:DiagnosticMethod .
+kb:marsh-classification a skos:Concept, cel:DiagnosticMethod .
+kb:gluten-challenge a skos:Concept, cel:DiagnosticMethod .
+kb:iga-deficiency a skos:Concept, cel:Condition .
+
+kb:gluten-free-diet a skos:Concept, cel:Therapy .
+kb:glutenases a skos:Concept, cel:Therapy .
+kb:latiglutenase a skos:Concept, cel:Therapy .
+kb:an-pep a skos:Concept, cel:Therapy .
+kb:ep-b2 a skos:Concept, cel:Therapy .
+kb:sc-pep a skos:Concept, cel:Therapy .
+kb:kuma030 a skos:Concept, cel:Therapy .
+kb:larazotide-acetate a skos:Concept, cel:Therapy .
+kb:tolerance-induction a skos:Concept, cel:Therapy .
+kb:il-15-inhibitors a skos:Concept, cel:Therapy .

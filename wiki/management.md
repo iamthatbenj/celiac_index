@@ -1,6 +1,6 @@
 # Management
 
-The **only current treatment** for coeliac disease is a **lifelong gluten-free diet (GFD)**. There are no approved medications that cure or replace dietary treatment.
+The **only current treatment** for coeliac disease is a **lifelong [[gluten-free-diet|gluten-free diet]] (GFD)**. There are no approved medications that cure or replace dietary treatment.
 
 ## Gluten-Free Diet (GFD)
 
@@ -15,7 +15,7 @@ All food/drink containing:
 - Maize (corn), millet, sorghum, teff, rice, wild rice
 - Amaranth, quinoa, buckwheat
 - Potatoes, bananas and other non-cereal carbohydrates
-- Oats (controversial — see [[causes]])
+- [[oats|Oats]] (controversial — see [[causes]])
 
 ### Thresholds
 - Individual tolerance varies: some tolerate ~35 mg/day, others cannot tolerate >10 mg/day
@@ -23,7 +23,7 @@ All food/drink containing:
 
 ### Timeline of Improvement
 - Symptoms may improve within **days** of starting GFD
-- Antibodies (TTG IgA) decrease within months
+- Antibodies ([[ttg-iga-test|TTG IgA]]) decrease within months
 - Villous healing takes months to years (longer in adults)
 
 ### Challenges
@@ -51,9 +51,9 @@ Many patients need supplementation at diagnosis due to accumulated deficiencies:
 
 ### What to Monitor
 - Symptom control and GFD adherence
-- **TTG IgA** — rising levels suggest gluten exposure (though negative TTG ≠ perfect adherence)
+- **[[ttg-iga-test|TTG IgA]]** — rising levels suggest gluten exposure (though negative TTG ≠ perfect adherence)
 - Complete blood count, iron panel, liver enzymes, thyroid, vitamin D
-- **[[glossary#DEXA scan|DEXA scan]]** — bone mineral density (osteoporosis risk)
+- **[[glossary#DEXA scan|DEXA scan]]** — bone mineral density ([[osteoporosis-coeliac|osteoporosis]] risk)
 - Comorbid autoimmune disease surveillance
 
 ### Vaccinations
@@ -67,7 +67,7 @@ Many patients need supplementation at diagnosis due to accumulated deficiencies:
 **Most common cause:** Unintentional gluten ingestion
 
 **Other causes to exclude:**
-- [[glossary#SIBO (Small intestinal bacterial overgrowth)|SIBO]] (small intestinal bacterial overgrowth)
+- [[glossary#SIBO (Small intestinal bacterial overgrowth)|SIBO]] ([[sibo|small intestinal bacterial overgrowth]])
 - Giardiasis
 - Disaccharide / [[glossary#FODMAP|FODMAP]] intolerance
 - Fructose intolerance
@@ -79,7 +79,7 @@ Many patients need supplementation at diagnosis due to accumulated deficiencies:
 
 ## Refractory Coeliac Disease (RCD)
 
-~1.5% of coeliac patients. Persistent malabsorption + villous atrophy despite ≥12 months strict GFD.
+~1.5% of coeliac patients. Persistent [[malabsorption|malabsorption]] + [[villous-atrophy|villous atrophy]] despite ≥12 months strict GFD.
 
 | | Type 1 RCD | Type 2 RCD |
 |---|---|---|
@@ -90,7 +90,7 @@ Many patients need supplementation at diagnosis due to accumulated deficiencies:
 
 ## Outlook / Cancer Risk
 
-- Increased risk of GI cancers: oropharynx, oesophagus, small intestine
+- Increased risk of GI cancers: oropharynx, oesophagus, [[small-intestine|small intestine]]
 - **[[glossary#EATL (Enteropathy-associated T-cell lymphoma)|Enteropathy-associated T-cell lymphoma (EATL)]]** — most common cancer complication; poor prognosis
 - Strict GFD adherence reduces (but does not eliminate) cancer risk
 - Overall mortality increase is inconsistent across studies

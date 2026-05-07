@@ -18,7 +18,7 @@ Most characteristic in young children, but can affect any age.
 
 ## Extraintestinal (Non-Classic)
 
-Coeliac is a **systemic disorder** — these arise from malabsorption or systemic inflammation:
+Coeliac is a **systemic disorder** — these arise from [[malabsorption|malabsorption]] or systemic inflammation:
 
 ### Neurological
 - Headaches
@@ -30,7 +30,7 @@ Coeliac is a **systemic disorder** — these arise from malabsorption or systemi
 
 ### Musculoskeletal / Bone
 - Low bone mass density (osteopenia)
-- **Osteoporosis** — from malabsorption, inflammation, and autoimmunity
+- **Osteoporosis** — from [[malabsorption|malabsorption]], inflammation, and autoimmunity
 - Elevated fracture risk
 
 ### Nutritional Deficiencies
@@ -67,7 +67,7 @@ Coeliac is a **systemic disorder** — these arise from malabsorption or systemi
 - Iron-deficiency anaemia
 - Osteoporosis
 - Infertility
-- Cancers (oropharynx, oesophagus, small intestine lymphoma)
+- Cancers (oropharynx, oesophagus, [[small-intestine|small intestine]] lymphoma)
 - [[glossary#EATL (Enteropathy-associated T-cell lymphoma)|Enteropathy-associated T-cell lymphoma (EATL)]] — rare but serious
 
 ## Backlinks

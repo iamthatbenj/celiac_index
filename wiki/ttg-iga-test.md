@@ -35,10 +35,10 @@ TTG IgA is also used during follow-up. Rising levels on a supposedly strict GFD 
 
 ## ESPGHAN Paediatric Threshold
 
-In children, ESPGHAN (2020) guidelines allow biopsy to be skipped if TTG IgA is **≥10× the upper limit of normal** + EMA positive + symptoms present. This "no-biopsy" pathway reduces invasive procedures in highly probable cases.
+In children, ESPGHAN (2020) guidelines allow [[endoscopy-biopsy|biopsy]] to be skipped if TTG IgA is **≥10× the upper limit of normal** + EMA positive + symptoms present. This "no-biopsy" pathway reduces invasive procedures in highly probable cases.
 
 ## Related Concepts
-[[tissue-transglutaminase]] | [[autoantibodies-coeliac]] | [[iga-and-iga-deficiency]] | [[gluten-challenge]] | [[marsh-classification]] | [[endoscopy-biopsy]] | [[gluten-free-diet]]
+[[coeliac-serology]] | [[tissue-transglutaminase]] | [[autoantibodies-coeliac]] | [[iga-and-iga-deficiency]] | [[gluten-challenge]] | [[marsh-classification]] | [[endoscopy-biopsy]] | [[gluten-free-diet]]
 
 ## Referenced In
 [[diagnosis]] | [[management]] | [[overview]] | [[glossary]]

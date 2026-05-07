@@ -6,7 +6,7 @@ Malabsorption is the failure to adequately absorb nutrients from digested food t
 
 ## What Gets Malabsorbed
 
-In coeliac, malabsorption is broad rather than selective — virtually everything absorbed in the proximal small intestine is affected when the duodenum and jejunum are damaged:
+In coeliac, malabsorption is broad rather than selective — virtually everything absorbed in the proximal [[small-intestine|small intestine]] is affected when the duodenum and jejunum are damaged:
 
 | Nutrient | Primary Consequence |
 |---|---|

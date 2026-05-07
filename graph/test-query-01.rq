@@ -1,0 +1,26 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX cel: <https://benjosefson.net/ontology/celiac/>
+PREFIX kb: <https://benjosefson.net/kb/celiac/>
+PREFIX src: <https://benjosefson.net/source/celiac/>
+
+SELECT DISTINCT ?therapy ?therapyLabel ?predicate ?target ?sourceTitle ?identifier
+WHERE {
+  VALUES ?therapy {
+    kb:glutenases
+    kb:latiglutenase
+    kb:an-pep
+    kb:ep-b2
+    kb:sc-pep
+    kb:kuma030
+  }
+
+  ?therapy ?predicate ?target ;
+           dcterms:source ?source .
+
+  FILTER(?predicate IN (cel:targets, cel:degrades, cel:attenuates, cel:hasComponent, cel:associatedWith))
+
+  OPTIONAL { ?therapy <http://www.w3.org/2004/02/skos/core#prefLabel> ?therapyLabel . }
+  OPTIONAL { ?source dcterms:title ?sourceTitle . }
+  OPTIONAL { ?source dcterms:identifier ?identifier . }
+}
+ORDER BY ?therapy ?predicate ?target

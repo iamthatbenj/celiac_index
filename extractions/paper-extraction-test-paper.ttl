@@ -1,0 +1,24 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-extraction-test-paper a dcterms:BibliographicResource ;
+  dcterms:title "Extraction Test Paper"@en ;
+  dcterms:creator "REPLACE_ME"@en ;
+  dcterms:date "2024"^^xsd:gYear ;
+  dcterms:identifier "extraction-test-paper.pdf"@en ;
+  dcterms:source <raw/extraction-test-paper.pdf> ;
+  dcterms:description "Paper-level extraction for celiac knowledge graph ingestion."@en .
+
+# Assertion pattern:
+# kb:subject cel:predicate kb:object ;
+#   dcterms:source src:paper-extraction-test-paper .
+
+# Example assertions:
+# kb:gliadin cel:triggers kb:zonulin ;
+#   dcterms:source src:paper-extraction-test-paper .
+#
+# kb:larazotide-acetate cel:targets kb:zonulin ;
+#   dcterms:source src:paper-extraction-test-paper .

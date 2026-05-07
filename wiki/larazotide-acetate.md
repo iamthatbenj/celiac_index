@@ -6,9 +6,9 @@ Larazotide acetate (developmental name AT-1001) is a synthetic octapeptide (8 am
 
 ## Mechanism
 
-1. [[Gliadin]] normally triggers release of [[zonulin]] from enterocytes
-2. Zonulin loosens tight junctions → paracellular gaps open → gluten peptides cross
-3. **Larazotide** binds to the same receptor that zonulin acts on, competitively blocking zonulin's tight junction-loosening effect
+1. [[Gliadin]] normally triggers release of [[zonulin]] from [[enterocytes|enterocytes]]
+2. Zonulin loosens [[tight-junctions|tight junctions]] → paracellular gaps open → gluten peptides cross
+3. **Larazotide** binds to the same receptor that [[zonulin|zonulin]] acts on, competitively blocking zonulin's tight junction-loosening effect
 4. Result: tighter epithelial barrier → less gluten crosses → reduced immune activation
 
 It can be thought of as "plugging the gate" rather than removing the trigger or suppressing the alarm.
@@ -17,8 +17,8 @@ It can be thought of as "plugging the gate" rather than removing the trigger or 
 
 Developed by Alba Therapeutics, later acquired by 9 Meters Biopharma.
 
-- **Phase 1/2** — positive signals: reduced symptoms in patients on an incomplete GFD; reduced intestinal permeability markers
-- **Phase 2b (2013)** — met some endpoints; symptoms reduced; intestinal permeability improved
+- **Phase 1/2** — positive signals: reduced symptoms in patients on an incomplete GFD; reduced [[intestinal-permeability|intestinal permeability]] markers
+- **Phase 2b (2013)** — met some endpoints; symptoms reduced; [[intestinal-permeability|intestinal permeability]] improved
 - **Phase 3 (CeliacShield trial, ~2018–2020)** — **did not meet the primary endpoint** (symptom reduction vs placebo over 24 weeks); development paused
 - Post-hoc analyses suggested benefit in subgroups; debate continues about whether endpoints were appropriate
 

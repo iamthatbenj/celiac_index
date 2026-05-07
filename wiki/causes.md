@@ -1,11 +1,11 @@
 # Causes
 
-Coeliac disease requires **three converging factors**: a gluten-containing diet, genetic predisposition (HLA-DQ2/DQ8), and environmental triggers.
+Coeliac disease requires **three converging factors**: a gluten-containing diet, genetic predisposition ([[hla-dq2-dq8|HLA-DQ2/DQ8]]), and environmental triggers.
 
 ## The Trigger: Gluten
 
 Gluten refers to proteins in:
-- **Wheat** (gliadin, glutenin) — including subspecies: spelt, durum, khorasan, and hybrids like triticale
+- **Wheat** ([[gliadin|gliadin]], glutenin) — including subspecies: spelt, durum, khorasan, and hybrids like triticale
 - **Barley** (hordein)
 - **Rye** (secalin)
 - **Oats** (avenin) — small subset of patients react; controversial due to cross-contamination and genetic variability
@@ -16,7 +16,7 @@ Gluten refers to proteins in:
 
 ## Genetic Predisposition: HLA-DQ
 
-Almost all coeliac patients carry **HLA-DQ2** or, less commonly, **HLA-DQ8**:
+Almost all coeliac patients carry **[[hla-dq2-dq8|HLA-DQ2]]** or, less commonly, **[[hla-dq2-dq8|HLA-DQ8]]**:
 
 | Allele | Prevalence in coeliac |
 |---|---|
@@ -24,7 +24,7 @@ Almost all coeliac patients carry **HLA-DQ2** or, less commonly, **HLA-DQ8**:
 | HLA-DQ8 | Most of the remaining ~5% |
 | Neither | ~2% |
 
-**Key caveat:** ~40% of the general population also carries HLA-DQ2 or DQ8 without developing coeliac disease. The alleles are **necessary but not sufficient**.
+**Key caveat:** ~40% of the general population also carries [[hla-dq2-dq8|HLA-DQ2]] or DQ8 without developing coeliac disease. The alleles are **necessary but not sufficient**.
 
 ### HLA-DQ2.5 Detail
 - Encoded by DQA1*0501 and DQB1*0201
@@ -36,7 +36,7 @@ Almost all coeliac patients carry **HLA-DQ2** or, less commonly, **HLA-DQ8**:
 
 ## Environmental Risk Modifiers
 
-Even with HLA-DQ2/DQ8, additional environmental factors influence onset:
+Even with [[hla-dq2-dq8|HLA-DQ2/DQ8]], additional environmental factors influence onset:
 - Infections (viral, bacterial)
 - Gut microbiome composition
 - Timing of gluten introduction in infancy (large early amounts may increase risk in predisposed individuals)
@@ -54,7 +54,7 @@ Most patients tolerate uncontaminated "pure" oats. Issues arise from:
 3. Genetic variability between oat cultivars
 4. Possible dietary intolerance independent of autoimmunity
 
-Clinical guidelines **differ** on whether coeliac patients should consume oats.
+Clinical guidelines **differ** on whether coeliac patients should consume oats. See [[oats]] for the dedicated synthesis page.
 
 ## Backlinks
 [[overview]] | [[mechanism]] | [[symptoms]] | [[diagnosis]] | [[management]]

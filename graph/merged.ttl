@@ -1,0 +1,1181 @@
+# Auto-generated merged graph export
+
+# --- BEGIN wiki/skos-lexicon.ttl ---
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+
+kb:scheme a skos:ConceptScheme ;
+  dcterms:title "Celiac Disease Knowledge Base Lexicon" ;
+  dcterms:description "A SKOS lexicon distilled from the current celiac/coeliac corpus in this repository." ;
+  skos:prefLabel "Celiac disease lexicon"@en ;
+  skos:hasTopConcept kb:coeliac-disease, kb:pathogenesis, kb:diagnosis, kb:management, kb:complications, kb:gluten-related-disorders, kb:therapeutics-research .
+
+kb:coeliac-disease a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:topConceptOf kb:scheme ;
+  skos:prefLabel "coeliac disease"@en ;
+  skos:altLabel "celiac disease"@en, "coeliac sprue"@en, "gluten enteropathy"@en ;
+  skos:definition "A chronic autoimmune enteropathy triggered by dietary gluten in genetically predisposed individuals."@en ;
+  skos:related kb:small-intestine, kb:gluten-free-diet, kb:hla-dq2-dq8 .
+
+kb:pathogenesis a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:topConceptOf kb:scheme ;
+  skos:prefLabel "pathogenesis"@en ;
+  skos:definition "The mechanistic chain from gluten exposure to intestinal injury and systemic manifestations."@en ;
+  skos:narrower kb:prolamins, kb:gliadin, kb:tissue-transglutaminase, kb:deamidation, kb:zonulin, kb:antigen-presentation, kb:hla-dq2-dq8, kb:cd4-t-cells, kb:intraepithelial-lymphocytes, kb:cytokines, kb:il-15, kb:villous-atrophy, kb:crypt-hyperplasia, kb:malabsorption .
+
+kb:diagnosis a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:topConceptOf kb:scheme ;
+  skos:prefLabel "diagnosis"@en ;
+  skos:definition "Diagnostic workflow built from serology, biopsy, genetics, and gluten exposure context."@en ;
+  skos:narrower kb:serology, kb:ttg-iga, kb:iga-deficiency, kb:endoscopy-biopsy, kb:marsh-classification, kb:gluten-challenge .
+
+kb:management a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:topConceptOf kb:scheme ;
+  skos:prefLabel "management"@en ;
+  skos:definition "Clinical management anchored by a lifelong gluten-free diet plus monitoring for persistence, deficiency, and complications."@en ;
+  skos:narrower kb:gluten-free-diet, kb:non-responsive-coeliac, kb:refractory-coeliac .
+
+kb:complications a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:topConceptOf kb:scheme ;
+  skos:prefLabel "complications"@en ;
+  skos:definition "Major extraintestinal or malignant outcomes associated with celiac disease."@en ;
+  skos:narrower kb:dermatitis-herpetiformis, kb:eatl, kb:osteoporosis, kb:iron-deficiency-anaemia, kb:peripheral-neuropathy, kb:gluten-ataxia .
+
+kb:gluten-related-disorders a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:topConceptOf kb:scheme ;
+  skos:prefLabel "gluten-related disorders"@en ;
+  skos:definition "The boundary region around celiac disease including mimics, adjacent disorders, and partial overlaps."@en ;
+  skos:narrower kb:ncgs, kb:wheat-allergy, kb:sibo, kb:dermatitis-herpetiformis, kb:gluten-ataxia .
+
+kb:therapeutics-research a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:topConceptOf kb:scheme ;
+  skos:prefLabel "therapeutics research"@en ;
+  skos:definition "Experimental strategies intended to supplement or replace strict dietary treatment."@en ;
+  skos:narrower kb:glutenases, kb:latiglutenase, kb:an-pep, kb:ep-b2, kb:sc-pep, kb:kuma030, kb:larazotide-acetate, kb:tolerance-induction, kb:il-15-inhibitors .
+
+kb:small-intestine a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "small intestine"@en ;
+  skos:definition "Primary target organ, especially duodenum and jejunum."@en ;
+  skos:broader kb:coeliac-disease ;
+  skos:related kb:villi, kb:enterocytes, kb:endoscopy-biopsy .
+
+kb:villi a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "villi"@en ;
+  skos:definition "Finger-like absorptive projections of the small-intestinal mucosa."@en ;
+  skos:broader kb:pathogenesis ;
+  skos:related kb:villous-atrophy, kb:malabsorption .
+
+kb:enterocytes a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "enterocytes"@en ;
+  skos:definition "Absorptive epithelial cells lining the small intestine."@en ;
+  skos:broader kb:pathogenesis ;
+  skos:related kb:intraepithelial-lymphocytes, kb:villi .
+
+kb:villous-atrophy a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "villous atrophy"@en ;
+  skos:definition "Flattening or loss of villi that drives malabsorption."@en ;
+  skos:broader kb:pathogenesis ;
+  skos:related kb:crypt-hyperplasia, kb:marsh-classification, kb:malabsorption .
+
+kb:crypt-hyperplasia a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "crypt hyperplasia"@en ;
+  skos:definition "Elongation of intestinal crypts as part of the injury-response pattern in celiac disease."@en ;
+  skos:broader kb:pathogenesis ;
+  skos:related kb:villous-atrophy, kb:marsh-classification .
+
+kb:malabsorption a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "malabsorption"@en ;
+  skos:definition "Failure of nutrient absorption secondary to mucosal injury."@en ;
+  skos:broader kb:pathogenesis ;
+  skos:related kb:iron-deficiency-anaemia, kb:osteoporosis, kb:peripheral-neuropathy .
+
+kb:prolamins a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "prolamins"@en ;
+  skos:definition "Proline- and glutamine-rich grain storage proteins that resist digestion."@en ;
+  skos:broader kb:pathogenesis ;
+  skos:related kb:gliadin, kb:glutenases .
+
+kb:gliadin a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "gliadin"@en ;
+  skos:definition "The most immunogenic wheat prolamin fraction in celiac disease."@en ;
+  skos:broader kb:prolamins ;
+  skos:related kb:deamidation, kb:zonulin, kb:tissue-transglutaminase .
+
+kb:tissue-transglutaminase a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "tissue transglutaminase"@en ;
+  skos:altLabel "tTG"@en, "TG2"@en ;
+  skos:definition "Host enzyme that modifies gluten peptides and becomes the dominant autoantigen."@en ;
+  skos:broader kb:pathogenesis ;
+  skos:related kb:deamidation, kb:ttg-iga, kb:autoantibodies .
+
+kb:deamidation a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "deamidation"@en ;
+  skos:definition "tTG-mediated conversion that increases gluten peptide affinity for HLA-DQ2/DQ8."@en ;
+  skos:broader kb:pathogenesis ;
+  skos:related kb:hla-dq2-dq8, kb:tissue-transglutaminase .
+
+kb:zonulin a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "zonulin"@en ;
+  skos:definition "Barrier-regulating protein implicated in gliadin-driven tight-junction opening."@en ;
+  skos:broader kb:pathogenesis ;
+  skos:related kb:larazotide-acetate, kb:intestinal-permeability .
+
+kb:intestinal-permeability a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "intestinal permeability"@en ;
+  skos:altLabel "leaky gut"@en ;
+  skos:definition "The degree to which the epithelial barrier permits passage of luminal contents into tissue."@en ;
+  skos:broader kb:pathogenesis ;
+  skos:related kb:zonulin, kb:tight-junctions .
+
+kb:tight-junctions a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "tight junctions"@en ;
+  skos:definition "Intercellular seals between epithelial cells that regulate paracellular passage."@en ;
+  skos:broader kb:pathogenesis ;
+  skos:related kb:zonulin, kb:intestinal-permeability, kb:larazotide-acetate .
+
+kb:antigen-presentation a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "antigen presentation"@en ;
+  skos:definition "The adaptive immune bridge in which gluten-derived peptides are displayed on HLA molecules to T cells."@en ;
+  skos:broader kb:pathogenesis ;
+  skos:related kb:deamidation, kb:hla-dq2-dq8, kb:cd4-t-cells .
+
+kb:hla-dq2-dq8 a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "HLA-DQ2 / HLA-DQ8"@en ;
+  skos:altLabel "HLA-DQ2"@en, "HLA-DQ8"@en ;
+  skos:definition "MHC class II variants that present deamidated gluten peptides to CD4+ T cells."@en ;
+  skos:broader kb:pathogenesis ;
+  skos:related kb:antigen-presentation, kb:deamidation, kb:cd4-t-cells, kb:gluten-challenge .
+
+kb:cd4-t-cells a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "CD4+ T cells"@en ;
+  skos:definition "Adaptive immune cells activated by HLA-DQ2/DQ8-bound gluten epitopes."@en ;
+  skos:broader kb:pathogenesis ;
+  skos:related kb:cytokines, kb:autoantibodies .
+
+kb:intraepithelial-lymphocytes a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "intraepithelial lymphocytes"@en ;
+  skos:altLabel "IELs"@en, "IEL"@en ;
+  skos:definition "Immune cells embedded in the epithelium; their expansion is an early histological marker."@en ;
+  skos:broader kb:pathogenesis ;
+  skos:related kb:il-15, kb:marsh-classification, kb:refractory-coeliac .
+
+kb:cytokines a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "cytokines"@en ;
+  skos:definition "Signaling proteins coordinating inflammation in the celiac lesion."@en ;
+  skos:broader kb:pathogenesis ;
+  skos:related kb:il-15, kb:cd4-t-cells, kb:osteoporosis .
+
+kb:il-15 a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "IL-15"@en ;
+  skos:definition "Innate immune cytokine central to epithelial stress, IEL activation, and refractory disease."@en ;
+  skos:broader kb:cytokines ;
+  skos:related kb:il-15-inhibitors, kb:refractory-coeliac .
+
+kb:serology a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "serology"@en ;
+  skos:definition "Antibody-based blood testing used in celiac diagnosis and monitoring."@en ;
+  skos:broader kb:diagnosis ;
+  skos:related kb:ttg-iga, kb:iga-deficiency, kb:autoantibodies .
+
+kb:autoantibodies a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "autoantibodies"@en ;
+  skos:altLabel "anti-tTG antibodies"@en ;
+  skos:definition "Self-reactive antibodies generated in the celiac response, especially against tTG."@en ;
+  skos:broader kb:pathogenesis ;
+  skos:related kb:ttg-iga, kb:serology, kb:tissue-transglutaminase .
+
+kb:ttg-iga a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "TTG IgA"@en ;
+  skos:altLabel "tTG IgA"@en, "TG2 IgA"@en ;
+  skos:definition "First-line blood test for active celiac disease."@en ;
+  skos:broader kb:diagnosis ;
+  skos:related kb:iga-deficiency, kb:endoscopy-biopsy, kb:gluten-free-diet .
+
+kb:iga-deficiency a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "IgA deficiency"@en ;
+  skos:definition "An immunoglobulin deficiency that can produce false-negative IgA-based celiac serology."@en ;
+  skos:broader kb:diagnosis ;
+  skos:related kb:ttg-iga, kb:serology .
+
+kb:endoscopy-biopsy a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "endoscopy and biopsy"@en ;
+  skos:altLabel "duodenal biopsy"@en ;
+  skos:definition "Upper endoscopy with multiple duodenal biopsies for histological confirmation."@en ;
+  skos:broader kb:diagnosis ;
+  skos:related kb:marsh-classification, kb:small-intestine .
+
+kb:marsh-classification a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "Marsh classification"@en ;
+  skos:altLabel "Marsh-Oberhuber classification"@en ;
+  skos:definition "Histological grading scheme for the celiac lesion."@en ;
+  skos:broader kb:diagnosis ;
+  skos:related kb:villous-atrophy, kb:crypt-hyperplasia, kb:intraepithelial-lymphocytes .
+
+kb:gluten-challenge a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "gluten challenge"@en ;
+  skos:definition "Reintroduction of gluten before testing when a patient has already started a gluten-free diet."@en ;
+  skos:broader kb:diagnosis ;
+  skos:related kb:ttg-iga, kb:hla-dq2-dq8, kb:ncgs .
+
+kb:gluten-free-diet a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "gluten-free diet"@en ;
+  skos:altLabel "GFD"@en ;
+  skos:definition "The only established treatment for celiac disease."@en ;
+  skos:broader kb:management ;
+  skos:related kb:non-responsive-coeliac, kb:ttg-iga, kb:oats .
+
+kb:oats a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "oats"@en ;
+  skos:altLabel "avenin-containing oats"@en ;
+  skos:definition "A clinically ambiguous grain: often tolerated if pure, but complicated by contamination and avenin immunoreactivity."@en ;
+  skos:related kb:prolamins, kb:gluten-free-diet, kb:ncgs .
+
+kb:non-responsive-coeliac a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "non-responsive coeliac disease"@en ;
+  skos:altLabel "NRCD"@en ;
+  skos:definition "Persistent symptoms despite an attempted gluten-free diet, usually due to causes other than refractory disease."@en ;
+  skos:broader kb:management ;
+  skos:related kb:sibo, kb:refractory-coeliac, kb:gluten-free-diet .
+
+kb:refractory-coeliac a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "refractory coeliac disease"@en ;
+  skos:altLabel "RCD"@en ;
+  skos:definition "Persistent villous atrophy and malabsorption despite a strict gluten-free diet."@en ;
+  skos:broader kb:management ;
+  skos:related kb:intraepithelial-lymphocytes, kb:il-15, kb:eatl .
+
+kb:dermatitis-herpetiformis a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "dermatitis herpetiformis"@en ;
+  skos:definition "Cutaneous manifestation of gluten sensitivity marked by IgA deposition in skin."@en ;
+  skos:broader kb:complications ;
+  skos:related kb:autoantibodies, kb:gluten-free-diet .
+
+kb:eatl a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "enteropathy-associated T-cell lymphoma"@en ;
+  skos:altLabel "EATL"@en ;
+  skos:definition "Aggressive intestinal lymphoma associated especially with refractory celiac disease."@en ;
+  skos:broader kb:complications ;
+  skos:related kb:refractory-coeliac, kb:il-15 .
+
+kb:osteoporosis a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "osteoporosis"@en ;
+  skos:definition "Bone loss driven by malabsorption, endocrine disruption, and inflammation."@en ;
+  skos:broader kb:complications ;
+  skos:related kb:malabsorption, kb:cytokines, kb:gluten-free-diet .
+
+kb:iron-deficiency-anaemia a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "iron-deficiency anaemia"@en ;
+  skos:definition "Common extraintestinal presentation produced by proximal small-bowel malabsorption."@en ;
+  skos:broader kb:complications ;
+  skos:related kb:malabsorption, kb:small-intestine .
+
+kb:peripheral-neuropathy a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "peripheral neuropathy"@en ;
+  skos:definition "Neurological manifestation linked to deficiency and immune-mediated injury."@en ;
+  skos:broader kb:complications ;
+  skos:related kb:malabsorption, kb:gluten-ataxia .
+
+kb:gluten-ataxia a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "gluten ataxia"@en ;
+  skos:definition "Cerebellar autoimmune manifestation associated with gluten sensitivity."@en ;
+  skos:broader kb:complications ;
+  skos:related kb:peripheral-neuropathy, kb:gluten-related-disorders .
+
+kb:ncgs a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "non-coeliac gluten sensitivity"@en ;
+  skos:altLabel "NCGS"@en ;
+  skos:definition "Symptomatic response to gluten without the autoimmune and histological hallmarks of celiac disease."@en ;
+  skos:broader kb:gluten-related-disorders ;
+  skos:related kb:wheat-allergy, kb:gluten-challenge, kb:gluten-free-diet, kb:sibo .
+
+kb:wheat-allergy a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "wheat allergy"@en ;
+  skos:definition "An allergic, typically IgE-mediated response to wheat that can mimic dietary gluten sensitivity without autoimmune enteropathy."@en ;
+  skos:broader kb:gluten-related-disorders ;
+  skos:related kb:ncgs, kb:coeliac-disease .
+
+kb:sibo a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "small intestinal bacterial overgrowth"@en ;
+  skos:altLabel "SIBO"@en ;
+  skos:definition "Important mimic and common explanation for persistent symptoms after gluten withdrawal."@en ;
+  skos:broader kb:gluten-related-disorders ;
+  skos:related kb:non-responsive-coeliac, kb:malabsorption .
+
+kb:glutenases a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "glutenases"@en ;
+  skos:definition "Exogenous enzymes designed to digest immunogenic gluten peptides before they trigger disease."@en ;
+  skos:broader kb:therapeutics-research ;
+  skos:related kb:prolamins, kb:gliadin .
+
+kb:latiglutenase a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "latiglutenase"@en ;
+  skos:altLabel "ALV003"@en ;
+  skos:definition "A clinically studied combination glutenase composed of EP-B2 and SC-PEP."@en ;
+  skos:broader kb:glutenases ;
+  skos:related kb:ep-b2, kb:sc-pep, kb:gliadin .
+
+kb:an-pep a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "AN-PEP"@en ;
+  skos:altLabel "Aspergillus niger prolyl endoprotease"@en ;
+  skos:definition "A fungal prolyl endopeptidase active under acidic gastric conditions."@en ;
+  skos:broader kb:glutenases ;
+  skos:related kb:gliadin, kb:prolamins .
+
+kb:ep-b2 a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "EP-B2"@en ;
+  skos:altLabel "ALV001"@en ;
+  skos:definition "A barley-derived glutamine-specific cysteine endoprotease studied in glutenase combinations."@en ;
+  skos:broader kb:glutenases ;
+  skos:related kb:latiglutenase, kb:prolamins .
+
+kb:sc-pep a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "SC-PEP"@en ;
+  skos:altLabel "ALV002"@en ;
+  skos:definition "A bacterial prolyl endopeptidase used as a component of latiglutenase."@en ;
+  skos:broader kb:glutenases ;
+  skos:related kb:latiglutenase, kb:gliadin .
+
+kb:kuma030 a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "Kuma030"@en ;
+  skos:altLabel "TAK-062"@en, "KumaMax"@en, "Kuma010"@en ;
+  skos:definition "An engineered acid-active synthetic glutenase designed to degrade key immunogenic gliadin peptides."@en ;
+  skos:broader kb:glutenases ;
+  skos:related kb:gliadin, kb:prolamins .
+
+kb:larazotide-acetate a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "larazotide acetate"@en ;
+  skos:definition "Experimental tight-junction modulator targeting gliadin-driven barrier dysfunction."@en ;
+  skos:broader kb:therapeutics-research ;
+  skos:related kb:zonulin, kb:tight-junctions, kb:intestinal-permeability .
+
+kb:tolerance-induction a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "tolerance induction"@en ;
+  skos:definition "Experimental effort to retrain the adaptive immune system to tolerate gluten epitopes."@en ;
+  skos:broader kb:therapeutics-research ;
+  skos:related kb:cd4-t-cells, kb:hla-dq2-dq8 .
+
+kb:il-15-inhibitors a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "IL-15 inhibitors"@en ;
+  skos:definition "Therapeutic approaches targeting the innate IL-15 axis, especially for refractory disease."@en ;
+  skos:broader kb:therapeutics-research ;
+  skos:related kb:il-15, kb:refractory-coeliac .
+# --- END wiki/skos-lexicon.ttl ---
+
+# --- BEGIN ontology/relation-vocabulary.ttl ---
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+
+# Relation vocabulary policy
+# - Prefer a small canonical predicate set.
+# - Prefer qualifiers/provenance over adding near-synonymous predicates.
+# - Promote a new predicate only when it expresses a reusable query-worthy relation.
+# - Natural-language nuance belongs in wiki prose; graph assertions should normalize to these predicates.
+
+# -----------------------------------------------------------------------------
+# Broad fallback relations
+# -----------------------------------------------------------------------------
+
+cel:relatedConcept a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "related concept"@en ;
+  rdfs:comment "Broad fallback relation between concepts when a more specific predicate has not yet been selected."@en ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+cel:associatedWith a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "associated with"@en ;
+  rdfs:comment "Weak, non-committal association used only when stronger semantics are not warranted."@en ;
+  rdfs:subPropertyOf cel:relatedConcept ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+# -----------------------------------------------------------------------------
+# Structural relations
+# -----------------------------------------------------------------------------
+
+cel:hasComponent a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "has component"@en ;
+  rdfs:comment "Indicates that a therapy, combination, or complex entity contains a named component."@en ;
+  rdfs:subPropertyOf cel:relatedConcept ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+cel:hasSubtype a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "has subtype"@en ;
+  rdfs:comment "Links a condition or category to a subtype."@en ;
+  rdfs:subPropertyOf cel:relatedConcept ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+cel:locatedIn a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "located in"@en ;
+  rdfs:comment "Indicates anatomical or physical location."@en ;
+  rdfs:subPropertyOf cel:relatedConcept ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+# -----------------------------------------------------------------------------
+# Mechanistic / biological-process relations
+# -----------------------------------------------------------------------------
+
+cel:triggers a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "triggers"@en ;
+  rdfs:comment "Indicates that one concept initiates or provokes another process, response, or state."@en ;
+  rdfs:subPropertyOf cel:relatedConcept ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+cel:activates a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "activates"@en ;
+  rdfs:comment "Indicates activation of a cell, pathway, or process."@en ;
+  rdfs:subPropertyOf cel:triggers ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+cel:modifies a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "modifies"@en ;
+  rdfs:comment "Indicates biochemical or functional modification of one entity by another."@en ;
+  rdfs:subPropertyOf cel:relatedConcept ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+cel:bindsTo a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "binds to"@en ;
+  rdfs:comment "Indicates molecular or receptor-level binding."@en ;
+  rdfs:subPropertyOf cel:relatedConcept ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+cel:degrades a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "degrades"@en ;
+  rdfs:comment "Indicates enzymatic or functional degradation of a substrate."@en ;
+  rdfs:subPropertyOf cel:relatedConcept ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+cel:causes a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "causes"@en ;
+  rdfs:comment "Indicates a causal downstream effect."@en ;
+  rdfs:subPropertyOf cel:triggers ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+cel:attenuates a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "attenuates"@en ;
+  rdfs:comment "Indicates reduction in severity, magnitude, or extent of a harmful process, lesion, or outcome."@en ;
+  rdfs:subPropertyOf cel:relatedConcept ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+cel:predisposesTo a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "predisposes to"@en ;
+  rdfs:comment "Indicates increased risk or susceptibility rather than deterministic causation."@en ;
+  rdfs:subPropertyOf cel:associatedWith ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+cel:targets a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "targets"@en ;
+  rdfs:comment "Indicates the mechanism, molecule, pathway, or biological node targeted by a therapy or intervention."@en ;
+  rdfs:subPropertyOf cel:relatedConcept ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+# -----------------------------------------------------------------------------
+# Clinical relations
+# -----------------------------------------------------------------------------
+
+cel:diagnosedBy a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "diagnosed by"@en ;
+  rdfs:comment "Indicates a diagnostic method, test, or criterion used to diagnose a condition."@en ;
+  rdfs:subPropertyOf cel:relatedConcept ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+cel:usesBiomarker a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "uses biomarker"@en ;
+  rdfs:comment "Links a diagnostic process or condition to a biomarker used in testing."@en ;
+  rdfs:subPropertyOf cel:diagnosedBy ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+cel:monitoredBy a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "monitored by"@en ;
+  rdfs:comment "Indicates a marker, test, or procedure used for follow-up monitoring."@en ;
+  rdfs:subPropertyOf cel:relatedConcept ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+cel:treatedBy a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "treated by"@en ;
+  rdfs:comment "Indicates a treatment or management strategy."@en ;
+  rdfs:subPropertyOf cel:relatedConcept ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+cel:hasComplication a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "has complication"@en ;
+  rdfs:comment "Links a condition to a recognized complication."@en ;
+  rdfs:subPropertyOf cel:relatedConcept ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+cel:complicates a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "complicates"@en ;
+  rdfs:comment "Indicates that one condition increases the burden or severity of another."@en ;
+  rdfs:subPropertyOf cel:relatedConcept ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+cel:mimics a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "mimics"@en ;
+  rdfs:comment "Indicates that one condition can resemble another clinically or diagnostically."@en ;
+  rdfs:subPropertyOf cel:associatedWith ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+# -----------------------------------------------------------------------------
+# Normalization guidance (comment only; not machine-enforced)
+# -----------------------------------------------------------------------------
+# Prefer these mappings during extraction:
+# - inhibits / blocks / suppresses / reduces lesion severity -> cel:attenuates
+# - digests / cleaves / proteolyzes -> cel:degrades
+# - induces / initiates / provokes -> cel:triggers
+# - leads to / results in -> cel:causes
+# - risk factor for / susceptibility to -> cel:predisposesTo
+# - marker for / test for / assessed by -> cel:diagnosedBy or cel:usesBiomarker
+# --- END ontology/relation-vocabulary.ttl ---
+
+# --- BEGIN ontology/domain-ontology.ttl ---
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+cel:CeliacOntology a owl:Ontology ;
+  dcterms:title "Celiac Disease Domain Ontology Scaffold"@en ;
+  dcterms:description "A lightweight ontology scaffold for structuring the celiac disease knowledge base into graph-ready concepts and relations."@en .
+
+# -----------------------------------------------------------------------------
+# Core classes
+# -----------------------------------------------------------------------------
+
+cel:Condition a rdfs:Class ;
+  rdfs:label "condition"@en .
+
+cel:Complication a rdfs:Class ;
+  rdfs:label "complication"@en ;
+  rdfs:subClassOf cel:Condition .
+
+cel:Therapy a rdfs:Class ;
+  rdfs:label "therapy"@en .
+
+cel:DiagnosticMethod a rdfs:Class ;
+  rdfs:label "diagnostic method"@en .
+
+cel:Biomarker a rdfs:Class ;
+  rdfs:label "biomarker"@en .
+
+cel:Protein a rdfs:Class ;
+  rdfs:label "protein"@en .
+
+cel:ImmuneEntity a rdfs:Class ;
+  rdfs:label "immune entity"@en .
+
+cel:ResearchTarget a rdfs:Class ;
+  rdfs:label "research target"@en .
+
+cel:AnatomicalStructure a rdfs:Class ;
+  rdfs:label "anatomical structure"@en .
+
+cel:SourceRecord a rdfs:Class ;
+  rdfs:label "source record"@en ;
+  rdfs:comment "A bibliographic or extraction-level provenance record for graph assertions."@en ;
+  rdfs:subClassOf dcterms:BibliographicResource .
+
+# -----------------------------------------------------------------------------
+# Lightweight constraints / expectations
+# -----------------------------------------------------------------------------
+
+cel:Condition rdfs:subClassOf [
+  a owl:Restriction ;
+  owl:onProperty cel:diagnosedBy ;
+  owl:allValuesFrom skos:Concept
+] .
+
+cel:Condition rdfs:subClassOf [
+  a owl:Restriction ;
+  owl:onProperty cel:treatedBy ;
+  owl:allValuesFrom skos:Concept
+] .
+
+cel:Therapy rdfs:subClassOf [
+  a owl:Restriction ;
+  owl:onProperty cel:targets ;
+  owl:allValuesFrom skos:Concept
+] .
+
+cel:DiagnosticMethod rdfs:subClassOf [
+  a owl:Restriction ;
+  owl:onProperty cel:usesBiomarker ;
+  owl:allValuesFrom skos:Concept
+] .
+
+# -----------------------------------------------------------------------------
+# Typed source records
+# -----------------------------------------------------------------------------
+
+src:wiki-core a cel:SourceRecord .
+src:wiki-mechanism a cel:SourceRecord .
+src:wiki-diagnosis a cel:SourceRecord .
+src:wiki-management a cel:SourceRecord .
+src:test-extraction-01 a cel:SourceRecord .
+src:test-extraction-02 a cel:SourceRecord .
+src:paper-extraction-test-paper a cel:SourceRecord .
+src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease a cel:SourceRecord .
+src:paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury a cel:SourceRecord .
+
+# -----------------------------------------------------------------------------
+# Typed concepts
+# -----------------------------------------------------------------------------
+
+kb:coeliac-disease a skos:Concept, cel:Condition .
+kb:ncgs a skos:Concept, cel:Condition .
+kb:wheat-allergy a skos:Concept, cel:Condition .
+kb:refractory-coeliac a skos:Concept, cel:Condition .
+kb:non-responsive-coeliac a skos:Concept, cel:Condition .
+kb:sibo a skos:Concept, cel:Condition .
+kb:eatl a skos:Concept, cel:Complication .
+kb:dermatitis-herpetiformis a skos:Concept, cel:Complication .
+kb:gluten-ataxia a skos:Concept, cel:Complication .
+kb:osteoporosis a skos:Concept, cel:Complication .
+kb:iron-deficiency-anaemia a skos:Concept, cel:Complication .
+
+kb:gliadin a skos:Concept, cel:Protein, cel:ResearchTarget .
+kb:prolamins a skos:Concept, cel:Protein, cel:ResearchTarget .
+kb:tissue-transglutaminase a skos:Concept, cel:Protein, cel:ResearchTarget .
+kb:zonulin a skos:Concept, cel:Protein, cel:ResearchTarget .
+
+kb:hla-dq2-dq8 a skos:Concept, cel:ImmuneEntity, cel:ResearchTarget .
+kb:cd4-t-cells a skos:Concept, cel:ImmuneEntity, cel:ResearchTarget .
+kb:intraepithelial-lymphocytes a skos:Concept, cel:ImmuneEntity .
+kb:cytokines a skos:Concept, cel:ImmuneEntity .
+kb:il-15 a skos:Concept, cel:ImmuneEntity, cel:ResearchTarget .
+kb:autoantibodies a skos:Concept, cel:Biomarker, cel:ImmuneEntity .
+
+kb:small-intestine a skos:Concept, cel:AnatomicalStructure .
+kb:villi a skos:Concept, cel:AnatomicalStructure .
+kb:enterocytes a skos:Concept, cel:AnatomicalStructure .
+kb:villous-atrophy a skos:Concept, cel:Condition .
+kb:crypt-hyperplasia a skos:Concept, cel:Condition .
+kb:malabsorption a skos:Concept, cel:Condition .
+kb:intestinal-permeability a skos:Concept, cel:Condition .
+
+kb:ttg-iga a skos:Concept, cel:Biomarker .
+kb:serology a skos:Concept, cel:DiagnosticMethod .
+kb:endoscopy-biopsy a skos:Concept, cel:DiagnosticMethod .
+kb:marsh-classification a skos:Concept, cel:DiagnosticMethod .
+kb:gluten-challenge a skos:Concept, cel:DiagnosticMethod .
+kb:iga-deficiency a skos:Concept, cel:Condition .
+
+kb:gluten-free-diet a skos:Concept, cel:Therapy .
+kb:glutenases a skos:Concept, cel:Therapy .
+kb:latiglutenase a skos:Concept, cel:Therapy .
+kb:an-pep a skos:Concept, cel:Therapy .
+kb:ep-b2 a skos:Concept, cel:Therapy .
+kb:sc-pep a skos:Concept, cel:Therapy .
+kb:kuma030 a skos:Concept, cel:Therapy .
+kb:larazotide-acetate a skos:Concept, cel:Therapy .
+kb:tolerance-induction a skos:Concept, cel:Therapy .
+kb:il-15-inhibitors a skos:Concept, cel:Therapy .
+# --- END ontology/domain-ontology.ttl ---
+
+# --- BEGIN extractions/TEMPLATE-paper.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-REPLACE_ME a dcterms:BibliographicResource ;
+  dcterms:title "REPLACE_ME"@en ;
+  dcterms:creator "REPLACE_ME"@en ;
+  dcterms:date "REPLACE_ME"^^xsd:gYear ;
+  dcterms:identifier "DOI_OR_PMID_OR_FILENAME"@en ;
+  dcterms:source <raw/REPLACE_ME.pdf> ;
+  dcterms:description "Paper-level extraction for celiac knowledge graph ingestion."@en .
+
+# Assertion pattern:
+# kb:subject cel:predicate kb:object ;
+#   dcterms:source src:paper-REPLACE_ME .
+
+# Example assertions:
+# kb:gliadin cel:triggers kb:zonulin ;
+#   dcterms:source src:paper-REPLACE_ME .
+#
+# kb:larazotide-acetate cel:targets kb:zonulin ;
+#   dcterms:source src:paper-REPLACE_ME .
+# --- END extractions/TEMPLATE-paper.ttl ---
+
+# --- BEGIN extractions/TEST-extraction-01.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:test-extraction-01 a dcterms:BibliographicResource ;
+  dcterms:title "Test extraction 01 from current wiki"@en ;
+  dcterms:source <wiki/coeliac-serology.md> ;
+  dcterms:description "Small test extraction to validate the paper-extraction pattern against an existing wiki page."@en .
+
+kb:serology cel:usesBiomarker kb:ttg-iga ;
+  dcterms:source src:test-extraction-01 .
+
+kb:iga-deficiency cel:associatedWith kb:ttg-iga ;
+  dcterms:source src:test-extraction-01 .
+
+kb:gluten-challenge cel:associatedWith kb:serology ;
+  dcterms:source src:test-extraction-01 .
+# --- END extractions/TEST-extraction-01.ttl ---
+
+# --- BEGIN extractions/TEST-extraction-02.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:test-extraction-02 a dcterms:BibliographicResource ;
+  dcterms:title "Test extraction 02 from current wiki"@en ;
+  dcterms:source <wiki/antigen-presentation.md> ;
+  dcterms:description "Second small test extraction to exercise mechanism-oriented assertions."@en .
+
+kb:tissue-transglutaminase cel:modifies kb:gliadin ;
+  dcterms:source src:test-extraction-02 .
+
+kb:deamidation cel:bindsTo kb:hla-dq2-dq8 ;
+  dcterms:source src:test-extraction-02 .
+
+kb:antigen-presentation cel:activates kb:cd4-t-cells ;
+  dcterms:source src:test-extraction-02 .
+# --- END extractions/TEST-extraction-02.ttl ---
+
+# --- BEGIN extractions/diagnosis.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:wiki-diagnosis a dcterms:BibliographicResource ;
+  dcterms:title "Extraction from wiki/diagnosis.md"@en ;
+  dcterms:source <wiki/diagnosis.md> ;
+  dcterms:isPartOf src:wiki-core ;
+  dcterms:description "Page-level assertions for diagnosis, serology, biopsy, and differential logic."@en .
+
+kb:coeliac-disease cel:diagnosedBy kb:serology ;
+  dcterms:source src:wiki-diagnosis .
+
+kb:coeliac-disease cel:diagnosedBy kb:endoscopy-biopsy ;
+  dcterms:source src:wiki-diagnosis .
+
+kb:coeliac-disease cel:diagnosedBy kb:marsh-classification ;
+  dcterms:source src:wiki-diagnosis .
+
+kb:coeliac-disease cel:diagnosedBy kb:gluten-challenge ;
+  dcterms:source src:wiki-diagnosis .
+
+kb:serology cel:usesBiomarker kb:ttg-iga ;
+  dcterms:source src:wiki-diagnosis .
+
+kb:iga-deficiency cel:associatedWith kb:ttg-iga ;
+  dcterms:source src:wiki-diagnosis .
+
+kb:gluten-challenge cel:associatedWith kb:gluten-free-diet ;
+  dcterms:source src:wiki-diagnosis .
+
+kb:marsh-classification cel:associatedWith kb:intraepithelial-lymphocytes ;
+  dcterms:source src:wiki-diagnosis .
+
+kb:marsh-classification cel:associatedWith kb:crypt-hyperplasia ;
+  dcterms:source src:wiki-diagnosis .
+
+kb:marsh-classification cel:associatedWith kb:villous-atrophy ;
+  dcterms:source src:wiki-diagnosis .
+
+kb:hla-dq2-dq8 cel:associatedWith kb:coeliac-disease ;
+  dcterms:source src:wiki-diagnosis .
+
+kb:ncgs cel:mimics kb:coeliac-disease ;
+  dcterms:source src:wiki-diagnosis .
+
+kb:sibo cel:mimics kb:coeliac-disease ;
+  dcterms:source src:wiki-diagnosis .
+
+kb:wheat-allergy cel:mimics kb:coeliac-disease ;
+  dcterms:source src:wiki-diagnosis .
+# --- END extractions/diagnosis.ttl ---
+
+# --- BEGIN extractions/management.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:wiki-management a dcterms:BibliographicResource ;
+  dcterms:title "Extraction from wiki/management.md"@en ;
+  dcterms:source <wiki/management.md> ;
+  dcterms:isPartOf src:wiki-core ;
+  dcterms:description "Page-level assertions for treatment, monitoring, persistence, and complications."@en .
+
+kb:coeliac-disease cel:treatedBy kb:gluten-free-diet ;
+  dcterms:source src:wiki-management .
+
+kb:gluten-free-diet cel:associatedWith kb:oats ;
+  dcterms:source src:wiki-management .
+
+kb:gluten-free-diet cel:monitoredBy kb:ttg-iga ;
+  dcterms:source src:wiki-management .
+
+kb:coeliac-disease cel:monitoredBy kb:ttg-iga ;
+  dcterms:source src:wiki-management .
+
+kb:coeliac-disease cel:monitoredBy kb:osteoporosis ;
+  dcterms:source src:wiki-management .
+
+kb:coeliac-disease cel:hasSubtype kb:non-responsive-coeliac ;
+  dcterms:source src:wiki-management .
+
+kb:coeliac-disease cel:hasSubtype kb:refractory-coeliac ;
+  dcterms:source src:wiki-management .
+
+kb:non-responsive-coeliac cel:associatedWith kb:sibo ;
+  dcterms:source src:wiki-management .
+
+kb:refractory-coeliac cel:associatedWith kb:malabsorption ;
+  dcterms:source src:wiki-management .
+
+kb:refractory-coeliac cel:associatedWith kb:villous-atrophy ;
+  dcterms:source src:wiki-management .
+
+kb:refractory-coeliac cel:hasComplication kb:eatl ;
+  dcterms:source src:wiki-management .
+
+kb:coeliac-disease cel:hasComplication kb:eatl ;
+  dcterms:source src:wiki-management .
+
+kb:coeliac-disease cel:hasComplication kb:osteoporosis ;
+  dcterms:source src:wiki-management .
+# --- END extractions/management.ttl ---
+
+# --- BEGIN extractions/mechanism.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:wiki-mechanism a dcterms:BibliographicResource ;
+  dcterms:title "Extraction from wiki/mechanism.md"@en ;
+  dcterms:source <wiki/mechanism.md> ;
+  dcterms:isPartOf src:wiki-core ;
+  dcterms:description "Page-level assertions for the pathogenesis and lesion-development pathway."@en .
+
+kb:prolamins cel:associatedWith kb:gliadin ;
+  dcterms:source src:wiki-mechanism .
+
+kb:prolamins cel:triggers kb:intestinal-permeability ;
+  dcterms:source src:wiki-mechanism .
+
+kb:gliadin cel:triggers kb:zonulin ;
+  dcterms:source src:wiki-mechanism .
+
+kb:zonulin cel:causes kb:intestinal-permeability ;
+  dcterms:source src:wiki-mechanism .
+
+kb:tissue-transglutaminase cel:modifies kb:gliadin ;
+  dcterms:source src:wiki-mechanism .
+
+kb:deamidation cel:bindsTo kb:hla-dq2-dq8 ;
+  dcterms:source src:wiki-mechanism .
+
+kb:antigen-presentation cel:activates kb:cd4-t-cells ;
+  dcterms:source src:wiki-mechanism .
+
+kb:hla-dq2-dq8 cel:bindsTo kb:gliadin ;
+  dcterms:source src:wiki-mechanism .
+
+kb:cd4-t-cells cel:activates kb:cytokines ;
+  dcterms:source src:wiki-mechanism .
+
+kb:il-15 cel:activates kb:intraepithelial-lymphocytes ;
+  dcterms:source src:wiki-mechanism .
+
+kb:cytokines cel:causes kb:villous-atrophy ;
+  dcterms:source src:wiki-mechanism .
+
+kb:il-15 cel:causes kb:crypt-hyperplasia ;
+  dcterms:source src:wiki-mechanism .
+
+kb:villous-atrophy cel:causes kb:malabsorption ;
+  dcterms:source src:wiki-mechanism .
+
+kb:malabsorption cel:hasComplication kb:osteoporosis ;
+  dcterms:source src:wiki-mechanism .
+# --- END extractions/mechanism.ttl ---
+
+# --- BEGIN extractions/paper-extraction-test-paper.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-extraction-test-paper a dcterms:BibliographicResource ;
+  dcterms:title "Extraction Test Paper"@en ;
+  dcterms:creator "REPLACE_ME"@en ;
+  dcterms:date "2024"^^xsd:gYear ;
+  dcterms:identifier "extraction-test-paper.pdf"@en ;
+  dcterms:source <raw/extraction-test-paper.pdf> ;
+  dcterms:description "Paper-level extraction for celiac knowledge graph ingestion."@en .
+
+# Assertion pattern:
+# kb:subject cel:predicate kb:object ;
+#   dcterms:source src:paper-extraction-test-paper .
+
+# Example assertions:
+# kb:gliadin cel:triggers kb:zonulin ;
+#   dcterms:source src:paper-extraction-test-paper .
+#
+# kb:larazotide-acetate cel:targets kb:zonulin ;
+#   dcterms:source src:paper-extraction-test-paper .
+# --- END extractions/paper-extraction-test-paper.ttl ---
+
+# --- BEGIN extractions/paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease a dcterms:BibliographicResource ;
+  dcterms:title "Gluten Degrading Enzymes for Treatment of Celiac Disease"@en ;
+  dcterms:creator "Guoxian Wei; Eva J. Helmerhorst; Ghassan Darwish; Gabriel Blumenkranz; Detlef Schuppan"@en ;
+  dcterms:date "2020"^^xsd:gYear ;
+  dcterms:identifier "doi:10.3390/nu12072095"@en ;
+  dcterms:source <raw/nutrients-12-02095.pdf> ;
+  dcterms:description "Review paper extraction focused on gluten-degrading enzymes as adjunctive therapy for celiac disease."@en .
+
+kb:glutenases cel:associatedWith kb:coeliac-disease ;
+  dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease .
+
+kb:glutenases cel:targets kb:prolamins ;
+  dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease .
+
+kb:glutenases cel:targets kb:gliadin ;
+  dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease .
+
+kb:latiglutenase cel:associatedWith kb:glutenases ;
+  dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease ;
+  cel:hasComponent kb:ep-b2, kb:sc-pep ;
+  cel:targets kb:gliadin .
+
+kb:an-pep cel:associatedWith kb:glutenases ;
+  dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease ;
+  cel:targets kb:gliadin .
+
+kb:ep-b2 cel:associatedWith kb:glutenases ;
+  dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease ;
+  cel:targets kb:prolamins .
+
+kb:sc-pep cel:associatedWith kb:glutenases ;
+  dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease ;
+  cel:targets kb:gliadin .
+
+kb:kuma030 cel:associatedWith kb:glutenases ;
+  dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease ;
+  cel:targets kb:gliadin .
+
+kb:coeliac-disease cel:treatedBy kb:gluten-free-diet ;
+  dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease .
+
+kb:coeliac-disease cel:associatedWith kb:glutenases ;
+  dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease .
+# --- END extractions/paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease.ttl ---
+
+# --- BEGIN extractions/paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury a dcterms:BibliographicResource ;
+  dcterms:title "Glutenase ALV003 Attenuates Gluten-Induced Mucosal Injury in Patients With Celiac Disease"@en ;
+  dcterms:creator "Marja-Leena Lähdeaho; Katri Kaukinen; Kaija Laurila; Pekka Vuotikka; Olli-Pekka Koivurova; Tiina Kärjä-Lahdensuu; Annette Marcantonio; Daniel C. Adelman; Markku Mäki"@en ;
+  dcterms:date "2014"^^xsd:gYear ;
+  dcterms:identifier "doi:10.1053/j.gastro.2014.02.031"@en, "NCT00959114"@en, "NCT01255696"@en ;
+  dcterms:source <raw/PIIS001650851400242X.pdf> ;
+  dcterms:description "Phase 2 gluten-challenge trial showing that ALV003 attenuated gluten-induced mucosal injury but did not significantly change symptoms over 6 weeks."@en .
+
+kb:latiglutenase cel:hasComponent kb:ep-b2, kb:sc-pep ;
+  dcterms:source src:paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury .
+
+kb:ep-b2 cel:degrades kb:prolamins ;
+  dcterms:source src:paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury .
+
+kb:sc-pep cel:degrades kb:gliadin ;
+  dcterms:source src:paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury .
+
+kb:latiglutenase cel:degrades kb:gliadin ;
+  dcterms:source src:paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury .
+
+kb:latiglutenase cel:degrades kb:prolamins ;
+  dcterms:source src:paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury .
+
+kb:latiglutenase cel:attenuates kb:villous-atrophy ;
+  dcterms:source src:paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury .
+
+kb:latiglutenase cel:attenuates kb:intraepithelial-lymphocytes ;
+  dcterms:source src:paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury .
+
+kb:latiglutenase cel:associatedWith kb:coeliac-disease ;
+  dcterms:source src:paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury .
+
+kb:glutenases cel:associatedWith kb:coeliac-disease ;
+  dcterms:source src:paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury .
+# --- END extractions/paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury.ttl ---
+
+# --- BEGIN extractions/wiki-core.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:wiki-core a dcterms:BibliographicResource ;
+  dcterms:title "Core assertions extracted from current celiac wiki"@en ;
+  dcterms:source <raw/Coeliac_disease.pdf> ;
+  dcterms:description "Pilot graph extraction from the current wiki before paper-level ingestion begins."@en .
+
+kb:gliadin cel:triggers kb:zonulin ;
+  dcterms:source src:wiki-core .
+
+kb:zonulin cel:causes kb:intestinal-permeability ;
+  dcterms:source src:wiki-core .
+
+kb:tissue-transglutaminase cel:modifies kb:gliadin ;
+  dcterms:source src:wiki-core .
+
+kb:deamidation cel:associatedWith kb:hla-dq2-dq8 ;
+  dcterms:source src:wiki-core .
+
+kb:hla-dq2-dq8 cel:activates kb:cd4-t-cells ;
+  dcterms:source src:wiki-core .
+
+kb:cd4-t-cells cel:activates kb:cytokines ;
+  dcterms:source src:wiki-core .
+
+kb:il-15 cel:activates kb:intraepithelial-lymphocytes ;
+  dcterms:source src:wiki-core .
+
+kb:cytokines cel:causes kb:villous-atrophy ;
+  dcterms:source src:wiki-core .
+
+kb:villous-atrophy cel:causes kb:malabsorption ;
+  dcterms:source src:wiki-core .
+
+kb:coeliac-disease cel:locatedIn kb:small-intestine ;
+  dcterms:source src:wiki-core ;
+  cel:diagnosedBy kb:serology, kb:endoscopy-biopsy, kb:marsh-classification ;
+  cel:treatedBy kb:gluten-free-diet ;
+  cel:hasComplication kb:dermatitis-herpetiformis, kb:eatl, kb:osteoporosis, kb:iron-deficiency-anaemia, kb:gluten-ataxia ;
+  cel:hasSubtype kb:non-responsive-coeliac, kb:refractory-coeliac ;
+  cel:associatedWith kb:hla-dq2-dq8 .
+
+kb:serology cel:usesBiomarker kb:ttg-iga ;
+  dcterms:source src:wiki-core .
+
+kb:ttg-iga cel:monitoredBy kb:gluten-free-diet ;
+  dcterms:source src:wiki-core .
+
+kb:non-responsive-coeliac cel:mimics kb:refractory-coeliac ;
+  dcterms:source src:wiki-core .
+
+kb:sibo cel:mimics kb:coeliac-disease ;
+  dcterms:source src:wiki-core .
+
+kb:wheat-allergy cel:associatedWith kb:gluten-related-disorders ;
+  dcterms:source src:wiki-core .
+
+kb:glutenases cel:targets kb:gliadin ;
+  dcterms:source src:wiki-core .
+
+kb:larazotide-acetate cel:targets kb:zonulin ;
+  dcterms:source src:wiki-core .
+
+kb:tolerance-induction cel:targets kb:cd4-t-cells ;
+  dcterms:source src:wiki-core .
+
+kb:il-15-inhibitors cel:targets kb:il-15 ;
+  dcterms:source src:wiki-core .
+# --- END extractions/wiki-core.ttl ---

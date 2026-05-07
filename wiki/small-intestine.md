@@ -14,7 +14,7 @@ The first and shortest segment, immediately after the stomach. This is where:
 - [[Endoscopy-biopsy|Biopsies]] for coeliac are taken (beyond the duodenal bulb — the very first segment)
 
 **Jejunum** (~2.5 m)
-The middle segment. Site of most carbohydrate, protein, and fat-soluble vitamin absorption. Also heavily affected in active coeliac disease. Alternative biopsy site.
+The middle segment. Site of most carbohydrate, protein, and fat-soluble vitamin absorption. Also heavily affected in active coeliac disease. Alternative [[endoscopy-biopsy|biopsy]] site.
 
 **Ileum** (~3.5 m)
 The terminal segment. Absorbs vitamin B12 (with intrinsic factor) and bile salts. Less severely affected in standard coeliac disease, but damaged in severe or longstanding cases.
@@ -27,13 +27,13 @@ The proximal small intestine receives the highest concentration of [[gliadin]] f
 
 - **[[Villi]]** — finger-like projections maximising absorptive surface area; destroyed in [[villous-atrophy]]
 - **[[Crypts of Lieberkühn|Crypts]]** — produce replacement [[enterocytes]]; enlarge in [[crypt-hyperplasia]]
-- **[[Tight-junctions]]** — seal gaps between enterocytes; loosened by [[zonulin]]
+- **[[Tight-junctions]]** — seal gaps between [[enterocytes|enterocytes]]; loosened by [[zonulin]]
 - **Lamina propria** — connective tissue beneath the epithelium; contains immune cells (T cells, plasma cells, macrophages) that drive the immune attack
 - **[[Intraepithelial-lymphocytes|IELs]]** — immune sentinels embedded in the epithelium
 
 ## Recovery
 
-On a strict [[gluten-free-diet]], the small intestinal lining gradually regenerates. Villi regrow, crypts normalise, and IEL counts fall. Complete mucosal healing takes months to years — and is slower in adults than children.
+On a strict [[gluten-free-diet]], the small intestinal lining gradually regenerates. Villi regrow, crypts normalise, and [[intraepithelial-lymphocytes|IEL]] counts fall. Complete mucosal healing takes months to years — and is slower in adults than children.
 
 ## Related Concepts
 [[villi]] | [[enterocytes]] | [[villous-atrophy]] | [[malabsorption]] | [[intraepithelial-lymphocytes]] | [[endoscopy-biopsy]] | [[tight-junctions]]

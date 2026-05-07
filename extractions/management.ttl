@@ -1,0 +1,49 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:wiki-management a dcterms:BibliographicResource ;
+  dcterms:title "Extraction from wiki/management.md"@en ;
+  dcterms:source <wiki/management.md> ;
+  dcterms:isPartOf src:wiki-core ;
+  dcterms:description "Page-level assertions for treatment, monitoring, persistence, and complications."@en .
+
+kb:coeliac-disease cel:treatedBy kb:gluten-free-diet ;
+  dcterms:source src:wiki-management .
+
+kb:gluten-free-diet cel:associatedWith kb:oats ;
+  dcterms:source src:wiki-management .
+
+kb:gluten-free-diet cel:monitoredBy kb:ttg-iga ;
+  dcterms:source src:wiki-management .
+
+kb:coeliac-disease cel:monitoredBy kb:ttg-iga ;
+  dcterms:source src:wiki-management .
+
+kb:coeliac-disease cel:monitoredBy kb:osteoporosis ;
+  dcterms:source src:wiki-management .
+
+kb:coeliac-disease cel:hasSubtype kb:non-responsive-coeliac ;
+  dcterms:source src:wiki-management .
+
+kb:coeliac-disease cel:hasSubtype kb:refractory-coeliac ;
+  dcterms:source src:wiki-management .
+
+kb:non-responsive-coeliac cel:associatedWith kb:sibo ;
+  dcterms:source src:wiki-management .
+
+kb:refractory-coeliac cel:associatedWith kb:malabsorption ;
+  dcterms:source src:wiki-management .
+
+kb:refractory-coeliac cel:associatedWith kb:villous-atrophy ;
+  dcterms:source src:wiki-management .
+
+kb:refractory-coeliac cel:hasComplication kb:eatl ;
+  dcterms:source src:wiki-management .
+
+kb:coeliac-disease cel:hasComplication kb:eatl ;
+  dcterms:source src:wiki-management .
+
+kb:coeliac-disease cel:hasComplication kb:osteoporosis ;
+  dcterms:source src:wiki-management .

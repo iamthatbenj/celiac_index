@@ -20,19 +20,19 @@ Coeliac disease is a **chronic [[glossary#Autoimmune disease|autoimmune]] diseas
 
 ## Key Points
 
-- Symptoms range from **none** (asymptomatic) to severe malabsorption and systemic complications affecting virtually every organ.
+- Symptoms range from **none** (asymptomatic) to severe [[malabsorption|malabsorption]] and systemic complications affecting virtually every organ.
 - Estimated **70% of cases remain undiagnosed and untreated** globally.
 - Most people develop the disease before age 10; ~20% are diagnosed after age 60.
 - Slightly more common in women than men.
-- The only current treatment is a lifelong **gluten-free diet (GFD)**.
+- The only current treatment is a lifelong **[[gluten-free-diet|gluten-free diet]] (GFD)**.
 - Symptoms can improve within days of starting a GFD.
 
 ## Related Concepts
 
-- [[causes]] — gluten proteins, genetics (HLA-DQ2/DQ8), environmental triggers
-- [[mechanism]] — immune pathway, tissue transglutaminase, villous atrophy
+- [[causes]] — gluten proteins, genetics ([[hla-dq2-dq8|HLA-DQ2/DQ8]]), environmental triggers
+- [[mechanism]] — immune pathway, [[tissue-transglutaminase|tissue transglutaminase]], [[villous-atrophy|villous atrophy]]
 - [[symptoms]] — GI and extraintestinal manifestations
-- [[diagnosis]] — blood tests, endoscopy, Marsh classification
+- [[diagnosis]] — blood tests, [[endoscopy-biopsy|endoscopy]], [[marsh-classification|Marsh classification]]
 - [[management]] — GFD, monitoring, complications
 - [[terminology]] — classification subtypes
 - [[epidemiology]] — prevalence and demographics

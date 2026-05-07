@@ -2,7 +2,7 @@
 
 > Gluten causes symptoms, but it's not coeliac — no autoimmune markers, no villous atrophy, and a faster resolution when gluten is removed.
 
-Non-coeliac gluten sensitivity (NCGS) is a condition in which consuming gluten triggers intestinal and/or extraintestinal symptoms in people who do not have coeliac disease or wheat allergy. It is diagnosed by exclusion — ruling out coeliac and wheat allergy first, then confirming symptom resolution on a [[gluten-free-diet]].
+Non-coeliac gluten sensitivity (NCGS) is a condition in which consuming gluten triggers intestinal and/or extraintestinal symptoms in people who do not have coeliac disease or [[wheat-allergy|wheat allergy]]. See [[gluten-related-disorders]] for the wider boundary map. It is diagnosed by exclusion — ruling out coeliac and wheat allergy first, then confirming symptom resolution on a [[gluten-free-diet]].
 
 ## How It Differs from Coeliac Disease
 
@@ -27,11 +27,11 @@ Symptoms of NCGS overlap significantly with coeliac:
 
 ## The Diagnostic Challenge
 
-NCGS is genuinely difficult to distinguish from coeliac in someone already on a GFD. Both conditions improve on a GFD, and NCGS by definition has no positive markers. A [[gluten-challenge]] followed by coeliac serology and biopsy is needed to properly rule out coeliac before settling on NCGS.
+NCGS is genuinely difficult to distinguish from coeliac in someone already on a GFD. Both conditions improve on a GFD, and NCGS by definition has no positive markers. A [[gluten-challenge]] followed by coeliac serology and [[endoscopy-biopsy|biopsy]] is needed to properly rule out coeliac before settling on NCGS.
 
 ## The FODMAP Complication
 
-Some researchers argue that "NCGS" symptoms are in part driven by [[sibo|FODMAP]] content of wheat (fructans) rather than gluten itself. Double-blind gluten challenge studies have produced inconsistent results. The true biological mechanism of NCGS remains debated — it may be a heterogeneous category.
+Some researchers argue that "NCGS" symptoms are in part driven by [[sibo|FODMAP]] content of wheat (fructans) rather than gluten itself. Double-blind [[gluten-challenge|gluten challenge]] studies have produced inconsistent results. The true biological mechanism of NCGS remains debated — it may be a heterogeneous category.
 
 ## Why It Matters
 

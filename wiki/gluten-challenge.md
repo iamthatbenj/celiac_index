@@ -6,7 +6,7 @@ A gluten challenge is a supervised period during which a person who has already 
 
 ## Why It's Necessary
 
-Both [[ttg-iga-test|TTG IgA antibodies]] and biopsy evidence of [[villous-atrophy]] normalise over weeks to months on a [[gluten-free-diet]]. A patient who has already started a GFD before being tested will appear to have no disease — leading to a false-negative diagnosis. The gluten challenge "reloads" the immune system's response so that blood tests and biopsies can detect active disease.
+Both [[ttg-iga-test|TTG IgA antibodies]] and [[endoscopy-biopsy|biopsy]] evidence of [[villous-atrophy]] normalise over weeks to months on a [[gluten-free-diet]]. A patient who has already started a GFD before being tested will appear to have no disease — leading to a false-negative diagnosis. The gluten challenge "reloads" the immune system's response so that blood tests and biopsies can detect active disease.
 
 ## Protocol
 
@@ -18,13 +18,13 @@ Standard gluten challenge:
 ## When It Can Be Shortened or Skipped
 
 - If [[hla-dq2-dq8|HLA typing]] shows neither DQ2 nor DQ8 → coeliac is very unlikely; challenge may not be warranted
-- If original pre-GFD biopsies are available and show villous atrophy + symptoms resolved on GFD → diagnosis can be made retrospectively without challenge
+- If original pre-GFD biopsies are available and show [[villous-atrophy|villous atrophy]] + symptoms resolved on GFD → diagnosis can be made retrospectively without challenge
 - Children: gluten challenge is discouraged before age 6 and during pubertal growth
 
 ## When It's Still Needed
 
 - Adults who started GFD before formal diagnosis and want definitive confirmation
-- Cases with equivocal original results (borderline serology, inconclusive biopsy)
+- Cases with equivocal original results (borderline serology, inconclusive [[endoscopy-biopsy|biopsy]])
 - Patients questioning their diagnosis years later
 
 ## Risks

@@ -2,7 +2,7 @@
 
 > Bacteria colonising the wrong part of the gut — causing symptoms that look exactly like active coeliac disease, and often persisting alongside it.
 
-The small intestine normally contains relatively few bacteria compared to the large intestine. Small intestinal bacterial overgrowth (SIBO) occurs when bacteria (usually colonic species) colonise the small intestine in abnormal numbers. The resulting fermentation of carbohydrates produces gas and organic acids, causing bloating, diarrhoea, and [[malabsorption]] — symptoms that are essentially indistinguishable from active coeliac disease.
+The [[small-intestine|small intestine]] normally contains relatively few bacteria compared to the large intestine. Small intestinal bacterial overgrowth (SIBO) occurs when bacteria (usually colonic species) colonise the small intestine in abnormal numbers. The resulting fermentation of carbohydrates produces gas and organic acids, causing bloating, diarrhoea, and [[malabsorption]] — symptoms that are essentially indistinguishable from active coeliac disease.
 
 ## Connection to Coeliac Disease
 

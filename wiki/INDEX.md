@@ -1,8 +1,8 @@
 # Celiac Disease Knowledge Base — Index
 
 **Sources:** 1 document in `raw/`
-**Wiki articles:** 10
-**Last compiled:** 2026-04-05
+**Wiki articles:** 60
+**Last compiled:** 2026-05-06
 
 ---
 
@@ -23,6 +23,12 @@
 | [[society]] | Psychosocial burden, religion, GF food economics | anxiety, Eucharist, Passover, cross-contamination |
 | [[research_plan]] | Structured plan to fill research gaps — 8 priority areas, search queries, sources to acquire | glutenases, immunotherapy, IL-15, HLA blocking, RCD, microbiome |
 | [[glossary]] | Plain-English definitions for key terms, biology concepts, and full acronym table | HLA, IEL, tTG, EATL, SIBO, FODMAP, villi, cytokines, serology |
+| [[skos-lexicon]] | Human-readable summary of the concept scheme extracted from the current corpus | SKOS, lexicon, ontology, concept clusters |
+| [[coeliac-serology]] | Consolidated view of the antibody-testing layer in diagnosis and monitoring | serology, TTG IgA, EMA, DGP, IgA deficiency |
+| [[antigen-presentation]] | Bridge page for APC / MHC II / HLA-DQ / CD4 T-cell logic | antigen presentation, HLA-DQ2/DQ8, epitopes, T cells |
+| [[gluten-related-disorders]] | Boundary map of coeliac disease versus adjacent gluten-related entities and mimics | NCGS, wheat allergy, dermatitis herpetiformis, gluten ataxia, SIBO |
+| [[oats]] | Dedicated synthesis page for the oats question in coeliac disease | avenin, contamination, tolerance, GFD |
+| [[wheat-allergy]] | Differential page distinguishing allergic wheat reactions from coeliac disease | IgE, allergy, differential diagnosis |
 
 ---
 
@@ -59,11 +65,13 @@
 | [[intraepithelial-lymphocytes]] | Immune sentinels in the epithelium; earliest histological marker |
 | [[autoantibodies-coeliac]] | Anti-tTG antibodies; both disease driver and diagnostic marker |
 | [[iga-and-iga-deficiency]] | Why coeliac tests use IgA; why IgA deficiency causes false negatives |
+| [[antigen-presentation]] | The adaptive bridge from deamidated gluten peptide to CD4+ T-cell activation |
 
 ### Diagnosis
 | Page | Core Idea |
 |---|---|
 | [[ttg-iga-test]] | First-line blood test; 92.8% sensitivity; correlates with disease activity |
+| [[coeliac-serology]] | The overall antibody-testing logic tying TTG IgA, EMA, DGP, and IgA deficiency together |
 | [[marsh-classification]] | 0–3c histological grading scale for biopsy damage |
 | [[endoscopy-biopsy]] | Procedure; why multiple samples; endoscopic features; capsule alternative |
 | [[gluten-challenge]] | Re-introducing gluten before testing; when it's needed; protocol |
@@ -72,6 +80,7 @@
 | Page | Core Idea |
 |---|---|
 | [[gluten-free-diet]] | The only proven treatment; what to eliminate; cross-contamination; recovery timeline |
+| [[oats]] | The special-case grain: often tolerated if pure, but biologically and practically ambiguous |
 | [[non-responsive-coeliac]] | Symptoms persist on GFD; usually SIBO/FODMAP/inadvertent gluten, not RCD |
 | [[refractory-coeliac]] | True treatment failure; type 1 vs type 2; aberrant IELs; EATL risk |
 
@@ -89,7 +98,9 @@
 ### Related Conditions
 | Page | Core Idea |
 |---|---|
+| [[gluten-related-disorders]] | Hub page for coeliac-adjacent gluten entities and important mimics |
 | [[ncgs]] | Gluten symptoms without coeliac markers; faster onset/offset; mechanism unclear |
+| [[wheat-allergy]] | Allergic wheat reaction distinct from autoimmune coeliac disease |
 | [[sibo]] | Bacterial overgrowth mimicking coeliac; most common cause of NRCD after unintentional ingestion |
 
 ### Emerging Treatments
@@ -134,8 +145,8 @@ NRCD → RCD (Type 1 / Type 2)
 
 ## Open Questions / Gaps
 
-- What is the current standard of care for refractory coeliac disease beyond GFD?
-- What is the latest status of larazotide acetate and glutenase clinical trials?
+- What is the current standard of care for [[refractory-coeliac|refractory coeliac disease]] beyond GFD?
+- What is the latest status of [[larazotide-acetate|larazotide acetate]] and glutenase clinical trials?
 - Are there subpopulations with coeliac disease who respond to treatments other than GFD?
 - What is the evidence on oats safety in coeliac disease?
 - How does gut microbiome composition modulate disease onset and severity?

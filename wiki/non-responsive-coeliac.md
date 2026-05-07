@@ -6,7 +6,7 @@ Non-responsive coeliac disease (NRCD) is defined as the persistence of symptoms 
 
 ## The Critical Distinction: NRCD ≠ RCD
 
-NRCD is a **symptom pattern**, not a diagnosis. The vast majority of NRCD is NOT [[refractory-coeliac|refractory coeliac disease (RCD)]]. RCD requires persistent histological damage ([[villous-atrophy]] on biopsy) after ≥12 months strict GFD — a much narrower and more serious category.
+NRCD is a **symptom pattern**, not a diagnosis. The vast majority of NRCD is NOT [[refractory-coeliac|refractory coeliac disease (RCD)]]. RCD requires persistent histological damage ([[villous-atrophy]] on [[endoscopy-biopsy|biopsy]]) after ≥12 months strict GFD — a much narrower and more serious category.
 
 Most NRCD resolves once the true underlying cause is identified and addressed.
 
@@ -18,7 +18,7 @@ Most NRCD resolves once the true underlying cause is identified and addressed.
 - Patient misunderstanding of the GFD
 
 **2. [[SIBO|Small intestinal bacterial overgrowth (SIBO)]]**
-- Independently causes bloating, diarrhoea, malabsorption
+- Independently causes bloating, diarrhoea, [[malabsorption|malabsorption]]
 - Treated with antibiotics (rifaximin); symptoms resolve independent of GFD
 
 **3. [[FODMAP|FODMAP intolerance]]**
@@ -30,7 +30,7 @@ Most NRCD resolves once the true underlying cause is identified and addressed.
 - Requires separate treatment (budesonide)
 
 **5. Lactose intolerance**
-- Often secondary to gut damage; may persist until villi heal
+- Often secondary to gut damage; may persist until [[villi|villi]] heal
 - Managed with lactose avoidance or lactase supplements
 
 **6. Pancreatic insufficiency**
@@ -51,8 +51,8 @@ Most NRCD resolves once the true underlying cause is identified and addressed.
 When NRCD is identified:
 1. Confirm GFD adherence (dietitian review, [[ttg-iga-test|TTG IgA]] levels)
 2. Repeat [[endoscopy-biopsy|biopsy]] to check for persistent [[villous-atrophy]]
-3. If villous atrophy persists → investigate for [[refractory-coeliac|RCD]]
-4. If no villous atrophy → investigate for SIBO, FODMAP, microscopic colitis, etc.
+3. If [[villous-atrophy|villous atrophy]] persists → investigate for [[refractory-coeliac|RCD]]
+4. If no [[villous-atrophy|villous atrophy]] → investigate for [[sibo|SIBO]], FODMAP, microscopic colitis, etc.
 
 ## Related Concepts
 [[gluten-free-diet]] | [[refractory-coeliac]] | [[sibo]] | [[villous-atrophy]] | [[ttg-iga-test]] | [[endoscopy-biopsy]] | [[marsh-classification]]

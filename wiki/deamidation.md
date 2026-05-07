@@ -2,7 +2,7 @@
 
 > A small chemical change that turns a mildly irritating peptide into a powerful immune trigger.
 
-Deamidation is one of two chemical modifications that [[tissue-transglutaminase]] (tTG) performs on [[gliadin]] peptides once they cross the intestinal barrier. It converts **glutamine** residues within gliadin to **glutamate** — removing an amino group (-NH₂) and replacing it with a hydroxyl (-OH), which creates a negative charge on the peptide.
+Deamidation is one of two chemical modifications that [[tissue-transglutaminase]] (tTG) performs on [[gliadin]] peptides once they cross the intestinal barrier. It converts **glutamine** residues within [[gliadin|gliadin]] to **glutamate** — removing an amino group (-NH₂) and replacing it with a hydroxyl (-OH), which creates a negative charge on the peptide.
 
 ## Why a Negative Charge Matters
 
@@ -14,7 +14,7 @@ Without deamidation, gluten peptides would be weak HLA binders — not enough si
 
 ## Deamidation vs Transamidation
 
-tTG performs two distinct modifications on gliadin:
+tTG performs two distinct modifications on [[gliadin|gliadin]]:
 
 | Modification | What Happens | Consequence |
 |---|---|---|
@@ -25,7 +25,7 @@ Both contribute to coeliac pathogenesis but through different arms: deamidation 
 
 ## Diagnostic Relevance
 
-The [[ttg-iga-test|TTG IgA test]] detects antibodies against tTG itself (produced through transamidation). A separate test — **deamidated gliadin peptide IgG (DGP IgG)** — directly detects antibodies against deamidated gliadin. DGP IgG is used when IgA deficiency makes TTG IgA testing unreliable.
+The [[ttg-iga-test|TTG IgA test]] detects antibodies against tTG itself (produced through transamidation). A separate test — **deamidated [[gliadin|gliadin]] peptide IgG (DGP IgG)** — directly detects antibodies against deamidated gliadin. DGP IgG is used when [[iga-and-iga-deficiency|IgA deficiency]] makes [[ttg-iga-test|TTG IgA]] testing unreliable.
 
 ## Related Concepts
 [[tissue-transglutaminase]] | [[gliadin]] | [[hla-dq2-dq8]] | [[cd4-t-cells]] | [[autoantibodies-coeliac]] | [[ttg-iga-test]]

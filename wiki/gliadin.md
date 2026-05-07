@@ -16,7 +16,7 @@ Two gliadin-derived peptide fragments are especially well-characterised:
 - The most immunogenic gliadin fragment known
 - Completely resistant to all digestive enzymes (gastric, pancreatic, and brush-border)
 - Contains 6 overlapping T cell epitopes — multiple [[cd4-t-cells|T cells]] can respond to it simultaneously
-- Potently activates both the adaptive and (via IL-15) innate immune responses
+- Potently activates both the adaptive and (via [[il-15|IL-15]]) innate immune responses
 
 **Alpha-2 gliadin p31–43 / p31–49**
 - Shorter fragment; activates the [[il-15|innate immune pathway]]

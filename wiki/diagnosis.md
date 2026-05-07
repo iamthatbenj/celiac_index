@@ -1,32 +1,32 @@
 # Diagnosis
 
-Diagnosis is based on **symptoms + blood tests + intestinal biopsy**. A key challenge: gluten must be actively consumed at the time of testing — antibodies and biopsy findings normalise on a GFD.
+Diagnosis is based on **symptoms + blood tests + intestinal [[endoscopy-biopsy|biopsy]]**. A key challenge: gluten must be actively consumed at the time of testing — antibodies and biopsy findings normalise on a GFD.
 
 > Diagnosis often takes **over a decade** after symptom onset due to diverse presentations and low clinical awareness.
 
 ## Pre-Test Requirements
 - Patient must be **eating gluten** (at least several weeks prior)
-- Those already on GFD must undergo a **gluten challenge** (>10g/day for 3 months, or until TG2 IgA becomes positive) before testing is reliable
+- Those already on GFD must undergo a **[[gluten-challenge|gluten challenge]]** (>10g/day for 3 months, or until TG2 IgA becomes positive) before testing is reliable
 
-## Step 1: Blood Tests ([[glossary#Serology / serological test|Serology]])
+## Step 1: Blood Tests ([[coeliac-serology|Serology]])
 
 ### First-Line: TTG IgA
-**Tissue transglutaminase IgA (TTG IgA / TG2 IgA)**
+**Tissue transglutaminase IgA ([[ttg-iga-test|TTG IgA]] / TG2 IgA)**
 - [[glossary#Sensitivity vs specificity|Sensitivity]]: 92.8% | [[glossary#Sensitivity vs specificity|Specificity]]: 97.9%
 - Cost-efficient, widely available
-- Severity of intestinal damage correlates with TTG IgA levels
+- Severity of intestinal damage correlates with [[ttg-iga-test|TTG IgA]] levels
 - **Test simultaneously for [[glossary#IgA deficiency|IgA deficiency]]** — more common in coeliac (~1 in 40 patients vs ~1 in 500 general pop)
 
 ### If IgA Deficient: IgG-Based Tests
-- **DGP IgG** (deamidated gliadin peptide)
+- **DGP IgG** (deamidated [[gliadin|gliadin]] peptide)
 - **EMA IgG** (endomysial antibody)
 - **TTG IgG** — less accurate than IgA testing
-- IgA-based tests are unreliable in IgA deficiency
+- IgA-based tests are unreliable in [[iga-and-iga-deficiency|IgA deficiency]]
 
 ### EMA (Endomysial Antibody)
 - Near 100% specificity; lower sensitivity
 - Costly, hard to interpret, observer-dependent
-- Useful to confirm borderline TTG IgA levels
+- Useful to confirm borderline [[ttg-iga-test|TTG IgA]] levels
 
 ### Deprecated Tests (No Longer Recommended)
 - Antigliadin antibodies (AGA)
@@ -36,16 +36,16 @@ Diagnosis is based on **symptoms + blood tests + intestinal biopsy**. A key chal
 ### Paediatric Shortcut ([[glossary#ESPGHAN|ESPGHAN]] 2020)
 Biopsy can be **avoided in children** if all three are present:
 1. Symptoms of coeliac disease
-2. TTG IgA ≥10× upper normal limit
+2. [[ttg-iga-test|TTG IgA]] ≥10× upper normal limit
 3. Positive EMA antibody
 
 ## Step 2: Endoscopy + Biopsy
 
-**Upper endoscopy with duodenal biopsy** — beyond the duodenal bulb or from jejunum.
+**Upper [[endoscopy-biopsy|endoscopy]] with duodenal biopsy** — beyond the duodenal bulb or from jejunum.
 
-- Multiple biopsies taken (patchy involvement → single biopsy may miss disease)
+- Multiple biopsies taken (patchy involvement → single [[endoscopy-biopsy|biopsy]] may miss disease)
 - **Endoscopic features:** scalloping of folds, fissures, mosaic mucosa pattern, prominence of submucosal blood vessels, nodular mucosa
-- **Capsule endoscopy** — alternative for those unable/unwilling to undergo standard endoscopy
+- **Capsule [[endoscopy-biopsy|endoscopy]]** — alternative for those unable/unwilling to undergo standard endoscopy
 
 ### Marsh-Oberhuber Classification (Histology)
 
@@ -62,10 +62,10 @@ Biopsy can be **avoided in children** if all three are present:
 
 ## Step 3: Genetic Testing (Optional)
 
-**HLA-DQ2 / HLA-DQ8 typing**
+**[[hla-dq2-dq8|HLA-DQ2]] / [[hla-dq2-dq8|HLA-DQ8]] typing**
 - Not needed for routine diagnosis
 - Useful to **rule out** coeliac when borderline results ([[glossary#Negative predictive value|high negative predictive value]] — if neither DQ2 nor DQ8, coeliac is very unlikely)
-- Helps decide whether to perform gluten challenge in those already on GFD
+- Helps decide whether to perform [[gluten-challenge|gluten challenge]] in those already on GFD
 
 ## Differential Diagnosis
 
@@ -89,7 +89,7 @@ Conditions that can mimic coeliac disease histologically or serologically:
 - Intestinal + extraintestinal symptoms triggered by gluten
 - Faster onset and offset than coeliac
 - Diagnosed by **exclusion**: rule out coeliac and wheat allergy, then confirm resolution on GFD
-- No autoimmune markers; no villous atrophy
+- No autoimmune markers; no [[villous-atrophy|villous atrophy]]
 
 ## [[glossary#NICE|NICE]] Testing Indications
 

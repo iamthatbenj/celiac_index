@@ -1,0 +1,18 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:test-extraction-02 a dcterms:BibliographicResource ;
+  dcterms:title "Test extraction 02 from current wiki"@en ;
+  dcterms:source <wiki/antigen-presentation.md> ;
+  dcterms:description "Second small test extraction to exercise mechanism-oriented assertions."@en .
+
+kb:tissue-transglutaminase cel:modifies kb:gliadin ;
+  dcterms:source src:test-extraction-02 .
+
+kb:deamidation cel:bindsTo kb:hla-dq2-dq8 ;
+  dcterms:source src:test-extraction-02 .
+
+kb:antigen-presentation cel:activates kb:cd4-t-cells ;
+  dcterms:source src:test-extraction-02 .

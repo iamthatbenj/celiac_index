@@ -6,7 +6,7 @@ Dermatitis herpetiformis is a chronic blistering skin condition caused by IgA an
 
 ## Why It Happens
 
-[[Tissue-transglutaminase]] is expressed not only in the gut but also in skin tissue. Anti-tTG IgA antibodies circulating in the blood can deposit in the papillary dermis (the upper layer of skin), triggering an inflammatory reaction that causes the characteristic blistering.
+[[Tissue-transglutaminase]] is expressed not only in the gut but also in skin tissue. Anti-[[ttg-iga-test|tTG IgA]] antibodies circulating in the blood can deposit in the papillary dermis (the upper layer of skin), triggering an inflammatory reaction that causes the characteristic blistering.
 
 ## Clinical Features
 
@@ -18,9 +18,9 @@ Dermatitis herpetiformis is a chronic blistering skin condition caused by IgA an
 
 ## Diagnosis
 
-DH is diagnosed by **skin biopsy with direct immunofluorescence** — showing granular IgA deposits in the papillary dermis. This pattern is **pathognomonic** for DH and therefore for gluten sensitivity. Blood [[ttg-iga-test|TTG IgA]] is usually positive.
+DH is diagnosed by **skin [[endoscopy-biopsy|biopsy]] with direct immunofluorescence** — showing granular IgA deposits in the papillary dermis. This pattern is **pathognomonic** for DH and therefore for gluten sensitivity. Blood [[ttg-iga-test|TTG IgA]] is usually positive.
 
-Importantly, patients with DH may have **minimal or no GI symptoms** — the skin can be the dominant or sole manifestation. Intestinal biopsy may still show subclinical [[villous-atrophy]] or elevated [[intraepithelial-lymphocytes|IELs]].
+Importantly, patients with DH may have **minimal or no GI symptoms** — the skin can be the dominant or sole manifestation. Intestinal [[endoscopy-biopsy|biopsy]] may still show subclinical [[villous-atrophy]] or elevated [[intraepithelial-lymphocytes|IELs]].
 
 ## Treatment
 

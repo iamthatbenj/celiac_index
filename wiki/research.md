@@ -5,8 +5,8 @@ The GFD is currently the only treatment, but several active research areas aim t
 ## Diagnostic Research
 
 ### Non-Gluten-Challenge Blood Tests
-- New tests targeting **immune cells that react to gluten**: CD4+ T cells and HLA-DQ-gluten tetramers
-- Goal: enable diagnosis even in patients not currently eating gluten (avoiding the discomfort of a gluten challenge)
+- New tests targeting **immune cells that react to gluten**: [[cd4-t-cells|CD4+ T cells]] and HLA-DQ-gluten tetramers
+- Goal: enable diagnosis even in patients not currently eating gluten (avoiding the discomfort of a [[gluten-challenge|gluten challenge]])
 
 ## Adherence / Monitoring Tools
 
@@ -32,7 +32,7 @@ Enzymes that break down gluten in the GI tract before it can trigger an immune r
 - **Endoproptease-40**
 
 ### 4. Tight Junction Modulation
-- **Larazotide acetate** — a peptide that tightens junctions between intestinal epithelial cells, reducing intestinal permeability and preventing gluten peptides from crossing the gut barrier and triggering the immune system
+- **Larazotide acetate** — a peptide that tightens junctions between intestinal epithelial cells, reducing [[intestinal-permeability|intestinal permeability]] and preventing gluten peptides from crossing the gut barrier and triggering the immune system
 
 ### 5. Immunomodulation
 - Treatments targeting the **T cells** that react to gluten

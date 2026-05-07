@@ -35,7 +35,7 @@ Many commercial GF substitutes are nutritionally inferior:
 ## Religious Practice
 
 ### Christian Eucharist
-- Communion wafers typically contain 2–5 mg of gliadin (not GF variety)
+- Communion wafers typically contain 2–5 mg of [[gliadin|gliadin]] (not GF variety)
 - Many people with coeliac disease alter their religious practice due to symptoms from wafers
 - Several Protestant denominations offer GF alternatives (rice crackers, GF bread)
 - **Roman Catholic doctrine**: Mass bread must be made from wheat; low-gluten hosts are allowed but not gluten-free ones (the Vatican disapproved of GF bread for Holy Communion as of 2017)

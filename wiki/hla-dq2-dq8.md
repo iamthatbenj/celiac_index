@@ -28,7 +28,7 @@ Inheriting DQ2.5 from **both parents** (homozygous) carries the highest risk and
 
 ## Role in Diagnosis
 
-HLA typing is not needed for routine diagnosis — positive [[ttg-iga-test|TTG IgA]] plus biopsy is sufficient. But HLA testing has a specific role:
+HLA typing is not needed for routine diagnosis — positive [[ttg-iga-test|TTG IgA]] plus [[endoscopy-biopsy|biopsy]] is sufficient. But HLA testing has a specific role:
 - **High negative predictive value**: if a person has neither DQ2 nor DQ8, coeliac disease is extremely unlikely (~2% chance), making it useful for ruling out the disease in ambiguous cases
 - Guides decision-making on [[gluten-challenge|gluten challenge]] in people already on a GFD with equivocal results
 

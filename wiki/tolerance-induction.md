@@ -13,10 +13,10 @@ Coeliac disease involves **highly specific, well-characterised T cell responses*
 ## Key Candidates
 
 **Nexvax2 (ImmusanT)**
-- A peptide vaccine containing the three dominant DQ2.5-restricted gliadin epitopes
+- A peptide vaccine containing the three dominant DQ2.5-restricted [[gliadin|gliadin]] epitopes
 - Delivered by intradermal injection
 - Mechanism: designed to induce regulatory T cells (Tregs) that suppress the gluten-reactive T cell response
-- **Phase 2 trial (~2019): failed** — trial was stopped early after patients receiving the active vaccine experienced worse symptoms than placebo during a gluten challenge. The dose may have been too high, activating rather than tolerising T cells.
+- **Phase 2 trial (~2019): failed** — trial was stopped early after patients receiving the active vaccine experienced worse symptoms than placebo during a [[gluten-challenge|gluten challenge]]. The dose may have been too high, activating rather than tolerising T cells.
 - Lessons learned: the right dose and route for tolerance vs activation is critical; failed, but the T cell epitope targeting approach remains valid
 
 **KAN-101 (Anokion)**

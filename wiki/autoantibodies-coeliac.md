@@ -6,8 +6,8 @@ An autoantibody is an antibody directed against one of the body's own proteins. 
 
 ## The Key Autoantibody: Anti-tTG IgA
 
-**Anti-tissue transglutaminase IgA (TTG IgA)** — the central autoantibody in coeliac:
-- Produced when B cells respond to tTG–gliadin complexes formed by transamidation
+**Anti-[[tissue-transglutaminase|tissue transglutaminase]] IgA ([[ttg-iga-test|TTG IgA]])** — the central autoantibody in coeliac:
+- Produced when B cells respond to tTG–[[gliadin|gliadin]] complexes formed by transamidation
 - Detected in blood by the [[ttg-iga-test|TTG IgA test]]
 - Rises with active gluten consumption and falls on a [[gluten-free-diet]]
 - Severity of [[villous-atrophy]] correlates with antibody levels
@@ -35,7 +35,7 @@ This systemic reach is why coeliac is considered an autoimmune disease, not just
 
 ## IgA Deficiency: A Diagnostic Trap
 
-[[Iga-and-iga-deficiency|IgA deficiency]] is ~13× more common in coeliac patients. If a patient has IgA deficiency, all IgA-based autoantibody tests (TTG IgA, EMA IgA) will be falsely negative — this is the most common source of missed diagnoses in coeliac serology workups.
+[[Iga-and-iga-deficiency|IgA deficiency]] is ~13× more common in coeliac patients. If a patient has [[iga-and-iga-deficiency|IgA deficiency]], all IgA-based autoantibody tests ([[ttg-iga-test|TTG IgA]], EMA IgA) will be falsely negative — this is the most common source of missed diagnoses in coeliac serology workups.
 
 ## Related Concepts
 [[tissue-transglutaminase]] | [[ttg-iga-test]] | [[iga-and-iga-deficiency]] | [[deamidation]] | [[dermatitis-herpetiformis]] | [[coeliac-hepatitis]] | [[osteoporosis-coeliac]]

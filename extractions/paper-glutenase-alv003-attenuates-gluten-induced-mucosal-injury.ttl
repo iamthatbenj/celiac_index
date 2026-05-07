@@ -1,0 +1,40 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury a dcterms:BibliographicResource ;
+  dcterms:title "Glutenase ALV003 Attenuates Gluten-Induced Mucosal Injury in Patients With Celiac Disease"@en ;
+  dcterms:creator "Marja-Leena Lähdeaho; Katri Kaukinen; Kaija Laurila; Pekka Vuotikka; Olli-Pekka Koivurova; Tiina Kärjä-Lahdensuu; Annette Marcantonio; Daniel C. Adelman; Markku Mäki"@en ;
+  dcterms:date "2014"^^xsd:gYear ;
+  dcterms:identifier "doi:10.1053/j.gastro.2014.02.031"@en, "NCT00959114"@en, "NCT01255696"@en ;
+  dcterms:source <raw/PIIS001650851400242X.pdf> ;
+  dcterms:description "Phase 2 gluten-challenge trial showing that ALV003 attenuated gluten-induced mucosal injury but did not significantly change symptoms over 6 weeks."@en .
+
+kb:latiglutenase cel:hasComponent kb:ep-b2, kb:sc-pep ;
+  dcterms:source src:paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury .
+
+kb:ep-b2 cel:degrades kb:prolamins ;
+  dcterms:source src:paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury .
+
+kb:sc-pep cel:degrades kb:gliadin ;
+  dcterms:source src:paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury .
+
+kb:latiglutenase cel:degrades kb:gliadin ;
+  dcterms:source src:paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury .
+
+kb:latiglutenase cel:degrades kb:prolamins ;
+  dcterms:source src:paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury .
+
+kb:latiglutenase cel:attenuates kb:villous-atrophy ;
+  dcterms:source src:paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury .
+
+kb:latiglutenase cel:attenuates kb:intraepithelial-lymphocytes ;
+  dcterms:source src:paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury .
+
+kb:latiglutenase cel:associatedWith kb:coeliac-disease ;
+  dcterms:source src:paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury .
+
+kb:glutenases cel:associatedWith kb:coeliac-disease ;
+  dcterms:source src:paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury .

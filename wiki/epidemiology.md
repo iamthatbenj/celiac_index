@@ -18,8 +18,8 @@
 ## Geographic Distribution
 
 - Less common where gluten-containing crops are rarely eaten: parts of East Asia, sub-Saharan Africa
-- Higher prevalence in areas where HLA-DQ2/DQ8 genes are common (regions with long wheat-eating history)
-- The HLA-DQ2 gene may have been **evolutionarily favoured** as it appears to help protect against tooth decay — which may explain its persistence despite the disease burden
+- Higher prevalence in areas where [[hla-dq2-dq8|HLA-DQ2/DQ8]] genes are common (regions with long wheat-eating history)
+- The [[hla-dq2-dq8|HLA-DQ2]] gene may have been **evolutionarily favoured** as it appears to help protect against tooth decay — which may explain its persistence despite the disease burden
 
 ## High-Risk Populations
 
@@ -34,8 +34,8 @@
 | IgA deficiency | Elevated (~1 in 40 coeliac patients have IgA deficiency) |
 
 ## Trends
-- Prevalence of HLA-DQ2 genotype + gluten consumption has **increased over time** (due to diet changes)
-- Despite expectations that HLA-DQ2 should become less common, it remains stable or increases in populations with high wheat consumption
+- Prevalence of [[hla-dq2-dq8|HLA-DQ2]] genotype + gluten consumption has **increased over time** (due to diet changes)
+- Despite expectations that [[hla-dq2-dq8|HLA-DQ2]] should become less common, it remains stable or increases in populations with high wheat consumption
 
 ## Backlinks
 [[overview]] | [[causes]] | [[diagnosis]] | [[history]]

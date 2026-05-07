@@ -1,0 +1,52 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:wiki-diagnosis a dcterms:BibliographicResource ;
+  dcterms:title "Extraction from wiki/diagnosis.md"@en ;
+  dcterms:source <wiki/diagnosis.md> ;
+  dcterms:isPartOf src:wiki-core ;
+  dcterms:description "Page-level assertions for diagnosis, serology, biopsy, and differential logic."@en .
+
+kb:coeliac-disease cel:diagnosedBy kb:serology ;
+  dcterms:source src:wiki-diagnosis .
+
+kb:coeliac-disease cel:diagnosedBy kb:endoscopy-biopsy ;
+  dcterms:source src:wiki-diagnosis .
+
+kb:coeliac-disease cel:diagnosedBy kb:marsh-classification ;
+  dcterms:source src:wiki-diagnosis .
+
+kb:coeliac-disease cel:diagnosedBy kb:gluten-challenge ;
+  dcterms:source src:wiki-diagnosis .
+
+kb:serology cel:usesBiomarker kb:ttg-iga ;
+  dcterms:source src:wiki-diagnosis .
+
+kb:iga-deficiency cel:associatedWith kb:ttg-iga ;
+  dcterms:source src:wiki-diagnosis .
+
+kb:gluten-challenge cel:associatedWith kb:gluten-free-diet ;
+  dcterms:source src:wiki-diagnosis .
+
+kb:marsh-classification cel:associatedWith kb:intraepithelial-lymphocytes ;
+  dcterms:source src:wiki-diagnosis .
+
+kb:marsh-classification cel:associatedWith kb:crypt-hyperplasia ;
+  dcterms:source src:wiki-diagnosis .
+
+kb:marsh-classification cel:associatedWith kb:villous-atrophy ;
+  dcterms:source src:wiki-diagnosis .
+
+kb:hla-dq2-dq8 cel:associatedWith kb:coeliac-disease ;
+  dcterms:source src:wiki-diagnosis .
+
+kb:ncgs cel:mimics kb:coeliac-disease ;
+  dcterms:source src:wiki-diagnosis .
+
+kb:sibo cel:mimics kb:coeliac-disease ;
+  dcterms:source src:wiki-diagnosis .
+
+kb:wheat-allergy cel:mimics kb:coeliac-disease ;
+  dcterms:source src:wiki-diagnosis .

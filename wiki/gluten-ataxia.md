@@ -8,7 +8,7 @@ Gluten ataxia is a neurological condition in which antibodies triggered by glute
 
 [[Tissue-transglutaminase|Transglutaminase 6 (TG6)]] — a form of tTG expressed specifically in neural tissue — is the primary autoimmune target in gluten ataxia. Anti-TG6 [[autoantibodies-coeliac|antibodies]] produced in response to gluten exposure deposit in the cerebellum, causing Purkinje cell loss (Purkinje cells are the dominant neurons in the cerebellum responsible for motor coordination).
 
-Unlike nutritional neuropathy, this mechanism can occur even with normal nutrient levels — it is driven by the immune response, not malabsorption.
+Unlike nutritional neuropathy, this mechanism can occur even with normal nutrient levels — it is driven by the immune response, not [[malabsorption|malabsorption]].
 
 ## Symptoms
 
@@ -25,7 +25,7 @@ Symptoms develop gradually and are often attributed to aging or other neurologic
 Gluten ataxia can occur:
 - With intestinal coeliac disease
 - **Without** intestinal involvement — patients may have normal gut biopsies
-- In [[ncgs|NCGS]] patients (without positive TTG IgA or villous atrophy)
+- In [[ncgs|NCGS]] patients (without positive [[ttg-iga-test|TTG IgA]] or [[villous-atrophy|villous atrophy]])
 - In patients with or without [[hla-dq2-dq8|HLA-DQ2/DQ8]]
 
 The absence of GI symptoms is what makes gluten ataxia frequently missed.

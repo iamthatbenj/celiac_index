@@ -20,9 +20,9 @@ Coeliac disease likely did not occur before the **Neolithic period (~9500 BCE)**
 ### 1940s–1960s: Discovery of the Gluten Link
 - **1940s** — **Willem Karel Dicke** (Dutch paediatrician) observes dramatic improvement in his patients during the Dutch Famine of 1944–45 when wheat flour was scarce. Mortality in coeliac children dropped from >35% to near zero. When wheat was re-introduced post-war, mortality returned to previous levels.
 - **1952** — Team from Birmingham, England identifies **gluten** (the specific protein component of wheat) as the causative agent.
-- **1954** — **John W. Paulley** (British physician) describes **villous atrophy** on biopsy samples taken during surgery — first pathological description.
-- **1956** — Endoscopic biopsy techniques encouraged, leading to better sampling.
-- **1960s** — Hereditary character of coeliac disease recognised (1965). In 1966, **dermatitis herpetiformis** linked to gluten sensitivity.
+- **1954** — **John W. Paulley** (British physician) describes **[[villous-atrophy|villous atrophy]]** on [[endoscopy-biopsy|biopsy]] samples taken during surgery — first pathological description.
+- **1956** — Endoscopic [[endoscopy-biopsy|biopsy]] techniques encouraged, leading to better sampling.
+- **1960s** — Hereditary character of coeliac disease recognised (1965). In 1966, **[[dermatitis-herpetiformis|dermatitis herpetiformis]]** linked to gluten sensitivity.
 
 ## Society
 - **May** has been designated "Coeliac Awareness Month" by several coeliac organisations.

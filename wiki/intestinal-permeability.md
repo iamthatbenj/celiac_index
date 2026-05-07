@@ -8,15 +8,15 @@ Intestinal permeability refers to how easily substances pass through the intesti
 
 The barrier has two components:
 - **Transcellular** — through the [[enterocytes]] themselves; tightly regulated by transport proteins
-- **Paracellular** — between enterocytes; controlled by [[tight-junctions]]
+- **Paracellular** — between [[enterocytes|enterocytes]]; controlled by [[tight-junctions]]
 
 In a healthy gut, [[tight-junctions]] are the primary defence against large molecules crossing paracellularly. They are dynamic — they can tighten or loosen in response to physiological signals.
 
 ## How Coeliac Disease Compromises the Barrier
 
-1. **[[Gliadin]] triggers [[zonulin]] release** → tight junctions loosen → paracellular gaps open
+1. **[[Gliadin]] triggers [[zonulin]] release** → [[tight-junctions|tight junctions]] loosen → paracellular gaps open
 2. **Inflammation** (from active disease) → [[cytokines-coeliac|cytokines]] (TNF-α, IFN-γ) directly disrupt tight junction protein expression → sustained permeability increase
-3. **[[Villous-atrophy|Villous atrophy]]** → fewer, shorter, damaged enterocytes → physically compromised barrier
+3. **[[Villous-atrophy|Villous atrophy]]** → fewer, shorter, damaged [[enterocytes|enterocytes]] → physically compromised barrier
 
 The result is a **vicious cycle**: more permeability → more gluten crosses → more immune activation → more inflammation → more permeability.
 
@@ -32,7 +32,7 @@ Increased intestinal permeability is sometimes called "leaky gut" in popular med
 
 ## As a Therapeutic Target
 
-[[Larazotide-acetate]] is the primary drug candidate targeting intestinal permeability. By blocking [[zonulin]]'s action on tight junctions, it aims to reduce paracellular gluten uptake. Mixed Phase 3 results suggest permeability modulation alone may be insufficient as a standalone therapy but could be valuable as part of a combination approach.
+[[Larazotide-acetate]] is the primary drug candidate targeting intestinal permeability. By blocking [[zonulin]]'s action on [[tight-junctions|tight junctions]], it aims to reduce paracellular gluten uptake. Mixed Phase 3 results suggest permeability modulation alone may be insufficient as a standalone therapy but could be valuable as part of a combination approach.
 
 ## Related Concepts
 [[tight-junctions]] | [[zonulin]] | [[enterocytes]] | [[gliadin]] | [[larazotide-acetate]] | [[villous-atrophy]] | [[cytokines-coeliac]]

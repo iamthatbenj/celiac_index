@@ -6,7 +6,7 @@
 
 ## Why Coeliac Tests Use IgA
 
-The dominant autoantibody in coeliac disease — anti-tTG — is produced as IgA because the immune reaction is happening in mucosal tissue. IgA-based tests (TTG IgA, EMA IgA) are more sensitive and specific for coeliac than their IgG equivalents because they reflect where the disease actually lives.
+The dominant autoantibody in coeliac disease — anti-tTG — is produced as IgA because the immune reaction is happening in mucosal tissue. IgA-based tests ([[ttg-iga-test|TTG IgA]], EMA IgA) are more sensitive and specific for coeliac than their IgG equivalents because they reflect where the disease actually lives.
 
 ## IgA Deficiency
 
@@ -17,7 +17,7 @@ IgA deficiency is a condition where the body produces very little or no IgA. It 
 
 ### The Diagnostic Problem
 
-In a patient with IgA deficiency, all IgA-based coeliac tests will return **falsely negative** — the anti-tTG IgA antibodies simply aren't being made. This is the most common cause of a false-negative coeliac serology in clinical practice.
+In a patient with IgA deficiency, all IgA-based coeliac tests will return **falsely negative** — the anti-[[ttg-iga-test|tTG IgA]] antibodies simply aren't being made. This is the most common cause of a false-negative coeliac serology in clinical practice.
 
 Guidelines therefore recommend **simultaneously testing for IgA deficiency** whenever ordering coeliac serology. If IgA deficiency is confirmed, switch to IgG-based alternatives:
 

@@ -6,22 +6,23 @@ Glutenases are enzymes designed to break down [[prolamins|prolamin]] peptides in
 
 ## The Problem They Solve
 
-[[Prolamins]] resist normal gut proteases because of their high proline content — proline creates rigid structures that block the protease active site. The most immunogenic fragment, the gliadin 33-mer, survives the entire digestive process intact. Glutenases introduce enzymes that specifically cleave proline-glutamine bonds (prolyl endopeptidases), completing what the gut cannot do on its own.
+[[Prolamins]] resist normal gut proteases because of their high proline content — proline creates rigid structures that block the protease active site. The most immunogenic fragment, the [[gliadin|gliadin]] 33-mer, survives the entire digestive process intact. Glutenases introduce enzymes that specifically cleave proline-glutamine bonds (prolyl endopeptidases), completing what the gut cannot do on its own.
 
 ## Key Candidates
 
 **Latiglutenase (ALV003)**
-- Combination of two enzymes: EP-B2 (from barley) + SC-PMP (bacterial prolyl endopeptidase)
-- Most clinically studied; Phase 2b trials showed symptom reduction and [[villous-atrophy]] improvement
+- Combination of two enzymes: EP-B2 (from barley) + SC-PEP (bacterial prolyl endopeptidase)
+- In a 2014 phase 2 gluten-challenge trial, it attenuated mucosal injury and IEL expansion during daily 2 g gluten exposure, but did not significantly change symptoms over 6 weeks
+- Later larger real-world trial was negative
 - Phase 3 development status uncertain
 
 **TAK-062 / Kuma030** (Takeda)
-- An engineered glutenase with high specificity and activity for the immunodominant gliadin epitopes
+- An engineered acid-active synthetic glutenase with high specificity for immunodominant [[gliadin|gliadin]] epitopes
 - Designed to operate at the acidic pH of the stomach — degrading gluten before it reaches the intestine
 - In Phase 2 development
 
 **AN-PEP** (*Aspergillus niger* prolyl endoprotease)
-- A prolyl endopeptidase derived from *Aspergillus niger* (a fungus)
+- A fungal prolyl endopeptidase active at acidic gastric pH
 - Available OTC in some markets as a dietary supplement
 - Clinical evidence for efficacy in coeliac disease is limited; marketed more for NCGS-level protection
 
@@ -48,6 +49,13 @@ The realistic use case is protection against **inadvertent gluten exposure** (re
 
 ## Related Concepts
 [[prolamins]] | [[gliadin]] | [[tight-junctions]] | [[larazotide-acetate]] | [[gluten-free-diet]] | [[il-15-inhibitors]] | [[tolerance-induction]]
+
+## Source Basis
+Current synthesis incorporates:
+- `raw/nutrients-12-02095.pdf` — *Gluten Degrading Enzymes for Treatment of Celiac Disease* (2020)
+- `raw/PIIS001650851400242X.pdf` — *Glutenase ALV003 Attenuates Gluten-Induced Mucosal Injury in Patients With Celiac Disease* (2014)
+
+The first is a review-level treatment landscape source; the second is a primary clinical trial focused on ALV003/latiglutenase.
 
 ## Referenced In
 [[research]] | [[research_plan]] | [[glossary]]

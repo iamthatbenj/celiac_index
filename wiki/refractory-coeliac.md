@@ -19,9 +19,9 @@ RCD is divided into two types based on the phenotype of [[intraepithelial-lympho
 
 ## The RCD Type 2 Problem
 
-RCD type 2 is driven by [[il-15]] — the innate immune cytokine that drives IEL proliferation. Under sustained IL-15 stimulation, IELs gradually lose their normal immune identity and acquire abnormal characteristics. This population of aberrant IELs:
+RCD type 2 is driven by [[il-15]] — the innate immune cytokine that drives [[intraepithelial-lymphocytes|IEL]] proliferation. Under sustained [[il-15|IL-15]] stimulation, [[intraepithelial-lymphocytes|IELs]] gradually lose their normal immune identity and acquire abnormal characteristics. This population of aberrant IELs:
 - Has reduced surface CD3/CD8 expression (normally used to identify T cells)
-- Gains intracellular CD3 (used to distinguish type 2 from type 1 in biopsy)
+- Gains intracellular CD3 (used to distinguish type 2 from type 1 in [[endoscopy-biopsy|biopsy]])
 - Is clonally expanding — a hallmark of pre-malignancy
 - Can progress to [[eatl|enteropathy-associated T-cell lymphoma (EATL)]]
 
@@ -42,10 +42,10 @@ Before diagnosing RCD, all causes of [[non-responsive-coeliac|non-responsive coe
 - Nutritional support (often requires enteral or parenteral nutrition)
 
 **Type 2 RCD:**
-- Cladribine — nucleoside analogue; reduces aberrant IEL clone
+- Cladribine — nucleoside analogue; reduces aberrant [[intraepithelial-lymphocytes|IEL]] clone
 - Cyclosporine — immunosuppression
 - Autologous stem cell transplant — in selected patients
-- [[il-15-inhibitors|AMG 714]] (anti-IL-15) — in clinical trials; may address the driver directly
+- [[il-15-inhibitors|AMG 714]] (anti-[[il-15|IL-15]]) — in clinical trials; may address the driver directly
 - JAK inhibitors — under investigation
 
 ## Related Concepts

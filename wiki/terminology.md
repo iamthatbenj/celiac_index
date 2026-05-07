@@ -11,11 +11,11 @@
 - Gluten enteropathy
 - *Gluten intolerance* and *gluten sensitivity* — nonspecific; lack consistent definitions; discouraged as synonyms
 
-## Related (but distinct) Gluten-Related Disorders
-- **Gluten ataxia** — neurological autoimmune disorder triggered by gluten
-- **Wheat allergy** — IgE-mediated allergic reaction (different mechanism from coeliac)
-- **Dermatitis herpetiformis** — skin manifestation of gluten sensitivity
-- **Non-coeliac gluten sensitivity (NCGS)** — functional disorder; symptoms resolve on GFD but without autoimmune markers
+## Related (but distinct) [[gluten-related-disorders|Gluten-Related Disorders]]
+- **[[gluten-ataxia|Gluten ataxia]]** — neurological autoimmune disorder triggered by gluten
+- **[[wheat-allergy|Wheat allergy]]** — IgE-mediated allergic reaction (different mechanism from coeliac)
+- **[[dermatitis-herpetiformis|Dermatitis herpetiformis]]** — skin manifestation of gluten sensitivity
+- **[[ncgs|Non-coeliac gluten sensitivity (NCGS)]]** — functional disorder; symptoms resolve on GFD but without autoimmune markers
 
 ## Presentation Subtypes
 
@@ -30,11 +30,11 @@
 | **Refractory coeliac disease (RCD)** | Persistent malabsorption + villous atrophy **after ≥12 months on GFD** |
 
 ## Non-Responsive Coeliac Disease (NRCD)
-Persistent symptoms despite excluding gluten for 6–12 months. Most NRCD is **not** RCD — other causes (SIBO, giardiasis, FODMAP intolerance, etc.) are usually responsible.
+Persistent symptoms despite excluding gluten for 6–12 months. Most NRCD is **not** RCD — other causes ([[sibo|SIBO]], giardiasis, FODMAP intolerance, etc.) are usually responsible.
 
 ## Refractory Coeliac Disease (RCD) — Two Types
 - **Type 1:** Histopathological changes similar to untreated coeliac; treated with steroids, azathioprine, budesonide
-- **Type 2:** Abnormal intraepithelial lymphocytes; higher mortality; risk of enteropathy-associated T-cell lymphoma (EATL); treated with cladribine, cyclosporine, stem cell transplants
+- **Type 2:** Abnormal [[intraepithelial-lymphocytes|intraepithelial lymphocytes]]; higher mortality; risk of [[eatl|enteropathy-associated T-cell lymphoma]] ([[eatl|EATL]]); treated with cladribine, cyclosporine, stem cell transplants
 
 ## Backlinks
 [[overview]] | [[symptoms]] | [[diagnosis]] | [[management]]

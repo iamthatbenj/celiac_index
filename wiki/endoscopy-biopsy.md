@@ -27,9 +27,9 @@ These features are suggestive but not diagnostic — biopsy is always needed for
 ## What the Pathologist Sees
 
 Biopsy samples are sent to pathology for microscopic examination. The pathologist assesses:
-1. **IEL count** per 100 [[enterocytes]]
+1. **[[intraepithelial-lymphocytes|IEL]] count** per 100 [[enterocytes]]
 2. **Crypt hyperplasia** (elongated crypts)
-3. **Villous atrophy** (degree of villi flattening)
+3. **Villous atrophy** (degree of [[villi|villi]] flattening)
 
 These three features are graded on the [[marsh-classification]] scale.
 

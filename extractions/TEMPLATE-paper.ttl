@@ -1,0 +1,24 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-REPLACE_ME a dcterms:BibliographicResource ;
+  dcterms:title "REPLACE_ME"@en ;
+  dcterms:creator "REPLACE_ME"@en ;
+  dcterms:date "REPLACE_ME"^^xsd:gYear ;
+  dcterms:identifier "DOI_OR_PMID_OR_FILENAME"@en ;
+  dcterms:source <raw/REPLACE_ME.pdf> ;
+  dcterms:description "Paper-level extraction for celiac knowledge graph ingestion."@en .
+
+# Assertion pattern:
+# kb:subject cel:predicate kb:object ;
+#   dcterms:source src:paper-REPLACE_ME .
+
+# Example assertions:
+# kb:gliadin cel:triggers kb:zonulin ;
+#   dcterms:source src:paper-REPLACE_ME .
+#
+# kb:larazotide-acetate cel:targets kb:zonulin ;
+#   dcterms:source src:paper-REPLACE_ME .

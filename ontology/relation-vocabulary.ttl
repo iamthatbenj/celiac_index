@@ -1,0 +1,184 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+
+# Relation vocabulary policy
+# - Prefer a small canonical predicate set.
+# - Prefer qualifiers/provenance over adding near-synonymous predicates.
+# - Promote a new predicate only when it expresses a reusable query-worthy relation.
+# - Natural-language nuance belongs in wiki prose; graph assertions should normalize to these predicates.
+
+# -----------------------------------------------------------------------------
+# Broad fallback relations
+# -----------------------------------------------------------------------------
+
+cel:relatedConcept a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "related concept"@en ;
+  rdfs:comment "Broad fallback relation between concepts when a more specific predicate has not yet been selected."@en ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+cel:associatedWith a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "associated with"@en ;
+  rdfs:comment "Weak, non-committal association used only when stronger semantics are not warranted."@en ;
+  rdfs:subPropertyOf cel:relatedConcept ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+# -----------------------------------------------------------------------------
+# Structural relations
+# -----------------------------------------------------------------------------
+
+cel:hasComponent a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "has component"@en ;
+  rdfs:comment "Indicates that a therapy, combination, or complex entity contains a named component."@en ;
+  rdfs:subPropertyOf cel:relatedConcept ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+cel:hasSubtype a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "has subtype"@en ;
+  rdfs:comment "Links a condition or category to a subtype."@en ;
+  rdfs:subPropertyOf cel:relatedConcept ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+cel:locatedIn a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "located in"@en ;
+  rdfs:comment "Indicates anatomical or physical location."@en ;
+  rdfs:subPropertyOf cel:relatedConcept ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+# -----------------------------------------------------------------------------
+# Mechanistic / biological-process relations
+# -----------------------------------------------------------------------------
+
+cel:triggers a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "triggers"@en ;
+  rdfs:comment "Indicates that one concept initiates or provokes another process, response, or state."@en ;
+  rdfs:subPropertyOf cel:relatedConcept ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+cel:activates a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "activates"@en ;
+  rdfs:comment "Indicates activation of a cell, pathway, or process."@en ;
+  rdfs:subPropertyOf cel:triggers ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+cel:modifies a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "modifies"@en ;
+  rdfs:comment "Indicates biochemical or functional modification of one entity by another."@en ;
+  rdfs:subPropertyOf cel:relatedConcept ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+cel:bindsTo a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "binds to"@en ;
+  rdfs:comment "Indicates molecular or receptor-level binding."@en ;
+  rdfs:subPropertyOf cel:relatedConcept ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+cel:degrades a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "degrades"@en ;
+  rdfs:comment "Indicates enzymatic or functional degradation of a substrate."@en ;
+  rdfs:subPropertyOf cel:relatedConcept ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+cel:causes a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "causes"@en ;
+  rdfs:comment "Indicates a causal downstream effect."@en ;
+  rdfs:subPropertyOf cel:triggers ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+cel:attenuates a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "attenuates"@en ;
+  rdfs:comment "Indicates reduction in severity, magnitude, or extent of a harmful process, lesion, or outcome."@en ;
+  rdfs:subPropertyOf cel:relatedConcept ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+cel:predisposesTo a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "predisposes to"@en ;
+  rdfs:comment "Indicates increased risk or susceptibility rather than deterministic causation."@en ;
+  rdfs:subPropertyOf cel:associatedWith ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+cel:targets a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "targets"@en ;
+  rdfs:comment "Indicates the mechanism, molecule, pathway, or biological node targeted by a therapy or intervention."@en ;
+  rdfs:subPropertyOf cel:relatedConcept ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+# -----------------------------------------------------------------------------
+# Clinical relations
+# -----------------------------------------------------------------------------
+
+cel:diagnosedBy a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "diagnosed by"@en ;
+  rdfs:comment "Indicates a diagnostic method, test, or criterion used to diagnose a condition."@en ;
+  rdfs:subPropertyOf cel:relatedConcept ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+cel:usesBiomarker a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "uses biomarker"@en ;
+  rdfs:comment "Links a diagnostic process or condition to a biomarker used in testing."@en ;
+  rdfs:subPropertyOf cel:diagnosedBy ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+cel:monitoredBy a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "monitored by"@en ;
+  rdfs:comment "Indicates a marker, test, or procedure used for follow-up monitoring."@en ;
+  rdfs:subPropertyOf cel:relatedConcept ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+cel:treatedBy a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "treated by"@en ;
+  rdfs:comment "Indicates a treatment or management strategy."@en ;
+  rdfs:subPropertyOf cel:relatedConcept ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+cel:hasComplication a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "has complication"@en ;
+  rdfs:comment "Links a condition to a recognized complication."@en ;
+  rdfs:subPropertyOf cel:relatedConcept ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+cel:complicates a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "complicates"@en ;
+  rdfs:comment "Indicates that one condition increases the burden or severity of another."@en ;
+  rdfs:subPropertyOf cel:relatedConcept ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+cel:mimics a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "mimics"@en ;
+  rdfs:comment "Indicates that one condition can resemble another clinically or diagnostically."@en ;
+  rdfs:subPropertyOf cel:associatedWith ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+# -----------------------------------------------------------------------------
+# Normalization guidance (comment only; not machine-enforced)
+# -----------------------------------------------------------------------------
+# Prefer these mappings during extraction:
+# - inhibits / blocks / suppresses / reduces lesion severity -> cel:attenuates
+# - digests / cleaves / proteolyzes -> cel:degrades
+# - induces / initiates / provokes -> cel:triggers
+# - leads to / results in -> cel:causes
+# - risk factor for / susceptibility to -> cel:predisposesTo
+# - marker for / test for / assessed by -> cel:diagnosedBy or cel:usesBiomarker
