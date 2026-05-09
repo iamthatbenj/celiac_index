@@ -224,15 +224,25 @@ This queue prioritizes papers that best support the current goal: building a str
 
 ## Suggested Immediate Sprint
 
-### Sprint A
-1. `1-s2.0-S0016508523278806-main.pdf`
+### Sprint A ✅ completed
+1. `1-s2.0-S0016508524003603-main.pdf`
 2. `nutrients-15-02048.pdf`
 3. `PIIS0016508517354744.pdf`
 
-### Sprint B
+### Sprint B ✅ completed
 4. `jcm-14-06934.pdf`
 5. `PIIS095362052500038X.pdf`
 6. `1-s2.0-S2405457725031602-main.pdf`
+
+### Sprint C — recovery / deficiencies / bone
+7. `raw/jcm-14-04848-v3.pdf`
+8. `raw/nutrients-15-01089.pdf`
+9. `raw/nutrients-17-03530.pdf`
+
+### Sprint D — therapy landscape refresh
+10. `raw/PIIS0016508524004165.pdf`
+11. `raw/PIIS0016508524001677.pdf`
+12. `raw/1-s2.0-S1359644624002381-main.pdf`
 
 ---
 
