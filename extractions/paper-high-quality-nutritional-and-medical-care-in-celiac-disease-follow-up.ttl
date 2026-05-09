@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up a dcterms:BibliographicResource ;
+  dcterms:title "High-Quality Nutritional and Medical Care in Celiac Disease Follow-Up"@en ;
+  dcterms:creator "Anthony Kerbage; Claire Jansson-Knodell; Kendra Weekley; David Gardinier; Alberto Rubio-Tapia"@en ;
+  dcterms:date "2025"^^xsd:gYear ;
+  dcterms:identifier "doi:10.3390/nu17223530"@en ;
+  dcterms:source <raw/nutrients-17-03530.pdf> ;
+  dcterms:description "Narrative review on structured, multidisciplinary celiac follow-up, including nutrition, psychosocial burden, metabolic complications, and preventive care."@en .
+
+kb:coeliac-disease cel:monitoredBy kb:serology ;
+  dcterms:source src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up .
+
+kb:coeliac-disease cel:monitoredBy kb:ttg-iga ;
+  dcterms:source src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up .
+
+kb:coeliac-disease cel:monitoredBy kb:osteoporosis ;
+  dcterms:source src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up .
+
+kb:gluten-free-diet cel:associatedWith kb:cross-contamination ;
+  dcterms:source src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up .
+
+kb:gluten-free-diet cel:associatedWith kb:malabsorption ;
+  dcterms:source src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up .
+
+kb:follow-up cel:associatedWith kb:coeliac-disease ;
+  dcterms:source src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up .

@@ -24,10 +24,13 @@ Iron absorption is highly concentrated in the duodenum and upper jejunum. The sp
 
 1. **[[Gluten-free-diet]]** — addresses the underlying cause; allows duodenal epithelium to recover and iron absorption to resume
 2. **Iron supplementation** — needed at diagnosis to replenish stores; often parenteral (IV) iron is required if oral absorption remains poor during early GFD
-3. Recovery of iron stores typically takes months after starting GFD
+3. Recovery of iron stores typically takes months after starting GFD, but persistent low ferritin or iron despite treatment should trigger reassessment of adherence, recovery pace, and competing causes
 
 ## Related Concepts
 [[malabsorption]] | [[villous-atrophy]] | [[small-intestine]] | [[gluten-free-diet]] | [[symptoms]]
+
+## Source Basis
+Current synthesis incorporates `raw/jcm-14-04848-v3.pdf` (*Micronutrient Deficiencies Associated with a Gluten-Free Diet in Patients with Celiac Disease and Non-Celiac Gluten or Wheat Sensitivity*, 2025), which supports improvement in iron-related deficiency risk after a GFD without implying full normalization for every patient.
 
 ## Referenced In
 [[symptoms]] | [[management]] | [[diagnosis]]

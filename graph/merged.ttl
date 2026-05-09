@@ -713,6 +713,9 @@ src:paper-safety-of-adding-oats-to-a-gluten-free-diet a cel:SourceRecord .
 src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease a cel:SourceRecord .
 src:paper-what-is-new-in-the-management-of-coeliac-disease a cel:SourceRecord .
 src:paper-understanding-cross-contamination-in-a-gluten-free-diet a cel:SourceRecord .
+src:paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet a cel:SourceRecord .
+src:paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls a cel:SourceRecord .
+src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up a cel:SourceRecord .
 
 # -----------------------------------------------------------------------------
 # Typed concepts
@@ -1228,6 +1231,40 @@ kb:glutenases cel:associatedWith kb:coeliac-disease ;
   dcterms:source src:paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury .
 # --- END extractions/paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury.ttl ---
 
+# --- BEGIN extractions/paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up a dcterms:BibliographicResource ;
+  dcterms:title "High-Quality Nutritional and Medical Care in Celiac Disease Follow-Up"@en ;
+  dcterms:creator "Anthony Kerbage; Claire Jansson-Knodell; Kendra Weekley; David Gardinier; Alberto Rubio-Tapia"@en ;
+  dcterms:date "2025"^^xsd:gYear ;
+  dcterms:identifier "doi:10.3390/nu17223530"@en ;
+  dcterms:source <raw/nutrients-17-03530.pdf> ;
+  dcterms:description "Narrative review on structured, multidisciplinary celiac follow-up, including nutrition, psychosocial burden, metabolic complications, and preventive care."@en .
+
+kb:coeliac-disease cel:monitoredBy kb:serology ;
+  dcterms:source src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up .
+
+kb:coeliac-disease cel:monitoredBy kb:ttg-iga ;
+  dcterms:source src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up .
+
+kb:coeliac-disease cel:monitoredBy kb:osteoporosis ;
+  dcterms:source src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up .
+
+kb:gluten-free-diet cel:associatedWith kb:cross-contamination ;
+  dcterms:source src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up .
+
+kb:gluten-free-diet cel:associatedWith kb:malabsorption ;
+  dcterms:source src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up .
+
+kb:follow-up cel:associatedWith kb:coeliac-disease ;
+  dcterms:source src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up .
+# --- END extractions/paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up.ttl ---
+
 # --- BEGIN extractions/paper-management-strategy-for-non-responsive-and-refractory-celiac-disease.ttl ---
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
@@ -1267,6 +1304,68 @@ kb:refractory-coeliac cel:treatedBy kb:il-15-inhibitors ;
 kb:refractory-coeliac cel:hasComplication kb:eatl ;
   dcterms:source src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease .
 # --- END extractions/paper-management-strategy-for-non-responsive-and-refractory-celiac-disease.ttl ---
+
+# --- BEGIN extractions/paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet a dcterms:BibliographicResource ;
+  dcterms:title "Micronutrient Deficiencies Associated with a Gluten-Free Diet in Patients with Celiac Disease and Non-Celiac Gluten or Wheat Sensitivity"@en ;
+  dcterms:creator "Lindsey A. Russell; Paige Alliston; David Armstrong; Elena F. Verdu; Paul Moayyedi; Maria Ines Pinto-Sanchez"@en ;
+  dcterms:date "2025"^^xsd:gYear ;
+  dcterms:identifier "doi:10.3390/jcm14094848"@en ;
+  dcterms:source <raw/jcm-14-04848-v3.pdf> ;
+  dcterms:description "Systematic review and meta-analysis showing that micronutrient deficiency risk decreases for some nutrients after a gluten-free diet, but does not disappear completely."@en .
+
+kb:malabsorption cel:causes kb:iron-deficiency-anaemia ;
+  dcterms:source src:paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet .
+
+kb:gluten-free-diet cel:attenuates kb:malabsorption ;
+  dcterms:source src:paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet .
+
+kb:gluten-free-diet cel:associatedWith kb:iron-deficiency-anaemia ;
+  dcterms:source src:paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet .
+
+kb:gluten-free-diet cel:associatedWith kb:osteoporosis ;
+  dcterms:source src:paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet .
+
+kb:coeliac-disease cel:monitoredBy kb:gluten-free-diet ;
+  dcterms:source src:paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet .
+# --- END extractions/paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet.ttl ---
+
+# --- BEGIN extractions/paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls a dcterms:BibliographicResource ;
+  dcterms:title "Osteoporosis and Celiac Disease: Updates and Hidden Pitfalls"@en ;
+  dcterms:creator "Lisa Lungaro; Francesca Manza; Anna Costanzini; Marianna Barbalinardo; Denis Gentili; Fabio Caputo; Matteo Guarino; Giorgio Zoli; Umberto Volta; Roberto De Giorgio; Giacomo Caio"@en ;
+  dcterms:date "2023"^^xsd:gYear ;
+  dcterms:identifier "doi:10.3390/nu15051089"@en ;
+  dcterms:source <raw/nutrients-15-01089.pdf> ;
+  dcterms:description "Review of bone disease in celiac disease, emphasizing multifactorial bone loss, endocrine and microbiome factors, and DEXA-guided follow-up."@en .
+
+kb:coeliac-disease cel:hasComplication kb:osteoporosis ;
+  dcterms:source src:paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls .
+
+kb:malabsorption cel:causes kb:osteoporosis ;
+  dcterms:source src:paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls .
+
+kb:cytokines cel:causes kb:osteoporosis ;
+  dcterms:source src:paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls .
+
+kb:gluten-free-diet cel:attenuates kb:osteoporosis ;
+  dcterms:source src:paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls .
+
+kb:osteoporosis cel:associatedWith kb:small-intestine ;
+  dcterms:source src:paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls .
+# --- END extractions/paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls.ttl ---
 
 # --- BEGIN extractions/paper-safety-of-adding-oats-to-a-gluten-free-diet.ttl ---
 @prefix dcterms: <http://purl.org/dc/terms/> .

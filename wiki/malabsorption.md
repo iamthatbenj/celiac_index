@@ -17,6 +17,7 @@ In coeliac, malabsorption is broad rather than selective — virtually everythin
 | Zinc | Reproductive disorders, impaired immunity |
 | Selenium | Reproductive issues |
 | Vitamin B12 | [[peripheral-neuropathy-coeliac\|Peripheral neuropathy]], neurological symptoms |
+| Vitamin E | Antioxidant deficiency; broader nutritional inadequacy marker |
 | Fats | Weight loss, fat-soluble vitamin deficiency |
 | Carbohydrates | Energy deficits, exacerbated by secondary lactose intolerance |
 
@@ -36,6 +37,9 @@ Malabsorption is not unique to coeliac — [[sibo]], [[pancreatic-insufficiency]
 
 ## Related Concepts
 [[villous-atrophy]] | [[villi]] | [[gluten-free-diet]] | [[osteoporosis-coeliac]] | [[peripheral-neuropathy-coeliac]] | [[iron-deficiency-anaemia]] | [[sibo]]
+
+## Source Basis
+Current synthesis incorporates `raw/jcm-14-04848-v3.pdf` (*Micronutrient Deficiencies Associated with a Gluten-Free Diet in Patients with Celiac Disease and Non-Celiac Gluten or Wheat Sensitivity*, 2025), which reinforces that GFD improves some deficiencies but does not guarantee complete nutritional normalization.
 
 ## Referenced In
 [[symptoms]] | [[mechanism]] | [[diagnosis]] | [[management]] | [[causes]]

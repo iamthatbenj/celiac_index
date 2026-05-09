@@ -1,0 +1,28 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet a dcterms:BibliographicResource ;
+  dcterms:title "Micronutrient Deficiencies Associated with a Gluten-Free Diet in Patients with Celiac Disease and Non-Celiac Gluten or Wheat Sensitivity"@en ;
+  dcterms:creator "Lindsey A. Russell; Paige Alliston; David Armstrong; Elena F. Verdu; Paul Moayyedi; Maria Ines Pinto-Sanchez"@en ;
+  dcterms:date "2025"^^xsd:gYear ;
+  dcterms:identifier "doi:10.3390/jcm14094848"@en ;
+  dcterms:source <raw/jcm-14-04848-v3.pdf> ;
+  dcterms:description "Systematic review and meta-analysis showing that micronutrient deficiency risk decreases for some nutrients after a gluten-free diet, but does not disappear completely."@en .
+
+kb:malabsorption cel:causes kb:iron-deficiency-anaemia ;
+  dcterms:source src:paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet .
+
+kb:gluten-free-diet cel:attenuates kb:malabsorption ;
+  dcterms:source src:paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet .
+
+kb:gluten-free-diet cel:associatedWith kb:iron-deficiency-anaemia ;
+  dcterms:source src:paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet .
+
+kb:gluten-free-diet cel:associatedWith kb:osteoporosis ;
+  dcterms:source src:paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet .
+
+kb:coeliac-disease cel:monitoredBy kb:gluten-free-diet ;
+  dcterms:source src:paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet .

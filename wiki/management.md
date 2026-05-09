@@ -29,7 +29,7 @@ All food/drink containing:
 ### Challenges
 - Requires significant education, label-reading vigilance, and lifestyle adjustment
 - **[[gluten-exposure-and-cross-contamination|Cross-contamination]]** is a major ongoing concern (eating out, shared kitchen surfaces)
-- GFD can be nutritionally incomplete: common gluten-free substitutes (rice/potato/corn starch) are lower in fibre, carbohydrates, and vitamins but higher in sugars/fats
+- GFD can be nutritionally incomplete: common gluten-free substitutes (rice/potato/corn starch) are often lower in fibre and micronutrients, less fortified than conventional products, and sometimes higher in sugars/fats
 - **Dietitian referral is recommended** at diagnosis and ongoing
 - Cost: GF foods significantly more expensive than conventional equivalents
 - Overly restrictive or hypervigilant eating can itself become a burden, so practical risk calibration matters
@@ -42,7 +42,7 @@ Many patients need supplementation at diagnosis due to accumulated deficiencies:
 - Zinc, selenium
 - Vitamin D + calcium
 - Vitamin B12
-- Vitamin K, B6
+- Vitamin K, B6, and sometimes vitamin E depending on dietary quality and severity of prior malabsorption
 
 ## Monitoring
 
@@ -103,6 +103,8 @@ Current synthesis incorporates:
 - `raw/nutrients-15-02048.pdf` (*Follow-Up of Celiac Disease in Adults: “When, What, Who, and Where”*, 2023), especially for practical follow-up goals, multidisciplinary care, and 12–24 month review intervals
 - `raw/PIIS095362052500038X.pdf` (*What is new in the management of coeliac disease?*, 2025), especially for the limits of serology, persistent symptoms, and multidisciplinary management
 - `raw/1-s2.0-S2405457725031602-main.pdf` (*Understanding cross-contamination in a gluten-free diet: A scoping review*, 2026), especially for practical contamination risk framing
+- `raw/jcm-14-04848-v3.pdf` (*Micronutrient Deficiencies Associated with a Gluten-Free Diet...*, 2025), especially for persistent nutritional risk despite treatment
+- `raw/nutrients-17-03530.pdf` (*High-Quality Nutritional and Medical Care in Celiac Disease Follow-Up*, 2025), especially for nutritional quality, psychosocial burden, and preventive care
 
 ## Backlinks
 [[overview]] | [[terminology]] | [[diagnosis]] | [[symptoms]] | [[causes]] | [[research]]

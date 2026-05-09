@@ -98,6 +98,9 @@ src:paper-safety-of-adding-oats-to-a-gluten-free-diet a cel:SourceRecord .
 src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease a cel:SourceRecord .
 src:paper-what-is-new-in-the-management-of-coeliac-disease a cel:SourceRecord .
 src:paper-understanding-cross-contamination-in-a-gluten-free-diet a cel:SourceRecord .
+src:paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet a cel:SourceRecord .
+src:paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls a cel:SourceRecord .
+src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up a cel:SourceRecord .
 
 # -----------------------------------------------------------------------------
 # Typed concepts

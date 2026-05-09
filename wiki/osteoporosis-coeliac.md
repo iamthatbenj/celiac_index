@@ -24,7 +24,8 @@ Zinc, selenium, and estrogen deficiency (from malnutrition-related hormonal disr
 ## Monitoring
 
 - **DEXA scan** (dual-energy X-ray absorptiometry) — gold standard for measuring bone mineral density; recommended at diagnosis and during follow-up in coeliac patients
-- Frequency depends on baseline findings and GFD adherence
+- Calcium, vitamin D, PTH, ALP, and broader secondary-osteoporosis labs may be needed depending on severity and age
+- Frequency depends on baseline findings, age, fracture risk, and GFD adherence
 
 ## Treatment
 
@@ -35,10 +36,13 @@ Zinc, selenium, and estrogen deficiency (from malnutrition-related hormonal disr
 
 ## Recovery
 
-Bone density partially recovers on GFD — significantly better in children and young adults, more limited in those diagnosed later. Full normalisation is uncommon in adults with long-standing disease. This underscores the importance of early diagnosis.
+Bone density partially recovers on GFD — significantly better in children and young adults, more limited in those diagnosed later. Full normalisation is uncommon in adults with long-standing disease. Bone risk in coeliac disease is also more multifactorial than simple calcium/vitamin D malabsorption alone: inflammation, endocrine factors, microbiome effects, and sex-related differences may all contribute. This underscores the importance of early diagnosis and individualized bone follow-up.
 
 ## Related Concepts
 [[malabsorption]] | [[villous-atrophy]] | [[cytokines-coeliac]] | [[tissue-transglutaminase]] | [[autoantibodies-coeliac]] | [[gluten-free-diet]]
+
+## Source Basis
+Current synthesis incorporates `raw/nutrients-15-01089.pdf` (*Osteoporosis and Celiac Disease: Updates and Hidden Pitfalls*, 2023), which emphasizes the multifactorial nature of bone loss and the need to think beyond simple malabsorption.
 
 ## Referenced In
 [[symptoms]] | [[management]] | [[mechanism]] | [[glossary]]

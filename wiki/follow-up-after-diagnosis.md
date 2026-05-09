@@ -43,9 +43,10 @@ Common follow-up elements include:
 - symptoms and adherence difficulties
 - [[ttg-iga-test|TTG IgA]] / related [[coeliac-serology|serology]]
 - CBC and iron studies
-- vitamin and micronutrient status as indicated
+- vitamin and micronutrient status as indicated (especially vitamin D, B12, iron, folate, calcium, and trace nutrients when clinically relevant)
 - liver enzymes and thyroid surveillance
 - bone density risk assessment / [[osteoporosis-coeliac|DEXA-related follow-up]]
+- broader nutritional quality of the [[gluten-free-diet]], including excess reliance on low-fortification processed foods
 
 A key limitation: negative serology does **not** guarantee perfect dietary adherence or complete mucosal healing. Newer reviews continue to emphasize that serology can miss low-level ongoing exposure or persistent enteropathy.
 
@@ -84,3 +85,4 @@ This page links the practical experience of living with coeliac disease to the d
 Current synthesis incorporates:
 - `raw/nutrients-15-02048.pdf` (*Follow-Up of Celiac Disease in Adults: “When, What, Who, and Where”*, 2023), which emphasizes multidisciplinary care, practical follow-up endpoints, and 12–24 month review intervals for stable adult patients
 - `raw/PIIS095362052500038X.pdf` (*What is new in the management of coeliac disease?*, 2025), which reinforces the importance of persistent-symptom reassessment and the limits of serology alone
+- `raw/nutrients-17-03530.pdf` (*High-Quality Nutritional and Medical Care in Celiac Disease Follow-Up*, 2025), which expands the picture to include psychosocial burden, metabolic risk, and structured preventive care
