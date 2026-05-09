@@ -2,7 +2,7 @@
 
 > When the diet stops working — persistent gut destruction despite a strict gluten-free diet, affecting ~1.5% of coeliac patients.
 
-Refractory coeliac disease is defined as the persistence of histological [[villous-atrophy]] (confirmed by [[endoscopy-biopsy|biopsy]]) AND [[malabsorption]] symptoms despite strict adherence to a [[gluten-free-diet]] for **at least 12 months**, after excluding other causes. It is a rare but serious complication with high morbidity and mortality.
+Refractory coeliac disease is defined as the persistence of histological [[villous-atrophy]] (confirmed by [[endoscopy-biopsy|biopsy]]) and ongoing nutritional or symptomatic disease despite strict adherence to a [[gluten-free-diet]] for **at least 12 months**, after excluding other causes. It is a rare but serious complication with high morbidity and mortality.
 
 ## Two Distinct Subtypes
 
@@ -11,15 +11,16 @@ RCD is divided into two types based on the phenotype of [[intraepithelial-lympho
 | | **RCD Type 1** | **RCD Type 2** |
 |---|---|---|
 | IEL phenotype | Normal surface markers | **Aberrant** — lose CD3/CD8, gain intracellular CD3 |
-| Prevalence among RCD | ~60% | ~40% |
+| Prevalence among RCD | More common | Less common |
 | Prognosis | Relatively better | Poor — high mortality |
-| [[eatl\|EATL]] risk | Low | **High** — considered a pre-malignant condition |
-| Treatment | Steroids, azathioprine, budesonide | Cladribine, cyclosporine, stem cell transplant |
-| 5-year survival | ~80–90% | ~50% or lower |
+| [[eatl\|EATL]] risk | Low but not zero | **High** — now best understood as a low-grade intraepithelial lymphoma / pre-lymphomatous state |
+| Treatment | Open-capsule budesonide first-line; azathioprine/other immunomodulators in selected cases | Open-capsule budesonide first-line; cladribine-based or transplant strategies in selected patients |
+| 5-year survival | Generally favorable | Historically poor; older series often ~44–58% |
+| 5-year EATL progression risk | Low | Often reported around **33–52%** |
 
 ## The RCD Type 2 Problem
 
-RCD type 2 is driven by [[il-15]] — the innate immune cytokine that drives [[intraepithelial-lymphocytes|IEL]] proliferation. Under sustained [[il-15|IL-15]] stimulation, [[intraepithelial-lymphocytes|IELs]] gradually lose their normal immune identity and acquire abnormal characteristics. This population of aberrant IELs:
+RCD type 2 is driven by [[il-15]] and is now best thought of as a **low-grade intraepithelial lymphoma** rather than just severe inflammation. Under sustained [[il-15|IL-15]] stimulation, [[intraepithelial-lymphocytes|IELs]] gradually lose their normal immune identity and acquire abnormal characteristics. This population of aberrant IELs:
 - Has reduced surface CD3/CD8 expression (normally used to identify T cells)
 - Gains intracellular CD3 (used to distinguish type 2 from type 1 in [[endoscopy-biopsy|biopsy]])
 - Is clonally expanding — a hallmark of pre-malignancy
@@ -37,19 +38,23 @@ Before diagnosing RCD, all causes of [[non-responsive-coeliac|non-responsive coe
 ## Treatment
 
 **Type 1 RCD:**
-- Corticosteroids (prednisone, budesonide) — first-line
-- Azathioprine — immunosuppression
+- Open-capsule budesonide (preferred) or prednisone — first-line
+- Azathioprine / thioguanine / selected immunomodulators in difficult cases
 - Nutritional support (often requires enteral or parenteral nutrition)
+- Careful longitudinal follow-up because chronic inflammation still carries risk
 
 **Type 2 RCD:**
-- Cladribine — nucleoside analogue; reduces aberrant [[intraepithelial-lymphocytes|IEL]] clone
-- Cyclosporine — immunosuppression
-- Autologous stem cell transplant — in selected patients
-- [[il-15-inhibitors|AMG 714]] (anti-[[il-15|IL-15]]) — in clinical trials; may address the driver directly
-- JAK inhibitors — under investigation
+- Open-capsule budesonide often improves symptoms and histology, but may not eliminate the neoplastic IEL clone
+- Cladribine / purine-analog approaches in selected centers
+- Autologous stem cell transplant — for selected budesonide-refractory patients, often younger/fit enough for escalation
+- [[il-15-inhibitors|Anti-IL-15]] approaches have been tested, but early results were disappointing for mucosal healing
+- JAK inhibitors are under investigation because many RCD type 2 lesions activate the JAK/STAT pathway
 
 ## Related Concepts
 [[intraepithelial-lymphocytes]] | [[il-15]] | [[eatl]] | [[villous-atrophy]] | [[non-responsive-coeliac]] | [[gluten-free-diet]] | [[il-15-inhibitors]] | [[marsh-classification]]
+
+## Source Basis
+Current synthesis incorporates `raw/1-s2.0-S0016508524003603-main.pdf` (*Advances in Nonresponsive and Refractory Celiac Disease*, 2024), which strongly frames RCD type 2 as a low-grade intraepithelial lymphoma and highlights open-capsule budesonide as current first-line therapy for both subtypes.
 
 ## Referenced In
 [[terminology]] | [[management]] | [[research_plan]] | [[glossary]]

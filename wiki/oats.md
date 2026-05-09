@@ -13,7 +13,7 @@ Three distinct issues are repeatedly mixed together:
 
 ## The Working Clinical Picture
 
-Most patients tolerate uncontaminated or "pure" oats, especially in the setting of an otherwise strict [[gluten-free-diet|gluten-free diet]]. But tolerance is not universal, and guideline language differs because the problem is partly biological and partly practical.
+Most patients tolerate uncontaminated or "pure" oats, especially in the setting of an otherwise strict [[gluten-free-diet|gluten-free diet]]. A 2017 systematic review and meta-analysis found no evidence that adding pure oats worsened symptoms, histology, IEL counts, or serology over 12 months, in either adults or children. But tolerance is not universal, and guideline language differs because the problem is partly biological and partly practical.
 
 ## Why This Matters for the Construct
 
@@ -32,14 +32,23 @@ Oats are a good example of why this knowledge base needs both:
 Mechanistically, oats are about [[prolamins]], [[gliadin]] comparisons, and selective immunoreactivity.
 Practically, oats are about labeling, contamination, monitoring, and patient-specific tolerance.
 
+## Why the Uncertainty Persists
+
+Even though the broad signal is reassuring, the evidence is still imperfect:
+- the overall evidence quality in the meta-analysis was low
+- many studies were European and may not generalize to all oat supply chains
+- some studies and case reports suggest a minority of patients mount avenin-reactive responses
+- contamination remains a practical confounder even when the biology looks favorable
+
 ## Open Questions
 
 - Which patients react to pure oats and why?
 - How much of the oats problem is contamination vs true avenin immunogenicity?
 - Should oats be treated differently in new diagnosis vs long-stable disease?
+- How well do commercial oat supply chains actually maintain purity outside research settings?
 
 ## Related Concepts
 [[causes]] | [[management]] | [[prolamins]] | [[gluten-free-diet]] | [[ncgs]]
 
 ## Source Basis
-Compiled from the current wiki corpus, especially [[causes]], [[management]], [[prolamins]], and [[gluten-free-diet]].
+Current synthesis incorporates `raw/PIIS0016508517354744.pdf` (*Safety of Adding Oats to a Gluten-Free Diet for Patients With Celiac Disease*, 2017) in addition to the prior wiki corpus.

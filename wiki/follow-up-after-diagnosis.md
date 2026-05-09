@@ -1,0 +1,84 @@
+# Follow-Up After Diagnosis
+
+> Diagnosis is not the end of the process. Coeliac disease usually improves on a gluten-free diet, but recovery, monitoring, and long-term prevention all require structured follow-up.
+
+The key goals of follow-up are:
+- symptom resolution
+- recovery from [[malabsorption]] and nutrient deficiency
+- monitoring of [[ttg-iga-test|coeliac serology]]
+- prevention of long-term complications such as [[osteoporosis-coeliac|osteoporosis]]
+- identification of persistent symptoms that may indicate [[non-responsive-coeliac|non-responsive coeliac disease]] or, rarely, [[refractory-coeliac|refractory coeliac disease]]
+
+## Main End Points of Follow-Up
+
+A practical follow-up construct includes:
+- symptom improvement and restoration of quality of life
+- normalization of weight or nutritional status
+- fall and eventual normalization of [[ttg-iga-test|TTG IgA]] or related serology
+- attention to micronutrient deficiencies and bone health
+- surveillance for persistent symptoms, especially if recovery stalls
+
+Histological healing is an important endpoint, but it is slower than symptom response. Many adults need **1–2 years** for mucosal recovery, and some heal more slowly still.
+
+## Who Should Be Involved
+
+The ideal model is **multidisciplinary**:
+- gastroenterologist or clinician overseeing medical follow-up
+- a celiac-experienced dietitian
+- primary care support
+- access to specialists as needed (bone, neurology, dermatology, psychology, etc.)
+
+This is especially important early after diagnosis, when patients are learning the [[gluten-free-diet]] and correcting the accumulated effects of prior disease.
+
+## How Often Follow-Up Happens
+
+The literature does not define a universal perfect schedule, but the broad pattern is:
+- closer follow-up in the first year after diagnosis
+- then approximately **12–24 month** review intervals in stable patients
+- faster reassessment if symptoms persist, recur, or complications are suspected
+
+## What to Monitor
+
+Common follow-up elements include:
+- symptoms and adherence difficulties
+- [[ttg-iga-test|TTG IgA]] / related [[coeliac-serology|serology]]
+- CBC and iron studies
+- vitamin and micronutrient status as indicated
+- liver enzymes and thyroid surveillance
+- bone density risk assessment / [[osteoporosis-coeliac|DEXA-related follow-up]]
+
+A key limitation: negative serology does **not** guarantee perfect dietary adherence or complete mucosal healing.
+
+## When Biopsy Matters Again
+
+Routine repeat biopsy is debated. The strongest reasons to reconsider biopsy are:
+- persistent or worsening symptoms
+- severe initial disease
+- concern for persistent [[villous-atrophy|villous atrophy]]
+- concern for [[non-responsive-coeliac|NRCD]] or [[refractory-coeliac|RCD]]
+
+In asymptomatic stable patients, mandatory repeat biopsy is less clearly supported.
+
+## Slow Responders vs Treatment Failure
+
+Some patients are simply **slow responders**. Symptoms may improve, but histology can lag behind. That is different from true treatment failure.
+
+The major practical distinction is:
+- **slow response / accidental exposure / overlap conditions** → common
+- **[[refractory-coeliac|refractory coeliac disease]]** → rare, serious, and requires specialist escalation
+
+## Why This Page Matters
+
+This page links the practical experience of living with coeliac disease to the deeper management construct. It is the bridge between:
+- [[management]]
+- [[gluten-free-diet]]
+- [[non-responsive-coeliac]]
+- [[refractory-coeliac]]
+- [[osteoporosis-coeliac]]
+- [[coeliac-serology]]
+
+## Related Concepts
+[[management]] | [[gluten-free-diet]] | [[non-responsive-coeliac]] | [[refractory-coeliac]] | [[coeliac-serology]] | [[osteoporosis-coeliac]]
+
+## Source Basis
+Current synthesis incorporates `raw/nutrients-15-02048.pdf` (*Follow-Up of Celiac Disease in Adults: “When, What, Who, and Where”*, 2023), which emphasizes multidisciplinary care, practical follow-up endpoints, and 12–24 month review intervals for stable adult patients.

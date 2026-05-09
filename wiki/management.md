@@ -22,9 +22,9 @@ All food/drink containing:
 - Regulatory standard for "gluten-free" labelling: **<20 ppm** (~6 mg/day at typical servings)
 
 ### Timeline of Improvement
-- Symptoms may improve within **days** of starting GFD
+- Symptoms may improve within **days** to weeks of starting GFD
 - Antibodies ([[ttg-iga-test|TTG IgA]]) decrease within months
-- Villous healing takes months to years (longer in adults)
+- Histological healing is slower: villous recovery often takes **1–2 years**, and may be substantially slower in older adults
 
 ### Challenges
 - Requires significant education, label-reading vigilance, and lifestyle adjustment
@@ -46,15 +46,16 @@ Many patients need supplementation at diagnosis due to accumulated deficiencies:
 ## Monitoring
 
 ### Frequency
-- Multiple visits/year initially after diagnosis
-- Then 1–2×/year once stable
+- Multiple visits/year initially after diagnosis, especially in the first year while the diet and deficiencies are being stabilized
+- Then roughly every **12–24 months** once stable, with earlier reassessment if symptoms persist or recur
 
 ### What to Monitor
 - Symptom control and GFD adherence
-- **[[ttg-iga-test|TTG IgA]]** — rising levels suggest gluten exposure (though negative TTG ≠ perfect adherence)
-- Complete blood count, iron panel, liver enzymes, thyroid, vitamin D
+- **[[ttg-iga-test|TTG IgA]]** and related [[coeliac-serology|serology]] — rising levels suggest gluten exposure (though negative TTG ≠ perfect adherence)
+- Complete blood count, iron panel, liver enzymes, thyroid, vitamin D, and other micronutrients as indicated
 - **[[glossary#DEXA scan|DEXA scan]]** — bone mineral density ([[osteoporosis-coeliac|osteoporosis]] risk)
 - Comorbid autoimmune disease surveillance
+- Quality of life, social/psychological burden, and whether ongoing specialist dietitian input is needed
 
 ### Vaccinations
 - **Pneumococcal vaccination** recommended (increased pneumonia risk in coeliac disease)
@@ -64,7 +65,7 @@ Many patients need supplementation at diagnosis due to accumulated deficiencies:
 
 ~20–40% of patients experience persistent symptoms despite GFD for ≥6–12 months.
 
-**Most common cause:** Unintentional gluten ingestion
+**Most common cause:** Unintentional gluten ingestion or slow response to healing
 
 **Other causes to exclude:**
 - [[glossary#SIBO (Small intestinal bacterial overgrowth)|SIBO]] ([[sibo|small intestinal bacterial overgrowth]])
@@ -79,14 +80,14 @@ Many patients need supplementation at diagnosis due to accumulated deficiencies:
 
 ## Refractory Coeliac Disease (RCD)
 
-~1.5% of coeliac patients. Persistent [[malabsorption|malabsorption]] + [[villous-atrophy|villous atrophy]] despite ≥12 months strict GFD.
+~1.5% of coeliac patients. Persistent [[malabsorption|malabsorption]] + [[villous-atrophy|villous atrophy]] despite ≥12 months strict GFD after exclusion of other causes.
 
 | | Type 1 RCD | Type 2 RCD |
 |---|---|---|
-| IEL phenotype | Normal | Abnormal (aberrant T cells) |
+| IEL phenotype | Normal / mature phenotype | Abnormal (aberrant or neoplastic IEL population) |
 | Prognosis | Better | Poor — high mortality |
-| EATL risk | Low | High |
-| Treatment | Steroids, azathioprine, budesonide | Cladribine, cyclosporine, stem cell transplant |
+| EATL risk | Low but not zero | High |
+| Treatment | Open-capsule budesonide first-line; selected immunomodulators | Open-capsule budesonide first-line; cladribine-based or transplant strategies in selected patients |
 
 ## Outlook / Cancer Risk
 
@@ -94,6 +95,11 @@ Many patients need supplementation at diagnosis due to accumulated deficiencies:
 - **[[glossary#EATL (Enteropathy-associated T-cell lymphoma)|Enteropathy-associated T-cell lymphoma (EATL)]]** — most common cancer complication; poor prognosis
 - Strict GFD adherence reduces (but does not eliminate) cancer risk
 - Overall mortality increase is inconsistent across studies
+
+## Source Basis
+Current synthesis incorporates:
+- `raw/1-s2.0-S0016508524003603-main.pdf` (*Advances in Nonresponsive and Refractory Celiac Disease*, 2024), especially for recovery timelines, persistent villous atrophy, and modern NRCD/RCD framing
+- `raw/nutrients-15-02048.pdf` (*Follow-Up of Celiac Disease in Adults: “When, What, Who, and Where”*, 2023), especially for practical follow-up goals, multidisciplinary care, and 12–24 month review intervals
 
 ## Backlinks
 [[overview]] | [[terminology]] | [[diagnosis]] | [[symptoms]] | [[causes]] | [[research]]

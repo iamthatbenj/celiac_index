@@ -1,0 +1,58 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-advances-in-nonresponsive-and-refractory-celiac-disease a dcterms:BibliographicResource ;
+  dcterms:title "Advances in Nonresponsive and Refractory Celiac Disease"@en ;
+  dcterms:creator "Georgia Malamut; Craig R. Soderquist; Govind Bhagat; Nadine Cerf-Bensussan"@en ;
+  dcterms:date "2024"^^xsd:gYear ;
+  dcterms:identifier "doi:10.1053/j.gastro.2024.02.048"@en ;
+  dcterms:source <raw/1-s2.0-S0016508524003603-main.pdf> ;
+  dcterms:description "Gastroenterology review on nonresponsive and refractory celiac disease, emphasizing differential diagnosis, follow-up, OCB treatment, and RCeDII as a low-grade intraepithelial lymphoma."@en .
+
+kb:non-responsive-coeliac cel:associatedWith kb:gluten-free-diet ;
+  dcterms:source src:paper-advances-in-nonresponsive-and-refractory-celiac-disease .
+
+kb:non-responsive-coeliac cel:mimics kb:refractory-coeliac ;
+  dcterms:source src:paper-advances-in-nonresponsive-and-refractory-celiac-disease .
+
+kb:non-responsive-coeliac cel:associatedWith kb:villous-atrophy ;
+  dcterms:source src:paper-advances-in-nonresponsive-and-refractory-celiac-disease .
+
+kb:non-responsive-coeliac cel:associatedWith kb:sibo ;
+  dcterms:source src:paper-advances-in-nonresponsive-and-refractory-celiac-disease .
+
+kb:non-responsive-coeliac cel:associatedWith kb:ttg-iga ;
+  dcterms:source src:paper-advances-in-nonresponsive-and-refractory-celiac-disease .
+
+kb:gluten-free-diet cel:attenuates kb:villous-atrophy ;
+  dcterms:source src:paper-advances-in-nonresponsive-and-refractory-celiac-disease .
+
+kb:refractory-coeliac cel:hasSubtype kb:intraepithelial-lymphocytes ;
+  dcterms:source src:paper-advances-in-nonresponsive-and-refractory-celiac-disease .
+
+kb:refractory-coeliac cel:associatedWith kb:hla-dq2-dq8 ;
+  dcterms:source src:paper-advances-in-nonresponsive-and-refractory-celiac-disease .
+
+kb:refractory-coeliac cel:treatedBy kb:il-15-inhibitors ;
+  dcterms:source src:paper-advances-in-nonresponsive-and-refractory-celiac-disease .
+
+kb:refractory-coeliac cel:treatedBy kb:gluten-free-diet ;
+  dcterms:source src:paper-advances-in-nonresponsive-and-refractory-celiac-disease .
+
+kb:refractory-coeliac cel:hasComplication kb:eatl ;
+  dcterms:source src:paper-advances-in-nonresponsive-and-refractory-celiac-disease .
+
+kb:il-15-inhibitors cel:targets kb:il-15 ;
+  dcterms:source src:paper-advances-in-nonresponsive-and-refractory-celiac-disease .
+
+kb:il-15 cel:activates kb:intraepithelial-lymphocytes ;
+  dcterms:source src:paper-advances-in-nonresponsive-and-refractory-celiac-disease .
+
+kb:refractory-coeliac cel:associatedWith kb:malabsorption ;
+  dcterms:source src:paper-advances-in-nonresponsive-and-refractory-celiac-disease .
+
+kb:eatl cel:associatedWith kb:refractory-coeliac ;
+  dcterms:source src:paper-advances-in-nonresponsive-and-refractory-celiac-disease .

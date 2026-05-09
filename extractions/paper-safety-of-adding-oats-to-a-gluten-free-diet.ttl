@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-safety-of-adding-oats-to-a-gluten-free-diet a dcterms:BibliographicResource ;
+  dcterms:title "Safety of Adding Oats to a Gluten-Free Diet for Patients With Celiac Disease"@en ;
+  dcterms:creator "María Inés Pinto-Sánchez; Natalia Causada-Calo; Premysl Bercik; Alexander C. Ford; Joseph A. Murray; David Armstrong; Carol Semrad; Sonia S. Kupfer; Armin Alaedini; Paul Moayyedi; Daniel A. Leffler; Elena F. Verdú; Peter Green"@en ;
+  dcterms:date "2017"^^xsd:gYear ;
+  dcterms:identifier "doi:10.1053/j.gastro.2017.04.009"@en ;
+  dcterms:source <raw/PIIS0016508517354744.pdf> ;
+  dcterms:description "Systematic review and meta-analysis concluding that pure/uncontaminated oats did not worsen symptoms, histology, IEL counts, or serology over 12 months, though evidence quality was low."@en .
+
+kb:oats cel:associatedWith kb:gluten-free-diet ;
+  dcterms:source src:paper-safety-of-adding-oats-to-a-gluten-free-diet .
+
+kb:oats cel:associatedWith kb:coeliac-disease ;
+  dcterms:source src:paper-safety-of-adding-oats-to-a-gluten-free-diet .
+
+kb:oats cel:associatedWith kb:prolamins ;
+  dcterms:source src:paper-safety-of-adding-oats-to-a-gluten-free-diet .
+
+kb:oats cel:associatedWith kb:intraepithelial-lymphocytes ;
+  dcterms:source src:paper-safety-of-adding-oats-to-a-gluten-free-diet .
+
+kb:gluten-free-diet cel:associatedWith kb:oats ;
+  dcterms:source src:paper-safety-of-adding-oats-to-a-gluten-free-diet .
+
+kb:oats cel:attenuates kb:malabsorption ;
+  dcterms:source src:paper-safety-of-adding-oats-to-a-gluten-free-diet .

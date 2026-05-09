@@ -29,6 +29,7 @@
 | [[gluten-related-disorders]] | Boundary map of coeliac disease versus adjacent gluten-related entities and mimics | NCGS, wheat allergy, dermatitis herpetiformis, gluten ataxia, SIBO |
 | [[oats]] | Dedicated synthesis page for the oats question in coeliac disease | avenin, contamination, tolerance, GFD |
 | [[wheat-allergy]] | Differential page distinguishing allergic wheat reactions from coeliac disease | IgE, allergy, differential diagnosis |
+| [[follow-up-after-diagnosis]] | Practical synthesis page for what to monitor, who should follow, and how recovery is assessed after diagnosis | follow-up, serology, dietitian, quality of life, DEXA |
 
 ---
 
@@ -80,6 +81,7 @@
 | Page | Core Idea |
 |---|---|
 | [[gluten-free-diet]] | The only proven treatment; what to eliminate; cross-contamination; recovery timeline |
+| [[follow-up-after-diagnosis]] | The practical bridge from diagnosis to monitoring, recovery, and escalation if symptoms persist |
 | [[oats]] | The special-case grain: often tolerated if pure, but biologically and practically ambiguous |
 | [[non-responsive-coeliac]] | Symptoms persist on GFD; usually SIBO/FODMAP/inadvertent gluten, not RCD |
 | [[refractory-coeliac]] | True treatment failure; type 1 vs type 2; aberrant IELs; EATL risk |

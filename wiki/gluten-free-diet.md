@@ -25,10 +25,11 @@ The gluten-free diet is the sole currently approved treatment for coeliac diseas
 
 ## The Oats Question
 
-Most patients tolerate uncontaminated "pure" oats — they contain [[prolamins|avenin]] rather than [[gliadin]]. However:
+Most patients tolerate uncontaminated "pure" oats — they contain [[prolamins|avenin]] rather than [[gliadin]]. A 2017 systematic review and meta-analysis found **no evidence of worsening in symptoms, histology, IEL counts, or serology over 12 months** when pure oats were added to a GFD, but the evidence quality was low. Important caveats remain:
 - Cross-contamination during processing is common
-- A subset of patients (~5%) are genuinely reactive to avenin itself
-- Clinical guidelines differ on whether oats should be routinely permitted
+- A minority of patients may be genuinely reactive to avenin itself
+- Most evidence concerns **pure/uncontaminated oats**, not ordinary commercial oats
+- Clinical guidelines still differ on how routinely oats should be recommended
 
 ## Regulatory Threshold
 
@@ -64,6 +65,9 @@ Dietitian referral is recommended at diagnosis. Many patients also need suppleme
 
 ## Related Concepts
 [[prolamins]] | [[gliadin]] | [[malabsorption]] | [[villous-atrophy]] | [[non-responsive-coeliac]] | [[refractory-coeliac]] | [[sibo]] | [[osteoporosis-coeliac]]
+
+## Source Basis
+Current synthesis incorporates `raw/PIIS0016508517354744.pdf` (*Safety of Adding Oats to a Gluten-Free Diet for Patients With Celiac Disease*, 2017), a systematic review and meta-analysis focused on pure/uncontaminated oats.
 
 ## Referenced In
 [[management]] | [[causes]] | [[overview]] | [[terminology]] | [[society]] | [[diagnosis]]

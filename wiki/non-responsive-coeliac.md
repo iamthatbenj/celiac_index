@@ -2,7 +2,7 @@
 
 > Persistent symptoms on a gluten-free diet — almost always due to something other than the diet failing.
 
-Non-responsive coeliac disease (NRCD) is defined as the persistence of symptoms or signs of coeliac disease despite adherence to a [[gluten-free-diet]] for at least 6–12 months. It affects **20–40%** of coeliac patients at some point — making it far more common than it might seem.
+Non-responsive coeliac disease (NRCD) is defined as the persistence or re-emergence of symptoms or signs of coeliac disease despite adherence to a [[gluten-free-diet]] for at least 6–12 months. It affects **20–40%** of coeliac patients at some point — though published adult estimates span roughly **7–50%** depending on the cohort and definition used.
 
 ## The Critical Distinction: NRCD ≠ RCD
 
@@ -49,13 +49,18 @@ Most NRCD resolves once the true underlying cause is identified and addressed.
 ## Investigation Approach
 
 When NRCD is identified:
-1. Confirm GFD adherence (dietitian review, [[ttg-iga-test|TTG IgA]] levels)
-2. Repeat [[endoscopy-biopsy|biopsy]] to check for persistent [[villous-atrophy]]
-3. If [[villous-atrophy|villous atrophy]] persists → investigate for [[refractory-coeliac|RCD]]
-4. If no [[villous-atrophy|villous atrophy]] → investigate for [[sibo|SIBO]], FODMAP, microscopic colitis, etc.
+1. Re-check the original diagnosis if the course seems atypical or serology/histology were weak at baseline
+2. Confirm GFD adherence with expert dietitian review; [[ttg-iga-test|TTG IgA]] is helpful but does **not** reliably exclude low-level gluten exposure
+3. Consider newer objective adherence tools such as urine or stool [[gluten-challenge|gluten immunogenic peptide]] testing when available
+4. Repeat [[endoscopy-biopsy|biopsy]] if symptoms are significant or persistent to check for persistent [[villous-atrophy]]
+5. If [[villous-atrophy|villous atrophy]] persists → investigate for [[refractory-coeliac|RCD]] and other serious complications
+6. If no [[villous-atrophy|villous atrophy]] → investigate for [[sibo|SIBO]], FODMAP, microscopic colitis, pancreatic insufficiency, lactose intolerance, etc.
 
 ## Related Concepts
 [[gluten-free-diet]] | [[refractory-coeliac]] | [[sibo]] | [[villous-atrophy]] | [[ttg-iga-test]] | [[endoscopy-biopsy]] | [[marsh-classification]]
+
+## Source Basis
+Current synthesis incorporates `raw/1-s2.0-S0016508524003603-main.pdf` (*Advances in Nonresponsive and Refractory Celiac Disease*, 2024), which emphasizes that most NRCD is due to ongoing gluten exposure or slow response, and that persistent villous atrophy in adults deserves careful follow-up.
 
 ## Referenced In
 [[terminology]] | [[management]] | [[diagnosis]] | [[glossary]]

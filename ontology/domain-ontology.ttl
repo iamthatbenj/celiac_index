@@ -89,6 +89,9 @@ src:test-extraction-02 a cel:SourceRecord .
 src:paper-extraction-test-paper a cel:SourceRecord .
 src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease a cel:SourceRecord .
 src:paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury a cel:SourceRecord .
+src:paper-advances-in-nonresponsive-and-refractory-celiac-disease a cel:SourceRecord .
+src:paper-follow-up-of-celiac-disease-in-adults a cel:SourceRecord .
+src:paper-safety-of-adding-oats-to-a-gluten-free-diet a cel:SourceRecord .
 
 # -----------------------------------------------------------------------------
 # Typed concepts
