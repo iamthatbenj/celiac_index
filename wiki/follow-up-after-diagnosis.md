@@ -47,7 +47,7 @@ Common follow-up elements include:
 - liver enzymes and thyroid surveillance
 - bone density risk assessment / [[osteoporosis-coeliac|DEXA-related follow-up]]
 
-A key limitation: negative serology does **not** guarantee perfect dietary adherence or complete mucosal healing.
+A key limitation: negative serology does **not** guarantee perfect dietary adherence or complete mucosal healing. Newer reviews continue to emphasize that serology can miss low-level ongoing exposure or persistent enteropathy.
 
 ## When Biopsy Matters Again
 
@@ -81,4 +81,6 @@ This page links the practical experience of living with coeliac disease to the d
 [[management]] | [[gluten-free-diet]] | [[non-responsive-coeliac]] | [[refractory-coeliac]] | [[coeliac-serology]] | [[osteoporosis-coeliac]]
 
 ## Source Basis
-Current synthesis incorporates `raw/nutrients-15-02048.pdf` (*Follow-Up of Celiac Disease in Adults: “When, What, Who, and Where”*, 2023), which emphasizes multidisciplinary care, practical follow-up endpoints, and 12–24 month review intervals for stable adult patients.
+Current synthesis incorporates:
+- `raw/nutrients-15-02048.pdf` (*Follow-Up of Celiac Disease in Adults: “When, What, Who, and Where”*, 2023), which emphasizes multidisciplinary care, practical follow-up endpoints, and 12–24 month review intervals for stable adult patients
+- `raw/PIIS095362052500038X.pdf` (*What is new in the management of coeliac disease?*, 2025), which reinforces the importance of persistent-symptom reassessment and the limits of serology alone

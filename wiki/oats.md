@@ -51,4 +51,8 @@ Even though the broad signal is reassuring, the evidence is still imperfect:
 [[causes]] | [[management]] | [[prolamins]] | [[gluten-free-diet]] | [[ncgs]]
 
 ## Source Basis
-Current synthesis incorporates `raw/PIIS0016508517354744.pdf` (*Safety of Adding Oats to a Gluten-Free Diet for Patients With Celiac Disease*, 2017) in addition to the prior wiki corpus.
+Current synthesis incorporates:
+- `raw/PIIS0016508517354744.pdf` (*Safety of Adding Oats to a Gluten-Free Diet for Patients With Celiac Disease*, 2017)
+- `raw/1-s2.0-S2405457725031602-main.pdf` (*Understanding cross-contamination in a gluten-free diet: A scoping review*, 2026)
+
+This combination helps separate the biological oats question from the supply-chain contamination question.

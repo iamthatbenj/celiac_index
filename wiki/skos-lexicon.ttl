@@ -254,7 +254,15 @@ kb:gluten-free-diet a skos:Concept ;
   skos:altLabel "GFD"@en ;
   skos:definition "The only established treatment for celiac disease."@en ;
   skos:broader kb:management ;
-  skos:related kb:non-responsive-coeliac, kb:ttg-iga, kb:oats .
+  skos:related kb:non-responsive-coeliac, kb:ttg-iga, kb:oats, kb:cross-contamination .
+
+kb:cross-contamination a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "gluten cross-contamination"@en ;
+  skos:altLabel "cross-contact"@en, "hidden gluten exposure"@en ;
+  skos:definition "The unintended transfer of gluten into foods that would otherwise be safe, creating a practical exposure risk in the gluten-free diet."@en ;
+  skos:broader kb:management ;
+  skos:related kb:gluten-free-diet, kb:oats, kb:non-responsive-coeliac .
 
 kb:oats a skos:Concept ;
   skos:inScheme kb:scheme ;

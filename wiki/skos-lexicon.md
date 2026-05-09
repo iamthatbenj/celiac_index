@@ -49,6 +49,7 @@ Excluded for now:
 
 ### 4. Management / Failure States
 - gluten-free diet
+- cross-contamination
 - non-responsive coeliac disease
 - refractory coeliac disease
 

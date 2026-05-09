@@ -1,7 +1,7 @@
 # Celiac Disease Knowledge Base — Index
 
 **Sources:** 1 document in `raw/`
-**Wiki articles:** 60
+**Wiki articles:** 63
 **Last compiled:** 2026-05-06
 
 ---
@@ -30,6 +30,7 @@
 | [[oats]] | Dedicated synthesis page for the oats question in coeliac disease | avenin, contamination, tolerance, GFD |
 | [[wheat-allergy]] | Differential page distinguishing allergic wheat reactions from coeliac disease | IgE, allergy, differential diagnosis |
 | [[follow-up-after-diagnosis]] | Practical synthesis page for what to monitor, who should follow, and how recovery is assessed after diagnosis | follow-up, serology, dietitian, quality of life, DEXA |
+| [[gluten-exposure-and-cross-contamination]] | Practical synthesis page for calibrating contamination risk without drifting into hypervigilance | contamination, thresholds, restaurants, oats, GFD |
 
 ---
 

@@ -35,6 +35,10 @@
     "primaryConcepts": ["kb:oats"],
     "secondaryConcepts": ["kb:prolamins", "kb:gluten-free-diet"]
   },
+  "gluten-exposure-and-cross-contamination": {
+    "primaryConcepts": ["kb:cross-contamination"],
+    "secondaryConcepts": ["kb:gluten-free-diet", "kb:non-responsive-coeliac", "kb:oats"]
+  },
   "wheat-allergy": {
     "primaryConcepts": ["kb:wheat-allergy"],
     "secondaryConcepts": []

@@ -28,10 +28,11 @@ All food/drink containing:
 
 ### Challenges
 - Requires significant education, label-reading vigilance, and lifestyle adjustment
-- **Cross-contamination** is a major ongoing concern (eating out, shared kitchen surfaces)
+- **[[gluten-exposure-and-cross-contamination|Cross-contamination]]** is a major ongoing concern (eating out, shared kitchen surfaces)
 - GFD can be nutritionally incomplete: common gluten-free substitutes (rice/potato/corn starch) are lower in fibre, carbohydrates, and vitamins but higher in sugars/fats
 - **Dietitian referral is recommended** at diagnosis and ongoing
 - Cost: GF foods significantly more expensive than conventional equivalents
+- Overly restrictive or hypervigilant eating can itself become a burden, so practical risk calibration matters
 
 ## Nutritional Supplementation
 
@@ -100,6 +101,8 @@ Many patients need supplementation at diagnosis due to accumulated deficiencies:
 Current synthesis incorporates:
 - `raw/1-s2.0-S0016508524003603-main.pdf` (*Advances in Nonresponsive and Refractory Celiac Disease*, 2024), especially for recovery timelines, persistent villous atrophy, and modern NRCD/RCD framing
 - `raw/nutrients-15-02048.pdf` (*Follow-Up of Celiac Disease in Adults: “When, What, Who, and Where”*, 2023), especially for practical follow-up goals, multidisciplinary care, and 12–24 month review intervals
+- `raw/PIIS095362052500038X.pdf` (*What is new in the management of coeliac disease?*, 2025), especially for the limits of serology, persistent symptoms, and multidisciplinary management
+- `raw/1-s2.0-S2405457725031602-main.pdf` (*Understanding cross-contamination in a gluten-free diet: A scoping review*, 2026), especially for practical contamination risk framing
 
 ## Backlinks
 [[overview]] | [[terminology]] | [[diagnosis]] | [[symptoms]] | [[causes]] | [[research]]

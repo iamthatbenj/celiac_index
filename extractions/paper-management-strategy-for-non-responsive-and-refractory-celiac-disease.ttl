@@ -1,0 +1,37 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease a dcterms:BibliographicResource ;
+  dcterms:title "Management Strategy for Non-Responsive and Refractory Celiac Disease in Adults"@en ;
+  dcterms:creator "A. Al-Toma"@en ;
+  dcterms:date "2025"^^xsd:gYear ;
+  dcterms:identifier "doi:10.3390/jcm14196934"@en ;
+  dcterms:source <raw/jcm-14-06934.pdf> ;
+  dcterms:description "Review article emphasizing a hierarchical diagnostic approach to NRCD and RCD, objective assessment of gluten exposure, and specialist-center management of RCD-II."@en .
+
+kb:non-responsive-coeliac cel:associatedWith kb:gluten-free-diet ;
+  dcterms:source src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease .
+
+kb:non-responsive-coeliac cel:associatedWith kb:ttg-iga ;
+  dcterms:source src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease .
+
+kb:non-responsive-coeliac cel:associatedWith kb:endoscopy-biopsy ;
+  dcterms:source src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease .
+
+kb:non-responsive-coeliac cel:mimics kb:refractory-coeliac ;
+  dcterms:source src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease .
+
+kb:refractory-coeliac cel:associatedWith kb:intraepithelial-lymphocytes ;
+  dcterms:source src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease .
+
+kb:refractory-coeliac cel:treatedBy kb:gluten-free-diet ;
+  dcterms:source src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease .
+
+kb:refractory-coeliac cel:treatedBy kb:il-15-inhibitors ;
+  dcterms:source src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease .
+
+kb:refractory-coeliac cel:hasComplication kb:eatl ;
+  dcterms:source src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease .

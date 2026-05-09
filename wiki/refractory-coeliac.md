@@ -46,7 +46,7 @@ Before diagnosing RCD, all causes of [[non-responsive-coeliac|non-responsive coe
 **Type 2 RCD:**
 - Open-capsule budesonide often improves symptoms and histology, but may not eliminate the neoplastic IEL clone
 - Cladribine / purine-analog approaches in selected centers
-- Autologous stem cell transplant — for selected budesonide-refractory patients, often younger/fit enough for escalation
+- Autologous stem cell transplant — for selected budesonide-refractory patients, often younger/fit enough for escalation in specialist centers
 - [[il-15-inhibitors|Anti-IL-15]] approaches have been tested, but early results were disappointing for mucosal healing
 - JAK inhibitors are under investigation because many RCD type 2 lesions activate the JAK/STAT pathway
 
@@ -54,7 +54,9 @@ Before diagnosing RCD, all causes of [[non-responsive-coeliac|non-responsive coe
 [[intraepithelial-lymphocytes]] | [[il-15]] | [[eatl]] | [[villous-atrophy]] | [[non-responsive-coeliac]] | [[gluten-free-diet]] | [[il-15-inhibitors]] | [[marsh-classification]]
 
 ## Source Basis
-Current synthesis incorporates `raw/1-s2.0-S0016508524003603-main.pdf` (*Advances in Nonresponsive and Refractory Celiac Disease*, 2024), which strongly frames RCD type 2 as a low-grade intraepithelial lymphoma and highlights open-capsule budesonide as current first-line therapy for both subtypes.
+Current synthesis incorporates:
+- `raw/1-s2.0-S0016508524003603-main.pdf` (*Advances in Nonresponsive and Refractory Celiac Disease*, 2024), which strongly frames RCD type 2 as a low-grade intraepithelial lymphoma and highlights open-capsule budesonide as current first-line therapy for both subtypes
+- `raw/jcm-14-06934.pdf` (*Management Strategy for Non-Responsive and Refractory Celiac Disease in Adults*, 2025), which reinforces the hierarchical workup, specialist-center management, and the distinction between RCD-I and RCD-II
 
 ## Referenced In
 [[terminology]] | [[management]] | [[research_plan]] | [[glossary]]

@@ -257,7 +257,15 @@ kb:gluten-free-diet a skos:Concept ;
   skos:altLabel "GFD"@en ;
   skos:definition "The only established treatment for celiac disease."@en ;
   skos:broader kb:management ;
-  skos:related kb:non-responsive-coeliac, kb:ttg-iga, kb:oats .
+  skos:related kb:non-responsive-coeliac, kb:ttg-iga, kb:oats, kb:cross-contamination .
+
+kb:cross-contamination a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "gluten cross-contamination"@en ;
+  skos:altLabel "cross-contact"@en, "hidden gluten exposure"@en ;
+  skos:definition "The unintended transfer of gluten into foods that would otherwise be safe, creating a practical exposure risk in the gluten-free diet."@en ;
+  skos:broader kb:management ;
+  skos:related kb:gluten-free-diet, kb:oats, kb:non-responsive-coeliac .
 
 kb:oats a skos:Concept ;
   skos:inScheme kb:scheme ;
@@ -650,6 +658,9 @@ cel:ResearchTarget a rdfs:Class ;
 cel:AnatomicalStructure a rdfs:Class ;
   rdfs:label "anatomical structure"@en .
 
+cel:ManagementFactor a rdfs:Class ;
+  rdfs:label "management factor"@en .
+
 cel:SourceRecord a rdfs:Class ;
   rdfs:label "source record"@en ;
   rdfs:comment "A bibliographic or extraction-level provenance record for graph assertions."@en ;
@@ -699,6 +710,9 @@ src:paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury a cel:Source
 src:paper-advances-in-nonresponsive-and-refractory-celiac-disease a cel:SourceRecord .
 src:paper-follow-up-of-celiac-disease-in-adults a cel:SourceRecord .
 src:paper-safety-of-adding-oats-to-a-gluten-free-diet a cel:SourceRecord .
+src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease a cel:SourceRecord .
+src:paper-what-is-new-in-the-management-of-coeliac-disease a cel:SourceRecord .
+src:paper-understanding-cross-contamination-in-a-gluten-free-diet a cel:SourceRecord .
 
 # -----------------------------------------------------------------------------
 # Typed concepts
@@ -727,6 +741,8 @@ kb:intraepithelial-lymphocytes a skos:Concept, cel:ImmuneEntity .
 kb:cytokines a skos:Concept, cel:ImmuneEntity .
 kb:il-15 a skos:Concept, cel:ImmuneEntity, cel:ResearchTarget .
 kb:autoantibodies a skos:Concept, cel:Biomarker, cel:ImmuneEntity .
+
+kb:cross-contamination a skos:Concept, cel:ManagementFactor .
 
 kb:small-intestine a skos:Concept, cel:AnatomicalStructure .
 kb:villi a skos:Concept, cel:AnatomicalStructure .
@@ -1212,6 +1228,46 @@ kb:glutenases cel:associatedWith kb:coeliac-disease ;
   dcterms:source src:paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury .
 # --- END extractions/paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury.ttl ---
 
+# --- BEGIN extractions/paper-management-strategy-for-non-responsive-and-refractory-celiac-disease.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease a dcterms:BibliographicResource ;
+  dcterms:title "Management Strategy for Non-Responsive and Refractory Celiac Disease in Adults"@en ;
+  dcterms:creator "A. Al-Toma"@en ;
+  dcterms:date "2025"^^xsd:gYear ;
+  dcterms:identifier "doi:10.3390/jcm14196934"@en ;
+  dcterms:source <raw/jcm-14-06934.pdf> ;
+  dcterms:description "Review article emphasizing a hierarchical diagnostic approach to NRCD and RCD, objective assessment of gluten exposure, and specialist-center management of RCD-II."@en .
+
+kb:non-responsive-coeliac cel:associatedWith kb:gluten-free-diet ;
+  dcterms:source src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease .
+
+kb:non-responsive-coeliac cel:associatedWith kb:ttg-iga ;
+  dcterms:source src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease .
+
+kb:non-responsive-coeliac cel:associatedWith kb:endoscopy-biopsy ;
+  dcterms:source src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease .
+
+kb:non-responsive-coeliac cel:mimics kb:refractory-coeliac ;
+  dcterms:source src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease .
+
+kb:refractory-coeliac cel:associatedWith kb:intraepithelial-lymphocytes ;
+  dcterms:source src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease .
+
+kb:refractory-coeliac cel:treatedBy kb:gluten-free-diet ;
+  dcterms:source src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease .
+
+kb:refractory-coeliac cel:treatedBy kb:il-15-inhibitors ;
+  dcterms:source src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease .
+
+kb:refractory-coeliac cel:hasComplication kb:eatl ;
+  dcterms:source src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease .
+# --- END extractions/paper-management-strategy-for-non-responsive-and-refractory-celiac-disease.ttl ---
+
 # --- BEGIN extractions/paper-safety-of-adding-oats-to-a-gluten-free-diet.ttl ---
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
@@ -1245,6 +1301,71 @@ kb:gluten-free-diet cel:associatedWith kb:oats ;
 kb:oats cel:attenuates kb:malabsorption ;
   dcterms:source src:paper-safety-of-adding-oats-to-a-gluten-free-diet .
 # --- END extractions/paper-safety-of-adding-oats-to-a-gluten-free-diet.ttl ---
+
+# --- BEGIN extractions/paper-understanding-cross-contamination-in-a-gluten-free-diet.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-understanding-cross-contamination-in-a-gluten-free-diet a dcterms:BibliographicResource ;
+  dcterms:title "Understanding cross-contamination in a gluten-free diet: A scoping review"@en ;
+  dcterms:creator "Diana Studerus; Anne Roland Lee; Tabea Hugo; Philippe Heim; Jacqueline Jossen; Michael Scharl; Jonas Zeitz"@en ;
+  dcterms:date "2026"^^xsd:gYear ;
+  dcterms:identifier "doi:10.1016/j.clnesp.2025.102847"@en ;
+  dcterms:source <raw/1-s2.0-S2405457725031602-main.pdf> ;
+  dcterms:description "Scoping review of measured gluten cross-contamination in real-world foods, emphasizing that contamination above 20 ppm is not rare but clinically very high levels are uncommon."@en .
+
+kb:cross-contamination cel:associatedWith kb:gluten-free-diet ;
+  dcterms:source src:paper-understanding-cross-contamination-in-a-gluten-free-diet .
+
+kb:cross-contamination cel:associatedWith kb:non-responsive-coeliac ;
+  dcterms:source src:paper-understanding-cross-contamination-in-a-gluten-free-diet .
+
+kb:cross-contamination cel:associatedWith kb:oats ;
+  dcterms:source src:paper-understanding-cross-contamination-in-a-gluten-free-diet .
+
+kb:gluten-free-diet cel:associatedWith kb:cross-contamination ;
+  dcterms:source src:paper-understanding-cross-contamination-in-a-gluten-free-diet .
+
+kb:oats cel:associatedWith kb:cross-contamination ;
+  dcterms:source src:paper-understanding-cross-contamination-in-a-gluten-free-diet .
+# --- END extractions/paper-understanding-cross-contamination-in-a-gluten-free-diet.ttl ---
+
+# --- BEGIN extractions/paper-what-is-new-in-the-management-of-coeliac-disease.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-what-is-new-in-the-management-of-coeliac-disease a dcterms:BibliographicResource ;
+  dcterms:title "What is new in the management of coeliac disease?"@en ;
+  dcterms:creator "Mohamed G. Shiha; David S. Sanders"@en ;
+  dcterms:date "2025"^^xsd:gYear ;
+  dcterms:identifier "doi:10.1016/j.ejim.2025.01.028"@en ;
+  dcterms:source <raw/PIIS095362052500038X.pdf> ;
+  dcterms:description "Invited review on modern coeliac disease management, including persistent symptoms, monitoring limits of serology, and multidisciplinary care."@en .
+
+kb:coeliac-disease cel:treatedBy kb:gluten-free-diet ;
+  dcterms:source src:paper-what-is-new-in-the-management-of-coeliac-disease .
+
+kb:coeliac-disease cel:monitoredBy kb:ttg-iga ;
+  dcterms:source src:paper-what-is-new-in-the-management-of-coeliac-disease .
+
+kb:coeliac-disease cel:monitoredBy kb:serology ;
+  dcterms:source src:paper-what-is-new-in-the-management-of-coeliac-disease .
+
+kb:coeliac-disease cel:hasComplication kb:osteoporosis ;
+  dcterms:source src:paper-what-is-new-in-the-management-of-coeliac-disease .
+
+kb:coeliac-disease cel:associatedWith kb:non-responsive-coeliac ;
+  dcterms:source src:paper-what-is-new-in-the-management-of-coeliac-disease .
+
+kb:coeliac-disease cel:associatedWith kb:refractory-coeliac ;
+  dcterms:source src:paper-what-is-new-in-the-management-of-coeliac-disease .
+# --- END extractions/paper-what-is-new-in-the-management-of-coeliac-disease.ttl ---
 
 # --- BEGIN extractions/wiki-core.ttl ---
 @prefix dcterms: <http://purl.org/dc/terms/> .

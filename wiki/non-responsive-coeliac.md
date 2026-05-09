@@ -14,7 +14,7 @@ Most NRCD resolves once the true underlying cause is identified and addressed.
 
 **1. Unintentional gluten ingestion** — the most common cause by far
 - Mislabelled products, hidden gluten in sauces/seasonings/medications
-- Cross-contamination at home or in restaurants
+- [[gluten-exposure-and-cross-contamination|Cross-contamination]] at home or in restaurants
 - Patient misunderstanding of the GFD
 
 **2. [[SIBO|Small intestinal bacterial overgrowth (SIBO)]]**
@@ -51,7 +51,7 @@ Most NRCD resolves once the true underlying cause is identified and addressed.
 When NRCD is identified:
 1. Re-check the original diagnosis if the course seems atypical or serology/histology were weak at baseline
 2. Confirm GFD adherence with expert dietitian review; [[ttg-iga-test|TTG IgA]] is helpful but does **not** reliably exclude low-level gluten exposure
-3. Consider newer objective adherence tools such as urine or stool [[gluten-challenge|gluten immunogenic peptide]] testing when available
+3. Consider newer objective adherence tools such as urine or stool gluten immunogenic peptide (GIP) testing when available
 4. Repeat [[endoscopy-biopsy|biopsy]] if symptoms are significant or persistent to check for persistent [[villous-atrophy]]
 5. If [[villous-atrophy|villous atrophy]] persists → investigate for [[refractory-coeliac|RCD]] and other serious complications
 6. If no [[villous-atrophy|villous atrophy]] → investigate for [[sibo|SIBO]], FODMAP, microscopic colitis, pancreatic insufficiency, lactose intolerance, etc.
@@ -60,7 +60,9 @@ When NRCD is identified:
 [[gluten-free-diet]] | [[refractory-coeliac]] | [[sibo]] | [[villous-atrophy]] | [[ttg-iga-test]] | [[endoscopy-biopsy]] | [[marsh-classification]]
 
 ## Source Basis
-Current synthesis incorporates `raw/1-s2.0-S0016508524003603-main.pdf` (*Advances in Nonresponsive and Refractory Celiac Disease*, 2024), which emphasizes that most NRCD is due to ongoing gluten exposure or slow response, and that persistent villous atrophy in adults deserves careful follow-up.
+Current synthesis incorporates:
+- `raw/1-s2.0-S0016508524003603-main.pdf` (*Advances in Nonresponsive and Refractory Celiac Disease*, 2024), which emphasizes that most NRCD is due to ongoing gluten exposure or slow response, and that persistent villous atrophy in adults deserves careful follow-up
+- `raw/jcm-14-06934.pdf` (*Management Strategy for Non-Responsive and Refractory Celiac Disease in Adults*, 2025), which sharpens the stepwise algorithm, the role of expert dietitian review, and the value of GIP testing
 
 ## Referenced In
 [[terminology]] | [[management]] | [[diagnosis]] | [[glossary]]

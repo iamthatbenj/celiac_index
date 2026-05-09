@@ -43,6 +43,9 @@ cel:ResearchTarget a rdfs:Class ;
 cel:AnatomicalStructure a rdfs:Class ;
   rdfs:label "anatomical structure"@en .
 
+cel:ManagementFactor a rdfs:Class ;
+  rdfs:label "management factor"@en .
+
 cel:SourceRecord a rdfs:Class ;
   rdfs:label "source record"@en ;
   rdfs:comment "A bibliographic or extraction-level provenance record for graph assertions."@en ;
@@ -92,6 +95,9 @@ src:paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury a cel:Source
 src:paper-advances-in-nonresponsive-and-refractory-celiac-disease a cel:SourceRecord .
 src:paper-follow-up-of-celiac-disease-in-adults a cel:SourceRecord .
 src:paper-safety-of-adding-oats-to-a-gluten-free-diet a cel:SourceRecord .
+src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease a cel:SourceRecord .
+src:paper-what-is-new-in-the-management-of-coeliac-disease a cel:SourceRecord .
+src:paper-understanding-cross-contamination-in-a-gluten-free-diet a cel:SourceRecord .
 
 # -----------------------------------------------------------------------------
 # Typed concepts
@@ -120,6 +126,8 @@ kb:intraepithelial-lymphocytes a skos:Concept, cel:ImmuneEntity .
 kb:cytokines a skos:Concept, cel:ImmuneEntity .
 kb:il-15 a skos:Concept, cel:ImmuneEntity, cel:ResearchTarget .
 kb:autoantibodies a skos:Concept, cel:Biomarker, cel:ImmuneEntity .
+
+kb:cross-contamination a skos:Concept, cel:ManagementFactor .
 
 kb:small-intestine a skos:Concept, cel:AnatomicalStructure .
 kb:villi a skos:Concept, cel:AnatomicalStructure .
