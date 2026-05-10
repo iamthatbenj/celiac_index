@@ -1,8 +1,8 @@
-# Antigen Presentation in Coeliac Disease
+# Antigen Presentation in Celiac Disease
 
 > The decisive adaptive step: gluten becomes visible to the immune system only after it is processed, modified, and displayed in the right genetic context.
 
-Antigen presentation is the bridge between gluten exposure and the full adaptive immune response. In coeliac disease, the key logic is:
+Antigen presentation is the bridge between gluten exposure and the full adaptive immune response. In celiac disease, the key logic is:
 
 `gliadin peptide -> modification by tissue transglutaminase -> binding to HLA-DQ2/DQ8 -> recognition by CD4+ T cells`
 
@@ -15,7 +15,7 @@ These are the incoming food-derived proteins. Because they resist digestion, unu
 [[tissue-transglutaminase|Tissue transglutaminase]] changes gluten peptides chemically. [[deamidation|Deamidation]] makes them bind much more strongly to [[hla-dq2-dq8|HLA-DQ2/DQ8]].
 
 ### Antigen-presenting cells
-Dendritic cells and related immune cells pick up peptide material and display it using MHC class II molecules. In coeliac disease, the clinically important MHC class II variants are [[hla-dq2-dq8|HLA-DQ2/DQ8]].
+Dendritic cells and related immune cells pick up peptide material and display it using MHC class II molecules. In celiac disease, the clinically important MHC class II variants are [[hla-dq2-dq8|HLA-DQ2/DQ8]].
 
 ### [[cd4-t-cells|CD4+ T cells]]
 Once the peptide-HLA complex is displayed, [[cd4-t-cells|CD4+ T cells]] recognize it and drive the adaptive inflammatory cascade.
@@ -25,14 +25,14 @@ Once the peptide-HLA complex is displayed, [[cd4-t-cells|CD4+ T cells]] recogniz
 [[hla-dq2-dq8|HLA-DQ2/DQ8]] does not cause disease by itself. Rather, it creates the presentation platform that makes the wrong gluten peptides look highly persuasive to T cells.
 
 That is why these alleles are:
-- close to necessary for classic coeliac disease
+- close to necessary for classic celiac disease
 - still not sufficient on their own
 - central to both diagnosis and treatment research
 
 ## Relationship to the Rest of the Lesion
 
 Antigen presentation sits upstream of several downstream events:
-- [[cytokines-coeliac|cytokines]] amplify inflammation
+- [[cytokines-celiac|cytokines]] amplify inflammation
 - [[il-15]] drives an innate epithelial stress axis
 - [[intraepithelial-lymphocytes|intraepithelial lymphocytes]] expand
 - [[villous-atrophy|villous atrophy]] and [[crypt-hyperplasia|crypt hyperplasia]] emerge

@@ -4,11 +4,11 @@ PREFIX cel: <https://benjosefson.net/ontology/celiac/>
 PREFIX kb: <https://benjosefson.net/kb/celiac/>
 
 # Educational use: "What complications are linked to this condition?"
-# Default is coeliac disease.
+# Default is celiac disease.
 
 SELECT DISTINCT ?complication ?complicationLabel ?sourceTitle ?identifier
 WHERE {
-  VALUES ?condition { kb:coeliac-disease }
+  VALUES ?condition { kb:celiac-disease }
 
   ?condition cel:hasComplication ?complication ;
              dcterms:source ?source .

@@ -24,5 +24,5 @@ kb:gluten-free-diet cel:associatedWith kb:iron-deficiency-anaemia ;
 kb:gluten-free-diet cel:associatedWith kb:osteoporosis ;
   dcterms:source src:paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet .
 
-kb:coeliac-disease cel:monitoredBy kb:gluten-free-diet ;
+kb:celiac-disease cel:monitoredBy kb:gluten-free-diet ;
   dcterms:source src:paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet .

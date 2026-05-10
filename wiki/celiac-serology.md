@@ -1,8 +1,8 @@
-# Coeliac Serology
+# Celiac Serology
 
-> The antibody-testing layer of coeliac diagnosis: useful for screening, useful for monitoring, but only interpretable in the context of ongoing gluten exposure.
+> The antibody-testing layer of celiac diagnosis: useful for screening, useful for monitoring, but only interpretable in the context of ongoing gluten exposure.
 
-Serology in coeliac disease refers to blood tests that detect the antibody response generated during active disease. In practice, serology is the first diagnostic layer because it is cheap, scalable, and much less invasive than [[endoscopy-biopsy|endoscopy and biopsy]].
+Serology in celiac disease refers to blood tests that detect the antibody response generated during active disease. In practice, serology is the first diagnostic layer because it is cheap, scalable, and much less invasive than [[endoscopy-biopsy|endoscopy and biopsy]].
 
 ## Core Tests
 
@@ -21,7 +21,7 @@ Deamidated gliadin peptide testing is especially useful when standard IgA-based 
 
 ## The IgA Problem
 
-A central caveat in coeliac serology is [[iga-and-iga-deficiency|IgA deficiency]]. If a patient does not produce enough IgA, then IgA-based tests can appear negative even in real disease.
+A central caveat in celiac serology is [[iga-and-iga-deficiency|IgA deficiency]]. If a patient does not produce enough IgA, then IgA-based tests can appear negative even in real disease.
 
 That is why the serology layer is really:
 1. [[ttg-iga-test|TTG IgA]] as the default
@@ -39,7 +39,7 @@ That is why the serology layer is really:
 ### Not good at
 - Diagnosing someone already off gluten
 - Fully replacing histology in most adults
-- Distinguishing coeliac from every neighboring condition on its own
+- Distinguishing celiac from every neighboring condition on its own
 
 ## Relationship to [[gluten-challenge|Gluten Challenge]]
 
@@ -50,12 +50,12 @@ Serology depends on active immune stimulation. If gluten has already been remove
 Serology is a downstream readout of the deeper mechanism:
 - [[gliadin]] exposure starts the process
 - [[tissue-transglutaminase]] modifies peptides and becomes the autoantigen
-- [[autoantibodies-coeliac|autoantibodies]] become detectable in blood
+- [[autoantibodies-celiac|autoantibodies]] become detectable in blood
 
 So serology is not just a test battery; it is a measurable surface expression of the core autoimmune pathway.
 
 ## Related Concepts
-[[diagnosis]] | [[ttg-iga-test]] | [[iga-and-iga-deficiency]] | [[autoantibodies-coeliac]] | [[gluten-challenge]] | [[endoscopy-biopsy]]
+[[diagnosis]] | [[ttg-iga-test]] | [[iga-and-iga-deficiency]] | [[autoantibodies-celiac]] | [[gluten-challenge]] | [[endoscopy-biopsy]]
 
 ## Source Basis
-Compiled from the current wiki corpus, especially [[diagnosis]], [[ttg-iga-test]], [[iga-and-iga-deficiency]], and [[autoantibodies-coeliac]].
+Compiled from the current wiki corpus, especially [[diagnosis]], [[ttg-iga-test]], [[iga-and-iga-deficiency]], and [[autoantibodies-celiac]].

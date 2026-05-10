@@ -1,6 +1,6 @@
-# Oats and Coeliac Disease
+# Oats and Celiac Disease
 
-> Oats are the special-case grain in coeliac disease: often tolerated, never completely simple.
+> Oats are the special-case grain in celiac disease: often tolerated, never completely simple.
 
 Oats occupy an awkward position in the corpus. They are not grouped with wheat, barley, and rye as straightforward exclusions, but they are also not completely unproblematic.
 

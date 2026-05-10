@@ -96,7 +96,7 @@ src:paper-advances-in-nonresponsive-and-refractory-celiac-disease a cel:SourceRe
 src:paper-follow-up-of-celiac-disease-in-adults a cel:SourceRecord .
 src:paper-safety-of-adding-oats-to-a-gluten-free-diet a cel:SourceRecord .
 src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease a cel:SourceRecord .
-src:paper-what-is-new-in-the-management-of-coeliac-disease a cel:SourceRecord .
+src:paper-what-is-new-in-the-management-of-celiac-disease a cel:SourceRecord .
 src:paper-understanding-cross-contamination-in-a-gluten-free-diet a cel:SourceRecord .
 src:paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet a cel:SourceRecord .
 src:paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls a cel:SourceRecord .
@@ -106,11 +106,11 @@ src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up 
 # Typed concepts
 # -----------------------------------------------------------------------------
 
-kb:coeliac-disease a skos:Concept, cel:Condition .
+kb:celiac-disease a skos:Concept, cel:Condition .
 kb:ncgs a skos:Concept, cel:Condition .
 kb:wheat-allergy a skos:Concept, cel:Condition .
-kb:refractory-coeliac a skos:Concept, cel:Condition .
-kb:non-responsive-coeliac a skos:Concept, cel:Condition .
+kb:refractory-celiac a skos:Concept, cel:Condition .
+kb:non-responsive-celiac a skos:Concept, cel:Condition .
 kb:sibo a skos:Concept, cel:Condition .
 kb:eatl a skos:Concept, cel:Complication .
 kb:dermatitis-herpetiformis a skos:Concept, cel:Complication .

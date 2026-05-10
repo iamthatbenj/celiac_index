@@ -1,6 +1,6 @@
 # Signs and Symptoms
 
-Coeliac disease can affect virtually every organ. Presentation falls into three broad categories: **classic**, **non-classic**, and **subclinical**.
+Celiac disease can affect virtually every organ. Presentation falls into three broad categories: **classic**, **non-classic**, and **subclinical**.
 
 > Important: Many people consider themselves asymptomatic but have actually adapted to chronically compromised health. After starting a GFD, they retrospectively recognise symptoms they had previously accepted as normal.
 
@@ -18,7 +18,7 @@ Most characteristic in young children, but can affect any age.
 
 ## Extraintestinal (Non-Classic)
 
-Coeliac is a **systemic disorder** — these arise from [[malabsorption|malabsorption]] or systemic inflammation:
+Celiac is a **systemic disorder** — these arise from [[malabsorption|malabsorption]] or systemic inflammation:
 
 ### Neurological
 - Headaches
@@ -51,7 +51,7 @@ Coeliac is a **systemic disorder** — these arise from [[malabsorption|malabsor
 - Associated with **type 1 diabetes** and **autoimmune thyroid disease**
 
 ### Hepatic
-- **Coeliac hepatitis** — mildly elevated [[glossary#Transaminases (ALT / AST)|transaminases]], no other cause; resolves on GFD
+- **Celiac hepatitis** — mildly elevated [[glossary#Transaminases (ALT / AST)|transaminases]], no other cause; resolves on GFD
 
 ### Skin
 - **[[glossary#Dermatitis herpetiformis|Dermatitis herpetiformis]]** — blistering rash, [[glossary#Pathognomonic|pathognomonic]] for gluten sensitivity

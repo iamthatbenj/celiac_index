@@ -71,7 +71,7 @@ A graph statement linking concepts through predicates.
 
 Examples:
 - `latiglutenase -> hasComponent -> ep-b2`
-- `coeliac-disease -> diagnosedBy -> serology`
+- `celiac-disease -> diagnosedBy -> serology`
 
 ### 4. Source
 A provenance-bearing record, often corresponding to a paper, wiki extraction, or review.

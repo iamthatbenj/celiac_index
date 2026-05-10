@@ -14,7 +14,7 @@
 4. **[[il-15|IL-15]] pathway inhibitors** — addresses innate immune arm (not just adaptive)
 5. **HLA-blocking / T-cell targeting** — upstream intervention
 6. **Microbiome modulation** — environmental modifier; emerging
-7. **Refractory coeliac disease (RCD)** — small patient subset with high mortality; unmet need
+7. **Refractory celiac disease (RCD)** — small patient subset with high mortality; unmet need
 8. **Modified / detoxified wheat** — long-term food engineering angle
 9. **Combination approaches** — likely future standard of care
 
@@ -92,16 +92,16 @@ Mechanism: blocks [[zonulin|zonulin]]-mediated tight junction opening (zonulin i
 ## Area 4: IL-15 Pathway Inhibition
 
 ### What we know (from mechanism.md)
-[[il-15|IL-15]] activates the **innate immune arm** of coeliac pathogenesis via a shorter gluten peptide (p31–43/49), independent of the adaptive T cell pathway. This is especially relevant in **[[refractory-coeliac|refractory coeliac disease]] (RCD type 2)**, where aberrant [[intraepithelial-lymphocytes|IELs]] are IL-15-driven.
+[[il-15|IL-15]] activates the **innate immune arm** of celiac pathogenesis via a shorter gluten peptide (p31–43/49), independent of the adaptive T cell pathway. This is especially relevant in **[[refractory-celiac|refractory celiac disease]] (RCD type 2)**, where aberrant [[intraepithelial-lymphocytes|IELs]] are IL-15-driven.
 
 ### Known candidates
-- **AMG 714** (Amgen) — anti-[[il-15|IL-15]] monoclonal antibody; studied in RCD and non-responsive coeliac
-- **Cendakimab** (RVX-002, AbbVie) — IL-33 / eotaxin blocker; also tested in coeliac (eosinophilic context)
+- **AMG 714** (Amgen) — anti-[[il-15|IL-15]] monoclonal antibody; studied in RCD and non-responsive celiac
+- **Cendakimab** (RVX-002, AbbVie) — IL-33 / eotaxin blocker; also tested in celiac (eosinophilic context)
 
 ### Gaps 🔲
 - AMG 714 Phase 2 results in RCD type 2 — efficacy and safety data
-- Whether [[il-15|IL-15]] inhibition works in non-refractory (standard) coeliac disease
-- Status of cendakimab for coeliac specifically
+- Whether [[il-15|IL-15]] inhibition works in non-refractory (standard) celiac disease
+- Status of cendakimab for celiac specifically
 - Other [[il-15|IL-15]]/IL-15R targeted approaches
 
 ### Search targets 🔍
@@ -118,7 +118,7 @@ Mechanism: blocks [[zonulin|zonulin]]-mediated tight junction opening (zonulin i
 
 ### Known approaches
 - **[[hla-dq2-dq8|HLA-DQ2]] blockers** — small molecules or peptide competitors that occupy the HLA-DQ2 peptide binding groove
-- **Anti-CD3** (teplizumab context — studied in T1D, which is comorbid with coeliac)
+- **Anti-CD3** (teplizumab context — studied in T1D, which is comorbid with celiac)
 - **JAK inhibitors** — broad immunosuppression; studied in RCD
 
 ### Gaps 🔲
@@ -138,12 +138,12 @@ Mechanism: blocks [[zonulin|zonulin]]-mediated tight junction opening (zonulin i
 ## Area 6: Microbiome Modulation
 
 ### What we know
-Environmental risk modifiers for coeliac onset include gut microbiome composition, antibiotic use, and infections. The microbiome is altered in coeliac patients.
+Environmental risk modifiers for celiac onset include gut microbiome composition, antibiotic use, and infections. The microbiome is altered in celiac patients.
 
 ### Gaps 🔲
 - Does microbiome composition precede or follow disease onset?
-- Any trials using probiotics, FMT, or microbiome-targeted therapy in coeliac?
-- Which specific taxa are depleted or enriched in coeliac disease?
+- Any trials using probiotics, FMT, or microbiome-targeted therapy in celiac?
+- Which specific taxa are depleted or enriched in celiac disease?
 - Does microbiome normalise on GFD?
 
 ### Search targets 🔍
@@ -153,10 +153,10 @@ Environmental risk modifiers for coeliac onset include gut microbiome compositio
 
 ---
 
-## Area 7: Refractory Coeliac Disease (RCD)
+## Area 7: Refractory Celiac Disease (RCD)
 
 ### What we know (from terminology.md + management.md)
-- ~1.5% of coeliac patients develop RCD
+- ~1.5% of celiac patients develop RCD
 - Type 1: responds to steroids/azathioprine/budesonide
 - Type 2: aberrant [[intraepithelial-lymphocytes|IELs]], high [[eatl|EATL]] risk, treated with cladribine/cyclosporine/SCT
 
@@ -183,8 +183,8 @@ Environmental risk modifiers for coeliac onset include gut microbiome compositio
 
 ### Gaps 🔲
 - Are any low-immunogenic wheat varieties commercially available or in trials?
-- What is the current regulatory status of genetically modified wheat for coeliac safety?
-- How far does sourdough fermentation actually get (sufficient for coeliac or just reduced-gluten)?
+- What is the current regulatory status of genetically modified wheat for celiac safety?
+- How far does sourdough fermentation actually get (sufficient for celiac or just reduced-gluten)?
 - Wheat domestication research — which historic varieties are lower in immunogenic epitopes?
 
 ### Search targets 🔍

@@ -1,6 +1,6 @@
 {
   "overview": {
-    "primaryConcepts": ["kb:coeliac-disease"],
+    "primaryConcepts": ["kb:celiac-disease"],
     "secondaryConcepts": []
   },
   "mechanism": {
@@ -13,13 +13,13 @@
   },
   "management": {
     "primaryConcepts": ["kb:management"],
-    "secondaryConcepts": ["kb:gluten-free-diet", "kb:non-responsive-coeliac", "kb:refractory-coeliac"]
+    "secondaryConcepts": ["kb:gluten-free-diet", "kb:non-responsive-celiac", "kb:refractory-celiac"]
   },
   "glutenases": {
     "primaryConcepts": ["kb:glutenases"],
     "secondaryConcepts": ["kb:latiglutenase", "kb:an-pep", "kb:ep-b2", "kb:sc-pep", "kb:kuma030"]
   },
-  "coeliac-serology": {
+  "celiac-serology": {
     "primaryConcepts": ["kb:serology"],
     "secondaryConcepts": ["kb:ttg-iga", "kb:iga-deficiency"]
   },
@@ -37,7 +37,7 @@
   },
   "gluten-exposure-and-cross-contamination": {
     "primaryConcepts": ["kb:cross-contamination"],
-    "secondaryConcepts": ["kb:gluten-free-diet", "kb:non-responsive-coeliac", "kb:oats"]
+    "secondaryConcepts": ["kb:gluten-free-diet", "kb:non-responsive-celiac", "kb:oats"]
   },
   "wheat-allergy": {
     "primaryConcepts": ["kb:wheat-allergy"],

@@ -12,13 +12,13 @@ src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up 
   dcterms:source <raw/nutrients-17-03530.pdf> ;
   dcterms:description "Narrative review on structured, multidisciplinary celiac follow-up, including nutrition, psychosocial burden, metabolic complications, and preventive care."@en .
 
-kb:coeliac-disease cel:monitoredBy kb:serology ;
+kb:celiac-disease cel:monitoredBy kb:serology ;
   dcterms:source src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up .
 
-kb:coeliac-disease cel:monitoredBy kb:ttg-iga ;
+kb:celiac-disease cel:monitoredBy kb:ttg-iga ;
   dcterms:source src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up .
 
-kb:coeliac-disease cel:monitoredBy kb:osteoporosis ;
+kb:celiac-disease cel:monitoredBy kb:osteoporosis ;
   dcterms:source src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up .
 
 kb:gluten-free-diet cel:associatedWith kb:cross-contamination ;
@@ -27,5 +27,5 @@ kb:gluten-free-diet cel:associatedWith kb:cross-contamination ;
 kb:gluten-free-diet cel:associatedWith kb:malabsorption ;
   dcterms:source src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up .
 
-kb:follow-up cel:associatedWith kb:coeliac-disease ;
+kb:follow-up cel:associatedWith kb:celiac-disease ;
   dcterms:source src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up .

@@ -40,7 +40,7 @@ Enzymes that break down gluten in the GI tract before it can trigger an immune r
 - Various approaches in early development
 
 ## Finetuning / Synthetic Data (CONOPS Note)
-As per the project plan, future directions could include exploring synthetic data generation + fine-tuning LLMs to encode coeliac knowledge in model weights, enabling more efficient Q&A without large context windows.
+As per the project plan, future directions could include exploring synthetic data generation + fine-tuning LLMs to encode celiac knowledge in model weights, enabling more efficient Q&A without large context windows.
 
 ## Backlinks
 [[overview]] | [[mechanism]] | [[management]] | [[diagnosis]]

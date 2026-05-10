@@ -2,7 +2,7 @@
 
 > The gut trying to repair itself — overproducing replacement cells in response to villi being destroyed faster than they can be replaced.
 
-The crypts of Lieberkühn are gland-like pits nestled between [[villi]] in the intestinal lining. Their job is to continuously produce new [[enterocytes]] (absorptive cells) that migrate up the villus and replace worn-out ones — a normal turnover of every 2–5 days. In coeliac disease, as [[villous-atrophy|villous damage]] accelerates, the crypts work overtime — enlarging and deepening (hyperplasia) in an attempt to produce cells fast enough to compensate.
+The crypts of Lieberkühn are gland-like pits nestled between [[villi]] in the intestinal lining. Their job is to continuously produce new [[enterocytes]] (absorptive cells) that migrate up the villus and replace worn-out ones — a normal turnover of every 2–5 days. In celiac disease, as [[villous-atrophy|villous damage]] accelerates, the crypts work overtime — enlarging and deepening (hyperplasia) in an attempt to produce cells fast enough to compensate.
 
 ## What It Looks Like Under the Microscope
 
@@ -17,7 +17,7 @@ It appears in Marsh stages 2, 3a, 3b, and 3c — meaning it accompanies the full
 
 Crypt hyperplasia is a **marker of disease activity**, not an independent problem — it reflects the body's response to damage rather than causing damage itself. It reverses on a [[gluten-free-diet]] as inflammation resolves and [[villi|villi]] regenerate.
 
-Its presence alongside elevated [[intraepithelial-lymphocytes|IELs]] distinguishes coeliac-related pathology from some other conditions that cause [[intraepithelial-lymphocytes|IEL]] elevation without crypt changes.
+Its presence alongside elevated [[intraepithelial-lymphocytes|IELs]] distinguishes celiac-related pathology from some other conditions that cause [[intraepithelial-lymphocytes|IEL]] elevation without crypt changes.
 
 ## Related Concepts
 [[villi]] | [[villous-atrophy]] | [[intraepithelial-lymphocytes]] | [[marsh-classification]] | [[enterocytes]] | [[gluten-free-diet]]

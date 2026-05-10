@@ -2,7 +2,7 @@
 
 ## Prevalence
 
-- **1 in 50 to 1 in 200** people globally have coeliac disease
+- **1 in 50 to 1 in 200** people globally have celiac disease
 - Estimated **~70% remain undiagnosed and untreated**
 - Diagnoses have increased in recent decades due to greater awareness and blood test availability
 - Still considered significantly underdiagnosed; more undiagnosed cases in poorer areas and countries without routine testing
@@ -25,13 +25,13 @@
 
 | Group | Risk |
 |---|---|
-| First-degree relatives of coeliac patients | Substantially elevated |
+| First-degree relatives of celiac patients | Substantially elevated |
 | Second-degree relatives | Mildly elevated |
 | Type 1 diabetes | Comorbid autoimmune association |
 | Autoimmune thyroid disease (hyper- and hypothyroid) | Comorbid autoimmune association |
 | Down syndrome | Elevated |
 | Turner syndrome | Elevated |
-| IgA deficiency | Elevated (~1 in 40 coeliac patients have IgA deficiency) |
+| IgA deficiency | Elevated (~1 in 40 celiac patients have IgA deficiency) |
 
 ## Trends
 - Prevalence of [[hla-dq2-dq8|HLA-DQ2]] genotype + gluten consumption has **increased over time** (due to diet changes)

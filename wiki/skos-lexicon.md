@@ -18,7 +18,7 @@ Excluded for now:
 ## Core Concept Clusters
 
 ### 1. Disease Core
-- coeliac disease / celiac disease
+- celiac disease / celiac disease
 - small intestine
 - gluten-free diet
 
@@ -50,8 +50,8 @@ Excluded for now:
 ### 4. Management / Failure States
 - gluten-free diet
 - cross-contamination
-- non-responsive coeliac disease
-- refractory coeliac disease
+- non-responsive celiac disease
+- refractory celiac disease
 
 ### 5. Complications / Systemic Spread
 - dermatitis herpetiformis
@@ -62,7 +62,7 @@ Excluded for now:
 - gluten ataxia
 
 ### 6. Borderland / Differential Cluster
-- non-coeliac gluten sensitivity
+- non-celiac gluten sensitivity
 - small intestinal bacterial overgrowth
 - oats
 
@@ -106,7 +106,7 @@ The lexicon repeatedly brushes against adjacent categories:
 - gluten ataxia
 - wheat allergy
 
-That means the KB increasingly needs pages that explain *where coeliac ends and neighboring entities begin*.
+That means the KB increasingly needs pages that explain *where celiac ends and neighboring entities begin*.
 
 ### Trend D: Research targets map cleanly onto mechanistic nodes
 The main experimental therapies line up with specific points in the mechanism:
@@ -120,11 +120,11 @@ This is a good sign: the research space can be organized as interventions on the
 ## Expansion Result
 
 This iteration used the lexicon to add the following bridge pages:
-1. **[[coeliac-serology]]** — the diagnostic antibody/testing layer
+1. **[[celiac-serology]]** — the diagnostic antibody/testing layer
 2. **[[antigen-presentation]]** — APC / MHC II / HLA-DQ / epitope logic
-3. **[[gluten-related-disorders]]** — coeliac vs neighboring entities and mimics
+3. **[[gluten-related-disorders]]** — celiac vs neighboring entities and mimics
 4. **[[oats]]** — the special-case grain question
-5. **[[wheat-allergy]]** — allergic differential adjacent to coeliac
+5. **[[wheat-allergy]]** — allergic differential adjacent to celiac
 
 ## Likely Next Expansion Targets
 

@@ -1,6 +1,6 @@
 # Mechanism / Pathogenesis
 
-Coeliac disease is multifactorial: multiple genetic and environmental factors must combine for the disease to manifest.
+Celiac disease is multifactorial: multiple genetic and environmental factors must combine for the disease to manifest.
 
 ## Overview of the Pathway
 
@@ -59,13 +59,13 @@ This damage is graded by the **[[marsh-classification|Marsh-Oberhuber classifica
 
 ## Extraintestinal Autoimmunity
 
-The anti-tTG response is systemic. tTG is expressed in many tissues — liver, bone, brain, heart. This partly explains extraintestinal manifestations (hepatitis, neuropathy, [[osteoporosis-coeliac|osteoporosis]]). See [[symptoms]].
+The anti-tTG response is systemic. tTG is expressed in many tissues — liver, bone, brain, heart. This partly explains extraintestinal manifestations (hepatitis, neuropathy, [[osteoporosis-celiac|osteoporosis]]). See [[symptoms]].
 
 ## Bone Metabolism (Schematic Summary)
 - Villous atrophy → ↓ Ca²⁺, Vit D, B12 absorption
 - → Endocrine effects: ↓ IGF-1, PTH dysregulation, ↓ estrogen
 - → Inflammation (IFN-γ, IL-18, etc.) → bone resorption
-- → Dysfunctional bone metabolism → [[osteoporosis-coeliac|osteoporosis]]
+- → Dysfunctional bone metabolism → [[osteoporosis-celiac|osteoporosis]]
 
 ## Backlinks
 [[overview]] | [[causes]] | [[symptoms]] | [[diagnosis]]

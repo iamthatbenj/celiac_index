@@ -31,7 +31,7 @@ Developed by Alba Therapeutics, later acquired by 9 Meters Biopharma.
 
 ## Current Status
 
-As of the knowledge cutoff (mid-2025), larazotide is not approved for coeliac disease. Research interest continues — particularly for combination approaches or for a redefined patient population (e.g., NRCD patients with confirmed permeability issues).
+As of the knowledge cutoff (mid-2025), larazotide is not approved for celiac disease. Research interest continues — particularly for combination approaches or for a redefined patient population (e.g., NRCD patients with confirmed permeability issues).
 
 ## Where It Fits in the Treatment Landscape
 
@@ -43,7 +43,7 @@ As of the knowledge cutoff (mid-2025), larazotide is not approved for coeliac di
 | [[Tolerance-induction]] | Teach T cells to ignore gluten |
 
 ## Related Concepts
-[[zonulin]] | [[tight-junctions]] | [[gliadin]] | [[glutenases]] | [[il-15-inhibitors]] | [[tolerance-induction]] | [[non-responsive-coeliac]]
+[[zonulin]] | [[tight-junctions]] | [[gliadin]] | [[glutenases]] | [[il-15-inhibitors]] | [[tolerance-induction]] | [[non-responsive-celiac]]
 
 ## Referenced In
 [[research]] | [[research_plan]] | [[mechanism]] | [[glossary]]

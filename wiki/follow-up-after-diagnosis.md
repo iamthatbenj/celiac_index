@@ -1,13 +1,13 @@
 # Follow-Up After Diagnosis
 
-> Diagnosis is not the end of the process. Coeliac disease usually improves on a gluten-free diet, but recovery, monitoring, and long-term prevention all require structured follow-up.
+> Diagnosis is not the end of the process. Celiac disease usually improves on a gluten-free diet, but recovery, monitoring, and long-term prevention all require structured follow-up.
 
 The key goals of follow-up are:
 - symptom resolution
 - recovery from [[malabsorption]] and nutrient deficiency
-- monitoring of [[ttg-iga-test|coeliac serology]]
-- prevention of long-term complications such as [[osteoporosis-coeliac|osteoporosis]]
-- identification of persistent symptoms that may indicate [[non-responsive-coeliac|non-responsive coeliac disease]] or, rarely, [[refractory-coeliac|refractory coeliac disease]]
+- monitoring of [[ttg-iga-test|celiac serology]]
+- prevention of long-term complications such as [[osteoporosis-celiac|osteoporosis]]
+- identification of persistent symptoms that may indicate [[non-responsive-celiac|non-responsive celiac disease]] or, rarely, [[refractory-celiac|refractory celiac disease]]
 
 ## Main End Points of Follow-Up
 
@@ -41,11 +41,11 @@ The literature does not define a universal perfect schedule, but the broad patte
 
 Common follow-up elements include:
 - symptoms and adherence difficulties
-- [[ttg-iga-test|TTG IgA]] / related [[coeliac-serology|serology]]
+- [[ttg-iga-test|TTG IgA]] / related [[celiac-serology|serology]]
 - CBC and iron studies
 - vitamin and micronutrient status as indicated (especially vitamin D, B12, iron, folate, calcium, and trace nutrients when clinically relevant)
 - liver enzymes and thyroid surveillance
-- bone density risk assessment / [[osteoporosis-coeliac|DEXA-related follow-up]]
+- bone density risk assessment / [[osteoporosis-celiac|DEXA-related follow-up]]
 - broader nutritional quality of the [[gluten-free-diet]], including excess reliance on low-fortification processed foods
 
 A key limitation: negative serology does **not** guarantee perfect dietary adherence or complete mucosal healing. Newer reviews continue to emphasize that serology can miss low-level ongoing exposure or persistent enteropathy.
@@ -56,7 +56,7 @@ Routine repeat biopsy is debated. The strongest reasons to reconsider biopsy are
 - persistent or worsening symptoms
 - severe initial disease
 - concern for persistent [[villous-atrophy|villous atrophy]]
-- concern for [[non-responsive-coeliac|NRCD]] or [[refractory-coeliac|RCD]]
+- concern for [[non-responsive-celiac|NRCD]] or [[refractory-celiac|RCD]]
 
 In asymptomatic stable patients, mandatory repeat biopsy is less clearly supported.
 
@@ -66,23 +66,23 @@ Some patients are simply **slow responders**. Symptoms may improve, but histolog
 
 The major practical distinction is:
 - **slow response / accidental exposure / overlap conditions** → common
-- **[[refractory-coeliac|refractory coeliac disease]]** → rare, serious, and requires specialist escalation
+- **[[refractory-celiac|refractory celiac disease]]** → rare, serious, and requires specialist escalation
 
 ## Why This Page Matters
 
-This page links the practical experience of living with coeliac disease to the deeper management construct. It is the bridge between:
+This page links the practical experience of living with celiac disease to the deeper management construct. It is the bridge between:
 - [[management]]
 - [[gluten-free-diet]]
-- [[non-responsive-coeliac]]
-- [[refractory-coeliac]]
-- [[osteoporosis-coeliac]]
-- [[coeliac-serology]]
+- [[non-responsive-celiac]]
+- [[refractory-celiac]]
+- [[osteoporosis-celiac]]
+- [[celiac-serology]]
 
 ## Related Concepts
-[[management]] | [[gluten-free-diet]] | [[non-responsive-coeliac]] | [[refractory-coeliac]] | [[coeliac-serology]] | [[osteoporosis-coeliac]]
+[[management]] | [[gluten-free-diet]] | [[non-responsive-celiac]] | [[refractory-celiac]] | [[celiac-serology]] | [[osteoporosis-celiac]]
 
 ## Source Basis
 Current synthesis incorporates:
 - `raw/nutrients-15-02048.pdf` (*Follow-Up of Celiac Disease in Adults: “When, What, Who, and Where”*, 2023), which emphasizes multidisciplinary care, practical follow-up endpoints, and 12–24 month review intervals for stable adult patients
-- `raw/PIIS095362052500038X.pdf` (*What is new in the management of coeliac disease?*, 2025), which reinforces the importance of persistent-symptom reassessment and the limits of serology alone
+- `raw/PIIS095362052500038X.pdf` (*What is new in the management of celiac disease?*, 2025), which reinforces the importance of persistent-symptom reassessment and the limits of serology alone
 - `raw/nutrients-17-03530.pdf` (*High-Quality Nutritional and Medical Care in Celiac Disease Follow-Up*, 2025), which expands the picture to include psychosocial burden, metabolic risk, and structured preventive care

@@ -2,7 +2,7 @@
 
 > A repair enzyme the immune system turns against — it modifies gluten into a more dangerous form, then becomes a target itself.
 
-Tissue transglutaminase (tTG, also called TG2) is an enzyme found throughout the body — in the gut, liver, bone, brain, and heart. Its normal function is tissue repair: it cross-links proteins to stabilise and reinforce damaged tissue. In coeliac disease, it inadvertently makes gluten far more immunogenic, and then becomes the direct target of an autoimmune attack.
+Tissue transglutaminase (tTG, also called TG2) is an enzyme found throughout the body — in the gut, liver, bone, brain, and heart. Its normal function is tissue repair: it cross-links proteins to stabilise and reinforce damaged tissue. In celiac disease, it inadvertently makes gluten far more immunogenic, and then becomes the direct target of an autoimmune attack.
 
 ## What tTG Does to Gluten
 
@@ -16,7 +16,7 @@ tTG can cross-link [[gliadin|gliadin]] peptides directly to itself, forming a co
 
 ## tTG as Autoimmune Target
 
-The anti-tTG antibody response is what makes coeliac an **autoimmune** disease rather than just an allergic one. The immune system starts attacking tTG wherever it is expressed — including the gut lining, liver, bone, and nervous system. This is a major reason for the wide range of [[symptoms#Extraintestinal (Non-Classic)|extraintestinal manifestations]].
+The anti-tTG antibody response is what makes celiac an **autoimmune** disease rather than just an allergic one. The immune system starts attacking tTG wherever it is expressed — including the gut lining, liver, bone, and nervous system. This is a major reason for the wide range of [[symptoms#Extraintestinal (Non-Classic)|extraintestinal manifestations]].
 
 ## Clinical Significance
 
@@ -25,7 +25,7 @@ Anti-[[ttg-iga-test|tTG IgA]] is the **primary diagnostic target** — the [[ttg
 tTG is also a target of emerging therapies — some research approaches aim to block tTG activity to prevent gluten peptide modification before it triggers the immune cascade.
 
 ## Related Concepts
-[[gliadin]] | [[deamidation]] | [[hla-dq2-dq8]] | [[ttg-iga-test]] | [[autoantibodies-coeliac]] | [[tight-junctions]] | [[cd4-t-cells]]
+[[gliadin]] | [[deamidation]] | [[hla-dq2-dq8]] | [[ttg-iga-test]] | [[autoantibodies-celiac]] | [[tight-junctions]] | [[cd4-t-cells]]
 
 ## Referenced In
 [[mechanism]] | [[diagnosis]] | [[causes]] | [[glossary]]

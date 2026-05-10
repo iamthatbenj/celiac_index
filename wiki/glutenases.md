@@ -1,6 +1,6 @@
 # Glutenases (Enzyme Therapy)
 
-> A pill you take with meals that digests gluten before your immune system can see it — the most advanced non-dietary treatment class for coeliac disease.
+> A pill you take with meals that digests gluten before your immune system can see it — the most advanced non-dietary treatment class for celiac disease.
 
 Glutenases are enzymes designed to break down [[prolamins|prolamin]] peptides in the GI tract — specifically the proline-rich sequences that normal digestive enzymes cannot cleave. Taken orally before or with a meal, they would degrade immunogenic [[gliadin]] fragments into harmless amino acids before those fragments can cross the intestinal barrier and trigger an immune response.
 
@@ -24,7 +24,7 @@ Glutenases are enzymes designed to break down [[prolamins|prolamin]] peptides in
 **AN-PEP** (*Aspergillus niger* prolyl endoprotease)
 - A fungal prolyl endopeptidase active at acidic gastric pH
 - Available OTC in some markets as a dietary supplement
-- Clinical evidence for efficacy in coeliac disease is limited; marketed more for NCGS-level protection
+- Clinical evidence for efficacy in celiac disease is limited; marketed more for NCGS-level protection
 
 **Endoproptease-40**
 - Earlier-stage candidate

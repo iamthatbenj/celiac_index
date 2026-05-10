@@ -12,7 +12,7 @@ src:paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls a dcterms:
   dcterms:source <raw/nutrients-15-01089.pdf> ;
   dcterms:description "Review of bone disease in celiac disease, emphasizing multifactorial bone loss, endocrine and microbiome factors, and DEXA-guided follow-up."@en .
 
-kb:coeliac-disease cel:hasComplication kb:osteoporosis ;
+kb:celiac-disease cel:hasComplication kb:osteoporosis ;
   dcterms:source src:paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls .
 
 kb:malabsorption cel:causes kb:osteoporosis ;

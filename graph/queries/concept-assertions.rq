@@ -8,7 +8,7 @@ PREFIX kb: <https://benjosefson.net/kb/celiac/>
 
 SELECT DISTINCT ?predicate ?target ?targetLabel ?sourceTitle ?identifier
 WHERE {
-  VALUES ?concept { kb:coeliac-disease }
+  VALUES ?concept { kb:celiac-disease }
 
   ?concept ?predicate ?target ;
            dcterms:source ?source .

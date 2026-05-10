@@ -6,7 +6,7 @@
 
 src:wiki-core a dcterms:BibliographicResource ;
   dcterms:title "Core assertions extracted from current celiac wiki"@en ;
-  dcterms:source <raw/Coeliac_disease.pdf> ;
+  dcterms:source <raw/Celiac_disease.pdf> ;
   dcterms:description "Pilot graph extraction from the current wiki before paper-level ingestion begins."@en .
 
 kb:gliadin cel:triggers kb:zonulin ;
@@ -36,12 +36,12 @@ kb:cytokines cel:causes kb:villous-atrophy ;
 kb:villous-atrophy cel:causes kb:malabsorption ;
   dcterms:source src:wiki-core .
 
-kb:coeliac-disease cel:locatedIn kb:small-intestine ;
+kb:celiac-disease cel:locatedIn kb:small-intestine ;
   dcterms:source src:wiki-core ;
   cel:diagnosedBy kb:serology, kb:endoscopy-biopsy, kb:marsh-classification ;
   cel:treatedBy kb:gluten-free-diet ;
   cel:hasComplication kb:dermatitis-herpetiformis, kb:eatl, kb:osteoporosis, kb:iron-deficiency-anaemia, kb:gluten-ataxia ;
-  cel:hasSubtype kb:non-responsive-coeliac, kb:refractory-coeliac ;
+  cel:hasSubtype kb:non-responsive-celiac, kb:refractory-celiac ;
   cel:associatedWith kb:hla-dq2-dq8 .
 
 kb:serology cel:usesBiomarker kb:ttg-iga ;
@@ -50,10 +50,10 @@ kb:serology cel:usesBiomarker kb:ttg-iga ;
 kb:ttg-iga cel:monitoredBy kb:gluten-free-diet ;
   dcterms:source src:wiki-core .
 
-kb:non-responsive-coeliac cel:mimics kb:refractory-coeliac ;
+kb:non-responsive-celiac cel:mimics kb:refractory-celiac ;
   dcterms:source src:wiki-core .
 
-kb:sibo cel:mimics kb:coeliac-disease ;
+kb:sibo cel:mimics kb:celiac-disease ;
   dcterms:source src:wiki-core .
 
 kb:wheat-allergy cel:associatedWith kb:gluten-related-disorders ;

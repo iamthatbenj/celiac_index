@@ -1,8 +1,8 @@
-# Coeliac Disease — Overview
+# Celiac Disease — Overview
 
-**Other names:** Coeliac sprue, nontropical sprue, endemic sprue, gluten enteropathy, celiac disease (US spelling)
+**Other names:** Celiac sprue, nontropical sprue, endemic sprue, gluten enteropathy, celiac disease (US spelling)
 
-Coeliac disease is a **chronic [[glossary#Autoimmune disease|autoimmune]] disease** primarily affecting the **[[glossary#Small intestine|small intestine]]**, caused by an abnormal immune response to **gluten** — a protein complex found in wheat, barley, rye, and related grains. In genetically predisposed individuals, eating gluten triggers intestinal inflammation that damages the mucosal lining and leads to **[[glossary#Malabsorption|malabsorption]]**.
+Celiac disease is a **chronic [[glossary#Autoimmune disease|autoimmune]] disease** primarily affecting the **[[glossary#Small intestine|small intestine]]**, caused by an abnormal immune response to **gluten** — a protein complex found in wheat, barley, rye, and related grains. In genetically predisposed individuals, eating gluten triggers intestinal inflammation that damages the mucosal lining and leads to **[[glossary#Malabsorption|malabsorption]]**.
 
 ## Quick-Reference Card
 
@@ -40,4 +40,4 @@ Coeliac disease is a **chronic [[glossary#Autoimmune disease|autoimmune]] diseas
 - [[research]] — emerging treatments
 
 ## Source
-Wikipedia article "Coeliac disease" — `raw/Coeliac_disease.pdf`
+Wikipedia article "Celiac disease" — `raw/Celiac_disease.pdf`

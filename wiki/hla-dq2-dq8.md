@@ -1,8 +1,8 @@
 # HLA-DQ2 and HLA-DQ8
 
-> The genetic "lock" that gluten peptides fit — without one of these, coeliac disease almost never develops.
+> The genetic "lock" that gluten peptides fit — without one of these, celiac disease almost never develops.
 
-HLA-DQ2 and HLA-DQ8 are specific variants of a protein called HLA-DQ (Human Leukocyte Antigen DQ), which sits on the surface of antigen-presenting cells and presents peptide fragments to [[cd4-t-cells|CD4+ T cells]] for inspection. Almost every person who develops coeliac disease carries at least one of these variants. They are the central genetic risk factor.
+HLA-DQ2 and HLA-DQ8 are specific variants of a protein called HLA-DQ (Human Leukocyte Antigen DQ), which sits on the surface of antigen-presenting cells and presents peptide fragments to [[cd4-t-cells|CD4+ T cells]] for inspection. Almost every person who develops celiac disease carries at least one of these variants. They are the central genetic risk factor.
 
 ## Why These Variants Specifically
 
@@ -10,17 +10,17 @@ HLA-DQ molecules have a groove — a peptide-binding cleft — that can hold dif
 
 ## Prevalence
 
-| Variant | Prevalence in coeliac patients | Prevalence in general population |
+| Variant | Prevalence in celiac patients | Prevalence in general population |
 |---|---|---|
 | HLA-DQ2 | ~95% | ~30–40% |
 | HLA-DQ8 | ~4–5% | ~5–10% |
 | Neither | ~2% | ~55–65% |
 
-The striking observation: ~40% of the general population carries DQ2 or DQ8 but never develops coeliac disease. The variants are necessary but not sufficient — environmental triggers and other genetic factors are also required.
+The striking observation: ~40% of the general population carries DQ2 or DQ8 but never develops celiac disease. The variants are necessary but not sufficient — environmental triggers and other genetic factors are also required.
 
 ## HLA-DQ2.5: The Main Haplotype
 
-Most DQ2-positive coeliac patients have a specific form called **DQ2.5**, encoded by two adjacent gene alleles:
+Most DQ2-positive celiac patients have a specific form called **DQ2.5**, encoded by two adjacent gene alleles:
 - **DQA1\*0501** (encoding the alpha subunit, DQα⁵)
 - **DQB1\*0201** (encoding the beta subunit, DQβ²)
 
@@ -29,7 +29,7 @@ Inheriting DQ2.5 from **both parents** (homozygous) carries the highest risk and
 ## Role in Diagnosis
 
 HLA typing is not needed for routine diagnosis — positive [[ttg-iga-test|TTG IgA]] plus [[endoscopy-biopsy|biopsy]] is sufficient. But HLA testing has a specific role:
-- **High negative predictive value**: if a person has neither DQ2 nor DQ8, coeliac disease is extremely unlikely (~2% chance), making it useful for ruling out the disease in ambiguous cases
+- **High negative predictive value**: if a person has neither DQ2 nor DQ8, celiac disease is extremely unlikely (~2% chance), making it useful for ruling out the disease in ambiguous cases
 - Guides decision-making on [[gluten-challenge|gluten challenge]] in people already on a GFD with equivocal results
 
 ## Evolutionary Note

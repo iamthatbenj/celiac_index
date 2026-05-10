@@ -1,8 +1,8 @@
-# Peripheral Neuropathy in Coeliac Disease
+# Peripheral Neuropathy in Celiac Disease
 
 > Tingling, numbness, and weakness in the hands and feet — nerve damage driven by nutrient deficiency and possibly direct autoimmune attack.
 
-Peripheral neuropathy is one of the most common neurological manifestations of coeliac disease, affecting an estimated 10–50% of coeliac patients (including many who are undiagnosed). It refers to damage to the peripheral nerves — those outside the brain and spinal cord — and typically presents as tingling, numbness, burning, or weakness in the hands and feet.
+Peripheral neuropathy is one of the most common neurological manifestations of celiac disease, affecting an estimated 10–50% of celiac patients (including many who are undiagnosed). It refers to damage to the peripheral nerves — those outside the brain and spinal cord — and typically presents as tingling, numbness, burning, or weakness in the hands and feet.
 
 ## Mechanisms
 
@@ -18,10 +18,10 @@ Two distinct pathways contribute, and both can operate simultaneously:
 | Vitamin E | Peripheral nerve and cerebellar damage |
 | Copper | Motor neuropathy, myelopathy |
 
-These deficiencies accumulate silently over years of undiagnosed or poorly managed coeliac disease.
+These deficiencies accumulate silently over years of undiagnosed or poorly managed celiac disease.
 
 **2. Direct Autoimmune Damage**
-[[Tissue-transglutaminase]] and related transglutaminases (particularly TG6) are expressed in nervous system tissue. [[Autoantibodies-coeliac|Anti-tTG antibodies]] may deposit in peripheral nerves and dorsal root ganglia, causing direct immune-mediated nerve damage independent of nutritional status. This mechanism explains neuropathy in some patients with adequate nutrient levels.
+[[Tissue-transglutaminase]] and related transglutaminases (particularly TG6) are expressed in nervous system tissue. [[Autoantibodies-celiac|Anti-tTG antibodies]] may deposit in peripheral nerves and dorsal root ganglia, causing direct immune-mediated nerve damage independent of nutritional status. This mechanism explains neuropathy in some patients with adequate nutrient levels.
 
 ## Relationship to Gluten Ataxia
 
@@ -31,9 +31,9 @@ These deficiencies accumulate silently over years of undiagnosed or poorly manag
 
 - Nerve conduction studies / EMG — characterise type and severity
 - Serum B12, folate, vitamin E, copper
-- [[ttg-iga-test|TTG IgA]] serology if coeliac not yet diagnosed
+- [[ttg-iga-test|TTG IgA]] serology if celiac not yet diagnosed
 
-Neurological symptoms may be the **presenting complaint** of coeliac in adults — many patients are referred to neurology before gastroenterology.
+Neurological symptoms may be the **presenting complaint** of celiac in adults — many patients are referred to neurology before gastroenterology.
 
 ## Treatment
 
@@ -42,7 +42,7 @@ Neurological symptoms may be the **presenting complaint** of coeliac in adults �
 3. Recovery is incomplete if nerve damage has been present for years
 
 ## Related Concepts
-[[malabsorption]] | [[autoantibodies-coeliac]] | [[tissue-transglutaminase]] | [[gluten-ataxia]] | [[gluten-free-diet]] | [[symptoms]]
+[[malabsorption]] | [[autoantibodies-celiac]] | [[tissue-transglutaminase]] | [[gluten-ataxia]] | [[gluten-free-diet]] | [[symptoms]]
 
 ## Referenced In
 [[symptoms]] | [[glossary]]

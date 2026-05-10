@@ -15,7 +15,7 @@ src:paper-understanding-cross-contamination-in-a-gluten-free-diet a dcterms:Bibl
 kb:cross-contamination cel:associatedWith kb:gluten-free-diet ;
   dcterms:source src:paper-understanding-cross-contamination-in-a-gluten-free-diet .
 
-kb:cross-contamination cel:associatedWith kb:non-responsive-coeliac ;
+kb:cross-contamination cel:associatedWith kb:non-responsive-celiac ;
   dcterms:source src:paper-understanding-cross-contamination-in-a-gluten-free-diet .
 
 kb:cross-contamination cel:associatedWith kb:oats ;

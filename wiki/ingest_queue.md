@@ -16,14 +16,14 @@ This queue prioritizes papers that best support the current goal: building a str
 **Why prioritize:** Best direct match for the current “what now / what if recovery stalls?” phase. Modern, high-yield source for persistent symptoms and escalation.  
 **Primary topic cluster:** NRCD / RCD  
 **Target wiki pages:**
-- [[non-responsive-coeliac]]
-- [[refractory-coeliac]]
+- [[non-responsive-celiac]]
+- [[refractory-celiac]]
 - [[management]]
 - [[il-15-inhibitors]]
 - [[eatl]]
 **Likely graph concepts affected:**
-- `kb:non-responsive-coeliac`
-- `kb:refractory-coeliac`
+- `kb:non-responsive-celiac`
+- `kb:refractory-celiac`
 - `kb:il-15`
 - `kb:intraepithelial-lymphocytes`
 - `kb:eatl`
@@ -37,11 +37,11 @@ This queue prioritizes papers that best support the current goal: building a str
 **Target wiki pages:**
 - [[management]]
 - [[gluten-free-diet]]
-- [[osteoporosis-coeliac]]
+- [[osteoporosis-celiac]]
 - [[iron-deficiency-anaemia]]
-- [[coeliac-serology]]
+- [[celiac-serology]]
 **Likely graph concepts affected:**
-- `kb:coeliac-disease`
+- `kb:celiac-disease`
 - `kb:gluten-free-diet`
 - `kb:ttg-iga`
 - `kb:osteoporosis`
@@ -62,7 +62,7 @@ This queue prioritizes papers that best support the current goal: building a str
 - `kb:oats`
 - `kb:gluten-free-diet`
 - `kb:prolamins`
-- `kb:coeliac-disease`
+- `kb:celiac-disease`
 **Likely output:** paper extraction + strong upgrade to oats-related guidance/synthesis
 
 ---
@@ -74,30 +74,30 @@ This queue prioritizes papers that best support the current goal: building a str
 **Why prioritize:** Excellent complement to the Gastroenterology NRCD/RCD review; likely more explicitly management-focused.  
 **Primary topic cluster:** NRCD / RCD management  
 **Target wiki pages:**
-- [[non-responsive-coeliac]]
-- [[refractory-coeliac]]
+- [[non-responsive-celiac]]
+- [[refractory-celiac]]
 - [[management]]
 **Likely graph concepts affected:**
-- `kb:non-responsive-coeliac`
-- `kb:refractory-coeliac`
+- `kb:non-responsive-celiac`
+- `kb:refractory-celiac`
 - `kb:eatl`
 - `kb:il-15`
 - `kb:gluten-free-diet`
 
 ### 5. `raw/PIIS095362052500038X.pdf`
-**Title:** *What is new in the management of coeliac disease?*  
+**Title:** *What is new in the management of celiac disease?*  
 **Why prioritize:** Broad modern management update; likely useful as a bridge between practical follow-up and research-aware care.  
 **Primary topic cluster:** Management update  
 **Target wiki pages:**
 - [[management]]
 - [[gluten-free-diet]]
 - [[research]]
-- [[non-responsive-coeliac]]
+- [[non-responsive-celiac]]
 **Likely graph concepts affected:**
-- `kb:coeliac-disease`
+- `kb:celiac-disease`
 - `kb:gluten-free-diet`
-- `kb:non-responsive-coeliac`
-- `kb:refractory-coeliac`
+- `kb:non-responsive-celiac`
+- `kb:refractory-celiac`
 
 ### 6. `raw/1-s2.0-S2405457725031602-main.pdf`
 **Title:** *Understanding cross-contamination in a gluten-free diet: A scoping review*  
@@ -107,12 +107,12 @@ This queue prioritizes papers that best support the current goal: building a str
 - [[gluten-free-diet]]
 - [[management]]
 - [[oats]]
-- [[non-responsive-coeliac]]
+- [[non-responsive-celiac]]
 **Likely graph concepts affected:**
 - `kb:gluten-free-diet`
 - `kb:oats`
-- `kb:non-responsive-coeliac`
-- `kb:coeliac-disease`
+- `kb:non-responsive-celiac`
+- `kb:celiac-disease`
 **Likely output:** paper extraction + possible new synthesis page `gluten-exposure-and-cross-contamination`
 
 ---
@@ -126,13 +126,13 @@ This queue prioritizes papers that best support the current goal: building a str
 - [[management]]
 - [[malabsorption]]
 - [[iron-deficiency-anaemia]]
-- [[osteoporosis-coeliac]]
+- [[osteoporosis-celiac]]
 
 ### 8. `raw/nutrients-15-01089.pdf`
 **Title:** *Osteoporosis and Celiac Disease: Updates and Hidden Pitfalls*  
 **Primary topic cluster:** Bone health / long-term complications  
 **Target wiki pages:**
-- [[osteoporosis-coeliac]]
+- [[osteoporosis-celiac]]
 - [[management]]
 - [[malabsorption]]
 
@@ -142,7 +142,7 @@ This queue prioritizes papers that best support the current goal: building a str
 **Target wiki pages:**
 - [[gluten-free-diet]]
 - [[management]]
-- [[non-responsive-coeliac]]
+- [[non-responsive-celiac]]
 
 ### 10. `raw/PIIS0016508524004165.pdf`
 **Title:** *How Future Pharmacologic Therapies for Celiac Disease Will Complement the Gluten-Free Diet*  
@@ -185,7 +185,7 @@ This queue prioritizes papers that best support the current goal: building a str
 **Primary topic cluster:** Adjunctive therapies + RCD overlap  
 **Target wiki pages:**
 - [[research]]
-- [[refractory-coeliac]]
+- [[refractory-celiac]]
 - [[il-15-inhibitors]]
 - [[glutenases]]
 
@@ -193,7 +193,7 @@ This queue prioritizes papers that best support the current goal: building a str
 **Title:** *Newly Diagnosed Celiac Disease and Bone Health in Young Adults: A Systematic Literature Review*  
 **Primary topic cluster:** Early post-diagnosis bone health  
 **Target wiki pages:**
-- [[osteoporosis-coeliac]]
+- [[osteoporosis-celiac]]
 - [[management]]
 
 ### 16. `raw/nutrients-17-03530.pdf`
@@ -202,7 +202,7 @@ This queue prioritizes papers that best support the current goal: building a str
 **Target wiki pages:**
 - [[management]]
 - [[gluten-free-diet]]
-- [[coeliac-serology]]
+- [[celiac-serology]]
 
 ### 17. `raw/1-s2.0-S0002916523278806-main.pdf`
 **Title:** *A prospective, double-blind, placebo-controlled trial to establish a safe gluten threshold for patients with celiac disease*  
@@ -258,4 +258,4 @@ Core questions driving ingestion:
 - What therapies beyond GFD may matter in the next few years?
 
 ## Backlinks
-[[research_plan]] | [[management]] | [[non-responsive-coeliac]] | [[refractory-coeliac]] | [[oats]] | [[research]]
+[[research_plan]] | [[management]] | [[non-responsive-celiac]] | [[refractory-celiac]] | [[oats]] | [[research]]

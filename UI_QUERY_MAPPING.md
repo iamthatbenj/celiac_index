@@ -165,8 +165,8 @@ Support educational understanding of treatment candidates.
 Help a user understand a condition at a high level.
 
 ### Example
-- coeliac disease
-- refractory coeliac disease
+- celiac disease
+- refractory celiac disease
 - NCGS
 
 ### Main UI elements

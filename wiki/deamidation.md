@@ -21,14 +21,14 @@ tTG performs two distinct modifications on [[gliadin|gliadin]]:
 | **Deamidation** | Glutamine → glutamate (charge change) | Stronger HLA binding → T cell activation |
 | **Transamidation** | Gliadin cross-linked to tTG itself | New neoepitopes → anti-tTG antibodies (autoimmunity) |
 
-Both contribute to coeliac pathogenesis but through different arms: deamidation drives the T cell response, transamidation drives the B cell/autoantibody response.
+Both contribute to celiac pathogenesis but through different arms: deamidation drives the T cell response, transamidation drives the B cell/autoantibody response.
 
 ## Diagnostic Relevance
 
 The [[ttg-iga-test|TTG IgA test]] detects antibodies against tTG itself (produced through transamidation). A separate test — **deamidated [[gliadin|gliadin]] peptide IgG (DGP IgG)** — directly detects antibodies against deamidated gliadin. DGP IgG is used when [[iga-and-iga-deficiency|IgA deficiency]] makes [[ttg-iga-test|TTG IgA]] testing unreliable.
 
 ## Related Concepts
-[[tissue-transglutaminase]] | [[gliadin]] | [[hla-dq2-dq8]] | [[cd4-t-cells]] | [[autoantibodies-coeliac]] | [[ttg-iga-test]]
+[[tissue-transglutaminase]] | [[gliadin]] | [[hla-dq2-dq8]] | [[cd4-t-cells]] | [[autoantibodies-celiac]] | [[ttg-iga-test]]
 
 ## Referenced In
 [[mechanism]] | [[diagnosis]] | [[glossary]]

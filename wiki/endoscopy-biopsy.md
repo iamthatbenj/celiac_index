@@ -1,8 +1,8 @@
 # Endoscopy and Intestinal Biopsy
 
-> Looking directly at the gut and taking tissue samples — the gold standard for confirming coeliac diagnosis and grading damage.
+> Looking directly at the gut and taking tissue samples — the gold standard for confirming celiac diagnosis and grading damage.
 
-Upper endoscopy (gastroscopy) combined with duodenal biopsy is the confirmatory step in coeliac diagnosis. While [[ttg-iga-test|blood tests]] provide strong indirect evidence, biopsy provides direct histological evidence of intestinal damage graded by the [[marsh-classification]].
+Upper endoscopy (gastroscopy) combined with duodenal biopsy is the confirmatory step in celiac diagnosis. While [[ttg-iga-test|blood tests]] provide strong indirect evidence, biopsy provides direct histological evidence of intestinal damage graded by the [[marsh-classification]].
 
 ## The Procedure
 
@@ -11,11 +11,11 @@ A flexible camera (endoscope) is passed through the mouth, down the oesophagus a
 - The second and third parts of the duodenum
 - Sometimes the jejunum
 
-**Why multiple samples?** Coeliac damage is **patchy** — a single biopsy from a healthy area would produce a false negative. Guidelines recommend 4–6 samples minimum.
+**Why multiple samples?** Celiac damage is **patchy** — a single biopsy from a healthy area would produce a false negative. Guidelines recommend 4–6 samples minimum.
 
 ## What the Endoscopist Sees
 
-Macroscopic (visible) features of active coeliac on endoscopy:
+Macroscopic (visible) features of active celiac on endoscopy:
 - **Scalloping** of duodenal folds (irregular, scalloped edges instead of smooth circular folds)
 - **Fissures** and cracks in the mucosa
 - **Mosaic pattern** — cobblestone-like appearance
@@ -42,13 +42,13 @@ An alternative for patients unable or unwilling to undergo standard upper endosc
 Per **ESPGHAN 2020** paediatric guidelines, biopsy can be avoided in children if:
 1. [[ttg-iga-test|TTG IgA]] ≥10× the upper limit of normal
 2. EMA antibody positive
-3. Symptoms of coeliac present
+3. Symptoms of celiac present
 
 No equivalent no-biopsy pathway exists for adults yet.
 
 ## Repeat Biopsy
 
-Routine repeat biopsy is **not recommended** during follow-up unless symptoms persist. However, repeat biopsy may be warranted to confirm mucosal healing if there's no symptomatic improvement on GFD, or to investigate [[non-responsive-coeliac|NRCD]].
+Routine repeat biopsy is **not recommended** during follow-up unless symptoms persist. However, repeat biopsy may be warranted to confirm mucosal healing if there's no symptomatic improvement on GFD, or to investigate [[non-responsive-celiac|NRCD]].
 
 ## Related Concepts
 [[marsh-classification]] | [[intraepithelial-lymphocytes]] | [[villous-atrophy]] | [[ttg-iga-test]] | [[gluten-challenge]] | [[small-intestine]]

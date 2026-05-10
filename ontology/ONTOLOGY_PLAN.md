@@ -12,7 +12,7 @@ Keep `wiki/` as the human-readable explanatory layer while building a parallel R
 Stable domain entities and abstractions.
 
 Examples:
-- coeliac disease
+- celiac disease
 - gliadin
 - HLA-DQ2/DQ8
 - villous atrophy
@@ -40,8 +40,8 @@ Concrete assertions made by the knowledge base.
 
 Examples:
 - gliadin triggers zonulin release
-- HLA-DQ2 predisposes to coeliac disease
-- TTG IgA is used in diagnosis of coeliac disease
+- HLA-DQ2 predisposes to celiac disease
+- TTG IgA is used in diagnosis of celiac disease
 
 Primary representation:
 - RDF triples in extraction files
@@ -100,10 +100,10 @@ Current namespaces:
 
 The graph should eventually answer questions like:
 - What mechanisms connect gluten exposure to villous atrophy?
-- Which concepts are used to diagnose coeliac disease?
+- Which concepts are used to diagnose celiac disease?
 - Which complications arise downstream of malabsorption?
 - Which therapies target the barrier vs adaptive immunity vs innate immunity?
-- Which concepts belong to disease-boundary differentials rather than core coeliac disease?
+- Which concepts belong to disease-boundary differentials rather than core celiac disease?
 
 ## Near-Term Workflow
 

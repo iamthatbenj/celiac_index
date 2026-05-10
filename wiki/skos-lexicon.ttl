@@ -4,15 +4,15 @@
 
 kb:scheme a skos:ConceptScheme ;
   dcterms:title "Celiac Disease Knowledge Base Lexicon" ;
-  dcterms:description "A SKOS lexicon distilled from the current celiac/coeliac corpus in this repository." ;
+  dcterms:description "A SKOS lexicon distilled from the current celiac/celiac corpus in this repository." ;
   skos:prefLabel "Celiac disease lexicon"@en ;
-  skos:hasTopConcept kb:coeliac-disease, kb:pathogenesis, kb:diagnosis, kb:management, kb:complications, kb:gluten-related-disorders, kb:therapeutics-research .
+  skos:hasTopConcept kb:celiac-disease, kb:pathogenesis, kb:diagnosis, kb:management, kb:complications, kb:gluten-related-disorders, kb:therapeutics-research .
 
-kb:coeliac-disease a skos:Concept ;
+kb:celiac-disease a skos:Concept ;
   skos:inScheme kb:scheme ;
   skos:topConceptOf kb:scheme ;
-  skos:prefLabel "coeliac disease"@en ;
-  skos:altLabel "celiac disease"@en, "coeliac sprue"@en, "gluten enteropathy"@en ;
+  skos:prefLabel "celiac disease"@en ;
+  skos:altLabel "celiac disease"@en, "celiac sprue"@en, "gluten enteropathy"@en ;
   skos:definition "A chronic autoimmune enteropathy triggered by dietary gluten in genetically predisposed individuals."@en ;
   skos:related kb:small-intestine, kb:gluten-free-diet, kb:hla-dq2-dq8 .
 
@@ -35,7 +35,7 @@ kb:management a skos:Concept ;
   skos:topConceptOf kb:scheme ;
   skos:prefLabel "management"@en ;
   skos:definition "Clinical management anchored by a lifelong gluten-free diet plus monitoring for persistence, deficiency, and complications."@en ;
-  skos:narrower kb:gluten-free-diet, kb:non-responsive-coeliac, kb:refractory-coeliac .
+  skos:narrower kb:gluten-free-diet, kb:non-responsive-celiac, kb:refractory-celiac .
 
 kb:complications a skos:Concept ;
   skos:inScheme kb:scheme ;
@@ -62,7 +62,7 @@ kb:small-intestine a skos:Concept ;
   skos:inScheme kb:scheme ;
   skos:prefLabel "small intestine"@en ;
   skos:definition "Primary target organ, especially duodenum and jejunum."@en ;
-  skos:broader kb:coeliac-disease ;
+  skos:broader kb:celiac-disease ;
   skos:related kb:villi, kb:enterocytes, kb:endoscopy-biopsy .
 
 kb:villi a skos:Concept ;
@@ -179,7 +179,7 @@ kb:intraepithelial-lymphocytes a skos:Concept ;
   skos:altLabel "IELs"@en, "IEL"@en ;
   skos:definition "Immune cells embedded in the epithelium; their expansion is an early histological marker."@en ;
   skos:broader kb:pathogenesis ;
-  skos:related kb:il-15, kb:marsh-classification, kb:refractory-coeliac .
+  skos:related kb:il-15, kb:marsh-classification, kb:refractory-celiac .
 
 kb:cytokines a skos:Concept ;
   skos:inScheme kb:scheme ;
@@ -193,7 +193,7 @@ kb:il-15 a skos:Concept ;
   skos:prefLabel "IL-15"@en ;
   skos:definition "Innate immune cytokine central to epithelial stress, IEL activation, and refractory disease."@en ;
   skos:broader kb:cytokines ;
-  skos:related kb:il-15-inhibitors, kb:refractory-coeliac .
+  skos:related kb:il-15-inhibitors, kb:refractory-celiac .
 
 kb:serology a skos:Concept ;
   skos:inScheme kb:scheme ;
@@ -254,7 +254,7 @@ kb:gluten-free-diet a skos:Concept ;
   skos:altLabel "GFD"@en ;
   skos:definition "The only established treatment for celiac disease."@en ;
   skos:broader kb:management ;
-  skos:related kb:non-responsive-coeliac, kb:ttg-iga, kb:oats, kb:cross-contamination .
+  skos:related kb:non-responsive-celiac, kb:ttg-iga, kb:oats, kb:cross-contamination .
 
 kb:cross-contamination a skos:Concept ;
   skos:inScheme kb:scheme ;
@@ -262,7 +262,7 @@ kb:cross-contamination a skos:Concept ;
   skos:altLabel "cross-contact"@en, "hidden gluten exposure"@en ;
   skos:definition "The unintended transfer of gluten into foods that would otherwise be safe, creating a practical exposure risk in the gluten-free diet."@en ;
   skos:broader kb:management ;
-  skos:related kb:gluten-free-diet, kb:oats, kb:non-responsive-coeliac .
+  skos:related kb:gluten-free-diet, kb:oats, kb:non-responsive-celiac .
 
 kb:oats a skos:Concept ;
   skos:inScheme kb:scheme ;
@@ -271,17 +271,17 @@ kb:oats a skos:Concept ;
   skos:definition "A clinically ambiguous grain: often tolerated if pure, but complicated by contamination and avenin immunoreactivity."@en ;
   skos:related kb:prolamins, kb:gluten-free-diet, kb:ncgs .
 
-kb:non-responsive-coeliac a skos:Concept ;
+kb:non-responsive-celiac a skos:Concept ;
   skos:inScheme kb:scheme ;
-  skos:prefLabel "non-responsive coeliac disease"@en ;
+  skos:prefLabel "non-responsive celiac disease"@en ;
   skos:altLabel "NRCD"@en ;
   skos:definition "Persistent symptoms despite an attempted gluten-free diet, usually due to causes other than refractory disease."@en ;
   skos:broader kb:management ;
-  skos:related kb:sibo, kb:refractory-coeliac, kb:gluten-free-diet .
+  skos:related kb:sibo, kb:refractory-celiac, kb:gluten-free-diet .
 
-kb:refractory-coeliac a skos:Concept ;
+kb:refractory-celiac a skos:Concept ;
   skos:inScheme kb:scheme ;
-  skos:prefLabel "refractory coeliac disease"@en ;
+  skos:prefLabel "refractory celiac disease"@en ;
   skos:altLabel "RCD"@en ;
   skos:definition "Persistent villous atrophy and malabsorption despite a strict gluten-free diet."@en ;
   skos:broader kb:management ;
@@ -300,7 +300,7 @@ kb:eatl a skos:Concept ;
   skos:altLabel "EATL"@en ;
   skos:definition "Aggressive intestinal lymphoma associated especially with refractory celiac disease."@en ;
   skos:broader kb:complications ;
-  skos:related kb:refractory-coeliac, kb:il-15 .
+  skos:related kb:refractory-celiac, kb:il-15 .
 
 kb:osteoporosis a skos:Concept ;
   skos:inScheme kb:scheme ;
@@ -332,7 +332,7 @@ kb:gluten-ataxia a skos:Concept ;
 
 kb:ncgs a skos:Concept ;
   skos:inScheme kb:scheme ;
-  skos:prefLabel "non-coeliac gluten sensitivity"@en ;
+  skos:prefLabel "non-celiac gluten sensitivity"@en ;
   skos:altLabel "NCGS"@en ;
   skos:definition "Symptomatic response to gluten without the autoimmune and histological hallmarks of celiac disease."@en ;
   skos:broader kb:gluten-related-disorders ;
@@ -343,7 +343,7 @@ kb:wheat-allergy a skos:Concept ;
   skos:prefLabel "wheat allergy"@en ;
   skos:definition "An allergic, typically IgE-mediated response to wheat that can mimic dietary gluten sensitivity without autoimmune enteropathy."@en ;
   skos:broader kb:gluten-related-disorders ;
-  skos:related kb:ncgs, kb:coeliac-disease .
+  skos:related kb:ncgs, kb:celiac-disease .
 
 kb:sibo a skos:Concept ;
   skos:inScheme kb:scheme ;
@@ -351,7 +351,7 @@ kb:sibo a skos:Concept ;
   skos:altLabel "SIBO"@en ;
   skos:definition "Important mimic and common explanation for persistent symptoms after gluten withdrawal."@en ;
   skos:broader kb:gluten-related-disorders ;
-  skos:related kb:non-responsive-coeliac, kb:malabsorption .
+  skos:related kb:non-responsive-celiac, kb:malabsorption .
 
 kb:glutenases a skos:Concept ;
   skos:inScheme kb:scheme ;
@@ -419,4 +419,4 @@ kb:il-15-inhibitors a skos:Concept ;
   skos:prefLabel "IL-15 inhibitors"@en ;
   skos:definition "Therapeutic approaches targeting the innate IL-15 axis, especially for refractory disease."@en ;
   skos:broader kb:therapeutics-research ;
-  skos:related kb:il-15, kb:refractory-coeliac .
+  skos:related kb:il-15, kb:refractory-celiac .

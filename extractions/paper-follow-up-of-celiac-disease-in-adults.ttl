@@ -12,29 +12,29 @@ src:paper-follow-up-of-celiac-disease-in-adults a dcterms:BibliographicResource 
   dcterms:source <raw/nutrients-15-02048.pdf> ;
   dcterms:description "Review focused on adult celiac follow-up, emphasizing multidisciplinary care, serology/lab monitoring, nutritional follow-up, and 12-24 month intervals for stable patients."@en .
 
-kb:coeliac-disease cel:monitoredBy kb:serology ;
+kb:celiac-disease cel:monitoredBy kb:serology ;
   dcterms:source src:paper-follow-up-of-celiac-disease-in-adults .
 
-kb:coeliac-disease cel:monitoredBy kb:ttg-iga ;
+kb:celiac-disease cel:monitoredBy kb:ttg-iga ;
   dcterms:source src:paper-follow-up-of-celiac-disease-in-adults .
 
-kb:coeliac-disease cel:monitoredBy kb:gluten-free-diet ;
+kb:celiac-disease cel:monitoredBy kb:gluten-free-diet ;
   dcterms:source src:paper-follow-up-of-celiac-disease-in-adults .
 
-kb:coeliac-disease cel:monitoredBy kb:osteoporosis ;
+kb:celiac-disease cel:monitoredBy kb:osteoporosis ;
   dcterms:source src:paper-follow-up-of-celiac-disease-in-adults .
 
-kb:coeliac-disease cel:treatedBy kb:gluten-free-diet ;
+kb:celiac-disease cel:treatedBy kb:gluten-free-diet ;
   dcterms:source src:paper-follow-up-of-celiac-disease-in-adults .
 
-kb:management cel:associatedWith kb:coeliac-disease ;
+kb:management cel:associatedWith kb:celiac-disease ;
   dcterms:source src:paper-follow-up-of-celiac-disease-in-adults .
 
-kb:gluten-free-diet cel:associatedWith kb:coeliac-disease ;
+kb:gluten-free-diet cel:associatedWith kb:celiac-disease ;
   dcterms:source src:paper-follow-up-of-celiac-disease-in-adults .
 
 kb:gluten-free-diet cel:associatedWith kb:malabsorption ;
   dcterms:source src:paper-follow-up-of-celiac-disease-in-adults .
 
-kb:non-responsive-coeliac cel:associatedWith kb:coeliac-disease ;
+kb:non-responsive-celiac cel:associatedWith kb:celiac-disease ;
   dcterms:source src:paper-follow-up-of-celiac-disease-in-adults .

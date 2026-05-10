@@ -9,7 +9,7 @@ src:wiki-management a dcterms:BibliographicResource ;
   dcterms:isPartOf src:wiki-core ;
   dcterms:description "Page-level assertions for treatment, monitoring, persistence, and complications."@en .
 
-kb:coeliac-disease cel:treatedBy kb:gluten-free-diet ;
+kb:celiac-disease cel:treatedBy kb:gluten-free-diet ;
   dcterms:source src:wiki-management .
 
 kb:gluten-free-diet cel:associatedWith kb:oats ;
@@ -18,32 +18,32 @@ kb:gluten-free-diet cel:associatedWith kb:oats ;
 kb:gluten-free-diet cel:monitoredBy kb:ttg-iga ;
   dcterms:source src:wiki-management .
 
-kb:coeliac-disease cel:monitoredBy kb:ttg-iga ;
+kb:celiac-disease cel:monitoredBy kb:ttg-iga ;
   dcterms:source src:wiki-management .
 
-kb:coeliac-disease cel:monitoredBy kb:osteoporosis ;
+kb:celiac-disease cel:monitoredBy kb:osteoporosis ;
   dcterms:source src:wiki-management .
 
-kb:coeliac-disease cel:hasSubtype kb:non-responsive-coeliac ;
+kb:celiac-disease cel:hasSubtype kb:non-responsive-celiac ;
   dcterms:source src:wiki-management .
 
-kb:coeliac-disease cel:hasSubtype kb:refractory-coeliac ;
+kb:celiac-disease cel:hasSubtype kb:refractory-celiac ;
   dcterms:source src:wiki-management .
 
-kb:non-responsive-coeliac cel:associatedWith kb:sibo ;
+kb:non-responsive-celiac cel:associatedWith kb:sibo ;
   dcterms:source src:wiki-management .
 
-kb:refractory-coeliac cel:associatedWith kb:malabsorption ;
+kb:refractory-celiac cel:associatedWith kb:malabsorption ;
   dcterms:source src:wiki-management .
 
-kb:refractory-coeliac cel:associatedWith kb:villous-atrophy ;
+kb:refractory-celiac cel:associatedWith kb:villous-atrophy ;
   dcterms:source src:wiki-management .
 
-kb:refractory-coeliac cel:hasComplication kb:eatl ;
+kb:refractory-celiac cel:hasComplication kb:eatl ;
   dcterms:source src:wiki-management .
 
-kb:coeliac-disease cel:hasComplication kb:eatl ;
+kb:celiac-disease cel:hasComplication kb:eatl ;
   dcterms:source src:wiki-management .
 
-kb:coeliac-disease cel:hasComplication kb:osteoporosis ;
+kb:celiac-disease cel:hasComplication kb:osteoporosis ;
   dcterms:source src:wiki-management .

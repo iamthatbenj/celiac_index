@@ -1,8 +1,8 @@
 # Small Intestine
 
-> The primary site of coeliac disease — a 6-metre tube where almost all nutrient absorption happens, and where the immune attack unfolds.
+> The primary site of celiac disease — a 6-metre tube where almost all nutrient absorption happens, and where the immune attack unfolds.
 
-The small intestine is the middle section of the digestive tract, running between the stomach and the large intestine. At ~6 metres long, it is responsible for the majority of nutrient digestion and absorption. Coeliac disease primarily targets the proximal (upper) portion of the small intestine.
+The small intestine is the middle section of the digestive tract, running between the stomach and the large intestine. At ~6 metres long, it is responsible for the majority of nutrient digestion and absorption. Celiac disease primarily targets the proximal (upper) portion of the small intestine.
 
 ## Three Sections
 
@@ -10,20 +10,20 @@ The small intestine is the middle section of the digestive tract, running betwee
 The first and shortest segment, immediately after the stomach. This is where:
 - Pancreatic enzymes and bile are introduced to digest food
 - Most iron and calcium absorption occurs
-- The immune attack in coeliac disease is most intense
-- [[Endoscopy-biopsy|Biopsies]] for coeliac are taken (beyond the duodenal bulb — the very first segment)
+- The immune attack in celiac disease is most intense
+- [[Endoscopy-biopsy|Biopsies]] for celiac are taken (beyond the duodenal bulb — the very first segment)
 
 **Jejunum** (~2.5 m)
-The middle segment. Site of most carbohydrate, protein, and fat-soluble vitamin absorption. Also heavily affected in active coeliac disease. Alternative [[endoscopy-biopsy|biopsy]] site.
+The middle segment. Site of most carbohydrate, protein, and fat-soluble vitamin absorption. Also heavily affected in active celiac disease. Alternative [[endoscopy-biopsy|biopsy]] site.
 
 **Ileum** (~3.5 m)
-The terminal segment. Absorbs vitamin B12 (with intrinsic factor) and bile salts. Less severely affected in standard coeliac disease, but damaged in severe or longstanding cases.
+The terminal segment. Absorbs vitamin B12 (with intrinsic factor) and bile salts. Less severely affected in standard celiac disease, but damaged in severe or longstanding cases.
 
 ## Why the Duodenum and Jejunum Are Hit Hardest
 
-The proximal small intestine receives the highest concentration of [[gliadin]] from recently digested food — before much dilution or motility has occurred. It also has the highest density of [[hla-dq2-dq8|HLA-DQ2/DQ8]]-bearing immune cells in the lamina propria. The combination of high antigen concentration and immunologically primed tissue makes the proximal gut the epicentre of coeliac damage.
+The proximal small intestine receives the highest concentration of [[gliadin]] from recently digested food — before much dilution or motility has occurred. It also has the highest density of [[hla-dq2-dq8|HLA-DQ2/DQ8]]-bearing immune cells in the lamina propria. The combination of high antigen concentration and immunologically primed tissue makes the proximal gut the epicentre of celiac damage.
 
-## Structure Relevant to Coeliac
+## Structure Relevant to Celiac
 
 - **[[Villi]]** — finger-like projections maximising absorptive surface area; destroyed in [[villous-atrophy]]
 - **[[Crypts of Lieberkühn|Crypts]]** — produce replacement [[enterocytes]]; enlarge in [[crypt-hyperplasia]]

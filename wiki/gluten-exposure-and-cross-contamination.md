@@ -2,11 +2,11 @@
 
 > Not all gluten risk is equal. The practical challenge is to avoid clinically meaningful exposure without turning the diet into a state of total hypervigilance.
 
-For people with coeliac disease, a strict [[gluten-free-diet]] means more than avoiding wheat, barley, and rye directly. It also means reducing **cross-contamination** or **cross-contact** — the unintended transfer of gluten into foods that would otherwise be safe.
+For people with celiac disease, a strict [[gluten-free-diet]] means more than avoiding wheat, barley, and rye directly. It also means reducing **cross-contamination** or **cross-contact** — the unintended transfer of gluten into foods that would otherwise be safe.
 
 ## Why This Matters
 
-Cross-contamination is one of the most common explanations for persistent symptoms in [[non-responsive-coeliac|non-responsive coeliac disease]]. But anxiety about contamination can also become excessive, narrowing food choices, increasing social isolation, and making the diet much harder to live with.
+Cross-contamination is one of the most common explanations for persistent symptoms in [[non-responsive-celiac|non-responsive celiac disease]]. But anxiety about contamination can also become excessive, narrowing food choices, increasing social isolation, and making the diet much harder to live with.
 
 The practical goal is not paranoia; it is **risk calibration**.
 
@@ -71,10 +71,10 @@ Instead of teaching the diet as “everything is equally dangerous,” it may be
 
 ## Relationship to Follow-Up
 
-If symptoms persist, cross-contamination should be considered early — but not as the only explanation. It belongs inside the broader [[non-responsive-coeliac|NRCD]] workup rather than replacing it.
+If symptoms persist, cross-contamination should be considered early — but not as the only explanation. It belongs inside the broader [[non-responsive-celiac|NRCD]] workup rather than replacing it.
 
 ## Related Concepts
-[[gluten-free-diet]] | [[management]] | [[non-responsive-coeliac]] | [[oats]] | [[follow-up-after-diagnosis]]
+[[gluten-free-diet]] | [[management]] | [[non-responsive-celiac]] | [[oats]] | [[follow-up-after-diagnosis]]
 
 ## Source Basis
 Current synthesis incorporates `raw/1-s2.0-S2405457725031602-main.pdf` (*Understanding cross-contamination in a gluten-free diet: A scoping review*, 2026).

@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-what-is-new-in-the-management-of-celiac-disease a dcterms:BibliographicResource ;
+  dcterms:title "What is new in the management of celiac disease?"@en ;
+  dcterms:creator "Mohamed G. Shiha; David S. Sanders"@en ;
+  dcterms:date "2025"^^xsd:gYear ;
+  dcterms:identifier "doi:10.1016/j.ejim.2025.01.028"@en ;
+  dcterms:source <raw/PIIS095362052500038X.pdf> ;
+  dcterms:description "Invited review on modern celiac disease management, including persistent symptoms, monitoring limits of serology, and multidisciplinary care."@en .
+
+kb:celiac-disease cel:treatedBy kb:gluten-free-diet ;
+  dcterms:source src:paper-what-is-new-in-the-management-of-celiac-disease .
+
+kb:celiac-disease cel:monitoredBy kb:ttg-iga ;
+  dcterms:source src:paper-what-is-new-in-the-management-of-celiac-disease .
+
+kb:celiac-disease cel:monitoredBy kb:serology ;
+  dcterms:source src:paper-what-is-new-in-the-management-of-celiac-disease .
+
+kb:celiac-disease cel:hasComplication kb:osteoporosis ;
+  dcterms:source src:paper-what-is-new-in-the-management-of-celiac-disease .
+
+kb:celiac-disease cel:associatedWith kb:non-responsive-celiac ;
+  dcterms:source src:paper-what-is-new-in-the-management-of-celiac-disease .
+
+kb:celiac-disease cel:associatedWith kb:refractory-celiac ;
+  dcterms:source src:paper-what-is-new-in-the-management-of-celiac-disease .

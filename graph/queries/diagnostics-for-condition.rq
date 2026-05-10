@@ -4,11 +4,11 @@ PREFIX cel: <https://benjosefson.net/ontology/celiac/>
 PREFIX kb: <https://benjosefson.net/kb/celiac/>
 
 # Educational use: "How is this condition diagnosed and monitored?"
-# Default is coeliac disease.
+# Default is celiac disease.
 
 SELECT DISTINCT ?relation ?method ?methodLabel ?sourceTitle ?identifier
 WHERE {
-  VALUES ?condition { kb:coeliac-disease }
+  VALUES ?condition { kb:celiac-disease }
 
   {
     ?condition cel:diagnosedBy ?method ;

@@ -12,7 +12,7 @@ src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease a dcterms:Bib
   dcterms:source <raw/nutrients-12-02095.pdf> ;
   dcterms:description "Review paper extraction focused on gluten-degrading enzymes as adjunctive therapy for celiac disease."@en .
 
-kb:glutenases cel:associatedWith kb:coeliac-disease ;
+kb:glutenases cel:associatedWith kb:celiac-disease ;
   dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease .
 
 kb:glutenases cel:targets kb:prolamins ;
@@ -42,8 +42,8 @@ kb:kuma030 cel:associatedWith kb:glutenases ;
   dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease ;
   cel:targets kb:gliadin .
 
-kb:coeliac-disease cel:treatedBy kb:gluten-free-diet ;
+kb:celiac-disease cel:treatedBy kb:gluten-free-diet ;
   dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease .
 
-kb:coeliac-disease cel:associatedWith kb:glutenases ;
+kb:celiac-disease cel:associatedWith kb:glutenases ;
   dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease .

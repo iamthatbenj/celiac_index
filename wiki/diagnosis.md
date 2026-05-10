@@ -8,14 +8,14 @@ Diagnosis is based on **symptoms + blood tests + intestinal [[endoscopy-biopsy|b
 - Patient must be **eating gluten** (at least several weeks prior)
 - Those already on GFD must undergo a **[[gluten-challenge|gluten challenge]]** (>10g/day for 3 months, or until TG2 IgA becomes positive) before testing is reliable
 
-## Step 1: Blood Tests ([[coeliac-serology|Serology]])
+## Step 1: Blood Tests ([[celiac-serology|Serology]])
 
 ### First-Line: TTG IgA
 **Tissue transglutaminase IgA ([[ttg-iga-test|TTG IgA]] / TG2 IgA)**
 - [[glossary#Sensitivity vs specificity|Sensitivity]]: 92.8% | [[glossary#Sensitivity vs specificity|Specificity]]: 97.9%
 - Cost-efficient, widely available
 - Severity of intestinal damage correlates with [[ttg-iga-test|TTG IgA]] levels
-- **Test simultaneously for [[glossary#IgA deficiency|IgA deficiency]]** — more common in coeliac (~1 in 40 patients vs ~1 in 500 general pop)
+- **Test simultaneously for [[glossary#IgA deficiency|IgA deficiency]]** — more common in celiac (~1 in 40 patients vs ~1 in 500 general pop)
 
 ### If IgA Deficient: IgG-Based Tests
 - **DGP IgG** (deamidated [[gliadin|gliadin]] peptide)
@@ -35,7 +35,7 @@ Diagnosis is based on **symptoms + blood tests + intestinal [[endoscopy-biopsy|b
 
 ### Paediatric Shortcut ([[glossary#ESPGHAN|ESPGHAN]] 2020)
 Biopsy can be **avoided in children** if all three are present:
-1. Symptoms of coeliac disease
+1. Symptoms of celiac disease
 2. [[ttg-iga-test|TTG IgA]] ≥10× upper normal limit
 3. Positive EMA antibody
 
@@ -58,18 +58,18 @@ Biopsy can be **avoided in children** if all three are present:
 | 3b (destructive) | Yes | Yes | Moderate |
 | 3c (destructive) | Yes | Yes | Complete |
 
-> Note: These histological features are not exclusive to coeliac — context (serology, clinical) is required.
+> Note: These histological features are not exclusive to celiac — context (serology, clinical) is required.
 
 ## Step 3: Genetic Testing (Optional)
 
 **[[hla-dq2-dq8|HLA-DQ2]] / [[hla-dq2-dq8|HLA-DQ8]] typing**
 - Not needed for routine diagnosis
-- Useful to **rule out** coeliac when borderline results ([[glossary#Negative predictive value|high negative predictive value]] — if neither DQ2 nor DQ8, coeliac is very unlikely)
+- Useful to **rule out** celiac when borderline results ([[glossary#Negative predictive value|high negative predictive value]] — if neither DQ2 nor DQ8, celiac is very unlikely)
 - Helps decide whether to perform [[gluten-challenge|gluten challenge]] in those already on GFD
 
 ## Differential Diagnosis
 
-Conditions that can mimic coeliac disease histologically or serologically:
+Conditions that can mimic celiac disease histologically or serologically:
 
 | Mimics with villous atrophy / elevated IELs | Positive blood tests without villous atrophy |
 |---|---|
@@ -85,10 +85,10 @@ Conditions that can mimic coeliac disease histologically or serologically:
 | [[glossary#SIBO (Small intestinal bacterial overgrowth)\|SIBO]], collagenous sprue | |
 | [[glossary#CVID\|CVID]], autoimmune enteropathy | |
 
-### Non-Coeliac Gluten Sensitivity (NCGS)
+### Non-Celiac Gluten Sensitivity (NCGS)
 - Intestinal + extraintestinal symptoms triggered by gluten
-- Faster onset and offset than coeliac
-- Diagnosed by **exclusion**: rule out coeliac and wheat allergy, then confirm resolution on GFD
+- Faster onset and offset than celiac
+- Diagnosed by **exclusion**: rule out celiac and wheat allergy, then confirm resolution on GFD
 - No autoimmune markers; no [[villous-atrophy|villous atrophy]]
 
 ## [[glossary#NICE|NICE]] Testing Indications
@@ -102,7 +102,7 @@ Conditions that can mimic coeliac disease histologically or serologically:
 - Type 1 diabetes (at diagnosis)
 - Autoimmune thyroid disease (at diagnosis)
 - [[glossary#IBS|IBS]] in adults
-- First-degree relatives of coeliac patients
+- First-degree relatives of celiac patients
 
 **Considered:**
 - Metabolic bone disease

@@ -24,11 +24,11 @@
 | [[research_plan]] | Structured plan to fill research gaps — 8 priority areas, search queries, sources to acquire | glutenases, immunotherapy, IL-15, HLA blocking, RCD, microbiome |
 | [[glossary]] | Plain-English definitions for key terms, biology concepts, and full acronym table | HLA, IEL, tTG, EATL, SIBO, FODMAP, villi, cytokines, serology |
 | [[skos-lexicon]] | Human-readable summary of the concept scheme extracted from the current corpus | SKOS, lexicon, ontology, concept clusters |
-| [[coeliac-serology]] | Consolidated view of the antibody-testing layer in diagnosis and monitoring | serology, TTG IgA, EMA, DGP, IgA deficiency |
+| [[celiac-serology]] | Consolidated view of the antibody-testing layer in diagnosis and monitoring | serology, TTG IgA, EMA, DGP, IgA deficiency |
 | [[antigen-presentation]] | Bridge page for APC / MHC II / HLA-DQ / CD4 T-cell logic | antigen presentation, HLA-DQ2/DQ8, epitopes, T cells |
-| [[gluten-related-disorders]] | Boundary map of coeliac disease versus adjacent gluten-related entities and mimics | NCGS, wheat allergy, dermatitis herpetiformis, gluten ataxia, SIBO |
-| [[oats]] | Dedicated synthesis page for the oats question in coeliac disease | avenin, contamination, tolerance, GFD |
-| [[wheat-allergy]] | Differential page distinguishing allergic wheat reactions from coeliac disease | IgE, allergy, differential diagnosis |
+| [[gluten-related-disorders]] | Boundary map of celiac disease versus adjacent gluten-related entities and mimics | NCGS, wheat allergy, dermatitis herpetiformis, gluten ataxia, SIBO |
+| [[oats]] | Dedicated synthesis page for the oats question in celiac disease | avenin, contamination, tolerance, GFD |
+| [[wheat-allergy]] | Differential page distinguishing allergic wheat reactions from celiac disease | IgE, allergy, differential diagnosis |
 | [[follow-up-after-diagnosis]] | Practical synthesis page for what to monitor, who should follow, and how recovery is assessed after diagnosis | follow-up, serology, dietitian, quality of life, DEXA |
 | [[gluten-exposure-and-cross-contamination]] | Practical synthesis page for calibrating contamination risk without drifting into hypervigilance | contamination, thresholds, restaurants, oats, GFD |
 
@@ -40,7 +40,7 @@
 | Page | Core Idea |
 |---|---|
 | [[small-intestine]] | Anatomy of the three segments; why duodenum/jejunum are hit hardest |
-| [[villi]] | Finger-like projections; the absorptive surface destroyed in coeliac |
+| [[villi]] | Finger-like projections; the absorptive surface destroyed in celiac |
 | [[enterocytes]] | The absorptive cells; brush border; rapid turnover; role in gliadin processing |
 | [[villous-atrophy]] | The central structural damage; graded by Marsh; drives malabsorption |
 | [[crypt-hyperplasia]] | The gut's failed repair attempt; elongated crypts |
@@ -63,17 +63,17 @@
 | [[hla-dq2-dq8]] | The genetic lock; necessary but not sufficient; 40% of population carries these |
 | [[cd4-t-cells]] | The commanders of the immune attack; activated by HLA-gluten complex |
 | [[il-15]] | Innate immune alarm; drives IEL proliferation; central to RCD type 2 |
-| [[cytokines-coeliac]] | IFN-γ, IL-15, IL-21 etc.; the chemical signals coordinating damage |
+| [[cytokines-celiac]] | IFN-γ, IL-15, IL-21 etc.; the chemical signals coordinating damage |
 | [[intraepithelial-lymphocytes]] | Immune sentinels in the epithelium; earliest histological marker |
-| [[autoantibodies-coeliac]] | Anti-tTG antibodies; both disease driver and diagnostic marker |
-| [[iga-and-iga-deficiency]] | Why coeliac tests use IgA; why IgA deficiency causes false negatives |
+| [[autoantibodies-celiac]] | Anti-tTG antibodies; both disease driver and diagnostic marker |
+| [[iga-and-iga-deficiency]] | Why celiac tests use IgA; why IgA deficiency causes false negatives |
 | [[antigen-presentation]] | The adaptive bridge from deamidated gluten peptide to CD4+ T-cell activation |
 
 ### Diagnosis
 | Page | Core Idea |
 |---|---|
 | [[ttg-iga-test]] | First-line blood test; 92.8% sensitivity; correlates with disease activity |
-| [[coeliac-serology]] | The overall antibody-testing logic tying TTG IgA, EMA, DGP, and IgA deficiency together |
+| [[celiac-serology]] | The overall antibody-testing logic tying TTG IgA, EMA, DGP, and IgA deficiency together |
 | [[marsh-classification]] | 0–3c histological grading scale for biopsy damage |
 | [[endoscopy-biopsy]] | Procedure; why multiple samples; endoscopic features; capsule alternative |
 | [[gluten-challenge]] | Re-introducing gluten before testing; when it's needed; protocol |
@@ -84,27 +84,27 @@
 | [[gluten-free-diet]] | The only proven treatment; what to eliminate; cross-contamination; recovery timeline |
 | [[follow-up-after-diagnosis]] | The practical bridge from diagnosis to monitoring, recovery, and escalation if symptoms persist |
 | [[oats]] | The special-case grain: often tolerated if pure, but biologically and practically ambiguous |
-| [[non-responsive-coeliac]] | Symptoms persist on GFD; usually SIBO/FODMAP/inadvertent gluten, not RCD |
-| [[refractory-coeliac]] | True treatment failure; type 1 vs type 2; aberrant IELs; EATL risk |
+| [[non-responsive-celiac]] | Symptoms persist on GFD; usually SIBO/FODMAP/inadvertent gluten, not RCD |
+| [[refractory-celiac]] | True treatment failure; type 1 vs type 2; aberrant IELs; EATL risk |
 
 ### Complications
 | Page | Core Idea |
 |---|---|
 | [[eatl]] | The most feared cancer complication; pre-malignant continuum from RCD type 2 |
 | [[dermatitis-herpetiformis]] | Skin form of gluten sensitivity; IgA deposits; pathognomonic |
-| [[osteoporosis-coeliac]] | Multiple mechanisms of bone loss; often silent; DEXA monitoring |
-| [[coeliac-hepatitis]] | Mildly elevated liver enzymes; resolves on GFD |
-| [[peripheral-neuropathy-coeliac]] | Nerve damage from deficiency + autoimmunity |
+| [[osteoporosis-celiac]] | Multiple mechanisms of bone loss; often silent; DEXA monitoring |
+| [[celiac-hepatitis]] | Mildly elevated liver enzymes; resolves on GFD |
+| [[peripheral-neuropathy-celiac]] | Nerve damage from deficiency + autoimmunity |
 | [[gluten-ataxia]] | Cerebellar autoimmune damage from anti-TG6 antibodies |
 | [[iron-deficiency-anaemia]] | Most common extraintestinal presentation; frequently the only clue |
 
 ### Related Conditions
 | Page | Core Idea |
 |---|---|
-| [[gluten-related-disorders]] | Hub page for coeliac-adjacent gluten entities and important mimics |
-| [[ncgs]] | Gluten symptoms without coeliac markers; faster onset/offset; mechanism unclear |
-| [[wheat-allergy]] | Allergic wheat reaction distinct from autoimmune coeliac disease |
-| [[sibo]] | Bacterial overgrowth mimicking coeliac; most common cause of NRCD after unintentional ingestion |
+| [[gluten-related-disorders]] | Hub page for celiac-adjacent gluten entities and important mimics |
+| [[ncgs]] | Gluten symptoms without celiac markers; faster onset/offset; mechanism unclear |
+| [[wheat-allergy]] | Allergic wheat reaction distinct from autoimmune celiac disease |
+| [[sibo]] | Bacterial overgrowth mimicking celiac; most common cause of NRCD after unintentional ingestion |
 
 ### Emerging Treatments
 | Page | Core Idea |
@@ -120,7 +120,7 @@
 
 | File | Type | Coverage |
 |---|---|---|
-| `raw/Coeliac_disease.pdf` | Wikipedia article (PDF) | Comprehensive overview: all major topics |
+| `raw/Celiac_disease.pdf` | Wikipedia article (PDF) | Comprehensive overview: all major topics |
 
 ---
 
@@ -148,10 +148,10 @@ NRCD → RCD (Type 1 / Type 2)
 
 ## Open Questions / Gaps
 
-- What is the current standard of care for [[refractory-coeliac|refractory coeliac disease]] beyond GFD?
+- What is the current standard of care for [[refractory-celiac|refractory celiac disease]] beyond GFD?
 - What is the latest status of [[larazotide-acetate|larazotide acetate]] and glutenase clinical trials?
-- Are there subpopulations with coeliac disease who respond to treatments other than GFD?
-- What is the evidence on oats safety in coeliac disease?
+- Are there subpopulations with celiac disease who respond to treatments other than GFD?
+- What is the evidence on oats safety in celiac disease?
 - How does gut microbiome composition modulate disease onset and severity?
 
 *(Add more sources to `raw/` to address these)*

@@ -5,7 +5,7 @@
 
 src:test-extraction-01 a dcterms:BibliographicResource ;
   dcterms:title "Test extraction 01 from current wiki"@en ;
-  dcterms:source <wiki/coeliac-serology.md> ;
+  dcterms:source <wiki/celiac-serology.md> ;
   dcterms:description "Small test extraction to validate the paper-extraction pattern against an existing wiki page."@en .
 
 kb:serology cel:usesBiomarker kb:ttg-iga ;

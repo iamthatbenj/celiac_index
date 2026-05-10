@@ -1,8 +1,8 @@
 # Gluten-Free Diet (GFD)
 
-> The only proven treatment for coeliac disease — lifelong elimination of wheat, barley, rye, and their derivatives.
+> The only proven treatment for celiac disease — lifelong elimination of wheat, barley, rye, and their derivatives.
 
-The gluten-free diet is the sole currently approved treatment for coeliac disease. It works by removing the environmental trigger — [[prolamins]] in gluten-containing grains — so the immune response has nothing to react to. Symptoms can improve within days; [[villous-atrophy]] takes months to years to fully heal.
+The gluten-free diet is the sole currently approved treatment for celiac disease. It works by removing the environmental trigger — [[prolamins]] in gluten-containing grains — so the immune response has nothing to react to. Symptoms can improve within days; [[villous-atrophy]] takes months to years to fully heal.
 
 ## What to Eliminate
 
@@ -61,14 +61,14 @@ Dietitian referral is recommended at diagnosis. Many patients also need suppleme
 - **Days:** Symptoms often improve
 - **Weeks–months:** [[ttg-iga-test|TTG IgA antibodies]] fall
 - **Months–years:** [[villous-atrophy]] heals (slower in adults, faster in children)
-- Bone density recovery ([[osteoporosis-coeliac]]) takes years
+- Bone density recovery ([[osteoporosis-celiac]]) takes years
 
 ## When It Doesn't Work
 
-~20–40% experience [[non-responsive-coeliac|non-responsive coeliac disease (NRCD)]] — persistent symptoms despite ≥6–12 months on GFD. Usually caused by inadvertent gluten ingestion or a concurrent condition ([[sibo]], [[fodmap|FODMAP intolerance]], etc.), not true treatment failure. True failure (persistent [[villous-atrophy]]) = [[refractory-coeliac]].
+~20–40% experience [[non-responsive-celiac|non-responsive celiac disease (NRCD)]] — persistent symptoms despite ≥6–12 months on GFD. Usually caused by inadvertent gluten ingestion or a concurrent condition ([[sibo]], [[fodmap|FODMAP intolerance]], etc.), not true treatment failure. True failure (persistent [[villous-atrophy]]) = [[refractory-celiac]].
 
 ## Related Concepts
-[[prolamins]] | [[gliadin]] | [[malabsorption]] | [[villous-atrophy]] | [[non-responsive-coeliac]] | [[refractory-coeliac]] | [[sibo]] | [[osteoporosis-coeliac]]
+[[prolamins]] | [[gliadin]] | [[malabsorption]] | [[villous-atrophy]] | [[non-responsive-celiac]] | [[refractory-celiac]] | [[sibo]] | [[osteoporosis-celiac]]
 
 ## Source Basis
 Current synthesis incorporates:

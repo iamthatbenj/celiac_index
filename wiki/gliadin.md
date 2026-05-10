@@ -1,8 +1,8 @@
 # Gliadin
 
-> The main villain in wheat — the prolamin fraction that drives the coeliac immune response.
+> The main villain in wheat — the prolamin fraction that drives the celiac immune response.
 
-Gliadin is one of the two major protein fractions in wheat gluten (the other being glutenin). It belongs to the [[prolamins]] family — storage proteins rich in proline and glutamine. Gliadin is the fraction most responsible for triggering coeliac disease because it contains the specific peptide sequences that resist digestion, cross the gut barrier, and provoke the strongest immune responses.
+Gliadin is one of the two major protein fractions in wheat gluten (the other being glutenin). It belongs to the [[prolamins]] family — storage proteins rich in proline and glutamine. Gliadin is the fraction most responsible for triggering celiac disease because it contains the specific peptide sequences that resist digestion, cross the gut barrier, and provoke the strongest immune responses.
 
 ## Structure: Why It Survives Digestion
 
@@ -20,7 +20,7 @@ Two gliadin-derived peptide fragments are especially well-characterised:
 
 **Alpha-2 gliadin p31–43 / p31–49**
 - Shorter fragment; activates the [[il-15|innate immune pathway]]
-- Independent of [[hla-dq2-dq8]] — relevant for patients without typical HLA types and for [[refractory-coeliac|RCD]]
+- Independent of [[hla-dq2-dq8]] — relevant for patients without typical HLA types and for [[refractory-celiac|RCD]]
 
 ## Modification by tTG
 

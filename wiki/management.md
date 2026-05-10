@@ -1,6 +1,6 @@
 # Management
 
-The **only current treatment** for coeliac disease is a **lifelong [[gluten-free-diet|gluten-free diet]] (GFD)**. There are no approved medications that cure or replace dietary treatment.
+The **only current treatment** for celiac disease is a **lifelong [[gluten-free-diet|gluten-free diet]] (GFD)**. There are no approved medications that cure or replace dietary treatment.
 
 ## Gluten-Free Diet (GFD)
 
@@ -52,17 +52,17 @@ Many patients need supplementation at diagnosis due to accumulated deficiencies:
 
 ### What to Monitor
 - Symptom control and GFD adherence
-- **[[ttg-iga-test|TTG IgA]]** and related [[coeliac-serology|serology]] — rising levels suggest gluten exposure (though negative TTG ≠ perfect adherence)
+- **[[ttg-iga-test|TTG IgA]]** and related [[celiac-serology|serology]] — rising levels suggest gluten exposure (though negative TTG ≠ perfect adherence)
 - Complete blood count, iron panel, liver enzymes, thyroid, vitamin D, and other micronutrients as indicated
-- **[[glossary#DEXA scan|DEXA scan]]** — bone mineral density ([[osteoporosis-coeliac|osteoporosis]] risk)
+- **[[glossary#DEXA scan|DEXA scan]]** — bone mineral density ([[osteoporosis-celiac|osteoporosis]] risk)
 - Comorbid autoimmune disease surveillance
 - Quality of life, social/psychological burden, and whether ongoing specialist dietitian input is needed
 
 ### Vaccinations
-- **Pneumococcal vaccination** recommended (increased pneumonia risk in coeliac disease)
+- **Pneumococcal vaccination** recommended (increased pneumonia risk in celiac disease)
 - Routine vaccination schedule maintained
 
-## Non-Responsive Coeliac Disease (NRCD)
+## Non-Responsive Celiac Disease (NRCD)
 
 ~20–40% of patients experience persistent symptoms despite GFD for ≥6–12 months.
 
@@ -79,9 +79,9 @@ Many patients need supplementation at diagnosis due to accumulated deficiencies:
 - Lactose intolerance
 - Inflammatory bowel disease
 
-## Refractory Coeliac Disease (RCD)
+## Refractory Celiac Disease (RCD)
 
-~1.5% of coeliac patients. Persistent [[malabsorption|malabsorption]] + [[villous-atrophy|villous atrophy]] despite ≥12 months strict GFD after exclusion of other causes.
+~1.5% of celiac patients. Persistent [[malabsorption|malabsorption]] + [[villous-atrophy|villous atrophy]] despite ≥12 months strict GFD after exclusion of other causes.
 
 | | Type 1 RCD | Type 2 RCD |
 |---|---|---|
@@ -101,7 +101,7 @@ Many patients need supplementation at diagnosis due to accumulated deficiencies:
 Current synthesis incorporates:
 - `raw/1-s2.0-S0016508524003603-main.pdf` (*Advances in Nonresponsive and Refractory Celiac Disease*, 2024), especially for recovery timelines, persistent villous atrophy, and modern NRCD/RCD framing
 - `raw/nutrients-15-02048.pdf` (*Follow-Up of Celiac Disease in Adults: “When, What, Who, and Where”*, 2023), especially for practical follow-up goals, multidisciplinary care, and 12–24 month review intervals
-- `raw/PIIS095362052500038X.pdf` (*What is new in the management of coeliac disease?*, 2025), especially for the limits of serology, persistent symptoms, and multidisciplinary management
+- `raw/PIIS095362052500038X.pdf` (*What is new in the management of celiac disease?*, 2025), especially for the limits of serology, persistent symptoms, and multidisciplinary management
 - `raw/1-s2.0-S2405457725031602-main.pdf` (*Understanding cross-contamination in a gluten-free diet: A scoping review*, 2026), especially for practical contamination risk framing
 - `raw/jcm-14-04848-v3.pdf` (*Micronutrient Deficiencies Associated with a Gluten-Free Diet...*, 2025), especially for persistent nutritional risk despite treatment
 - `raw/nutrients-17-03530.pdf` (*High-Quality Nutritional and Medical Care in Celiac Disease Follow-Up*, 2025), especially for nutritional quality, psychosocial burden, and preventive care

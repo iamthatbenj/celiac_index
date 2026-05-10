@@ -1,8 +1,8 @@
-# Refractory Coeliac Disease (RCD)
+# Refractory Celiac Disease (RCD)
 
-> When the diet stops working — persistent gut destruction despite a strict gluten-free diet, affecting ~1.5% of coeliac patients.
+> When the diet stops working — persistent gut destruction despite a strict gluten-free diet, affecting ~1.5% of celiac patients.
 
-Refractory coeliac disease is defined as the persistence of histological [[villous-atrophy]] (confirmed by [[endoscopy-biopsy|biopsy]]) and ongoing nutritional or symptomatic disease despite strict adherence to a [[gluten-free-diet]] for **at least 12 months**, after excluding other causes. It is a rare but serious complication with high morbidity and mortality.
+Refractory celiac disease is defined as the persistence of histological [[villous-atrophy]] (confirmed by [[endoscopy-biopsy|biopsy]]) and ongoing nutritional or symptomatic disease despite strict adherence to a [[gluten-free-diet]] for **at least 12 months**, after excluding other causes. It is a rare but serious complication with high morbidity and mortality.
 
 ## Two Distinct Subtypes
 
@@ -28,7 +28,7 @@ RCD type 2 is driven by [[il-15]] and is now best thought of as a **low-grade in
 
 ## Distinguishing RCD from NRCD
 
-Before diagnosing RCD, all causes of [[non-responsive-coeliac|non-responsive coeliac disease (NRCD)]] must be excluded:
+Before diagnosing RCD, all causes of [[non-responsive-celiac|non-responsive celiac disease (NRCD)]] must be excluded:
 - Unintentional gluten ingestion
 - [[SIBO]], giardiasis, pancreatic insufficiency
 - Microscopic colitis, Crohn's disease
@@ -51,7 +51,7 @@ Before diagnosing RCD, all causes of [[non-responsive-coeliac|non-responsive coe
 - JAK inhibitors are under investigation because many RCD type 2 lesions activate the JAK/STAT pathway
 
 ## Related Concepts
-[[intraepithelial-lymphocytes]] | [[il-15]] | [[eatl]] | [[villous-atrophy]] | [[non-responsive-coeliac]] | [[gluten-free-diet]] | [[il-15-inhibitors]] | [[marsh-classification]]
+[[intraepithelial-lymphocytes]] | [[il-15]] | [[eatl]] | [[villous-atrophy]] | [[non-responsive-celiac]] | [[gluten-free-diet]] | [[il-15-inhibitors]] | [[marsh-classification]]
 
 ## Source Basis
 Current synthesis incorporates:

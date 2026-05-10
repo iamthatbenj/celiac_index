@@ -15,7 +15,7 @@ src:paper-safety-of-adding-oats-to-a-gluten-free-diet a dcterms:BibliographicRes
 kb:oats cel:associatedWith kb:gluten-free-diet ;
   dcterms:source src:paper-safety-of-adding-oats-to-a-gluten-free-diet .
 
-kb:oats cel:associatedWith kb:coeliac-disease ;
+kb:oats cel:associatedWith kb:celiac-disease ;
   dcterms:source src:paper-safety-of-adding-oats-to-a-gluten-free-diet .
 
 kb:oats cel:associatedWith kb:prolamins ;

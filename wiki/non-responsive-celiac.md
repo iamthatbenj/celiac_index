@@ -1,12 +1,12 @@
-# Non-Responsive Coeliac Disease (NRCD)
+# Non-Responsive Celiac Disease (NRCD)
 
 > Persistent symptoms on a gluten-free diet — almost always due to something other than the diet failing.
 
-Non-responsive coeliac disease (NRCD) is defined as the persistence or re-emergence of symptoms or signs of coeliac disease despite adherence to a [[gluten-free-diet]] for at least 6–12 months. It affects **20–40%** of coeliac patients at some point — though published adult estimates span roughly **7–50%** depending on the cohort and definition used.
+Non-responsive celiac disease (NRCD) is defined as the persistence or re-emergence of symptoms or signs of celiac disease despite adherence to a [[gluten-free-diet]] for at least 6–12 months. It affects **20–40%** of celiac patients at some point — though published adult estimates span roughly **7–50%** depending on the cohort and definition used.
 
 ## The Critical Distinction: NRCD ≠ RCD
 
-NRCD is a **symptom pattern**, not a diagnosis. The vast majority of NRCD is NOT [[refractory-coeliac|refractory coeliac disease (RCD)]]. RCD requires persistent histological damage ([[villous-atrophy]] on [[endoscopy-biopsy|biopsy]]) after ≥12 months strict GFD — a much narrower and more serious category.
+NRCD is a **symptom pattern**, not a diagnosis. The vast majority of NRCD is NOT [[refractory-celiac|refractory celiac disease (RCD)]]. RCD requires persistent histological damage ([[villous-atrophy]] on [[endoscopy-biopsy|biopsy]]) after ≥12 months strict GFD — a much narrower and more serious category.
 
 Most NRCD resolves once the true underlying cause is identified and addressed.
 
@@ -22,11 +22,11 @@ Most NRCD resolves once the true underlying cause is identified and addressed.
 - Treated with antibiotics (rifaximin); symptoms resolve independent of GFD
 
 **3. [[FODMAP|FODMAP intolerance]]**
-- Fermentable carbohydrates cause gas and diarrhoea — symptoms identical to active coeliac
+- Fermentable carbohydrates cause gas and diarrhoea — symptoms identical to active celiac
 - Requires a low-FODMAP diet as an additional intervention alongside GFD
 
 **4. Microscopic colitis**
-- Coexists with coeliac; causes watery diarrhoea despite normal colonoscopy
+- Coexists with celiac; causes watery diarrhoea despite normal colonoscopy
 - Requires separate treatment (budesonide)
 
 **5. Lactose intolerance**
@@ -38,13 +38,13 @@ Most NRCD resolves once the true underlying cause is identified and addressed.
 - Treated with enzyme replacement
 
 **7. Irritable bowel syndrome (IBS)**
-- Functional gut disorder that can coexist with coeliac; often improves on GFD but may persist
+- Functional gut disorder that can coexist with celiac; often improves on GFD but may persist
 - Managed with low-FODMAP, gut-directed therapies
 
 **8. Fructose intolerance, disaccharide intolerance**
 - Similar presentation to FODMAP; dietary modification needed
 
-**9. Other conditions:** Crohn's disease, giardiasis, [[refractory-coeliac|RCD]]
+**9. Other conditions:** Crohn's disease, giardiasis, [[refractory-celiac|RCD]]
 
 ## Investigation Approach
 
@@ -53,11 +53,11 @@ When NRCD is identified:
 2. Confirm GFD adherence with expert dietitian review; [[ttg-iga-test|TTG IgA]] is helpful but does **not** reliably exclude low-level gluten exposure
 3. Consider newer objective adherence tools such as urine or stool gluten immunogenic peptide (GIP) testing when available
 4. Repeat [[endoscopy-biopsy|biopsy]] if symptoms are significant or persistent to check for persistent [[villous-atrophy]]
-5. If [[villous-atrophy|villous atrophy]] persists → investigate for [[refractory-coeliac|RCD]] and other serious complications
+5. If [[villous-atrophy|villous atrophy]] persists → investigate for [[refractory-celiac|RCD]] and other serious complications
 6. If no [[villous-atrophy|villous atrophy]] → investigate for [[sibo|SIBO]], FODMAP, microscopic colitis, pancreatic insufficiency, lactose intolerance, etc.
 
 ## Related Concepts
-[[gluten-free-diet]] | [[refractory-coeliac]] | [[sibo]] | [[villous-atrophy]] | [[ttg-iga-test]] | [[endoscopy-biopsy]] | [[marsh-classification]]
+[[gluten-free-diet]] | [[refractory-celiac]] | [[sibo]] | [[villous-atrophy]] | [[ttg-iga-test]] | [[endoscopy-biopsy]] | [[marsh-classification]]
 
 ## Source Basis
 Current synthesis incorporates:

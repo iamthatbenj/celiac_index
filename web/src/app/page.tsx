@@ -2,10 +2,10 @@ import { Layout } from "@/components/Layout";
 import { SearchBar } from "@/components/SearchBar";
 import { SourceCard } from "@/components/SourceCard";
 import { getHomeClusters } from "@/lib/concepts";
-import { getHomeStats } from "@/lib/catalog";
+import { getHomeStats, listExtractionSources } from "@/lib/catalog";
 
 export default async function HomePage() {
-  const [clusters, stats] = await Promise.all([getHomeClusters(), getHomeStats()]);
+  const [clusters, stats, recentSources] = await Promise.all([getHomeClusters(), getHomeStats(), listExtractionSources()]);
 
   return (
     <Layout
@@ -44,10 +44,23 @@ export default async function HomePage() {
 
       <h2>Practical entry points</h2>
       <div className="card-grid">
+        <div className="card"><a href="/follow-up">Follow-up dashboard</a></div>
         <div className="card"><a href="/pages/follow-up-after-diagnosis">Follow-up after diagnosis</a></div>
         <div className="card"><a href="/pages/management">Management</a></div>
-        <div className="card"><a href="/pages/non-responsive-coeliac">Persistent symptoms</a></div>
-        <div className="card"><a href="/pages/osteoporosis-coeliac">Bone health</a></div>
+        <div className="card"><a href="/pages/non-responsive-celiac">Persistent symptoms</a></div>
+        <div className="card"><a href="/pages/osteoporosis-celiac">Bone health</a></div>
+      </div>
+
+      <h2>Recent source records</h2>
+      <div className="card-grid">
+        {recentSources.slice(0, 4).map((source) => (
+          <div className="card" key={source.id}>
+            <div className="kicker">Source</div>
+            <h3 className="title"><a href={`/sources/${source.id}`}>{source.title}</a></h3>
+            {source.date ? <div className="muted">{source.date}</div> : null}
+            {source.description ? <p>{source.description}</p> : null}
+          </div>
+        ))}
       </div>
     </Layout>
   );

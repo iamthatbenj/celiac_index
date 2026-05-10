@@ -17,7 +17,7 @@ Standard gluten challenge:
 
 ## When It Can Be Shortened or Skipped
 
-- If [[hla-dq2-dq8|HLA typing]] shows neither DQ2 nor DQ8 → coeliac is very unlikely; challenge may not be warranted
+- If [[hla-dq2-dq8|HLA typing]] shows neither DQ2 nor DQ8 → celiac is very unlikely; challenge may not be warranted
 - If original pre-GFD biopsies are available and show [[villous-atrophy|villous atrophy]] + symptoms resolved on GFD → diagnosis can be made retrospectively without challenge
 - Children: gluten challenge is discouraged before age 6 and during pubertal growth
 
@@ -33,10 +33,10 @@ Gluten challenge causes genuine intestinal inflammation — it's not benign. Sym
 
 ## HLA Testing as an Alternative
 
-In patients already on a long-term GFD who want to avoid a gluten challenge, [[hla-dq2-dq8|HLA typing]] offers partial resolution: if DQ2 and DQ8 are both absent, coeliac disease is very unlikely and a challenge can be avoided. If DQ2 or DQ8 is present, the diagnosis remains possible and a challenge may still be needed for certainty.
+In patients already on a long-term GFD who want to avoid a gluten challenge, [[hla-dq2-dq8|HLA typing]] offers partial resolution: if DQ2 and DQ8 are both absent, celiac disease is very unlikely and a challenge can be avoided. If DQ2 or DQ8 is present, the diagnosis remains possible and a challenge may still be needed for certainty.
 
 ## Related Concepts
-[[ttg-iga-test]] | [[gluten-free-diet]] | [[hla-dq2-dq8]] | [[endoscopy-biopsy]] | [[villous-atrophy]] | [[autoantibodies-coeliac]]
+[[ttg-iga-test]] | [[gluten-free-diet]] | [[hla-dq2-dq8]] | [[endoscopy-biopsy]] | [[villous-atrophy]] | [[autoantibodies-celiac]]
 
 ## Referenced In
 [[diagnosis]] | [[management]] | [[glossary]]

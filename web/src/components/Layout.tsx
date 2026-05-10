@@ -12,7 +12,7 @@ const navSections = [
     links: [
       { href: "/pages/mechanism", label: "Mechanism" },
       { href: "/pages/diagnosis", label: "Diagnosis" },
-      { href: "/pages/coeliac-serology", label: "Serology" },
+      { href: "/pages/celiac-serology", label: "Serology" },
       { href: "/pages/gluten-related-disorders", label: "Related disorders" },
     ],
   },
@@ -21,6 +21,7 @@ const navSections = [
     links: [
       { href: "/pages/management", label: "Management" },
       { href: "/pages/follow-up-after-diagnosis", label: "Follow-up" },
+      { href: "/follow-up", label: "Follow-up dashboard" },
       { href: "/pages/gluten-free-diet", label: "Gluten-free diet" },
       { href: "/pages/gluten-exposure-and-cross-contamination", label: "Cross-contamination" },
       { href: "/pages/oats", label: "Oats" },
@@ -29,10 +30,10 @@ const navSections = [
   {
     title: "Complications and persistence",
     links: [
-      { href: "/pages/non-responsive-coeliac", label: "Non-responsive coeliac" },
-      { href: "/pages/refractory-coeliac", label: "Refractory coeliac" },
+      { href: "/pages/non-responsive-celiac", label: "Non-responsive celiac" },
+      { href: "/pages/refractory-celiac", label: "Refractory celiac" },
       { href: "/pages/iron-deficiency-anaemia", label: "Iron deficiency anaemia" },
-      { href: "/pages/osteoporosis-coeliac", label: "Bone disease" },
+      { href: "/pages/osteoporosis-celiac", label: "Bone disease" },
     ],
   },
   {

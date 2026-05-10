@@ -1,8 +1,8 @@
 # Dermatitis Herpetiformis (DH)
 
-> The skin form of gluten sensitivity — a blistering rash that is pathognomonic for coeliac-spectrum disease and resolves on a gluten-free diet.
+> The skin form of gluten sensitivity — a blistering rash that is pathognomonic for celiac-spectrum disease and resolves on a gluten-free diet.
 
-Dermatitis herpetiformis is a chronic blistering skin condition caused by IgA antibody deposits in the skin. It is the cutaneous (skin) manifestation of gluten sensitivity and shares the same underlying immunological mechanism as intestinal coeliac disease — the same [[autoantibodies-coeliac|anti-tTG antibodies]] responsible for gut damage also deposit in the skin, where they cause the inflammatory reaction.
+Dermatitis herpetiformis is a chronic blistering skin condition caused by IgA antibody deposits in the skin. It is the cutaneous (skin) manifestation of gluten sensitivity and shares the same underlying immunological mechanism as intestinal celiac disease — the same [[autoantibodies-celiac|anti-tTG antibodies]] responsible for gut damage also deposit in the skin, where they cause the inflammatory reaction.
 
 ## Why It Happens
 
@@ -25,14 +25,14 @@ Importantly, patients with DH may have **minimal or no GI symptoms** — the ski
 ## Treatment
 
 1. **[[Gluten-free-diet]]** — first-line; resolves the rash over months as antibody levels fall
-2. **Dapsone** — a medication that rapidly suppresses the skin inflammation while the GFD takes effect; does not treat the underlying coeliac disease
+2. **Dapsone** — a medication that rapidly suppresses the skin inflammation while the GFD takes effect; does not treat the underlying celiac disease
 
-## Relationship to Coeliac Disease
+## Relationship to Celiac Disease
 
-DH is considered a variant of coeliac disease, not a separate condition. Patients with DH have the same [[hla-dq2-dq8|HLA-DQ2/DQ8]] genetic risk factors and the same long-term complication profile (including [[eatl|EATL]] risk, [[osteoporosis-coeliac|bone disease]], etc.) as intestinal coeliac patients.
+DH is considered a variant of celiac disease, not a separate condition. Patients with DH have the same [[hla-dq2-dq8|HLA-DQ2/DQ8]] genetic risk factors and the same long-term complication profile (including [[eatl|EATL]] risk, [[osteoporosis-celiac|bone disease]], etc.) as intestinal celiac patients.
 
 ## Related Concepts
-[[autoantibodies-coeliac]] | [[tissue-transglutaminase]] | [[gluten-free-diet]] | [[iga-and-iga-deficiency]] | [[hla-dq2-dq8]] | [[villous-atrophy]] | [[eatl]]
+[[autoantibodies-celiac]] | [[tissue-transglutaminase]] | [[gluten-free-diet]] | [[iga-and-iga-deficiency]] | [[hla-dq2-dq8]] | [[villous-atrophy]] | [[eatl]]
 
 ## Referenced In
 [[symptoms]] | [[terminology]] | [[glossary]]

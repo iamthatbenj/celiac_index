@@ -30,4 +30,4 @@ You should see rows corresponding to things like:
 - all papers that mention a given therapy candidate
 - all therapies targeting a given mechanism node
 - all conditions diagnosed by a given method
-- all complications linked to coeliac disease
+- all complications linked to celiac disease

@@ -13,7 +13,7 @@ Each villus contains:
 
 At the base of each villus, the [[crypt-hyperplasia|crypts of Lieberkühn]] continuously produce new [[enterocytes|enterocytes]] to replace those shed from the villus tips (normal turnover is ~2–5 days).
 
-## In Coeliac Disease
+## In Celiac Disease
 
 The immune attack on the intestinal lining progressively damages and destroys villi — a process called [[villous-atrophy]]. As villi flatten, absorptive surface area plummets. The loss drives [[malabsorption]] of virtually all nutrients, since the entire proximal [[small-intestine|small intestine]] (duodenum and jejunum) is the primary absorption zone and is hardest hit.
 

@@ -9,16 +9,16 @@ src:wiki-diagnosis a dcterms:BibliographicResource ;
   dcterms:isPartOf src:wiki-core ;
   dcterms:description "Page-level assertions for diagnosis, serology, biopsy, and differential logic."@en .
 
-kb:coeliac-disease cel:diagnosedBy kb:serology ;
+kb:celiac-disease cel:diagnosedBy kb:serology ;
   dcterms:source src:wiki-diagnosis .
 
-kb:coeliac-disease cel:diagnosedBy kb:endoscopy-biopsy ;
+kb:celiac-disease cel:diagnosedBy kb:endoscopy-biopsy ;
   dcterms:source src:wiki-diagnosis .
 
-kb:coeliac-disease cel:diagnosedBy kb:marsh-classification ;
+kb:celiac-disease cel:diagnosedBy kb:marsh-classification ;
   dcterms:source src:wiki-diagnosis .
 
-kb:coeliac-disease cel:diagnosedBy kb:gluten-challenge ;
+kb:celiac-disease cel:diagnosedBy kb:gluten-challenge ;
   dcterms:source src:wiki-diagnosis .
 
 kb:serology cel:usesBiomarker kb:ttg-iga ;
@@ -39,14 +39,14 @@ kb:marsh-classification cel:associatedWith kb:crypt-hyperplasia ;
 kb:marsh-classification cel:associatedWith kb:villous-atrophy ;
   dcterms:source src:wiki-diagnosis .
 
-kb:hla-dq2-dq8 cel:associatedWith kb:coeliac-disease ;
+kb:hla-dq2-dq8 cel:associatedWith kb:celiac-disease ;
   dcterms:source src:wiki-diagnosis .
 
-kb:ncgs cel:mimics kb:coeliac-disease ;
+kb:ncgs cel:mimics kb:celiac-disease ;
   dcterms:source src:wiki-diagnosis .
 
-kb:sibo cel:mimics kb:coeliac-disease ;
+kb:sibo cel:mimics kb:celiac-disease ;
   dcterms:source src:wiki-diagnosis .
 
-kb:wheat-allergy cel:mimics kb:coeliac-disease ;
+kb:wheat-allergy cel:mimics kb:celiac-disease ;
   dcterms:source src:wiki-diagnosis .

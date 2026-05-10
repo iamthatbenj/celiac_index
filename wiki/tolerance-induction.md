@@ -1,6 +1,6 @@
 # Tolerance Induction (Immunotherapy)
 
-> Training the immune system to ignore gluten — the most ambitious treatment strategy, aiming to cure rather than manage coeliac disease.
+> Training the immune system to ignore gluten — the most ambitious treatment strategy, aiming to cure rather than manage celiac disease.
 
 Tolerance induction therapies aim to re-educate the immune system so that [[cd4-t-cells|CD4+ T cells]] no longer respond to [[gliadin]] peptides as threats. If successful, a patient could eat gluten without triggering an immune response — making it the only approach that could constitute a genuine cure, not just management.
 
@@ -8,7 +8,7 @@ The concept is analogous to allergen immunotherapy (allergy shots) — where inc
 
 ## The Challenge
 
-Coeliac disease involves **highly specific, well-characterised T cell responses** to defined [[gliadin]] epitopes presented on [[hla-dq2-dq8|HLA-DQ2 or DQ8]]. This specificity is both an obstacle (the immune memory is precise and persistent) and an opportunity (you know exactly what to target).
+Celiac disease involves **highly specific, well-characterised T cell responses** to defined [[gliadin]] epitopes presented on [[hla-dq2-dq8|HLA-DQ2 or DQ8]]. This specificity is both an obstacle (the immune memory is precise and persistent) and an opportunity (you know exactly what to target).
 
 ## Key Candidates
 
@@ -40,7 +40,7 @@ Coeliac disease involves **highly specific, well-characterised T cell responses*
 The intended outcome of successful tolerance induction is expansion of antigen-specific **regulatory T cells (Tregs)** — T cells that actively suppress the gluten-reactive effector T cell population. Tregs are the immune system's "off switch" for specific responses.
 
 ## Related Concepts
-[[cd4-t-cells]] | [[hla-dq2-dq8]] | [[gliadin]] | [[glutenases]] | [[larazotide-acetate]] | [[il-15-inhibitors]] | [[cytokines-coeliac]]
+[[cd4-t-cells]] | [[hla-dq2-dq8]] | [[gliadin]] | [[glutenases]] | [[larazotide-acetate]] | [[il-15-inhibitors]] | [[cytokines-celiac]]
 
 ## Referenced In
 [[research_plan]] | [[research]] | [[glossary]]

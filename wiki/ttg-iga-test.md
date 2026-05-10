@@ -1,8 +1,8 @@
 # TTG IgA Test (Tissue Transglutaminase IgA)
 
-> The first-line blood test for coeliac disease — it measures the immune system's autoantibodies against the body's own tTG enzyme.
+> The first-line blood test for celiac disease — it measures the immune system's autoantibodies against the body's own tTG enzyme.
 
-The TTG IgA test (also written TG2 IgA or anti-tTG IgA) measures the level of IgA-class antibodies against [[tissue-transglutaminase]] (tTG) in blood serum. It is the recommended first-line serological test for coeliac disease in most international guidelines, because of its combination of high accuracy, low cost, and wide availability.
+The TTG IgA test (also written TG2 IgA or anti-tTG IgA) measures the level of IgA-class antibodies against [[tissue-transglutaminase]] (tTG) in blood serum. It is the recommended first-line serological test for celiac disease in most international guidelines, because of its combination of high accuracy, low cost, and wide availability.
 
 ## Performance
 
@@ -13,9 +13,9 @@ The TTG IgA test (also written TG2 IgA or anti-tTG IgA) measures the level of Ig
 | Cost | Low |
 | Availability | Widely available |
 
-- **92.8% sensitivity** means it correctly identifies ~93 in 100 true coeliac patients
-- **97.9% specificity** means ~98 in 100 positive results are true coeliac (low false positive rate)
-- The remaining ~7% of coeliac patients missed are often those with mild intestinal damage (low antibody levels) or [[iga-and-iga-deficiency|IgA deficiency]]
+- **92.8% sensitivity** means it correctly identifies ~93 in 100 true celiac patients
+- **97.9% specificity** means ~98 in 100 positive results are true celiac (low false positive rate)
+- The remaining ~7% of celiac patients missed are often those with mild intestinal damage (low antibody levels) or [[iga-and-iga-deficiency|IgA deficiency]]
 
 ## What It Actually Measures
 
@@ -38,7 +38,7 @@ TTG IgA is also used during follow-up. Rising levels on a supposedly strict GFD 
 In children, ESPGHAN (2020) guidelines allow [[endoscopy-biopsy|biopsy]] to be skipped if TTG IgA is **≥10× the upper limit of normal** + EMA positive + symptoms present. This "no-biopsy" pathway reduces invasive procedures in highly probable cases.
 
 ## Related Concepts
-[[coeliac-serology]] | [[tissue-transglutaminase]] | [[autoantibodies-coeliac]] | [[iga-and-iga-deficiency]] | [[gluten-challenge]] | [[marsh-classification]] | [[endoscopy-biopsy]] | [[gluten-free-diet]]
+[[celiac-serology]] | [[tissue-transglutaminase]] | [[autoantibodies-celiac]] | [[iga-and-iga-deficiency]] | [[gluten-challenge]] | [[marsh-classification]] | [[endoscopy-biopsy]] | [[gluten-free-diet]]
 
 ## Referenced In
 [[diagnosis]] | [[management]] | [[overview]] | [[glossary]]

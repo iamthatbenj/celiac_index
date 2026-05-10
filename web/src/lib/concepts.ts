@@ -113,7 +113,7 @@ export async function getHomeClusters() {
     }));
   } catch {
     return [
-      { slug: "coeliac-disease", label: "Coeliac disease", definition: "Core condition and overview." },
+      { slug: "celiac-disease", label: "Celiac disease", definition: "Core condition and overview." },
       { slug: "diagnosis", label: "Diagnosis", definition: "Serology, biopsy, and diagnostic framing." },
       { slug: "management", label: "Management", definition: "Diet, follow-up, persistent symptoms, and complications." },
     ];

@@ -12,11 +12,11 @@ This matters because gluten peptides that cross this barrier encounter [[tissue-
 
 ## A Chicken-and-Egg Problem
 
-Active coeliac disease worsens tight junction integrity — inflammation itself disrupts the barrier, allowing more gluten through, which drives more inflammation. This feedback loop is part of why untreated coeliac tends to progress.
+Active celiac disease worsens tight junction integrity — inflammation itself disrupts the barrier, allowing more gluten through, which drives more inflammation. This feedback loop is part of why untreated celiac tends to progress.
 
 ## As a Drug Target
 
-Blocking the [[zonulin|zonulin]] pathway is the mechanism behind [[larazotide-acetate]], one of the most studied non-dietary treatments for coeliac disease. By tightening tight junctions, larazotide aims to reduce gluten uptake and symptom burden — even without eliminating gluten from the diet. Phase 3 trial results were mixed.
+Blocking the [[zonulin|zonulin]] pathway is the mechanism behind [[larazotide-acetate]], one of the most studied non-dietary treatments for celiac disease. By tightening tight junctions, larazotide aims to reduce gluten uptake and symptom burden — even without eliminating gluten from the diet. Phase 3 trial results were mixed.
 
 ## Related Concepts
 [[zonulin]] | [[gliadin]] | [[enterocytes]] | [[intestinal-permeability]] | [[larazotide-acetate]] | [[tissue-transglutaminase]] | [[cd4-t-cells]]
