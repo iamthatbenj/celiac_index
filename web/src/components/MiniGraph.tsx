@@ -64,15 +64,15 @@ export function MiniGraph({
           <svg viewBox="0 0 280 200" className="mini-graph" role="img" aria-label={`Neighborhood around ${conceptLabel}`}>
             {renderedEdges.map((edge, i) => (
               <g key={`${edge.from?.slug}-${edge.to?.slug}-${i}`}>
-                <line x1={edge.from!.x} y1={edge.from!.y} x2={edge.to!.x} y2={edge.to!.y} stroke="#cbd5e1" strokeWidth="1.5" />
+                <line x1={edge.from!.x} y1={edge.from!.y} x2={edge.to!.x} y2={edge.to!.y} stroke="var(--graph-edge)" strokeWidth="1.5" />
               </g>
             ))}
             {nodes.map((node) => (
               <g key={node.slug}>
                 <a href={`/concepts/${node.slug}`}>
-                  <circle cx={node.x} cy={node.y} r={node.central ? 20 : 14} fill={node.central ? "#0f766e" : "#e6fffb"} stroke={node.central ? "#115e59" : "#99f6e4"} strokeWidth="2" />
+                  <circle cx={node.x} cy={node.y} r={node.central ? 20 : 14} fill={node.central ? "var(--graph-center)" : "var(--graph-node)"} stroke={node.central ? "var(--graph-center-stroke)" : "var(--graph-node-stroke)"} strokeWidth="2" />
                 </a>
-                <text x={node.x} y={node.y + (node.central ? 34 : 26)} textAnchor="middle" fontSize="10" fill="#334155">
+                <text x={node.x} y={node.y + (node.central ? 34 : 26)} textAnchor="middle" fontSize="10" fill="var(--text)">
                   {truncate(node.label)}
                 </text>
               </g>

@@ -1,3 +1,5 @@
+import { ThemeToggle } from "@/components/ThemeToggle";
+
 const navSections = [
   {
     title: "Start here",
@@ -50,8 +52,10 @@ export function Layout({ children, aside }: { children: React.ReactNode; aside?:
   return (
     <div className="layout">
       <nav className="sidebar">
-        <div className="kicker">Celiac Index</div>
-        <h2 className="title">Knowledge Explorer</h2>
+        <div className="sidebar-brand">
+          <div className="kicker">Celiac Index</div>
+          <h2 className="title">Knowledge Explorer</h2>
+        </div>
         <div className="list">
           {navSections.map((section) => (
             <div key={section.title}>
@@ -65,7 +69,13 @@ export function Layout({ children, aside }: { children: React.ReactNode; aside?:
           ))}
         </div>
       </nav>
-      <main className="main">{children}</main>
+      <main className="main">
+        <div className="topbar">
+          <div className="topbar-spacer" />
+          <ThemeToggle />
+        </div>
+        {children}
+      </main>
       <aside className="aside">{aside}</aside>
     </div>
   );
