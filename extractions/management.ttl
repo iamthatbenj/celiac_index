@@ -9,9 +9,6 @@ src:wiki-management a dcterms:BibliographicResource ;
   dcterms:isPartOf src:wiki-core ;
   dcterms:description "Page-level assertions for treatment, monitoring, persistence, and complications."@en .
 
-kb:celiac-disease cel:treatedBy kb:gluten-free-diet ;
-  dcterms:source src:wiki-management .
-
 kb:gluten-free-diet cel:associatedWith kb:oats ;
   dcterms:source src:wiki-management .
 
@@ -22,12 +19,6 @@ kb:celiac-disease cel:monitoredBy kb:ttg-iga ;
   dcterms:source src:wiki-management .
 
 kb:celiac-disease cel:monitoredBy kb:osteoporosis ;
-  dcterms:source src:wiki-management .
-
-kb:celiac-disease cel:hasSubtype kb:non-responsive-celiac ;
-  dcterms:source src:wiki-management .
-
-kb:celiac-disease cel:hasSubtype kb:refractory-celiac ;
   dcterms:source src:wiki-management .
 
 kb:non-responsive-celiac cel:associatedWith kb:sibo ;
@@ -42,8 +33,3 @@ kb:refractory-celiac cel:associatedWith kb:villous-atrophy ;
 kb:refractory-celiac cel:hasComplication kb:eatl ;
   dcterms:source src:wiki-management .
 
-kb:celiac-disease cel:hasComplication kb:eatl ;
-  dcterms:source src:wiki-management .
-
-kb:celiac-disease cel:hasComplication kb:osteoporosis ;
-  dcterms:source src:wiki-management .

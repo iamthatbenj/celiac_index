@@ -113,6 +113,15 @@ The graph should eventually answer questions like:
 4. Extract high-value claims into `extractions/*.ttl`
 5. Periodically merge/export into `graph/`
 
+## Assertion Selection Discipline
+
+To keep the graph educational rather than noisy:
+- avoid reasserting the same high-level wiki claim in multiple page-level wiki extractions
+- prefer `wiki-core.ttl` for backbone overview facts and page-level files for added structure
+- use `skos:broader`, `skos:narrower`, and `skos:related` for taxonomy/navigation rather than `cel:associatedWith`
+- reserve repeated multi-source support mainly for papers, reviews, and guidelines where provenance density is genuinely useful
+- treat "mentioned on the same page" as insufficient reason to add a triple
+
 ## Near-Term Priorities
 
 1. stabilize relation vocabulary

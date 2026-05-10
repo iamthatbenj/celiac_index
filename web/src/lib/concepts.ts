@@ -16,6 +16,7 @@ export type ContextRow = {
   neighborLabel?: string;
   sourceTitle?: string;
   identifier?: string;
+  sourceClass?: string;
 };
 
 export type SourceCardData = {
@@ -24,6 +25,7 @@ export type SourceCardData = {
   identifier?: string;
   date?: string;
   description?: string;
+  sourceClass?: string;
 };
 
 export type NeighborhoodEdge = {
@@ -35,8 +37,33 @@ export type NeighborhoodEdge = {
   sourceTitle?: string;
 };
 
+export type AssertionGroup = {
+  predicate: string;
+  target: string;
+  targetLabel?: string;
+  sourceTitles: string[];
+  sourceCount: number;
+};
+
+export type TaxonomyLink = {
+  relation: "broader" | "narrower";
+  slug: string;
+  label: string;
+};
+
 function kbCurie(slug: string) {
   return `kb:${slug}`;
+}
+
+function sourcePriority(sourceClass?: string) {
+  if (sourceClass?.endsWith("PaperExtraction")) return 0;
+  if (sourceClass?.endsWith("WikiExtraction")) return 1;
+  return 2;
+}
+
+function preferPaperRows<T extends { sourceClass?: string }>(items: T[]) {
+  const hasPaper = items.some((item) => item.sourceClass?.endsWith("PaperExtraction"));
+  return hasPaper ? items.filter((item) => item.sourceClass?.endsWith("PaperExtraction")) : items;
 }
 
 export async function getConceptSummary(slug: string): Promise<ConceptSummary> {
@@ -63,14 +90,16 @@ export async function getConceptSummary(slug: string): Promise<ConceptSummary> {
 export async function getConceptContext(slug: string): Promise<ContextRow[]> {
   try {
     const data = await runNamedQuery("ui-page-context.rq", { concept: kbCurie(slug) });
-    return data.results.bindings.map((r) => ({
+    const rows = data.results.bindings.map((r) => ({
       section: getBinding(r, "section") ?? "related",
       predicate: humanizeTerm(getBinding(r, "predicate") ?? "relatedConcept"),
       neighbor: shortForm(getBinding(r, "neighbor") ?? ""),
       neighborLabel: getBinding(r, "neighborLabel") ?? undefined,
       sourceTitle: getBinding(r, "sourceTitle") ?? undefined,
       identifier: getBinding(r, "identifier") ?? undefined,
+      sourceClass: getBinding(r, "sourceClass") ?? undefined,
     }));
+    return preferPaperRows(rows).sort((a, b) => sourcePriority(a.sourceClass) - sourcePriority(b.sourceClass));
   } catch {
     return [];
   }
@@ -89,24 +118,72 @@ export async function getConceptSources(slug: string): Promise<SourceCardData[]>
           identifier: getBinding(row, "identifier") ?? undefined,
           date: getBinding(row, "date") ?? undefined,
           description: getBinding(row, "description") ?? undefined,
+          sourceClass: getBinding(row, "sourceClass") ?? undefined,
         });
       }
     }
-    return Array.from(bySource.values());
+    return preferPaperRows(Array.from(bySource.values())).sort((a, b) => {
+      const sourceCmp = sourcePriority(a.sourceClass) - sourcePriority(b.sourceClass);
+      if (sourceCmp !== 0) return sourceCmp;
+      return (b.date ?? "").localeCompare(a.date ?? "");
+    });
   } catch {
     return [];
   }
 }
 
-export async function getConceptAssertions(slug: string) {
+export async function getConceptAssertions(slug: string): Promise<AssertionGroup[]> {
   try {
     const data = await runNamedQuery("concept-assertions.rq", { concept: kbCurie(slug) });
-    return data.results.bindings.map((r) => ({
-      predicate: humanizeTerm(getBinding(r, "predicate") ?? "relatedConcept"),
-      target: shortForm(getBinding(r, "target") ?? ""),
-      targetLabel: getBinding(r, "targetLabel") ?? undefined,
-      sourceTitle: getBinding(r, "sourceTitle") ?? undefined,
-    }));
+    const filteredRows = preferPaperRows(
+      data.results.bindings.map((r) => ({ binding: r, sourceClass: getBinding(r, "sourceClass") ?? undefined }))
+    ).map((item) => item.binding);
+    const groups = new Map<string, AssertionGroup>();
+    for (const r of filteredRows) {
+      const predicate = humanizeTerm(getBinding(r, "predicate") ?? "relatedConcept");
+      const target = shortForm(getBinding(r, "target") ?? "");
+      const targetLabel = getBinding(r, "targetLabel") ?? undefined;
+      const sourceTitle = getBinding(r, "sourceTitle") ?? undefined;
+      const key = `${predicate}|${target}`;
+      if (!groups.has(key)) {
+        groups.set(key, {
+          predicate,
+          target,
+          targetLabel,
+          sourceTitles: [],
+          sourceCount: 0,
+        });
+      }
+      const item = groups.get(key)!;
+      if (sourceTitle && !item.sourceTitles.includes(sourceTitle)) item.sourceTitles.push(sourceTitle);
+      item.sourceCount = item.sourceTitles.length;
+    }
+
+    const items = Array.from(groups.values());
+    items.sort((a, b) => {
+      const aAssociated = a.predicate.toLowerCase() === "associated with" ? 1 : 0;
+      const bAssociated = b.predicate.toLowerCase() === "associated with" ? 1 : 0;
+      if (aAssociated !== bAssociated) return aAssociated - bAssociated;
+      if (b.sourceCount !== a.sourceCount) return b.sourceCount - a.sourceCount;
+      return `${a.predicate} ${a.targetLabel ?? a.target}`.localeCompare(`${b.predicate} ${b.targetLabel ?? b.target}`);
+    });
+    return items;
+  } catch {
+    return [];
+  }
+}
+
+export async function getConceptTaxonomy(slug: string): Promise<TaxonomyLink[]> {
+  try {
+    const data = await runNamedQuery("ui-concept-taxonomy.rq", { concept: kbCurie(slug) });
+    return data.results.bindings.map((r) => {
+      const neighbor = shortForm(getBinding(r, "neighbor") ?? "");
+      return {
+        relation: (getBinding(r, "relation") as "broader" | "narrower") ?? "narrower",
+        slug: neighbor,
+        label: getBinding(r, "label") ?? humanizeTerm(neighbor),
+      };
+    });
   } catch {
     return [];
   }
@@ -132,19 +209,36 @@ export async function getNeighborhoodEdges(slug: string): Promise<NeighborhoodEd
   }
 }
 
+const clusterPageMap: Record<string, string> = {
+  "celiac-disease": "/pages/overview",
+  pathogenesis: "/pages/mechanism",
+  diagnosis: "/pages/diagnosis",
+  management: "/pages/management",
+  complications: "/pages/follow-up-after-diagnosis",
+  "gluten-related-disorders": "/pages/gluten-related-disorders",
+  "therapeutics-research": "/pages/glutenases",
+};
+
 export async function getHomeClusters() {
   try {
     const data = await runNamedQuery("ui-home-clusters.rq");
-    return data.results.bindings.map((r) => ({
+    const base = data.results.bindings.map((r) => ({
       slug: shortForm(getBinding(r, "topConcept") ?? ""),
       label: getBinding(r, "label") ?? humanizeTerm(getBinding(r, "topConcept") ?? "concept"),
       definition: getBinding(r, "definition") ?? "",
     }));
+
+    const taxonomies = await Promise.all(base.map((cluster) => getConceptTaxonomy(cluster.slug)));
+    return base.map((cluster, index) => ({
+      ...cluster,
+      href: clusterPageMap[cluster.slug] ?? `/concepts/${cluster.slug}`,
+      subtopics: taxonomies[index].filter((item) => item.relation === "narrower").slice(0, 5),
+    }));
   } catch {
     return [
-      { slug: "celiac-disease", label: "Celiac disease", definition: "Core condition and overview." },
-      { slug: "diagnosis", label: "Diagnosis", definition: "Serology, biopsy, and diagnostic framing." },
-      { slug: "management", label: "Management", definition: "Diet, follow-up, persistent symptoms, and complications." },
+      { slug: "celiac-disease", label: "Celiac disease", definition: "Core condition and overview.", href: "/pages/overview", subtopics: [] },
+      { slug: "diagnosis", label: "Diagnosis", definition: "Serology, biopsy, and diagnostic framing.", href: "/pages/diagnosis", subtopics: [] },
+      { slug: "management", label: "Management", definition: "Diet, follow-up, persistent symptoms, and complications.", href: "/pages/management", subtopics: [] },
     ];
   }
 }

@@ -9,21 +9,6 @@ src:wiki-diagnosis a dcterms:BibliographicResource ;
   dcterms:isPartOf src:wiki-core ;
   dcterms:description "Page-level assertions for diagnosis, serology, biopsy, and differential logic."@en .
 
-kb:celiac-disease cel:diagnosedBy kb:serology ;
-  dcterms:source src:wiki-diagnosis .
-
-kb:celiac-disease cel:diagnosedBy kb:endoscopy-biopsy ;
-  dcterms:source src:wiki-diagnosis .
-
-kb:celiac-disease cel:diagnosedBy kb:marsh-classification ;
-  dcterms:source src:wiki-diagnosis .
-
-kb:celiac-disease cel:diagnosedBy kb:gluten-challenge ;
-  dcterms:source src:wiki-diagnosis .
-
-kb:serology cel:usesBiomarker kb:ttg-iga ;
-  dcterms:source src:wiki-diagnosis .
-
 kb:iga-deficiency cel:associatedWith kb:ttg-iga ;
   dcterms:source src:wiki-diagnosis .
 

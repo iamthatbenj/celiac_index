@@ -6,7 +6,7 @@ PREFIX kb: <https://benjosefson.net/kb/celiac/>
 # UI-oriented: compact right-sidebar context for a page's primary concept.
 # Change the VALUES concept.
 
-SELECT DISTINCT ?section ?predicate ?neighbor ?neighborLabel ?sourceTitle ?identifier
+SELECT DISTINCT ?section ?predicate ?neighbor ?neighborLabel ?sourceTitle ?identifier ?sourceClass
 WHERE {
   VALUES ?concept { kb:glutenases }
 
@@ -40,5 +40,6 @@ WHERE {
   OPTIONAL { ?neighbor skos:prefLabel ?neighborLabel . }
   OPTIONAL { ?source dcterms:title ?sourceTitle . }
   OPTIONAL { ?source dcterms:identifier ?identifier . }
+  OPTIONAL { ?source a ?sourceClass . FILTER(?sourceClass IN (cel:PaperExtraction, cel:WikiExtraction)) }
 }
-ORDER BY ?section ?predicate ?neighborLabel ?neighbor
+ORDER BY ?sourceClass ?section ?predicate ?neighborLabel ?neighbor

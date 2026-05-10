@@ -22,7 +22,7 @@ cel:relatedConcept a rdf:Property, owl:ObjectProperty ;
 
 cel:associatedWith a rdf:Property, owl:ObjectProperty ;
   rdfs:label "associated with"@en ;
-  rdfs:comment "Weak, non-committal association used only when stronger semantics are not warranted."@en ;
+  rdfs:comment "Weak, non-committal association used only when stronger semantics are not warranted. Do not use it merely because two concepts appear on the same page; prefer SKOS broader/narrower/related for taxonomy and omit low-value mention-level links."@en ;
   rdfs:subPropertyOf cel:relatedConcept ;
   rdfs:domain skos:Concept ;
   rdfs:range skos:Concept .

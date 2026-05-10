@@ -79,6 +79,7 @@ export function ConceptSidebar({
 
       <div className="card">
         <div className="kicker">Key sources</div>
+        <div className="muted" style={{ marginBottom: "0.5rem" }}>Paper-derived evidence is shown first when available.</div>
         <div className="list">
           {(sources ?? []).slice(0, 4).map((source) => (
             <div key={source.source}>

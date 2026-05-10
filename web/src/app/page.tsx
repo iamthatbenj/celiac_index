@@ -35,9 +35,16 @@ export default async function HomePage() {
           <div className="card" key={cluster.slug}>
             <div className="kicker">Concept cluster</div>
             <h3 className="title">
-              <a href={`/concepts/${cluster.slug.replace(/^kb:/, "")}`}>{cluster.label}</a>
+              <a href={cluster.href}>{cluster.label}</a>
             </h3>
             {cluster.definition ? <p>{cluster.definition}</p> : null}
+            {cluster.subtopics?.length ? (
+              <div className="tag-list">
+                {cluster.subtopics.map((item) => (
+                  <a className="tag" key={item.slug} href={`/concepts/${item.slug}`}>{item.label}</a>
+                ))}
+              </div>
+            ) : null}
           </div>
         ))}
       </div>

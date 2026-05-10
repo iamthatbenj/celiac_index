@@ -1,0 +1,23 @@
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX kb: <https://benjosefson.net/kb/celiac/>
+
+# UI-oriented: broader/narrower neighborhood for a concept in the SKOS hierarchy.
+# Change the VALUES concept.
+
+SELECT DISTINCT ?relation ?neighbor ?label
+WHERE {
+  VALUES ?concept { kb:management }
+
+  {
+    ?concept skos:narrower ?neighbor .
+    BIND("narrower" AS ?relation)
+  }
+  UNION
+  {
+    ?concept skos:broader ?neighbor .
+    BIND("broader" AS ?relation)
+  }
+
+  OPTIONAL { ?neighbor skos:prefLabel ?label . }
+}
+ORDER BY ?relation ?label ?neighbor

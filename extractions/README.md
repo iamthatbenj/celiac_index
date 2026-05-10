@@ -15,11 +15,21 @@ Encode:
 - stable, queryable claims
 - relations reused across pages
 - assertions worth attaching to sources
+- page-specific cross-links that add graph value beyond the overview layer
 
-Do not encode yet:
+Do not encode:
 - every sentence
 - weakly implied claims unless the relation semantics are clear
 - complex trial claims without provenance structure
+- low-value mention-level links created just because concepts co-occur on a page
+- repeated wiki-page assertions that merely restate `wiki-core.ttl` without adding new structure
+
+## Anti-Redundancy Policy
+
+- Treat `wiki-core.ttl` as the canonical overview backbone for high-level celiac-disease facts.
+- Use page-level wiki extractions (`diagnosis.ttl`, `management.ttl`, etc.) for page-specific structure, not for reasserting the same overview triples.
+- If a page only repeats an existing canonical edge, prefer adding prose to the wiki page rather than another graph triple.
+- Reserve multiple supporting sources for paper- or guideline-level evidence where provenance multiplicity is genuinely informative.
 
 ## Next Likely Files
 

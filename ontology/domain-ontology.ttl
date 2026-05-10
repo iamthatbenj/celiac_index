@@ -51,6 +51,16 @@ cel:SourceRecord a rdfs:Class ;
   rdfs:comment "A bibliographic or extraction-level provenance record for graph assertions."@en ;
   rdfs:subClassOf dcterms:BibliographicResource .
 
+cel:WikiExtraction a rdfs:Class ;
+  rdfs:label "wiki extraction"@en ;
+  rdfs:comment "A source record derived from internal wiki synthesis pages rather than an external paper."@en ;
+  rdfs:subClassOf cel:SourceRecord .
+
+cel:PaperExtraction a rdfs:Class ;
+  rdfs:label "paper extraction"@en ;
+  rdfs:comment "A source record derived from an external paper, review, guideline, or trial report."@en ;
+  rdfs:subClassOf cel:SourceRecord .
+
 # -----------------------------------------------------------------------------
 # Lightweight constraints / expectations
 # -----------------------------------------------------------------------------
@@ -83,25 +93,24 @@ cel:DiagnosticMethod rdfs:subClassOf [
 # Typed source records
 # -----------------------------------------------------------------------------
 
-src:wiki-core a cel:SourceRecord .
-src:wiki-mechanism a cel:SourceRecord .
-src:wiki-diagnosis a cel:SourceRecord .
-src:wiki-management a cel:SourceRecord .
-src:test-extraction-01 a cel:SourceRecord .
-src:test-extraction-02 a cel:SourceRecord .
-src:paper-extraction-test-paper a cel:SourceRecord .
-src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease a cel:SourceRecord .
-src:paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury a cel:SourceRecord .
-src:paper-advances-in-nonresponsive-and-refractory-celiac-disease a cel:SourceRecord .
-src:paper-follow-up-of-celiac-disease-in-adults a cel:SourceRecord .
-src:paper-safety-of-adding-oats-to-a-gluten-free-diet a cel:SourceRecord .
-src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease a cel:SourceRecord .
-src:paper-what-is-new-in-the-management-of-celiac-disease a cel:SourceRecord .
-src:paper-understanding-cross-contamination-in-a-gluten-free-diet a cel:SourceRecord .
-src:paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet a cel:SourceRecord .
-src:paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls a cel:SourceRecord .
-src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up a cel:SourceRecord .
-
+src:wiki-core a cel:WikiExtraction .
+src:wiki-mechanism a cel:WikiExtraction .
+src:wiki-diagnosis a cel:WikiExtraction .
+src:wiki-management a cel:WikiExtraction .
+src:test-extraction-01 a cel:WikiExtraction .
+src:test-extraction-02 a cel:WikiExtraction .
+src:paper-extraction-test-paper a cel:PaperExtraction .
+src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease a cel:PaperExtraction .
+src:paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury a cel:PaperExtraction .
+src:paper-advances-in-nonresponsive-and-refractory-celiac-disease a cel:PaperExtraction .
+src:paper-follow-up-of-celiac-disease-in-adults a cel:PaperExtraction .
+src:paper-safety-of-adding-oats-to-a-gluten-free-diet a cel:PaperExtraction .
+src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease a cel:PaperExtraction .
+src:paper-what-is-new-in-the-management-of-celiac-disease a cel:PaperExtraction .
+src:paper-understanding-cross-contamination-in-a-gluten-free-diet a cel:PaperExtraction .
+src:paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet a cel:PaperExtraction .
+src:paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls a cel:PaperExtraction .
+src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up a cel:PaperExtraction .
 # -----------------------------------------------------------------------------
 # Typed concepts
 # -----------------------------------------------------------------------------

@@ -6,7 +6,7 @@ PREFIX kb: <https://benjosefson.net/kb/celiac/>
 # Educational use: "What is this concept connected to?"
 # Change the VALUES target to the concept you want to inspect.
 
-SELECT DISTINCT ?predicate ?target ?targetLabel ?sourceTitle ?identifier
+SELECT DISTINCT ?predicate ?target ?targetLabel ?sourceTitle ?identifier ?sourceClass
 WHERE {
   VALUES ?concept { kb:celiac-disease }
 
@@ -18,5 +18,6 @@ WHERE {
   OPTIONAL { ?target skos:prefLabel ?targetLabel . }
   OPTIONAL { ?source dcterms:title ?sourceTitle . }
   OPTIONAL { ?source dcterms:identifier ?identifier . }
+  OPTIONAL { ?source a ?sourceClass . FILTER(?sourceClass IN (cel:PaperExtraction, cel:WikiExtraction)) }
 }
-ORDER BY ?predicate ?targetLabel ?target
+ORDER BY ?sourceClass ?predicate ?targetLabel ?target
