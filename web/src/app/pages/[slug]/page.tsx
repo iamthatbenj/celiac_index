@@ -5,7 +5,7 @@ import { ConceptSidebar } from "@/components/ConceptSidebar";
 import { MiniGraph } from "@/components/MiniGraph";
 import { getWikiPage } from "@/lib/pages";
 import { getPageConceptEntry } from "@/lib/pageConceptMap";
-import { getConceptContext, getConceptSources, getConceptSummary } from "@/lib/concepts";
+import { getConceptContext, getConceptSources, getConceptSummary, getNeighborhoodEdges } from "@/lib/concepts";
 
 export default async function WikiPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
@@ -13,10 +13,11 @@ export default async function WikiPage({ params }: { params: Promise<{ slug: str
     const page = await getWikiPage(slug);
     const map = getPageConceptEntry(slug);
     const primary = map?.primaryConcepts?.[0]?.replace(/^kb:/, "") ?? slug;
-    const [summary, rows, sources] = await Promise.all([
+    const [summary, rows, sources, edges] = await Promise.all([
       getConceptSummary(primary),
       getConceptContext(primary),
       getConceptSources(primary),
+      getNeighborhoodEdges(primary),
     ]);
 
     return (
@@ -24,7 +25,7 @@ export default async function WikiPage({ params }: { params: Promise<{ slug: str
         aside={
           <>
             <ConceptSidebar title={summary.label} summary={summary.definition} rows={rows} sources={sources} />
-            <MiniGraph />
+            <MiniGraph conceptSlug={primary} conceptLabel={summary.label} edges={edges} />
           </>
         }
       >

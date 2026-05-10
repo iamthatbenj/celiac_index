@@ -26,6 +26,15 @@ export type SourceCardData = {
   description?: string;
 };
 
+export type NeighborhoodEdge = {
+  from: string;
+  fromLabel: string;
+  predicate: string;
+  to: string;
+  toLabel: string;
+  sourceTitle?: string;
+};
+
 function kbCurie(slug: string) {
   return `kb:${slug}`;
 }
@@ -98,6 +107,26 @@ export async function getConceptAssertions(slug: string) {
       targetLabel: getBinding(r, "targetLabel") ?? undefined,
       sourceTitle: getBinding(r, "sourceTitle") ?? undefined,
     }));
+  } catch {
+    return [];
+  }
+}
+
+export async function getNeighborhoodEdges(slug: string): Promise<NeighborhoodEdge[]> {
+  try {
+    const data = await runNamedQuery("ui-neighborhood-edges.rq", { concept: kbCurie(slug) });
+    return data.results.bindings.map((r) => {
+      const from = shortForm(getBinding(r, "from") ?? "");
+      const to = shortForm(getBinding(r, "to") ?? "");
+      return {
+        from,
+        fromLabel: humanizeTerm(from),
+        predicate: humanizeTerm(getBinding(r, "predicate") ?? "relatedConcept"),
+        to,
+        toLabel: humanizeTerm(to),
+        sourceTitle: getBinding(r, "sourceTitle") ?? undefined,
+      };
+    });
   } catch {
     return [];
   }

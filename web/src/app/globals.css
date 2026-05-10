@@ -16,6 +16,7 @@ code { background: #f3f4f6; padding: 0.1rem 0.3rem; border-radius: 4px; }
 .tag { display: inline-block; padding: 0.35rem 0.6rem; border: 1px solid #d1d5db; border-radius: 999px; background: #f9fafb; color: #374151; }
 .muted { color: #6b7280; }
 .tag:hover { background: #f3f4f6; text-decoration: none; }
+.mini-graph { width: 100%; height: auto; display: block; margin: 0.5rem 0 0.75rem; }
 .kicker { text-transform: uppercase; font-size: 0.75rem; letter-spacing: 0.06em; color: #6b7280; }
 .title { margin: 0.2rem 0 0.8rem; }
 @media (max-width: 700px) { .stats-grid { grid-template-columns: 1fr; } }

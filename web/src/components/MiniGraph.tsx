@@ -1,8 +1,94 @@
-export function MiniGraph() {
+import { NeighborhoodEdge } from "@/lib/concepts";
+
+type NodePoint = {
+  slug: string;
+  label: string;
+  x: number;
+  y: number;
+  central?: boolean;
+};
+
+function truncate(label: string, max = 18) {
+  return label.length > max ? `${label.slice(0, max - 1)}…` : label;
+}
+
+export function MiniGraph({
+  conceptSlug,
+  conceptLabel,
+  edges,
+}: {
+  conceptSlug: string;
+  conceptLabel: string;
+  edges: NeighborhoodEdge[];
+}) {
+  const center = { x: 140, y: 100 };
+  const neighborEntries: Array<[string, string]> = [];
+  for (const edge of edges) {
+    if (edge.from !== conceptSlug) neighborEntries.push([edge.from, edge.fromLabel]);
+    if (edge.to !== conceptSlug) neighborEntries.push([edge.to, edge.toLabel]);
+  }
+
+  const neighbors = Array.from(new Map<string, string>(neighborEntries).entries())
+    .slice(0, 6)
+    .map(([slug, label], index, arr) => {
+      const angle = (-Math.PI / 2) + (index * 2 * Math.PI) / Math.max(arr.length, 1);
+      const radius = 68;
+      return {
+        slug,
+        label,
+        x: center.x + Math.cos(angle) * radius,
+        y: center.y + Math.sin(angle) * radius,
+      };
+    });
+
+  const nodes: NodePoint[] = [
+    { slug: conceptSlug, label: conceptLabel, x: center.x, y: center.y, central: true },
+    ...neighbors,
+  ];
+
+  const nodeMap = new Map(nodes.map((node) => [node.slug, node]));
+  const renderedEdges = edges
+    .map((edge) => ({
+      from: nodeMap.get(edge.from),
+      to: nodeMap.get(edge.to),
+      predicate: edge.predicate,
+    }))
+    .filter((edge) => edge.from && edge.to)
+    .slice(0, 8);
+
   return (
     <div className="card">
       <div className="kicker">Mini graph</div>
-      <div className="muted">Reserve this panel for Cytoscape.js neighborhood rendering.</div>
+      {edges.length ? (
+        <>
+          <svg viewBox="0 0 280 200" className="mini-graph" role="img" aria-label={`Neighborhood around ${conceptLabel}`}>
+            {renderedEdges.map((edge, i) => (
+              <g key={`${edge.from?.slug}-${edge.to?.slug}-${i}`}>
+                <line x1={edge.from!.x} y1={edge.from!.y} x2={edge.to!.x} y2={edge.to!.y} stroke="#cbd5e1" strokeWidth="1.5" />
+              </g>
+            ))}
+            {nodes.map((node) => (
+              <g key={node.slug}>
+                <a href={`/concepts/${node.slug}`}>
+                  <circle cx={node.x} cy={node.y} r={node.central ? 20 : 14} fill={node.central ? "#0f766e" : "#e6fffb"} stroke={node.central ? "#115e59" : "#99f6e4"} strokeWidth="2" />
+                </a>
+                <text x={node.x} y={node.y + (node.central ? 34 : 26)} textAnchor="middle" fontSize="10" fill="#334155">
+                  {truncate(node.label)}
+                </text>
+              </g>
+            ))}
+          </svg>
+          <div className="list" style={{ gap: "0.4rem" }}>
+            {renderedEdges.slice(0, 4).map((edge, i) => (
+              <div key={i} className="muted">
+                {edge.from?.label} → {edge.predicate} → {edge.to?.label}
+              </div>
+            ))}
+          </div>
+        </>
+      ) : (
+        <div className="muted">No local graph neighborhood found.</div>
+      )}
     </div>
   );
 }

@@ -2,15 +2,16 @@ import { Layout } from "@/components/Layout";
 import { ConceptSidebar } from "@/components/ConceptSidebar";
 import { AssertionList } from "@/components/AssertionList";
 import { MiniGraph } from "@/components/MiniGraph";
-import { getConceptAssertions, getConceptContext, getConceptSources, getConceptSummary } from "@/lib/concepts";
+import { getConceptAssertions, getConceptContext, getConceptSources, getConceptSummary, getNeighborhoodEdges } from "@/lib/concepts";
 
 export default async function ConceptPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  const [concept, rows, sources, assertions] = await Promise.all([
+  const [concept, rows, sources, assertions, edges] = await Promise.all([
     getConceptSummary(slug),
     getConceptContext(slug),
     getConceptSources(slug),
     getConceptAssertions(slug),
+    getNeighborhoodEdges(slug),
   ]);
 
   return (
@@ -18,7 +19,7 @@ export default async function ConceptPage({ params }: { params: Promise<{ slug: 
       aside={
         <>
           <ConceptSidebar title={concept.label} summary={concept.definition} rows={rows} sources={sources} />
-          <MiniGraph />
+          <MiniGraph conceptSlug={slug} conceptLabel={concept.label} edges={edges} />
         </>
       }
     >
