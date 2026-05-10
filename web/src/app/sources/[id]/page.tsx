@@ -10,7 +10,17 @@ export default async function SourcePage({ params }: { params: Promise<{ id: str
   return (
     <Layout
       aside={
-        <SourceCard title={source.title} identifier={source.identifier} description={source.description} />
+        <>
+          <SourceCard title={source.title} identifier={source.identifier} description={source.description} />
+          <div className="card">
+            <div className="kicker">Linked concepts</div>
+            <div className="list">
+              {source.concepts.length ? source.concepts.slice(0, 10).map((concept) => (
+                <a key={concept.slug} href={`/concepts/${concept.slug}`}>{concept.label}</a>
+              )) : <div className="muted">No linked concepts found.</div>}
+            </div>
+          </div>
+        </>
       }
     >
       <div className="kicker">Source</div>
@@ -20,6 +30,14 @@ export default async function SourcePage({ params }: { params: Promise<{ id: str
         {source.date ? <p className="muted">Year: {source.date}</p> : null}
         <p className="muted">Identifier: {source.identifier}</p>
         {source.description ? <p>{source.description}</p> : null}
+      </div>
+      <div className="card">
+        <div className="kicker">Linked concepts</div>
+        <div className="tag-list">
+          {source.concepts.length ? source.concepts.map((concept) => (
+            <a className="tag" key={concept.slug} href={`/concepts/${concept.slug}`}>{concept.label}</a>
+          )) : <div className="muted">No linked concepts found.</div>}
+        </div>
       </div>
       <div className="card">
         <div className="kicker">Extracted assertions</div>
