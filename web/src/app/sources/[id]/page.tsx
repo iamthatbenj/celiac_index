@@ -8,12 +8,23 @@ export default async function SourcePage({ params }: { params: Promise<{ id: str
   const source = await getSourceDetail(id);
 
   return (
-    <Layout aside={<SourceCard title={source.title} identifier={source.identifier} description={source.description} />}>
+    <Layout
+      aside={
+        <SourceCard title={source.title} identifier={source.identifier} description={source.description} />
+      }
+    >
       <div className="kicker">Source</div>
       <h1 className="title">{source.title}</h1>
-      {source.date ? <p className="muted">{source.date}</p> : null}
-      <p className="muted">{source.identifier}</p>
-      <AssertionList items={source.assertions} />
+      <div className="card">
+        <div className="kicker">Citation details</div>
+        {source.date ? <p className="muted">Year: {source.date}</p> : null}
+        <p className="muted">Identifier: {source.identifier}</p>
+        {source.description ? <p>{source.description}</p> : null}
+      </div>
+      <div className="card">
+        <div className="kicker">Extracted assertions</div>
+        <AssertionList items={source.assertions} />
+      </div>
     </Layout>
   );
 }

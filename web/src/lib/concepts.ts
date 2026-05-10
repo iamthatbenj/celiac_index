@@ -102,3 +102,20 @@ export async function getConceptAssertions(slug: string) {
     return [];
   }
 }
+
+export async function getHomeClusters() {
+  try {
+    const data = await runNamedQuery("ui-home-clusters.rq");
+    return data.results.bindings.map((r) => ({
+      slug: shortForm(getBinding(r, "topConcept") ?? ""),
+      label: getBinding(r, "label") ?? humanizeTerm(getBinding(r, "topConcept") ?? "concept"),
+      definition: getBinding(r, "definition") ?? "",
+    }));
+  } catch {
+    return [
+      { slug: "coeliac-disease", label: "Coeliac disease", definition: "Core condition and overview." },
+      { slug: "diagnosis", label: "Diagnosis", definition: "Serology, biopsy, and diagnostic framing." },
+      { slug: "management", label: "Management", definition: "Diet, follow-up, persistent symptoms, and complications." },
+    ];
+  }
+}

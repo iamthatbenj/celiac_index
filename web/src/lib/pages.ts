@@ -9,3 +9,8 @@ export async function getWikiPage(slug: string) {
   const content = await fs.readFile(filePath, "utf8");
   return { slug, content };
 }
+
+export async function getWikiPageTitle(slug: string) {
+  const { content } = await getWikiPage(slug);
+  return content.match(/^#\s+(.+)$/m)?.[1]?.trim() ?? slug;
+}

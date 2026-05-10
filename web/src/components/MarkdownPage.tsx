@@ -1,4 +1,3 @@
-import Link from "next/link";
 import React, { Children, isValidElement } from "react";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
@@ -66,10 +65,9 @@ export function MarkdownPage({ content }: { content: string }) {
           a: ({ href, children }) => {
             if (!href) return <span>{children}</span>;
             const isInternal = href.startsWith("/") || href.startsWith("#");
-            if (isInternal) {
-              return <Link href={href}>{children}</Link>;
-            }
-            return (
+            return isInternal ? (
+              <a href={href}>{children}</a>
+            ) : (
               <a href={href} target="_blank" rel="noreferrer">
                 {children}
               </a>

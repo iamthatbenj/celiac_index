@@ -1,4 +1,49 @@
-import Link from "next/link";
+const navSections = [
+  {
+    title: "Start here",
+    links: [
+      { href: "/", label: "Home" },
+      { href: "/search", label: "Search" },
+      { href: "/pages/overview", label: "Overview" },
+    ],
+  },
+  {
+    title: "Understand the disease",
+    links: [
+      { href: "/pages/mechanism", label: "Mechanism" },
+      { href: "/pages/diagnosis", label: "Diagnosis" },
+      { href: "/pages/coeliac-serology", label: "Serology" },
+      { href: "/pages/gluten-related-disorders", label: "Related disorders" },
+    ],
+  },
+  {
+    title: "After diagnosis",
+    links: [
+      { href: "/pages/management", label: "Management" },
+      { href: "/pages/follow-up-after-diagnosis", label: "Follow-up" },
+      { href: "/pages/gluten-free-diet", label: "Gluten-free diet" },
+      { href: "/pages/gluten-exposure-and-cross-contamination", label: "Cross-contamination" },
+      { href: "/pages/oats", label: "Oats" },
+    ],
+  },
+  {
+    title: "Complications and persistence",
+    links: [
+      { href: "/pages/non-responsive-coeliac", label: "Non-responsive coeliac" },
+      { href: "/pages/refractory-coeliac", label: "Refractory coeliac" },
+      { href: "/pages/iron-deficiency-anaemia", label: "Iron deficiency anaemia" },
+      { href: "/pages/osteoporosis-coeliac", label: "Bone disease" },
+    ],
+  },
+  {
+    title: "Therapies and evidence",
+    links: [
+      { href: "/pages/glutenases", label: "Glutenases" },
+      { href: "/concepts/latiglutenase", label: "Concept: latiglutenase" },
+      { href: "/sources/paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury", label: "Source: ALV003 trial" },
+    ],
+  },
+];
 
 export function Layout({ children, aside }: { children: React.ReactNode; aside?: React.ReactNode }) {
   return (
@@ -7,14 +52,16 @@ export function Layout({ children, aside }: { children: React.ReactNode; aside?:
         <div className="kicker">Celiac Index</div>
         <h2 className="title">Knowledge Explorer</h2>
         <div className="list">
-          <Link href="/">Home</Link>
-          <Link href="/pages/overview">Overview</Link>
-          <Link href="/pages/mechanism">Mechanism</Link>
-          <Link href="/pages/diagnosis">Diagnosis</Link>
-          <Link href="/pages/management">Management</Link>
-          <Link href="/pages/glutenases">Glutenases</Link>
-          <Link href="/concepts/latiglutenase">Concept: latiglutenase</Link>
-          <Link href="/sources/paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury">Source: ALV003 trial</Link>
+          {navSections.map((section) => (
+            <div key={section.title}>
+              <div className="kicker" style={{ marginBottom: "0.5rem" }}>{section.title}</div>
+              <div className="list">
+                {section.links.map((link) => (
+                  <a key={link.href} href={link.href}>{link.label}</a>
+                ))}
+              </div>
+            </div>
+          ))}
         </div>
       </nav>
       <main className="main">{children}</main>

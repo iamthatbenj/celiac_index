@@ -10,9 +10,12 @@ code { background: #f3f4f6; padding: 0.1rem 0.3rem; border-radius: 4px; }
 .aside { border-left: 1px solid #e5e7eb; padding: 1rem; background: #fcfcfc; }
 .card { background: #fff; border: 1px solid #e5e7eb; border-radius: 8px; padding: 0.9rem; margin-bottom: 1rem; }
 .list { display: grid; gap: 0.75rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin: 1rem 0; }
+.stats-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 1rem 0; }
 .muted { color: #6b7280; }
 .kicker { text-transform: uppercase; font-size: 0.75rem; letter-spacing: 0.06em; color: #6b7280; }
 .title { margin: 0.2rem 0 0.8rem; }
+@media (max-width: 700px) { .stats-grid { grid-template-columns: 1fr; } }
 
 .markdown-body { max-width: 900px; line-height: 1.7; font-size: 1rem; }
 .markdown-body h1,
