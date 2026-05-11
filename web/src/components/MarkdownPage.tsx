@@ -1,6 +1,7 @@
 import React, { Children, isValidElement } from "react";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
+import { MermaidBlock } from "@/components/MermaidBlock";
 
 function slugifyAnchor(text: string) {
   return text
@@ -72,6 +73,13 @@ export function MarkdownPage({ content }: { content: string }) {
                 {children}
               </a>
             );
+          },
+          code: ({ className, children }) => {
+            const value = String(children).replace(/\n$/, "");
+            if (className?.includes("language-mermaid")) {
+              return <MermaidBlock chart={value} />;
+            }
+            return <code className={className}>{children}</code>;
           },
         }}
       >

@@ -4,24 +4,18 @@ Celiac disease is multifactorial: multiple genetic and environmental factors mus
 
 ## Overview of the Pathway
 
-```
-Dietary gluten ingestion
-        ↓
-[[glossary#Prolamins|Prolamins]] (gliadin, hordein, secalin) resist gut proteases
-        ↓
-Cross-intestinal [[glossary#Epithelium / epithelial barrier|epithelial barrier]] ([[glossary#Zonulin|zonulin]] / larazotide-sensitive)
-        ↓
-[[glossary#Tissue transglutaminase (tTG / TG2)|Tissue transglutaminase (tTG/TG2)]] modifies gliadin peptides
-  → Deamidation: glutamine → glutamate (higher charge = better HLA binding)
-  → Transamidation: gliadin cross-links to tTG → new [[glossary#Epitope|epitopes]] → anti-tTG [[glossary#B cells and antibodies|antibodies]]
-        ↓
-[[glossary#HLA-DQ2 / HLA-DQ8|HLA-DQ2/DQ8]] on [[glossary#Antigen-presenting cell (APC)|antigen-presenting cells (APCs)]] binds modified peptides
-        ↓
-[[glossary#T cells (T lymphocytes)|T lymphocyte (CD4+)]] activation via [[antigen-presentation|antigen presentation]] → [[glossary#Innate vs adaptive immunity|adaptive immune response]]
-        ↓
-[[glossary#Cytokines|Cytokine]] release (IFN-γ, IL-18, IL-21, IL-6, etc.)
-        ↓
-[[glossary#Villous atrophy|Villous atrophy]] + [[glossary#Crypts of Lieberkühn|crypt hyperplasia]] → [[glossary#Malabsorption|malabsorption]]
+```mermaid
+flowchart TD
+    A[Dietary gluten ingestion] --> B[Prolamins: gliadin, hordein, secalin<br/>resist gut proteases]
+    B --> C[Cross-intestinal epithelial barrier<br/>zonulin / larazotide-sensitive]
+    C --> D[tTG / TG2 modifies gliadin peptides]
+    D --> E[Deamidation: glutamine to glutamate<br/>better HLA binding]
+    D --> F[Transamidation: gliadin cross-links to tTG<br/>neoepitopes and anti-tTG antibodies]
+    E --> G[HLA-DQ2 / HLA-DQ8 on APCs<br/>bind modified peptides]
+    F --> G
+    G --> H[CD4+ T-cell activation via antigen presentation<br/>adaptive immune response]
+    H --> I[Cytokine release: IFN-gamma, IL-18, IL-21, IL-6]
+    I --> J[Villous atrophy plus crypt hyperplasia<br/>malabsorption]
 ```
 
 ## Key Molecular Players
