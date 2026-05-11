@@ -31,7 +31,7 @@ Glutenases are enzymes designed to break down [[prolamins|prolamin]] peptides in
 
 ## Limitations
 
-Glutenases are designed as **adjuncts to GFD**, not replacements. Key limitations:
+Glutenases are designed as **adjuncts to GFD**, not replacements. A 2024 therapy-landscape review makes the likely use-case especially clear: these drugs are mainly intended to protect against **inadvertent exposure**, restaurant/cafeteria risk, travel, and other real-world contamination problems rather than to permit normal gluten eating. Key limitations:
 - They cannot handle large amounts of gluten (a meal of bread, not just accidental exposure)
 - Efficacy depends on acting before gluten crosses the epithelial barrier — timing and dosing are critical
 - They don't address the [[hla-dq2-dq8|HLA]]/[[cd4-t-cells|T cell]] sensitisation that already exists — the immune response is primed and waiting
@@ -56,6 +56,8 @@ Current synthesis incorporates:
 - `raw/PIIS001650851400242X.pdf` — *Glutenase ALV003 Attenuates Gluten-Induced Mucosal Injury in Patients With Celiac Disease* (2014)
 
 The first is a review-level treatment landscape source; the second is a primary clinical trial focused on ALV003/latiglutenase.
+
+This page also now draws on `raw/PIIS0016508524004165.pdf` (*How Future Pharmacologic Therapies for Celiac Disease Will Complement the Gluten-Free Diet*, 2024), which reframes glutenases as practical contamination-buffer therapies rather than true diet replacements.
 
 ## Referenced In
 [[research]] | [[research_plan]] | [[glossary]]

@@ -31,7 +31,7 @@ Developed by Alba Therapeutics, later acquired by 9 Meters Biopharma.
 
 ## Current Status
 
-As of the knowledge cutoff (mid-2025), larazotide is not approved for celiac disease. Research interest continues — particularly for combination approaches or for a redefined patient population (e.g., NRCD patients with confirmed permeability issues).
+As of the knowledge cutoff (mid-2025), larazotide is not approved for celiac disease. Research interest continues — particularly for combination approaches or for a redefined patient population (e.g., NRCD patients with confirmed permeability issues). A 2024 therapy-landscape review also emphasizes that larazotide may be easier to justify as an adjunct against low-level accidental exposure than as a standalone chronic disease-control drug.
 
 ## Where It Fits in the Treatment Landscape
 

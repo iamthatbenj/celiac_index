@@ -59,7 +59,7 @@ kb:therapeutics-research a skos:Concept ;
   skos:topConceptOf kb:scheme ;
   skos:prefLabel "therapeutics research"@en ;
   skos:definition "Experimental strategies intended to supplement or replace strict dietary treatment."@en ;
-  skos:narrower kb:glutenases, kb:latiglutenase, kb:an-pep, kb:ep-b2, kb:sc-pep, kb:kuma030, kb:larazotide-acetate, kb:tolerance-induction, kb:il-15-inhibitors .
+  skos:narrower kb:glutenases, kb:latiglutenase, kb:an-pep, kb:ep-b2, kb:sc-pep, kb:kuma030, kb:larazotide-acetate, kb:tolerance-induction, kb:il-15-inhibitors, kb:zed1227, kb:nexvax2, kb:kan-101 .
 
 kb:small-intestine a skos:Concept ;
   skos:inScheme kb:scheme ;
@@ -410,6 +410,13 @@ kb:larazotide-acetate a skos:Concept ;
   skos:broader kb:therapeutics-research ;
   skos:related kb:zonulin, kb:tight-junctions, kb:intestinal-permeability .
 
+kb:zed1227 a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "ZED1227"@en ;
+  skos:definition "Experimental transglutaminase 2 inhibitor intended to reduce gluten peptide immunogenicity before full adaptive activation."@en ;
+  skos:broader kb:therapeutics-research ;
+  skos:related kb:tissue-transglutaminase, kb:deamidation .
+
 kb:tolerance-induction a skos:Concept ;
   skos:inScheme kb:scheme ;
   skos:prefLabel "tolerance induction"@en ;
@@ -423,6 +430,20 @@ kb:il-15-inhibitors a skos:Concept ;
   skos:definition "Therapeutic approaches targeting the innate IL-15 axis, especially for refractory disease."@en ;
   skos:broader kb:therapeutics-research ;
   skos:related kb:il-15, kb:refractory-celiac .
+
+kb:nexvax2 a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "Nexvax2"@en ;
+  skos:definition "Peptide-based antigen-specific immunotherapy designed to induce gluten tolerance in HLA-DQ2.5-positive celiac disease."@en ;
+  skos:broader kb:tolerance-induction ;
+  skos:related kb:cd4-t-cells, kb:gliadin .
+
+kb:kan-101 a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "KAN-101"@en ;
+  skos:definition "Liver-targeted antigen-delivery therapy intended to induce immune tolerance to gluten."@en ;
+  skos:broader kb:tolerance-induction ;
+  skos:related kb:cd4-t-cells, kb:gliadin .
 # --- END wiki/skos-lexicon.ttl ---
 
 # --- BEGIN ontology/relation-vocabulary.ttl ---
@@ -726,6 +747,7 @@ src:paper-understanding-cross-contamination-in-a-gluten-free-diet a cel:PaperExt
 src:paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet a cel:PaperExtraction .
 src:paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls a cel:PaperExtraction .
 src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up a cel:PaperExtraction .
+src:paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet a cel:PaperExtraction .
 # -----------------------------------------------------------------------------
 # Typed concepts
 # -----------------------------------------------------------------------------
@@ -779,7 +801,10 @@ kb:ep-b2 a skos:Concept, cel:Therapy .
 kb:sc-pep a skos:Concept, cel:Therapy .
 kb:kuma030 a skos:Concept, cel:Therapy .
 kb:larazotide-acetate a skos:Concept, cel:Therapy .
+kb:zed1227 a skos:Concept, cel:Therapy .
 kb:tolerance-induction a skos:Concept, cel:Therapy .
+kb:nexvax2 a skos:Concept, cel:Therapy .
+kb:kan-101 a skos:Concept, cel:Therapy .
 kb:il-15-inhibitors a skos:Concept, cel:Therapy .
 # --- END ontology/domain-ontology.ttl ---
 
@@ -1208,6 +1233,52 @@ kb:gluten-free-diet cel:associatedWith kb:cross-contamination ;
 kb:gluten-free-diet cel:attenuates kb:malabsorption ;
   dcterms:source src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up .
 # --- END extractions/paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up.ttl ---
+
+# --- BEGIN extractions/paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet a dcterms:BibliographicResource ;
+  dcterms:title "How Future Pharmacologic Therapies for Celiac Disease Will Complement the Gluten-Free Diet"@en ;
+  dcterms:creator "Valentina Discepolo; Ciarán P. Kelly; Frits Koning; Detlef Schuppan"@en ;
+  dcterms:date "2024"^^xsd:gYear ;
+  dcterms:identifier "doi:10.1053/j.gastro.2024.02.050"@en ;
+  dcterms:source <raw/PIIS0016508524004165.pdf> ;
+  dcterms:description "Broad therapy-landscape review emphasizing that future pharmacologic therapies are most likely to complement, not replace, a gluten-free diet, especially for inadvertent exposure, nonresponsive disease, and refractory disease."@en .
+
+kb:glutenases cel:targets kb:gliadin ;
+  dcterms:source src:paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet .
+
+kb:glutenases cel:targets kb:prolamins ;
+  dcterms:source src:paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet .
+
+kb:larazotide-acetate cel:targets kb:zonulin ;
+  dcterms:source src:paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet .
+
+kb:il-15-inhibitors cel:targets kb:il-15 ;
+  dcterms:source src:paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet .
+
+kb:zed1227 cel:targets kb:tissue-transglutaminase ;
+  dcterms:source src:paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet .
+
+kb:tolerance-induction cel:targets kb:cd4-t-cells ;
+  dcterms:source src:paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet .
+
+kb:kan-101 cel:targets kb:cd4-t-cells ;
+  dcterms:source src:paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet .
+
+kb:nexvax2 cel:targets kb:cd4-t-cells ;
+  dcterms:source src:paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet .
+
+kb:non-responsive-celiac cel:treatedBy kb:gluten-free-diet ;
+  dcterms:source src:paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet .
+
+kb:refractory-celiac cel:treatedBy kb:il-15-inhibitors ;
+  dcterms:source src:paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet .
+# --- END extractions/paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet.ttl ---
 
 # --- BEGIN extractions/paper-management-strategy-for-non-responsive-and-refractory-celiac-disease.ttl ---
 @prefix dcterms: <http://purl.org/dc/terms/> .

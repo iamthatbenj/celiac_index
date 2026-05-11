@@ -111,6 +111,7 @@ src:paper-understanding-cross-contamination-in-a-gluten-free-diet a cel:PaperExt
 src:paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet a cel:PaperExtraction .
 src:paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls a cel:PaperExtraction .
 src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up a cel:PaperExtraction .
+src:paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet a cel:PaperExtraction .
 # -----------------------------------------------------------------------------
 # Typed concepts
 # -----------------------------------------------------------------------------
@@ -164,5 +165,8 @@ kb:ep-b2 a skos:Concept, cel:Therapy .
 kb:sc-pep a skos:Concept, cel:Therapy .
 kb:kuma030 a skos:Concept, cel:Therapy .
 kb:larazotide-acetate a skos:Concept, cel:Therapy .
+kb:zed1227 a skos:Concept, cel:Therapy .
 kb:tolerance-induction a skos:Concept, cel:Therapy .
+kb:nexvax2 a skos:Concept, cel:Therapy .
+kb:kan-101 a skos:Concept, cel:Therapy .
 kb:il-15-inhibitors a skos:Concept, cel:Therapy .

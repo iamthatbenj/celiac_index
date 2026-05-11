@@ -240,7 +240,7 @@ This queue prioritizes papers that best support the current goal: building a str
 9. `raw/nutrients-17-03530.pdf`
 
 ### Sprint D — therapy landscape refresh
-10. `raw/PIIS0016508524004165.pdf`
+10. `raw/PIIS0016508524004165.pdf` ✅ ingested
 11. `raw/PIIS0016508524001677.pdf`
 12. `raw/1-s2.0-S1359644624002381-main.pdf`
 

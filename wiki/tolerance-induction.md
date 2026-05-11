@@ -20,10 +20,10 @@ Celiac disease involves **highly specific, well-characterised T cell responses**
 - Lessons learned: the right dose and route for tolerance vs activation is critical; failed, but the T cell epitope targeting approach remains valid
 
 **KAN-101 (Anokion)**
-- Oral tolerance induction via **liver-targeted antigen delivery**
+- Liver-targeted antigen delivery intended to induce gluten tolerance through a more physiologic tolerogenic route
 - Gluten antigens are coupled to a molecule that directs them to the liver
 - Liver-targeted antigen presentation preferentially induces tolerance (the liver is immunologically "tolerogenic" — it sees gut-derived antigens and tends to suppress responses rather than activate them)
-- In Phase 2 development as of knowledge cutoff; rationale considered more promising than Nexvax2's approach
+- A 2024 therapy-landscape review treats this as one of the more conceptually promising tolerance approaches after the disappointment of direct peptide vaccination
 
 ## How It Differs from Other Approaches
 
@@ -38,6 +38,9 @@ Celiac disease involves **highly specific, well-characterised T cell responses**
 ## Regulatory T Cells (Tregs)
 
 The intended outcome of successful tolerance induction is expansion of antigen-specific **regulatory T cells (Tregs)** — T cells that actively suppress the gluten-reactive effector T cell population. Tregs are the immune system's "off switch" for specific responses.
+
+## Source Basis
+Current synthesis also incorporates `raw/PIIS0016508524004165.pdf` (*How Future Pharmacologic Therapies for Celiac Disease Will Complement the Gluten-Free Diet*, 2024), especially for framing tolerance induction as the most ambitious but also the most biologically difficult strategy.
 
 ## Related Concepts
 [[cd4-t-cells]] | [[hla-dq2-dq8]] | [[gliadin]] | [[glutenases]] | [[larazotide-acetate]] | [[il-15-inhibitors]] | [[cytokines-celiac]]

@@ -56,7 +56,7 @@ kb:therapeutics-research a skos:Concept ;
   skos:topConceptOf kb:scheme ;
   skos:prefLabel "therapeutics research"@en ;
   skos:definition "Experimental strategies intended to supplement or replace strict dietary treatment."@en ;
-  skos:narrower kb:glutenases, kb:latiglutenase, kb:an-pep, kb:ep-b2, kb:sc-pep, kb:kuma030, kb:larazotide-acetate, kb:tolerance-induction, kb:il-15-inhibitors .
+  skos:narrower kb:glutenases, kb:latiglutenase, kb:an-pep, kb:ep-b2, kb:sc-pep, kb:kuma030, kb:larazotide-acetate, kb:tolerance-induction, kb:il-15-inhibitors, kb:zed1227, kb:nexvax2, kb:kan-101 .
 
 kb:small-intestine a skos:Concept ;
   skos:inScheme kb:scheme ;
@@ -407,6 +407,13 @@ kb:larazotide-acetate a skos:Concept ;
   skos:broader kb:therapeutics-research ;
   skos:related kb:zonulin, kb:tight-junctions, kb:intestinal-permeability .
 
+kb:zed1227 a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "ZED1227"@en ;
+  skos:definition "Experimental transglutaminase 2 inhibitor intended to reduce gluten peptide immunogenicity before full adaptive activation."@en ;
+  skos:broader kb:therapeutics-research ;
+  skos:related kb:tissue-transglutaminase, kb:deamidation .
+
 kb:tolerance-induction a skos:Concept ;
   skos:inScheme kb:scheme ;
   skos:prefLabel "tolerance induction"@en ;
@@ -420,3 +427,17 @@ kb:il-15-inhibitors a skos:Concept ;
   skos:definition "Therapeutic approaches targeting the innate IL-15 axis, especially for refractory disease."@en ;
   skos:broader kb:therapeutics-research ;
   skos:related kb:il-15, kb:refractory-celiac .
+
+kb:nexvax2 a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "Nexvax2"@en ;
+  skos:definition "Peptide-based antigen-specific immunotherapy designed to induce gluten tolerance in HLA-DQ2.5-positive celiac disease."@en ;
+  skos:broader kb:tolerance-induction ;
+  skos:related kb:cd4-t-cells, kb:gliadin .
+
+kb:kan-101 a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "KAN-101"@en ;
+  skos:definition "Liver-targeted antigen-delivery therapy intended to induce immune tolerance to gluten."@en ;
+  skos:broader kb:tolerance-induction ;
+  skos:related kb:cd4-t-cells, kb:gliadin .

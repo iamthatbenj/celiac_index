@@ -13,13 +13,13 @@ Unlike [[glutenases]] or [[larazotide-acetate]] (which try to reduce how much gl
 
 ## Key Candidates
 
-**AMG 714 (Amgen)**
+**AMG 714 (Amgen / PRV-015)**
 - Anti-[[il-15|IL-15]] monoclonal antibody
 - Phase 2 trials in:
   - **RCD type 2** — primary target population
   - **Non-responsive celiac disease** — broader NRCD population
-- Results showed reduction in aberrant [[intraepithelial-lymphocytes|IEL]] counts and some symptom improvement
-- Development status post-Phase 2 unclear as of knowledge cutoff
+- Results suggested biologic activity, but the 2024 therapy-landscape review emphasizes that clinical success has been limited so far
+- Development status post-Phase 2 remains uncertain
 
 **Cendakimab (RVX-002, AbbVie)**
 - Originally developed for eosinophilic oesophagitis
@@ -41,6 +41,9 @@ Unlike [[glutenases]] or [[larazotide-acetate]] (which try to reduce how much gl
 ## Potential Risks
 
 [[il-15|IL-15]] plays a role in normal immune surveillance (including tumour surveillance). Long-term IL-15 blockade theoretically carries infection and malignancy risks — important given that RCD type 2 already has elevated [[eatl|EATL]] risk.
+
+## Source Basis
+Current synthesis also incorporates `raw/PIIS0016508524004165.pdf` (*How Future Pharmacologic Therapies for Celiac Disease Will Complement the Gluten-Free Diet*, 2024), which is particularly useful for placing IL-15 blockade in the RCD/innate-immunity branch rather than the accidental-exposure branch.
 
 ## Related Concepts
 [[il-15]] | [[refractory-celiac]] | [[intraepithelial-lymphocytes]] | [[eatl]] | [[cytokines-celiac]] | [[glutenases]] | [[larazotide-acetate]] | [[tolerance-induction]]

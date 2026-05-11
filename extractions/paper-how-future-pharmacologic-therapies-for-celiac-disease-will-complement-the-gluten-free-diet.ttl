@@ -1,0 +1,43 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet a dcterms:BibliographicResource ;
+  dcterms:title "How Future Pharmacologic Therapies for Celiac Disease Will Complement the Gluten-Free Diet"@en ;
+  dcterms:creator "Valentina Discepolo; Ciarán P. Kelly; Frits Koning; Detlef Schuppan"@en ;
+  dcterms:date "2024"^^xsd:gYear ;
+  dcterms:identifier "doi:10.1053/j.gastro.2024.02.050"@en ;
+  dcterms:source <raw/PIIS0016508524004165.pdf> ;
+  dcterms:description "Broad therapy-landscape review emphasizing that future pharmacologic therapies are most likely to complement, not replace, a gluten-free diet, especially for inadvertent exposure, nonresponsive disease, and refractory disease."@en .
+
+kb:glutenases cel:targets kb:gliadin ;
+  dcterms:source src:paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet .
+
+kb:glutenases cel:targets kb:prolamins ;
+  dcterms:source src:paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet .
+
+kb:larazotide-acetate cel:targets kb:zonulin ;
+  dcterms:source src:paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet .
+
+kb:il-15-inhibitors cel:targets kb:il-15 ;
+  dcterms:source src:paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet .
+
+kb:zed1227 cel:targets kb:tissue-transglutaminase ;
+  dcterms:source src:paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet .
+
+kb:tolerance-induction cel:targets kb:cd4-t-cells ;
+  dcterms:source src:paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet .
+
+kb:kan-101 cel:targets kb:cd4-t-cells ;
+  dcterms:source src:paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet .
+
+kb:nexvax2 cel:targets kb:cd4-t-cells ;
+  dcterms:source src:paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet .
+
+kb:non-responsive-celiac cel:treatedBy kb:gluten-free-diet ;
+  dcterms:source src:paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet .
+
+kb:refractory-celiac cel:treatedBy kb:il-15-inhibitors ;
+  dcterms:source src:paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet .

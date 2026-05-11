@@ -34,13 +34,21 @@ Enzymes that break down gluten in the GI tract before it can trigger an immune r
 ### 4. Tight Junction Modulation
 - **Larazotide acetate** — a peptide that tightens junctions between intestinal epithelial cells, reducing [[intestinal-permeability|intestinal permeability]] and preventing gluten peptides from crossing the gut barrier and triggering the immune system
 
-### 5. Immunomodulation
+### 5. Preventing Gluten Immunogenicity
+- **ZED1227** — an oral [[tissue-transglutaminase]] inhibitor intended to reduce the deamidation step that makes gluten more visible to the adaptive immune system
+
+### 6. Immunomodulation / Tolerance
 - Treatments targeting the **T cells** that react to gluten
-- Aim: reduce T cell-mediated intolerance to gluten
-- Various approaches in early development
+- Aim: reduce T cell-mediated intolerance to gluten or actively retrain it toward tolerance
+- **Nexvax2** — peptide-based immunotherapy; important proof-of-concept but clinically unsuccessful so far
+- **KAN-101** — liver-targeted antigen-delivery approach designed to induce tolerance more safely than direct peptide vaccination
+- **[[il-15-inhibitors|IL-15 inhibitors]]** remain the clearest innate/refractory-focused branch rather than a full tolerance strategy
 
 ## Finetuning / Synthetic Data (CONOPS Note)
 As per the project plan, future directions could include exploring synthetic data generation + fine-tuning LLMs to encode celiac knowledge in model weights, enabling more efficient Q&A without large context windows.
+
+## Source Basis
+Current synthesis now also incorporates `raw/PIIS0016508524004165.pdf` (*How Future Pharmacologic Therapies for Celiac Disease Will Complement the Gluten-Free Diet*, 2024), which is especially useful for organizing the therapy landscape by where each intervention acts.
 
 ## Backlinks
 [[overview]] | [[mechanism]] | [[management]] | [[diagnosis]]

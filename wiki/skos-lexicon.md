@@ -74,7 +74,10 @@ Excluded for now:
 - SC-PEP
 - Kuma030
 - larazotide acetate
+- ZED1227
 - tolerance induction
+- Nexvax2
+- KAN-101
 - IL-15 inhibitors
 
 ## Trends Emerging from the Lexicon
@@ -112,6 +115,7 @@ That means the KB increasingly needs pages that explain *where celiac ends and n
 The main experimental therapies line up with specific points in the mechanism:
 - glutenases -> before absorption
 - larazotide -> barrier level
+- ZED1227 -> transglutaminase/deamidation level
 - tolerance induction -> adaptive immune retraining
 - IL-15 inhibitors -> innate/refractory axis
 
