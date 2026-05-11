@@ -1,7 +1,8 @@
 # Celiac Disease Knowledge Base — Index
 
-**Sources:** 1 document in `raw/`
 **Wiki articles:** 63
+**Extraction files:** 22 TTL files in `extractions/`
+**Current focus:** post-diagnosis management, follow-up, complications, and therapy landscape
 **Last compiled:** 2026-05-06
 
 ---
@@ -146,12 +147,21 @@ NRCD → RCD (Type 1 / Type 2)
 
 ---
 
-## Open Questions / Gaps
+## Open Questions / Remaining Gaps
 
-- What is the current standard of care for [[refractory-celiac|refractory celiac disease]] beyond GFD?
-- What is the latest status of [[larazotide-acetate|larazotide acetate]] and glutenase clinical trials?
-- Are there subpopulations with celiac disease who respond to treatments other than GFD?
-- What is the evidence on oats safety in celiac disease?
+- What are the most useful **real-world gluten threshold** numbers for patients trying to judge accidental exposure risk?
+- How much does **food-environment cross-contamination** contribute outside the home in practice?
+- What is the best educational synthesis for **young adult bone health** after diagnosis?
+- Which therapy candidates are most likely to matter first in ordinary practice, rather than only in specialist/refractory settings?
 - How does gut microbiome composition modulate disease onset and severity?
 
-*(Add more sources to `raw/` to address these)*
+## Roadmap Snapshot
+
+Completed thematic blocks:
+- Sprint A — management / oats / follow-up
+- Sprint B — contamination / practical management update
+- Sprint C — nutrient recovery / bone / follow-up quality
+- Sprint D — therapy landscape refresh
+
+Most likely next thematic block:
+- **Sprint E — thresholds / exposure / real-world contamination**

@@ -7,6 +7,35 @@ This queue prioritizes papers that best support the current goal: building a str
 - **P2** — ingest soon after
 - **P3** — valuable but lower immediate urgency
 
+## Program Status Snapshot
+
+### Completed thematic blocks
+- **Sprint A** — persistent symptoms / follow-up / oats
+- **Sprint B** — contamination / practical management update
+- **Sprint C** — nutrient recovery / bone / follow-up quality
+- **Sprint D** — therapy landscape refresh
+
+### Corpus strengths now
+- practical post-diagnosis management
+- follow-up logic and persistent-symptom framing
+- oats and cross-contamination
+- nutrient recovery / bone health
+- therapy landscape orientation
+
+### Biggest remaining gaps
+- **gluten threshold / tolerance dose** for everyday decision-making
+- **food-environment contamination** outside abstract contamination discussions
+- **young adult / early post-diagnosis bone health**
+- deeper therapy consolidation beyond broad landscape reviews
+
+### Recommended next reset
+If/when ingestion resumes, the cleanest next block is:
+1. `raw/1-s2.0-S0002916523278806-main.pdf`
+2. `raw/PIIS0016508526002647.pdf`
+3. `raw/ijerph-21-00124-v2.pdf`
+
+That would amount to a practical **Sprint E — thresholds / exposure / real-world contamination**.
+
 ---
 
 ## P1 — Ingest Next
@@ -119,7 +148,7 @@ This queue prioritizes papers that best support the current goal: building a str
 
 ## P3 — Valuable, But Lower Immediate Urgency
 
-### 7. `raw/jcm-14-04848-v3.pdf`
+### 7. `raw/jcm-14-04848-v3.pdf` ✅ ingested
 **Title:** *Micronutrient Deficiencies Associated with a Gluten-Free Diet in Patients with Celiac Disease and Non-Celiac Gluten or Wheat Sensitivity: A Systematic Review and Meta-Analysis*  
 **Primary topic cluster:** Nutrient recovery / deficiencies  
 **Target wiki pages:**
@@ -128,7 +157,7 @@ This queue prioritizes papers that best support the current goal: building a str
 - [[iron-deficiency-anaemia]]
 - [[osteoporosis-celiac]]
 
-### 8. `raw/nutrients-15-01089.pdf`
+### 8. `raw/nutrients-15-01089.pdf` ✅ ingested
 **Title:** *Osteoporosis and Celiac Disease: Updates and Hidden Pitfalls*  
 **Primary topic cluster:** Bone health / long-term complications  
 **Target wiki pages:**
@@ -196,7 +225,7 @@ This queue prioritizes papers that best support the current goal: building a str
 - [[osteoporosis-celiac]]
 - [[management]]
 
-### 16. `raw/nutrients-17-03530.pdf`
+### 16. `raw/nutrients-17-03530.pdf` ✅ ingested
 **Title:** *High-Quality Nutritional and Medical Care in Celiac Disease Follow-Up*  
 **Primary topic cluster:** Follow-up quality / multidisciplinary care  
 **Target wiki pages:**
@@ -234,15 +263,20 @@ This queue prioritizes papers that best support the current goal: building a str
 5. `PIIS095362052500038X.pdf`
 6. `1-s2.0-S2405457725031602-main.pdf`
 
-### Sprint C — recovery / deficiencies / bone
-7. `raw/jcm-14-04848-v3.pdf`
-8. `raw/nutrients-15-01089.pdf`
-9. `raw/nutrients-17-03530.pdf`
+### Sprint C ✅ completed — recovery / deficiencies / bone
+7. `raw/jcm-14-04848-v3.pdf` ✅ ingested
+8. `raw/nutrients-15-01089.pdf` ✅ ingested
+9. `raw/nutrients-17-03530.pdf` ✅ ingested
 
-### Sprint D — therapy landscape refresh
+### Sprint D ✅ completed — therapy landscape refresh
 10. `raw/PIIS0016508524004165.pdf` ✅ ingested
 11. `raw/PIIS0016508524001677.pdf` ✅ ingested
 12. `raw/1-s2.0-S1359644624002381-main.pdf` ✅ ingested
+
+### Possible Sprint E — thresholds / exposure / food environment
+17. `raw/1-s2.0-S0002916523278806-main.pdf`
+18. `raw/PIIS0016508526002647.pdf`
+9. `raw/ijerph-21-00124-v2.pdf`
 
 ---
 
