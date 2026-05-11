@@ -1,4 +1,5 @@
 # Celiac Index
+<img width="1530" height="812" alt="image" src="https://github.com/user-attachments/assets/358c56f0-776d-462e-960b-15d746f4be24" />
 
 A personal celiac disease knowledge base built as a **wiki + graph hybrid**.
 
