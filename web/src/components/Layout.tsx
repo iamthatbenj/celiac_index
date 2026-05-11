@@ -6,6 +6,7 @@ const navSections = [
     links: [
       { href: "/", label: "Home" },
       { href: "/search", label: "Search" },
+      { href: "/ontology", label: "Ontology" },
       { href: "/pages/overview", label: "Overview" },
     ],
   },

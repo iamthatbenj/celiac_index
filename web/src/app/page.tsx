@@ -52,6 +52,7 @@ export default async function HomePage() {
       <h2>Practical entry points</h2>
       <div className="card-grid">
         <div className="card"><a href="/follow-up">Follow-up dashboard</a></div>
+        <div className="card"><a href="/ontology">Ontology reference</a></div>
         <div className="card"><a href="/pages/follow-up-after-diagnosis">Follow-up after diagnosis</a></div>
         <div className="card"><a href="/pages/management">Management</a></div>
         <div className="card"><a href="/pages/non-responsive-celiac">Persistent symptoms</a></div>
