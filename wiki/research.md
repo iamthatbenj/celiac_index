@@ -24,20 +24,23 @@ The GFD is currently the only treatment, but several active research areas aim t
 - **Chitosan** — binds gluten in the gut to prevent absorption
 - **AGY** — anti-gluten sequestering agent
 
-### 3. Glutenases (Enzyme Therapy)
+### 3. Barrier Regeneration / Epithelial Support
+- Beyond simply tightening junctions, some newer approaches aim to restore the damaged intestinal barrier itself
+- This is conceptually broader than [[larazotide-acetate]], which mainly targets junction regulation
+### 4. Glutenases (Enzyme Therapy)
 Enzymes that break down gluten in the GI tract before it can trigger an immune response:
 - **Latiglutenase–ALV003** (under study as of 2022)
 - *Aspergillus niger* prolyl endoprotease
 - **Kuma030–TAK-062**
 - **Endoproptease-40**
 
-### 4. Tight Junction Modulation
+### 5. Tight Junction Modulation
 - **Larazotide acetate** — a peptide that tightens junctions between intestinal epithelial cells, reducing [[intestinal-permeability|intestinal permeability]] and preventing gluten peptides from crossing the gut barrier and triggering the immune system
 
-### 5. Preventing Gluten Immunogenicity
+### 6. Preventing Gluten Immunogenicity
 - **ZED1227** — an oral [[tissue-transglutaminase]] inhibitor intended to reduce the deamidation step that makes gluten more visible to the adaptive immune system
 
-### 6. Immunomodulation / Tolerance
+### 7. Immunomodulation / Tolerance
 - Treatments targeting the **T cells** that react to gluten
 - Aim: reduce T cell-mediated intolerance to gluten or actively retrain it toward tolerance
 - **Nexvax2** — peptide-based immunotherapy; important proof-of-concept but clinically unsuccessful so far
@@ -60,6 +63,7 @@ As per the project plan, future directions could include exploring synthetic dat
 Current synthesis now also incorporates:
 - `raw/PIIS0016508524004165.pdf` (*How Future Pharmacologic Therapies for Celiac Disease Will Complement the Gluten-Free Diet*, 2024), which is especially useful for organizing the therapy landscape by where each intervention acts
 - `raw/PIIS0016508524001677.pdf` (*A Look Into the Future: Are We Ready for an Approved Therapy in Celiac Disease?*, 2024), which is especially useful for regulatory framing, likely first-use populations, and the practical limits of drug-readiness
+- `raw/1-s2.0-S1359644624002381-main.pdf` (*New developments in celiac disease treatments*, 2024), which is especially useful for small-molecule and barrier-regeneration framing across the treatment pipeline
 
 ## Backlinks
 [[overview]] | [[mechanism]] | [[management]] | [[diagnosis]]

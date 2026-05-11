@@ -108,6 +108,7 @@ Mechanism: blocks [[zonulin|zonulin]]-mediated tight junction opening (zonulin i
 - PubMed: `"AMG 714" celiac OR "refractory celiac"`
 - PubMed: `"[[il-15|IL-15]]" celiac treatment 2022 2023 2024`
 - ClinicalTrials.gov: `"celiac" AND "interleukin-15"`
+- Specific newer names noted in recent reviews: `CALY-002`, `TEV-53408`, `EQ102`, `EQ302`
 
 ---
 

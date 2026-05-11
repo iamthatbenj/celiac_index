@@ -1,0 +1,37 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-new-developments-in-celiac-disease-treatments a dcterms:BibliographicResource ;
+  dcterms:title "New developments in celiac disease treatments"@en ;
+  dcterms:creator "Franziska Buriánek; Christian Gege; Petar Marinković"@en ;
+  dcterms:date "2024"^^xsd:gYear ;
+  dcterms:identifier "doi:10.1016/j.drudis.2024.104113"@en ;
+  dcterms:source <raw/1-s2.0-S1359644624002381-main.pdf> ;
+  dcterms:description "Short review of current and emerging celiac therapies, emphasizing adjunctive use beyond GFD, barrier-regeneration strategies, TG2 inhibition, tolerance approaches, IL-15 targeting, and microbiome-oriented directions."@en .
+
+kb:glutenases cel:targets kb:gliadin ;
+  dcterms:source src:paper-new-developments-in-celiac-disease-treatments .
+
+kb:kuma030 cel:targets kb:gliadin ;
+  dcterms:source src:paper-new-developments-in-celiac-disease-treatments .
+
+kb:larazotide-acetate cel:targets kb:tight-junctions ;
+  dcterms:source src:paper-new-developments-in-celiac-disease-treatments .
+
+kb:zed1227 cel:targets kb:tissue-transglutaminase ;
+  dcterms:source src:paper-new-developments-in-celiac-disease-treatments .
+
+kb:kan-101 cel:targets kb:cd4-t-cells ;
+  dcterms:source src:paper-new-developments-in-celiac-disease-treatments .
+
+kb:il-15-inhibitors cel:targets kb:il-15 ;
+  dcterms:source src:paper-new-developments-in-celiac-disease-treatments .
+
+kb:refractory-celiac cel:treatedBy kb:il-15-inhibitors ;
+  dcterms:source src:paper-new-developments-in-celiac-disease-treatments .
+
+kb:gluten-free-diet cel:attenuates kb:villous-atrophy ;
+  dcterms:source src:paper-new-developments-in-celiac-disease-treatments .
