@@ -265,7 +265,14 @@ kb:cross-contamination a skos:Concept ;
   skos:altLabel "cross-contact"@en, "hidden gluten exposure"@en ;
   skos:definition "The unintended transfer of gluten into foods that would otherwise be safe, creating a practical exposure risk in the gluten-free diet."@en ;
   skos:broader kb:management ;
-  skos:related kb:gluten-free-diet, kb:oats, kb:non-responsive-celiac .
+  skos:related kb:gluten-free-diet, kb:oats, kb:non-responsive-celiac, kb:gluten-threshold .
+
+kb:gluten-threshold a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "gluten threshold"@en ;
+  skos:definition "The practical and biologic question of how much repeated gluten exposure is enough to cause harm in treated celiac disease."@en ;
+  skos:broader kb:management ;
+  skos:related kb:gluten-free-diet, kb:cross-contamination, kb:oats, kb:villous-atrophy .
 
 kb:oats a skos:Concept ;
   skos:inScheme kb:scheme ;
@@ -750,6 +757,9 @@ src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up 
 src:paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet a cel:PaperExtraction .
 src:paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-disease a cel:PaperExtraction .
 src:paper-new-developments-in-celiac-disease-treatments a cel:PaperExtraction .
+src:paper-safe-gluten-threshold-for-patients-with-celiac-disease a cel:PaperExtraction .
+src:paper-dose-response-study-to-assess-the-gluten-threshold-in-celiac-disease a cel:PaperExtraction .
+src:paper-risks-of-cross-contamination-and-strategies-for-gluten-removal-in-food-environments a cel:PaperExtraction .
 # -----------------------------------------------------------------------------
 # Typed concepts
 # -----------------------------------------------------------------------------
@@ -779,6 +789,7 @@ kb:il-15 a skos:Concept, cel:ImmuneEntity, cel:ResearchTarget .
 kb:autoantibodies a skos:Concept, cel:Biomarker, cel:ImmuneEntity .
 
 kb:cross-contamination a skos:Concept, cel:ManagementFactor .
+kb:gluten-threshold a skos:Concept, cel:ManagementFactor .
 
 kb:small-intestine a skos:Concept, cel:AnatomicalStructure .
 kb:villi a skos:Concept, cel:AnatomicalStructure .
@@ -1111,6 +1122,34 @@ kb:il-15 cel:activates kb:intraepithelial-lymphocytes ;
 kb:refractory-celiac cel:hasComplication kb:malabsorption ;
   dcterms:source src:paper-advances-in-nonresponsive-and-refractory-celiac-disease .
 # --- END extractions/paper-advances-in-nonresponsive-and-refractory-celiac-disease.ttl ---
+
+# --- BEGIN extractions/paper-dose-response-study-to-assess-the-gluten-threshold-in-celiac-disease.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-dose-response-study-to-assess-the-gluten-threshold-in-celiac-disease a dcterms:BibliographicResource ;
+  dcterms:title "A Randomized Double-Blind, Placebo-Controlled Dose-Response Study to Assess the Gluten Threshold Dose in Celiac Disease"@en ;
+  dcterms:creator "A. James M. Daveson; Emma Craig; Alina Vitak; Robert S. Ware; Jennifer Schafer; Anuj Sehgal; Utpal Bose; Michelle J. Colgrave; Melinda Y. Hardy; Jason A. Tye-Din; Robert P. Anderson"@en ;
+  dcterms:date "2026"^^xsd:gYear ;
+  dcterms:identifier "doi:10.1053/j.gastro.2026.02.647"@en ;
+  dcterms:source <raw/PIIS0016508526002647.pdf> ;
+  dcterms:description "Adaptive dose-response trial using serum IL-2 as a biomarker of acute immune activation, suggesting that biologic responses can occur at gluten doses below current labeling thresholds and that symptoms are unreliable at low doses."@en .
+
+kb:gluten-threshold cel:associatedWith kb:gluten-free-diet ;
+  dcterms:source src:paper-dose-response-study-to-assess-the-gluten-threshold-in-celiac-disease .
+
+kb:gluten-threshold cel:associatedWith kb:cross-contamination ;
+  dcterms:source src:paper-dose-response-study-to-assess-the-gluten-threshold-in-celiac-disease .
+
+kb:gluten-threshold cel:associatedWith kb:villous-atrophy ;
+  dcterms:source src:paper-dose-response-study-to-assess-the-gluten-threshold-in-celiac-disease .
+
+kb:gluten-threshold cel:associatedWith kb:ttg-iga ;
+  dcterms:source src:paper-dose-response-study-to-assess-the-gluten-threshold-in-celiac-disease .
+# --- END extractions/paper-dose-response-study-to-assess-the-gluten-threshold-in-celiac-disease.ttl ---
 
 # --- BEGIN extractions/paper-extraction-test-paper.ttl ---
 @prefix dcterms: <http://purl.org/dc/terms/> .
@@ -1460,6 +1499,65 @@ kb:cytokines cel:causes kb:osteoporosis ;
 kb:gluten-free-diet cel:attenuates kb:osteoporosis ;
   dcterms:source src:paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls .
 # --- END extractions/paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls.ttl ---
+
+# --- BEGIN extractions/paper-risks-of-cross-contamination-and-strategies-for-gluten-removal-in-food-environments.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-risks-of-cross-contamination-and-strategies-for-gluten-removal-in-food-environments a dcterms:BibliographicResource ;
+  dcterms:title "Celiac Disease: Risks of Cross-Contamination and Strategies for Gluten Removal in Food Environments"@en ;
+  dcterms:creator "Fabiana Magnabosco de Vargas; Louise Thomé Cardoso; Amanda Didoné; João P. M. Lima; Janaína Guimarães Venzke; Viviani Ruffo de Oliveira"@en ;
+  dcterms:date "2024"^^xsd:gYear ;
+  dcterms:identifier "doi:10.3390/ijerph21020124"@en ;
+  dcterms:source <raw/ijerph-21-00124-v2.pdf> ;
+  dcterms:description "Integrative review of gluten cross-contamination in food environments, emphasizing restaurant, school, hospital, and shared-kitchen risk, as well as the limited evidence base for validated gluten-removal methods from surfaces and utensils."@en .
+
+kb:cross-contamination cel:associatedWith kb:gluten-free-diet ;
+  dcterms:source src:paper-risks-of-cross-contamination-and-strategies-for-gluten-removal-in-food-environments .
+
+kb:cross-contamination cel:associatedWith kb:non-responsive-celiac ;
+  dcterms:source src:paper-risks-of-cross-contamination-and-strategies-for-gluten-removal-in-food-environments .
+
+kb:cross-contamination cel:associatedWith kb:oats ;
+  dcterms:source src:paper-risks-of-cross-contamination-and-strategies-for-gluten-removal-in-food-environments .
+
+kb:cross-contamination cel:associatedWith kb:gluten-threshold ;
+  dcterms:source src:paper-risks-of-cross-contamination-and-strategies-for-gluten-removal-in-food-environments .
+# --- END extractions/paper-risks-of-cross-contamination-and-strategies-for-gluten-removal-in-food-environments.ttl ---
+
+# --- BEGIN extractions/paper-safe-gluten-threshold-for-patients-with-celiac-disease.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-safe-gluten-threshold-for-patients-with-celiac-disease a dcterms:BibliographicResource ;
+  dcterms:title "A prospective, double-blind, placebo-controlled trial to establish a safe gluten threshold for patients with celiac disease"@en ;
+  dcterms:creator "Carlo Catassi; Elisabetta Fabiani; Giuseppe Iacono; Cinzia D’Agate; Ruggiero Francavilla; Federico Biagi; Umberto Volta; Salvatore Accomando; Antonio Picarelli; Italo De Vitis; Giovanna Pianelli; Rosaria Gesuita; Flavia Carle; Alessandra Mandolesi; Italo Bearzi; Alessio Fasano"@en ;
+  dcterms:date "2007"^^xsd:gYear ;
+  dcterms:identifier "doi:10.1093/ajcn/85.1.160"@en ;
+  dcterms:source <raw/1-s2.0-S0002916523278806-main.pdf> ;
+  dcterms:description "Prospective microchallenge trial suggesting that prolonged contaminating gluten exposure should remain below 50 mg/day, while 10 mg/day remains a gray zone and <20 ppm labeling provides a practical safety margin."@en .
+
+kb:gluten-threshold cel:associatedWith kb:gluten-free-diet ;
+  dcterms:source src:paper-safe-gluten-threshold-for-patients-with-celiac-disease .
+
+kb:gluten-threshold cel:associatedWith kb:cross-contamination ;
+  dcterms:source src:paper-safe-gluten-threshold-for-patients-with-celiac-disease .
+
+kb:gluten-threshold cel:associatedWith kb:oats ;
+  dcterms:source src:paper-safe-gluten-threshold-for-patients-with-celiac-disease .
+
+kb:gluten-free-diet cel:attenuates kb:villous-atrophy ;
+  dcterms:source src:paper-safe-gluten-threshold-for-patients-with-celiac-disease .
+
+kb:cross-contamination cel:causes kb:villous-atrophy ;
+  dcterms:source src:paper-safe-gluten-threshold-for-patients-with-celiac-disease .
+# --- END extractions/paper-safe-gluten-threshold-for-patients-with-celiac-disease.ttl ---
 
 # --- BEGIN extractions/paper-safety-of-adding-oats-to-a-gluten-free-diet.ttl ---
 @prefix dcterms: <http://purl.org/dc/terms/> .

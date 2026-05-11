@@ -39,6 +39,10 @@
     "primaryConcepts": ["kb:cross-contamination"],
     "secondaryConcepts": ["kb:gluten-free-diet", "kb:non-responsive-celiac", "kb:oats"]
   },
+  "gluten-thresholds": {
+    "primaryConcepts": ["kb:gluten-threshold"],
+    "secondaryConcepts": ["kb:gluten-free-diet", "kb:cross-contamination", "kb:oats"]
+  },
   "wheat-allergy": {
     "primaryConcepts": ["kb:wheat-allergy"],
     "secondaryConcepts": []

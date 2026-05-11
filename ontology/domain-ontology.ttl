@@ -114,6 +114,9 @@ src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up 
 src:paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet a cel:PaperExtraction .
 src:paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-disease a cel:PaperExtraction .
 src:paper-new-developments-in-celiac-disease-treatments a cel:PaperExtraction .
+src:paper-safe-gluten-threshold-for-patients-with-celiac-disease a cel:PaperExtraction .
+src:paper-dose-response-study-to-assess-the-gluten-threshold-in-celiac-disease a cel:PaperExtraction .
+src:paper-risks-of-cross-contamination-and-strategies-for-gluten-removal-in-food-environments a cel:PaperExtraction .
 # -----------------------------------------------------------------------------
 # Typed concepts
 # -----------------------------------------------------------------------------
@@ -143,6 +146,7 @@ kb:il-15 a skos:Concept, cel:ImmuneEntity, cel:ResearchTarget .
 kb:autoantibodies a skos:Concept, cel:Biomarker, cel:ImmuneEntity .
 
 kb:cross-contamination a skos:Concept, cel:ManagementFactor .
+kb:gluten-threshold a skos:Concept, cel:ManagementFactor .
 
 kb:small-intestine a skos:Concept, cel:AnatomicalStructure .
 kb:villi a skos:Concept, cel:AnatomicalStructure .

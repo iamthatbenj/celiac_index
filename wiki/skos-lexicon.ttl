@@ -262,7 +262,14 @@ kb:cross-contamination a skos:Concept ;
   skos:altLabel "cross-contact"@en, "hidden gluten exposure"@en ;
   skos:definition "The unintended transfer of gluten into foods that would otherwise be safe, creating a practical exposure risk in the gluten-free diet."@en ;
   skos:broader kb:management ;
-  skos:related kb:gluten-free-diet, kb:oats, kb:non-responsive-celiac .
+  skos:related kb:gluten-free-diet, kb:oats, kb:non-responsive-celiac, kb:gluten-threshold .
+
+kb:gluten-threshold a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "gluten threshold"@en ;
+  skos:definition "The practical and biologic question of how much repeated gluten exposure is enough to cause harm in treated celiac disease."@en ;
+  skos:broader kb:management ;
+  skos:related kb:gluten-free-diet, kb:cross-contamination, kb:oats, kb:villous-atrophy .
 
 kb:oats a skos:Concept ;
   skos:inScheme kb:scheme ;

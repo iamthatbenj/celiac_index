@@ -10,6 +10,15 @@ Cross-contamination is one of the most common explanations for persistent sympto
 
 The practical goal is not paranoia; it is **risk calibration**.
 
+## What the 2024 Food-Environment Review Adds
+
+A 2024 review broadens the contamination picture beyond labels and abstract ppm thresholds. It emphasizes that shared kitchens, school food services, hospitals, restaurants, self-service settings, utensils, surfaces, and equipment all matter — and that the evidence base for reliably removing gluten from those environments is still thinner than many people assume.
+
+Key practical message:
+- contamination control is not just about ingredients
+- it is also about **workflow, cleaning, shared equipment, and staff knowledge**
+- validated gluten-removal methods for surfaces and utensils are still underdeveloped
+
 ## What the 2026 Review Adds
 
 A 2026 scoping review of real-world contamination data found:
@@ -25,6 +34,7 @@ The review argues for a more nuanced approach: avoid important sources of contam
 
 The currently used food standard is **<20 ppm** to label a product gluten-free. This is partly anchored in the idea that most patients are unlikely to exceed a harmful daily intake if contamination remains below that level.
 
+A classic 90-day threshold trial helps calibrate this: **50 mg/day** of contaminating gluten was enough to worsen mucosal morphology, while **10 mg/day** remained uncertain rather than clearly safe. A newer dose-response study suggests that **acute immune activation** can occur even below current labeling thresholds, while symptoms remain unreliable. That is why threshold logic should focus on **repeated total intake**, not just label language in isolation.
 But the real risk depends on:
 - how contaminated the food is
 - how much of it is eaten
@@ -59,6 +69,7 @@ Instead of teaching the diet as “everything is equally dangerous,” it may be
 - direct gluten-containing foods
 - visibly shared preparation surfaces
 - poorly controlled restaurant environments
+- shared fryers / shared toasters / shared colanders
 - oat products without purity assurance
 
 ### Moderate concern
@@ -74,7 +85,10 @@ Instead of teaching the diet as “everything is equally dangerous,” it may be
 If symptoms persist, cross-contamination should be considered early — but not as the only explanation. It belongs inside the broader [[non-responsive-celiac|NRCD]] workup rather than replacing it.
 
 ## Related Concepts
-[[gluten-free-diet]] | [[management]] | [[non-responsive-celiac]] | [[oats]] | [[follow-up-after-diagnosis]]
+[[gluten-free-diet]] | [[gluten-thresholds]] | [[management]] | [[non-responsive-celiac]] | [[oats]] | [[follow-up-after-diagnosis]]
 
 ## Source Basis
-Current synthesis incorporates `raw/1-s2.0-S2405457725031602-main.pdf` (*Understanding cross-contamination in a gluten-free diet: A scoping review*, 2026).
+Current synthesis incorporates:
+- `raw/ijerph-21-00124-v2.pdf` (*Celiac Disease: Risks of Cross-Contamination and Strategies for Gluten Removal in Food Environments*, 2024)
+- `raw/1-s2.0-S2405457725031602-main.pdf` (*Understanding cross-contamination in a gluten-free diet: A scoping review*, 2026)
+- `raw/1-s2.0-S0002916523278806-main.pdf` (*A prospective, double-blind, placebo-controlled trial to establish a safe gluten threshold for patients with celiac disease*, 2007)

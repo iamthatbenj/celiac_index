@@ -1,6 +1,6 @@
 # Celiac Disease Knowledge Base — Index
 
-**Wiki articles:** 63
+**Wiki articles:** 64
 **Extraction files:** 22 TTL files in `extractions/`
 **Current focus:** post-diagnosis management, follow-up, complications, and therapy landscape
 **Last compiled:** 2026-05-06
@@ -32,6 +32,7 @@
 | [[wheat-allergy]] | Differential page distinguishing allergic wheat reactions from celiac disease | IgE, allergy, differential diagnosis |
 | [[follow-up-after-diagnosis]] | Practical synthesis page for what to monitor, who should follow, and how recovery is assessed after diagnosis | follow-up, serology, dietitian, quality of life, DEXA |
 | [[gluten-exposure-and-cross-contamination]] | Practical synthesis page for calibrating contamination risk without drifting into hypervigilance | contamination, thresholds, restaurants, oats, GFD |
+| [[gluten-thresholds]] | Practical synthesis page for translating ppm labels and trace exposure into biologically meaningful dose thinking | thresholds, ppm, contamination, dose, GFD |
 
 ---
 
@@ -83,6 +84,7 @@
 | Page | Core Idea |
 |---|---|
 | [[gluten-free-diet]] | The only proven treatment; what to eliminate; cross-contamination; recovery timeline |
+| [[gluten-thresholds]] | The practical question of how ppm labels relate to real daily dose and mucosal risk |
 | [[follow-up-after-diagnosis]] | The practical bridge from diagnosis to monitoring, recovery, and escalation if symptoms persist |
 | [[oats]] | The special-case grain: often tolerated if pure, but biologically and practically ambiguous |
 | [[non-responsive-celiac]] | Symptoms persist on GFD; usually SIBO/FODMAP/inadvertent gluten, not RCD |
@@ -149,8 +151,8 @@ NRCD → RCD (Type 1 / Type 2)
 
 ## Open Questions / Remaining Gaps
 
-- What are the most useful **real-world gluten threshold** numbers for patients trying to judge accidental exposure risk?
 - How much does **food-environment cross-contamination** contribute outside the home in practice?
+- How should users interpret the gap between **acute immune activation thresholds** and **longer-term mucosal injury thresholds**?
 - What is the best educational synthesis for **young adult bone health** after diagnosis?
 - Which therapy candidates are most likely to matter first in ordinary practice, rather than only in specialist/refractory settings?
 - How does gut microbiome composition modulate disease onset and severity?

@@ -66,7 +66,11 @@ Excluded for now:
 - small intestinal bacterial overgrowth
 - oats
 
-### 7. Therapeutics Research
+### 7. Practical Management / Threshold Logic
+- gluten threshold
+
+### 8. Therapeutics Research
+
 - glutenases
 - latiglutenase
 - AN-PEP

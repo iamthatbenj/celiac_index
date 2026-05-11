@@ -20,6 +20,9 @@ All food/drink containing:
 ### Thresholds
 - Individual tolerance varies: some tolerate ~35 mg/day, others cannot tolerate >10 mg/day
 - Regulatory standard for "gluten-free" labelling: **<20 ppm** (~6 mg/day at typical servings)
+- A 90-day threshold trial suggests **50 mg/day** is enough to cause measurable mucosal worsening, while **10 mg/day** remains a gray zone rather than a guaranteed safe intake
+- A newer dose-response study suggests that **acute immune activation** may occur at even lower doses, but symptoms remain unreliable and the long-term meaning of those low-level signals is still being worked out
+- The practical lesson is to think in terms of **repeated total exposure**, not ppm alone; see [[gluten-thresholds]]
 
 ### Timeline of Improvement
 - Symptoms may improve within **days** to weeks of starting GFD
@@ -28,7 +31,7 @@ All food/drink containing:
 
 ### Challenges
 - Requires significant education, label-reading vigilance, and lifestyle adjustment
-- **[[gluten-exposure-and-cross-contamination|Cross-contamination]]** is a major ongoing concern (eating out, shared kitchen surfaces)
+- **[[gluten-exposure-and-cross-contamination|Cross-contamination]]** is a major ongoing concern (eating out, shared kitchen surfaces, utensils, fryers, food-service workflow)
 - GFD can be nutritionally incomplete: common gluten-free substitutes (rice/potato/corn starch) are often lower in fibre and micronutrients, less fortified than conventional products, and sometimes higher in sugars/fats
 - **Dietitian referral is recommended** at diagnosis and ongoing
 - Cost: GF foods significantly more expensive than conventional equivalents

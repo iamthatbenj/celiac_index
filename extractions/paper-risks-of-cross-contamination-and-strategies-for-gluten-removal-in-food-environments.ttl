@@ -1,0 +1,25 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-risks-of-cross-contamination-and-strategies-for-gluten-removal-in-food-environments a dcterms:BibliographicResource ;
+  dcterms:title "Celiac Disease: Risks of Cross-Contamination and Strategies for Gluten Removal in Food Environments"@en ;
+  dcterms:creator "Fabiana Magnabosco de Vargas; Louise Thomé Cardoso; Amanda Didoné; João P. M. Lima; Janaína Guimarães Venzke; Viviani Ruffo de Oliveira"@en ;
+  dcterms:date "2024"^^xsd:gYear ;
+  dcterms:identifier "doi:10.3390/ijerph21020124"@en ;
+  dcterms:source <raw/ijerph-21-00124-v2.pdf> ;
+  dcterms:description "Integrative review of gluten cross-contamination in food environments, emphasizing restaurant, school, hospital, and shared-kitchen risk, as well as the limited evidence base for validated gluten-removal methods from surfaces and utensils."@en .
+
+kb:cross-contamination cel:associatedWith kb:gluten-free-diet ;
+  dcterms:source src:paper-risks-of-cross-contamination-and-strategies-for-gluten-removal-in-food-environments .
+
+kb:cross-contamination cel:associatedWith kb:non-responsive-celiac ;
+  dcterms:source src:paper-risks-of-cross-contamination-and-strategies-for-gluten-removal-in-food-environments .
+
+kb:cross-contamination cel:associatedWith kb:oats ;
+  dcterms:source src:paper-risks-of-cross-contamination-and-strategies-for-gluten-removal-in-food-environments .
+
+kb:cross-contamination cel:associatedWith kb:gluten-threshold ;
+  dcterms:source src:paper-risks-of-cross-contamination-and-strategies-for-gluten-removal-in-food-environments .

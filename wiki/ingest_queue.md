@@ -165,7 +165,7 @@ That would amount to a practical **Sprint E — thresholds / exposure / real-wor
 - [[management]]
 - [[malabsorption]]
 
-### 9. `raw/ijerph-21-00124-v2.pdf`
+### 9. `raw/ijerph-21-00124-v2.pdf` ✅ ingested
 **Title:** *Celiac Disease: Risks of Cross-Contamination and Strategies for Gluten Removal in Food Environments*  
 **Primary topic cluster:** Food environment / contamination risk  
 **Target wiki pages:**
@@ -233,7 +233,7 @@ That would amount to a practical **Sprint E — thresholds / exposure / real-wor
 - [[gluten-free-diet]]
 - [[celiac-serology]]
 
-### 17. `raw/1-s2.0-S0002916523278806-main.pdf`
+### 17. `raw/1-s2.0-S0002916523278806-main.pdf` ✅ ingested
 **Title:** *A prospective, double-blind, placebo-controlled trial to establish a safe gluten threshold for patients with celiac disease*  
 **Primary topic cluster:** Gluten threshold / tolerance  
 **Target wiki pages:**
@@ -241,7 +241,7 @@ That would amount to a practical **Sprint E — thresholds / exposure / real-wor
 - [[oats]]
 - [[management]]
 
-### 18. `raw/PIIS0016508526002647.pdf`
+### 18. `raw/PIIS0016508526002647.pdf` ✅ ingested
 **Title:** *A Randomized Double-Blind, Placebo-Controlled Dose-Response Study to Assess the Gluten Threshold Dose in Celiac Disease*  
 **Primary topic cluster:** Modern gluten threshold evidence  
 **Target wiki pages:**
@@ -273,10 +273,10 @@ That would amount to a practical **Sprint E — thresholds / exposure / real-wor
 11. `raw/PIIS0016508524001677.pdf` ✅ ingested
 12. `raw/1-s2.0-S1359644624002381-main.pdf` ✅ ingested
 
-### Possible Sprint E — thresholds / exposure / food environment
-17. `raw/1-s2.0-S0002916523278806-main.pdf`
-18. `raw/PIIS0016508526002647.pdf`
-9. `raw/ijerph-21-00124-v2.pdf`
+### Sprint E ✅ completed — thresholds / exposure / food environment
+17. `raw/1-s2.0-S0002916523278806-main.pdf` ✅ ingested
+18. `raw/PIIS0016508526002647.pdf` ✅ ingested
+9. `raw/ijerph-21-00124-v2.pdf` ✅ ingested
 
 ---
 

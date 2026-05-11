@@ -40,6 +40,10 @@ Even though the broad signal is reassuring, the evidence is still imperfect:
 - some studies and case reports suggest a minority of patients mount avenin-reactive responses
 - contamination remains a practical confounder even when the biology looks favorable
 
+## Threshold Connection
+
+Oats are also where threshold thinking becomes concrete. Even if a patient is not biologically avenin-reactive, oat products can still matter because contamination burden accumulates by **dose and frequency**, not by labeling language alone. A newer dose-response study reinforces that very small exposures can still trigger measurable immune activity even when symptoms are subtle or absent. In other words, oats are one of the easiest places for [[gluten-thresholds|threshold logic]] and supply-chain reality to collide.
+
 ## Open Questions
 
 - Which patients react to pure oats and why?
@@ -48,7 +52,7 @@ Even though the broad signal is reassuring, the evidence is still imperfect:
 - How well do commercial oat supply chains actually maintain purity outside research settings?
 
 ## Related Concepts
-[[causes]] | [[management]] | [[prolamins]] | [[gluten-free-diet]] | [[ncgs]]
+[[causes]] | [[management]] | [[prolamins]] | [[gluten-free-diet]] | [[gluten-thresholds]] | [[ncgs]]
 
 ## Source Basis
 Current synthesis incorporates:

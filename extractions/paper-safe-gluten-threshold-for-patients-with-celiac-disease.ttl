@@ -1,0 +1,28 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-safe-gluten-threshold-for-patients-with-celiac-disease a dcterms:BibliographicResource ;
+  dcterms:title "A prospective, double-blind, placebo-controlled trial to establish a safe gluten threshold for patients with celiac disease"@en ;
+  dcterms:creator "Carlo Catassi; Elisabetta Fabiani; Giuseppe Iacono; Cinzia D’Agate; Ruggiero Francavilla; Federico Biagi; Umberto Volta; Salvatore Accomando; Antonio Picarelli; Italo De Vitis; Giovanna Pianelli; Rosaria Gesuita; Flavia Carle; Alessandra Mandolesi; Italo Bearzi; Alessio Fasano"@en ;
+  dcterms:date "2007"^^xsd:gYear ;
+  dcterms:identifier "doi:10.1093/ajcn/85.1.160"@en ;
+  dcterms:source <raw/1-s2.0-S0002916523278806-main.pdf> ;
+  dcterms:description "Prospective microchallenge trial suggesting that prolonged contaminating gluten exposure should remain below 50 mg/day, while 10 mg/day remains a gray zone and <20 ppm labeling provides a practical safety margin."@en .
+
+kb:gluten-threshold cel:associatedWith kb:gluten-free-diet ;
+  dcterms:source src:paper-safe-gluten-threshold-for-patients-with-celiac-disease .
+
+kb:gluten-threshold cel:associatedWith kb:cross-contamination ;
+  dcterms:source src:paper-safe-gluten-threshold-for-patients-with-celiac-disease .
+
+kb:gluten-threshold cel:associatedWith kb:oats ;
+  dcterms:source src:paper-safe-gluten-threshold-for-patients-with-celiac-disease .
+
+kb:gluten-free-diet cel:attenuates kb:villous-atrophy ;
+  dcterms:source src:paper-safe-gluten-threshold-for-patients-with-celiac-disease .
+
+kb:cross-contamination cel:causes kb:villous-atrophy ;
+  dcterms:source src:paper-safe-gluten-threshold-for-patients-with-celiac-disease .
