@@ -29,6 +29,8 @@ Glutenases are enzymes designed to break down [[prolamins|prolamin]] peptides in
 **Endoproptease-40**
 - Earlier-stage candidate
 
+A broader 2026 beyond-GFD review supports the same overall picture: latiglutenase remains one of the best-studied enzyme candidates, but trial results have been mixed. The review highlights a recurring pattern in which biologic or subgroup signals look more encouraging than uniform symptom success across broad celiac populations.
+
 ## Limitations
 
 Glutenases are designed as **adjuncts to GFD**, not replacements. A 2024 therapy-landscape review makes the likely use-case especially clear: these drugs are mainly intended to protect against **inadvertent exposure**, restaurant/cafeteria risk, travel, and other real-world contamination problems rather than to permit normal gluten eating. Key limitations:
@@ -57,7 +59,9 @@ Current synthesis incorporates:
 
 The first is a review-level treatment landscape source; the second is a primary clinical trial focused on ALV003/latiglutenase.
 
-This page also now draws on `raw/PIIS0016508524004165.pdf` (*How Future Pharmacologic Therapies for Celiac Disease Will Complement the Gluten-Free Diet*, 2024), which reframes glutenases as practical contamination-buffer therapies rather than true diet replacements.
+This page also now draws on:
+- `raw/PIIS0016508524004165.pdf` (*How Future Pharmacologic Therapies for Celiac Disease Will Complement the Gluten-Free Diet*, 2024), which reframes glutenases as practical contamination-buffer therapies rather than true diet replacements
+- `raw/biomedicines-14-00029-v2.pdf` (*Rethinking Celiac Disease Management: Treatment Approaches Beyond the Gluten-Free Diet*, 2026), which is useful for the later mixed-trial context around latiglutenase and the broader enzyme-class landscape
 
 ## Referenced In
 [[research]] | [[research_plan]] | [[glossary]]

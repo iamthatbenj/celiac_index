@@ -760,6 +760,9 @@ src:paper-new-developments-in-celiac-disease-treatments a cel:PaperExtraction .
 src:paper-safe-gluten-threshold-for-patients-with-celiac-disease a cel:PaperExtraction .
 src:paper-dose-response-study-to-assess-the-gluten-threshold-in-celiac-disease a cel:PaperExtraction .
 src:paper-risks-of-cross-contamination-and-strategies-for-gluten-removal-in-food-environments a cel:PaperExtraction .
+src:paper-newly-diagnosed-celiac-disease-and-bone-health-in-young-adults a cel:PaperExtraction .
+src:paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet a cel:PaperExtraction .
+src:paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease a cel:PaperExtraction .
 # -----------------------------------------------------------------------------
 # Typed concepts
 # -----------------------------------------------------------------------------
@@ -1472,6 +1475,65 @@ kb:gluten-free-diet cel:attenuates kb:villous-atrophy ;
   dcterms:source src:paper-new-developments-in-celiac-disease-treatments .
 # --- END extractions/paper-new-developments-in-celiac-disease-treatments.ttl ---
 
+# --- BEGIN extractions/paper-newly-diagnosed-celiac-disease-and-bone-health-in-young-adults.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-newly-diagnosed-celiac-disease-and-bone-health-in-young-adults a dcterms:BibliographicResource ;
+  dcterms:title "Newly Diagnosed Celiac Disease and Bone Health in Young Adults: A Systematic Literature Review"@en ;
+  dcterms:creator "Caterina Mosca; Fanney Thorsteinsdottir; Bo Abrahamsen; Jüri Johannes Rumessen; Mina Nicole Händel"@en ;
+  dcterms:date "2022"^^xsd:gYear ;
+  dcterms:identifier "doi:10.1007/s00223-021-00938-w"@en ;
+  dcterms:source <raw/223_2021_Article_938.pdf> ;
+  dcterms:description "Systematic review focused on newly diagnosed adults aged roughly 20–35 years, finding low bone mineral density common at diagnosis, improvement with strict gluten-free diet over years, and little evidence that supplements or antiresorptive drugs add proven benefit in this age group."@en .
+
+kb:celiac-disease cel:hasComplication kb:osteoporosis ;
+  dcterms:source src:paper-newly-diagnosed-celiac-disease-and-bone-health-in-young-adults .
+
+kb:malabsorption cel:causes kb:osteoporosis ;
+  dcterms:source src:paper-newly-diagnosed-celiac-disease-and-bone-health-in-young-adults .
+
+kb:gluten-free-diet cel:attenuates kb:osteoporosis ;
+  dcterms:source src:paper-newly-diagnosed-celiac-disease-and-bone-health-in-young-adults .
+# --- END extractions/paper-newly-diagnosed-celiac-disease-and-bone-health-in-young-adults.ttl ---
+
+# --- BEGIN extractions/paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease a dcterms:BibliographicResource ;
+  dcterms:title "Old and New Adjunctive Therapies in Celiac Disease and Refractory Celiac Disease: A Review"@en ;
+  dcterms:creator "Marco Valvano; Stefano Fabiani; Sabrina Monaco; Mauro Calabrò; Antonio Mancusi; Sara Frassino; Claudia Rolandi; Marta Mosca; Susanna Faenza; Emanuele Sgamma; Nicola Cesaro; Giovanni Latella"@en ;
+  dcterms:date "2023"^^xsd:gYear ;
+  dcterms:identifier "doi:10.3390/ijms241612800"@en ;
+  dcterms:source <raw/ijms-24-12800.pdf> ;
+  dcterms:description "Review of older and emerging adjunctive therapies with unusually strong focus on refractory celiac disease management, reinforcing open-capsule budesonide as first-line for both RCD subtypes, selective use of thiopurines in RCD-I, cladribine/transplant escalation in RCD-II, and the still-preliminary status of most novel therapies."@en .
+
+kb:refractory-celiac cel:treatedWith kb:budesonide ;
+  dcterms:source src:paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease .
+
+kb:refractory-celiac cel:treatedWith kb:cladribine ;
+  dcterms:source src:paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease .
+
+kb:refractory-celiac cel:treatedWith kb:azathioprine ;
+  dcterms:source src:paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease .
+
+kb:il-15-inhibitors cel:attenuates kb:il-15 ;
+  dcterms:source src:paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease .
+
+kb:zed1227 cel:attenuates kb:deamidation ;
+  dcterms:source src:paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease .
+
+kb:latiglutenase cel:attenuates kb:gliadin ;
+  dcterms:source src:paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease .
+# --- END extractions/paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease.ttl ---
+
 # --- BEGIN extractions/paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls.ttl ---
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
@@ -1499,6 +1561,40 @@ kb:cytokines cel:causes kb:osteoporosis ;
 kb:gluten-free-diet cel:attenuates kb:osteoporosis ;
   dcterms:source src:paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls .
 # --- END extractions/paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls.ttl ---
+
+# --- BEGIN extractions/paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet a dcterms:BibliographicResource ;
+  dcterms:title "Rethinking Celiac Disease Management: Treatment Approaches Beyond the Gluten-Free Diet"@en ;
+  dcterms:creator "Dimitris Kounatidis; Argyro Pavlou; Apostolos Evangelopoulos; Maria Psaroudaki; Evangelia Kotsi; Ioanna Petrakou; Panagiotis Paraskevopoulos; Vasileios Stamatopoulos; Eleni Mylona; Natalia G. Vallianou"@en ;
+  dcterms:date "2026"^^xsd:gYear ;
+  dcterms:identifier "doi:10.3390/biomedicines14010029"@en ;
+  dcterms:source <raw/biomedicines-14-00029-v2.pdf> ;
+  dcterms:description "Broad narrative review of beyond-GFD therapy classes, emphasizing persistent symptoms despite reported adherence, adjunctive positioning of most therapies, and growing interest in TG2 inhibition, tolerance-induction, IL-15 blockade, barrier modulation, microbiota interventions, and translational platforms."@en .
+
+kb:glutenases cel:attenuates kb:gliadin ;
+  dcterms:source src:paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet .
+
+kb:larazotide-acetate cel:attenuates kb:intestinal-permeability ;
+  dcterms:source src:paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet .
+
+kb:zed1227 cel:attenuates kb:deamidation ;
+  dcterms:source src:paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet .
+
+kb:il-15-inhibitors cel:attenuates kb:il-15 ;
+  dcterms:source src:paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet .
+
+kb:kan-101 cel:attenuates kb:cd4-t-cells ;
+  dcterms:source src:paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet .
+
+kb:nexvax2 cel:attenuates kb:cd4-t-cells ;
+  dcterms:source src:paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet .
+# --- END extractions/paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet.ttl ---
 
 # --- BEGIN extractions/paper-risks-of-cross-contamination-and-strategies-for-gluten-removal-in-food-environments.ttl ---
 @prefix dcterms: <http://purl.org/dc/terms/> .

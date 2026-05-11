@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease a dcterms:BibliographicResource ;
+  dcterms:title "Old and New Adjunctive Therapies in Celiac Disease and Refractory Celiac Disease: A Review"@en ;
+  dcterms:creator "Marco Valvano; Stefano Fabiani; Sabrina Monaco; Mauro Calabrò; Antonio Mancusi; Sara Frassino; Claudia Rolandi; Marta Mosca; Susanna Faenza; Emanuele Sgamma; Nicola Cesaro; Giovanni Latella"@en ;
+  dcterms:date "2023"^^xsd:gYear ;
+  dcterms:identifier "doi:10.3390/ijms241612800"@en ;
+  dcterms:source <raw/ijms-24-12800.pdf> ;
+  dcterms:description "Review of older and emerging adjunctive therapies with unusually strong focus on refractory celiac disease management, reinforcing open-capsule budesonide as first-line for both RCD subtypes, selective use of thiopurines in RCD-I, cladribine/transplant escalation in RCD-II, and the still-preliminary status of most novel therapies."@en .
+
+kb:refractory-celiac cel:treatedWith kb:budesonide ;
+  dcterms:source src:paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease .
+
+kb:refractory-celiac cel:treatedWith kb:cladribine ;
+  dcterms:source src:paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease .
+
+kb:refractory-celiac cel:treatedWith kb:azathioprine ;
+  dcterms:source src:paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease .
+
+kb:il-15-inhibitors cel:attenuates kb:il-15 ;
+  dcterms:source src:paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease .
+
+kb:zed1227 cel:attenuates kb:deamidation ;
+  dcterms:source src:paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease .
+
+kb:latiglutenase cel:attenuates kb:gliadin ;
+  dcterms:source src:paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease .

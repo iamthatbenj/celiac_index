@@ -29,9 +29,13 @@ Developed by Alba Therapeutics, later acquired by 9 Meters Biopharma.
 - Tight junction modulation may need to be combined with other approaches to show clinical benefit
 - The drug may work better as protection against acute gluten exposure than as chronic disease management
 
+## Dose / Signal Pattern
+
+A recurring theme across larazotide trials is that **lower doses sometimes looked better than higher doses** for symptom outcomes. That is unusual at first glance, but it fits the idea that barrier modulation may have a narrow useful range and that noisy outpatient permeability measurements make the mechanism hard to track cleanly.
+
 ## Current Status
 
-As of the knowledge cutoff (mid-2025), larazotide is not approved for celiac disease. Research interest continues — particularly for combination approaches or for a redefined patient population (e.g., NRCD patients with confirmed permeability issues). A 2024 therapy-landscape review also emphasizes that larazotide may be easier to justify as an adjunct against low-level accidental exposure than as a standalone chronic disease-control drug.
+Larazotide is still not approved for celiac disease. Research interest continues — particularly for combination approaches or for a redefined patient population (e.g., NRCD patients with confirmed permeability issues). A 2024 therapy-landscape review emphasizes that larazotide may be easier to justify as an adjunct against low-level accidental exposure than as a standalone chronic disease-control drug, and a broader 2026 beyond-GFD review reinforces that its safety profile has generally looked better and more consistent than its efficacy story.
 
 ## Where It Fits in the Treatment Landscape
 
@@ -44,6 +48,9 @@ As of the knowledge cutoff (mid-2025), larazotide is not approved for celiac dis
 
 ## Related Concepts
 [[zonulin]] | [[tight-junctions]] | [[gliadin]] | [[glutenases]] | [[il-15-inhibitors]] | [[tolerance-induction]] | [[non-responsive-celiac]]
+
+## Source Basis
+This page also draws on `raw/biomedicines-14-00029-v2.pdf` (*Rethinking Celiac Disease Management: Treatment Approaches Beyond the Gluten-Free Diet*, 2026), especially for the recurring low-dose signal pattern, mixed barrier-readout results, and later-stage status framing.
 
 ## Referenced In
 [[research]] | [[research_plan]] | [[mechanism]] | [[glossary]]

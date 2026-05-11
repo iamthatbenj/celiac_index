@@ -27,6 +27,17 @@ Zinc, selenium, and estrogen deficiency (from malnutrition-related hormonal disr
 - Calcium, vitamin D, PTH, ALP, and broader secondary-osteoporosis labs may be needed depending on severity and age
 - Frequency depends on baseline findings, age, fracture risk, and GFD adherence
 
+## Young Adults at Diagnosis
+
+A focused systematic review of newly diagnosed adults roughly **20–35 years old** suggests that low bone mineral density is already common by the time celiac disease is recognized. In the small studies available, about half of patients had abnormal bone density at diagnosis, and conference-level reports often suggested low BMD in roughly **30–60%** of newly diagnosed young adults.
+
+The practical lesson is that bone disease is **not only a late-complication problem**. It can already be present during the years when people are supposed to be building or maintaining peak bone mass.
+
+That review also found:
+- **strict gluten-free diet** can improve bone density over **2–5 years**
+- evidence is still weak for added benefit from **supplements or antiresorptive drugs** specifically in this young-adult newly diagnosed group
+- data are much stronger for **young women** than for men, so sex-specific generalization remains limited
+
 ## Treatment
 
 1. **[[Gluten-free-diet]]** — the foundation; halts ongoing loss and allows partial recovery
@@ -42,7 +53,9 @@ Bone density partially recovers on GFD — significantly better in children and 
 [[malabsorption]] | [[villous-atrophy]] | [[cytokines-celiac]] | [[tissue-transglutaminase]] | [[autoantibodies-celiac]] | [[gluten-free-diet]]
 
 ## Source Basis
-Current synthesis incorporates `raw/nutrients-15-01089.pdf` (*Osteoporosis and Celiac Disease: Updates and Hidden Pitfalls*, 2023), which emphasizes the multifactorial nature of bone loss and the need to think beyond simple malabsorption.
+Current synthesis incorporates:
+- `raw/nutrients-15-01089.pdf` (*Osteoporosis and Celiac Disease: Updates and Hidden Pitfalls*, 2023), which emphasizes the multifactorial nature of bone loss and the need to think beyond simple malabsorption
+- `raw/223_2021_Article_938.pdf` (*Newly Diagnosed Celiac Disease and Bone Health in Young Adults: A Systematic Literature Review*, 2022), which emphasizes that reduced bone density may already be present early in adulthood at diagnosis and can improve over years on a strict gluten-free diet
 
 ## Referenced In
 [[symptoms]] | [[management]] | [[mechanism]] | [[glossary]]

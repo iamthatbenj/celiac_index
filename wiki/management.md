@@ -57,7 +57,7 @@ Many patients need supplementation at diagnosis due to accumulated deficiencies:
 - Symptom control and GFD adherence
 - **[[ttg-iga-test|TTG IgA]]** and related [[celiac-serology|serology]] — rising levels suggest gluten exposure (though negative TTG ≠ perfect adherence)
 - Complete blood count, iron panel, liver enzymes, thyroid, vitamin D, and other micronutrients as indicated
-- **[[glossary#DEXA scan|DEXA scan]]** — bone mineral density ([[osteoporosis-celiac|osteoporosis]] risk)
+- **[[glossary#DEXA scan|DEXA scan]]** — bone mineral density ([[osteoporosis-celiac|osteoporosis]] risk), with particular attention at diagnosis when bone loss risk seems plausible rather than waiting years for complications to declare themselves
 - Comorbid autoimmune disease surveillance
 - Quality of life, social/psychological burden, and whether ongoing specialist dietitian input is needed
 
@@ -91,7 +91,11 @@ Many patients need supplementation at diagnosis due to accumulated deficiencies:
 | IEL phenotype | Normal / mature phenotype | Abnormal (aberrant or neoplastic IEL population) |
 | Prognosis | Better | Poor — high mortality |
 | EATL risk | Low but not zero | High |
-| Treatment | Open-capsule budesonide first-line; selected immunomodulators | Open-capsule budesonide first-line; cladribine-based or transplant strategies in selected patients |
+| Treatment | Open-capsule budesonide first-line; selected immunomodulators such as thiopurine strategies in selected patients | Open-capsule budesonide first-line; cladribine-based or transplant strategies in selected patients |
+
+## Beyond-GFD Reality Check
+
+A newer broad management review reinforces why adjunctive therapies keep attracting interest: even with self-reported strict diet adherence, a substantial minority of patients still report symptoms, psychosocial burden, or ongoing mucosal injury. That does **not** mean the gluten-free diet has failed as the core treatment. It means the practical and biologic gap between ideal adherence and real-world control remains large.
 
 ## Outlook / Cancer Risk
 
@@ -108,6 +112,9 @@ Current synthesis incorporates:
 - `raw/1-s2.0-S2405457725031602-main.pdf` (*Understanding cross-contamination in a gluten-free diet: A scoping review*, 2026), especially for practical contamination risk framing
 - `raw/jcm-14-04848-v3.pdf` (*Micronutrient Deficiencies Associated with a Gluten-Free Diet...*, 2025), especially for persistent nutritional risk despite treatment
 - `raw/nutrients-17-03530.pdf` (*High-Quality Nutritional and Medical Care in Celiac Disease Follow-Up*, 2025), especially for nutritional quality, psychosocial burden, and preventive care
+- `raw/223_2021_Article_938.pdf` (*Newly Diagnosed Celiac Disease and Bone Health in Young Adults: A Systematic Literature Review*, 2022), especially for the point that low bone density may already be present early and may justify attention at diagnosis rather than only later
+- `raw/biomedicines-14-00029-v2.pdf` (*Rethinking Celiac Disease Management: Treatment Approaches Beyond the Gluten-Free Diet*, 2026), especially for why beyond-GFD adjuncts continue to matter even when the diet remains the core standard of care
+- `raw/ijms-24-12800.pdf` (*Old and New Adjunctive Therapies in Celiac Disease and Refractory Celiac Disease: A Review*, 2023), especially for grounding the RCD section in the still-imperfect real treatment hierarchy
 
 ## Backlinks
 [[overview]] | [[terminology]] | [[diagnosis]] | [[symptoms]] | [[causes]] | [[research]]

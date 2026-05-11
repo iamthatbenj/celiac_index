@@ -19,6 +19,7 @@ Unlike [[glutenases]] or [[larazotide-acetate]] (which try to reduce how much gl
   - **RCD type 2** — primary target population
   - **Non-responsive celiac disease** — broader NRCD population
 - Results suggested biologic activity, but the 2024 therapy-landscape review emphasizes that clinical success has been limited so far
+- A broader 2026 review reinforces that this branch remains scientifically compelling but clinically frustrating: symptomatic signals have not translated cleanly into strong mucosal or IEL improvements
 - Development status post-Phase 2 remains uncertain
 
 **CALY-002 / TEV-53408 / related newer candidates**
@@ -37,6 +38,8 @@ Unlike [[glutenases]] or [[larazotide-acetate]] (which try to reduce how much gl
 | [[Tolerance-induction]] | Phase 2 | Disease modification |
 | JAK inhibitors | Early studies | RCD |
 
+A 2023 RCD-focused review adds an important caution: IL-15 pathway targeting remains intellectually attractive, but the practical RCD literature still leans much more heavily on **budesonide-first care** and selected escalation strategies than on successful cytokine-directed rescue.
+
 ## Potential Risks
 
 [[il-15|IL-15]] plays a role in normal immune surveillance (including tumour surveillance). Long-term IL-15 blockade theoretically carries infection and malignancy risks — important given that RCD type 2 already has elevated [[eatl|EATL]] risk.
@@ -45,6 +48,7 @@ Unlike [[glutenases]] or [[larazotide-acetate]] (which try to reduce how much gl
 Current synthesis also incorporates:
 - `raw/PIIS0016508524004165.pdf` (*How Future Pharmacologic Therapies for Celiac Disease Will Complement the Gluten-Free Diet*, 2024), which is particularly useful for placing IL-15 blockade in the RCD/innate-immunity branch rather than the accidental-exposure branch
 - `raw/1-s2.0-S1359644624002381-main.pdf` (*New developments in celiac disease treatments*, 2024), which is especially useful for mapping the newer IL-15 program names and placing them inside the broader drug-development pipeline
+- `raw/biomedicines-14-00029-v2.pdf` (*Rethinking Celiac Disease Management: Treatment Approaches Beyond the Gluten-Free Diet*, 2026), which is especially useful for underscoring the mismatch between biologic rationale and still-limited clinical success
 
 ## Related Concepts
 [[il-15]] | [[refractory-celiac]] | [[intraepithelial-lymphocytes]] | [[eatl]] | [[cytokines-celiac]] | [[glutenases]] | [[larazotide-acetate]] | [[tolerance-induction]]

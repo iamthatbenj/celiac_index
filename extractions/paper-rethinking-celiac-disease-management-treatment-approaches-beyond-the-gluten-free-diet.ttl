@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet a dcterms:BibliographicResource ;
+  dcterms:title "Rethinking Celiac Disease Management: Treatment Approaches Beyond the Gluten-Free Diet"@en ;
+  dcterms:creator "Dimitris Kounatidis; Argyro Pavlou; Apostolos Evangelopoulos; Maria Psaroudaki; Evangelia Kotsi; Ioanna Petrakou; Panagiotis Paraskevopoulos; Vasileios Stamatopoulos; Eleni Mylona; Natalia G. Vallianou"@en ;
+  dcterms:date "2026"^^xsd:gYear ;
+  dcterms:identifier "doi:10.3390/biomedicines14010029"@en ;
+  dcterms:source <raw/biomedicines-14-00029-v2.pdf> ;
+  dcterms:description "Broad narrative review of beyond-GFD therapy classes, emphasizing persistent symptoms despite reported adherence, adjunctive positioning of most therapies, and growing interest in TG2 inhibition, tolerance-induction, IL-15 blockade, barrier modulation, microbiota interventions, and translational platforms."@en .
+
+kb:glutenases cel:attenuates kb:gliadin ;
+  dcterms:source src:paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet .
+
+kb:larazotide-acetate cel:attenuates kb:intestinal-permeability ;
+  dcterms:source src:paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet .
+
+kb:zed1227 cel:attenuates kb:deamidation ;
+  dcterms:source src:paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet .
+
+kb:il-15-inhibitors cel:attenuates kb:il-15 ;
+  dcterms:source src:paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet .
+
+kb:kan-101 cel:attenuates kb:cd4-t-cells ;
+  dcterms:source src:paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet .
+
+kb:nexvax2 cel:attenuates kb:cd4-t-cells ;
+  dcterms:source src:paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet .

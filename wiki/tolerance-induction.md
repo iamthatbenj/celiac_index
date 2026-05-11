@@ -19,11 +19,16 @@ Celiac disease involves **highly specific, well-characterised T cell responses**
 - **Phase 2 trial (~2019): failed** — trial was stopped early after patients receiving the active vaccine experienced worse symptoms than placebo during a [[gluten-challenge|gluten challenge]]. The dose may have been too high, activating rather than tolerising T cells.
 - Lessons learned: the right dose and route for tolerance vs activation is critical; failed, but the T cell epitope targeting approach remains valid
 
+**TAK-101**
+- Gliadin-loaded nanoparticles designed to induce antigen-specific tolerance without directly provoking the same kind of peptide-reactive flare risk seen with earlier vaccine-style approaches
+- Early studies suggested biologic activity during gluten challenge, including reduced gliadin-specific IFN-γ responses and better preservation of mucosal architecture than placebo
+- Conceptually important because it keeps the tolerance goal while changing the delivery system
+
 **KAN-101 (Anokion)**
 - Liver-targeted antigen delivery intended to induce gluten tolerance through a more physiologic tolerogenic route
 - Gluten antigens are coupled to a molecule that directs them to the liver
 - Liver-targeted antigen presentation preferentially induces tolerance (the liver is immunologically "tolerogenic" — it sees gut-derived antigens and tends to suppress responses rather than activate them)
-- A 2024 therapy-landscape review treats this as one of the more conceptually promising tolerance approaches after the disappointment of direct peptide vaccination
+- A newer 2026 beyond-GFD review reinforces that KAN-101 has shown encouraging early safety/tolerability characteristics, but remains early-stage rather than clinically proven
 
 ## How It Differs from Other Approaches
 
@@ -40,7 +45,9 @@ Celiac disease involves **highly specific, well-characterised T cell responses**
 The intended outcome of successful tolerance induction is expansion of antigen-specific **regulatory T cells (Tregs)** — T cells that actively suppress the gluten-reactive effector T cell population. Tregs are the immune system's "off switch" for specific responses.
 
 ## Source Basis
-Current synthesis also incorporates `raw/PIIS0016508524004165.pdf` (*How Future Pharmacologic Therapies for Celiac Disease Will Complement the Gluten-Free Diet*, 2024), especially for framing tolerance induction as the most ambitious but also the most biologically difficult strategy.
+Current synthesis also incorporates:
+- `raw/PIIS0016508524004165.pdf` (*How Future Pharmacologic Therapies for Celiac Disease Will Complement the Gluten-Free Diet*, 2024), especially for framing tolerance induction as the most ambitious but also the most biologically difficult strategy
+- `raw/biomedicines-14-00029-v2.pdf` (*Rethinking Celiac Disease Management: Treatment Approaches Beyond the Gluten-Free Diet*, 2026), especially for TAK-101, KAN-101, and the more mature post-Nexvax2 framing of tolerance research
 
 ## Related Concepts
 [[cd4-t-cells]] | [[hla-dq2-dq8]] | [[gliadin]] | [[glutenases]] | [[larazotide-acetate]] | [[il-15-inhibitors]] | [[cytokines-celiac]]

@@ -50,6 +50,12 @@ Before diagnosing RCD, all causes of [[non-responsive-celiac|non-responsive celi
 - [[il-15-inhibitors|Anti-IL-15]] approaches have been tested, but early results were disappointing for mucosal healing
 - JAK inhibitors are under investigation because many RCD type 2 lesions activate the JAK/STAT pathway
 
+A 2023 RCD-focused review usefully sharpens the practical hierarchy:
+- **budesonide first** for both subtypes
+- **thiopurine-style maintenance** makes more sense in **RCD-I** than RCD-II
+- **cladribine / transplant escalation** belongs mainly to difficult **RCD-II** pathways
+- alternative options like mesalamine, infliximab, or IL-10 remain much less established
+
 ## Related Concepts
 [[intraepithelial-lymphocytes]] | [[il-15]] | [[eatl]] | [[villous-atrophy]] | [[non-responsive-celiac]] | [[gluten-free-diet]] | [[il-15-inhibitors]] | [[marsh-classification]]
 
@@ -57,6 +63,7 @@ Before diagnosing RCD, all causes of [[non-responsive-celiac|non-responsive celi
 Current synthesis incorporates:
 - `raw/1-s2.0-S0016508524003603-main.pdf` (*Advances in Nonresponsive and Refractory Celiac Disease*, 2024), which strongly frames RCD type 2 as a low-grade intraepithelial lymphoma and highlights open-capsule budesonide as current first-line therapy for both subtypes
 - `raw/jcm-14-06934.pdf` (*Management Strategy for Non-Responsive and Refractory Celiac Disease in Adults*, 2025), which reinforces the hierarchical workup, specialist-center management, and the distinction between RCD-I and RCD-II
+- `raw/ijms-24-12800.pdf` (*Old and New Adjunctive Therapies in Celiac Disease and Refractory Celiac Disease: A Review*, 2023), which is especially useful for older-drug treatment hierarchy, budesonide response patterns, and how differently RCD-I and RCD-II behave under thiopurine-style therapy
 
 ## Referenced In
 [[terminology]] | [[management]] | [[research_plan]] | [[glossary]]

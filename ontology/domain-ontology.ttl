@@ -117,6 +117,9 @@ src:paper-new-developments-in-celiac-disease-treatments a cel:PaperExtraction .
 src:paper-safe-gluten-threshold-for-patients-with-celiac-disease a cel:PaperExtraction .
 src:paper-dose-response-study-to-assess-the-gluten-threshold-in-celiac-disease a cel:PaperExtraction .
 src:paper-risks-of-cross-contamination-and-strategies-for-gluten-removal-in-food-environments a cel:PaperExtraction .
+src:paper-newly-diagnosed-celiac-disease-and-bone-health-in-young-adults a cel:PaperExtraction .
+src:paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet a cel:PaperExtraction .
+src:paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease a cel:PaperExtraction .
 # -----------------------------------------------------------------------------
 # Typed concepts
 # -----------------------------------------------------------------------------
