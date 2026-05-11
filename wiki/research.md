@@ -44,11 +44,22 @@ Enzymes that break down gluten in the GI tract before it can trigger an immune r
 - **KAN-101** — liver-targeted antigen-delivery approach designed to induce tolerance more safely than direct peptide vaccination
 - **[[il-15-inhibitors|IL-15 inhibitors]]** remain the clearest innate/refractory-focused branch rather than a full tolerance strategy
 
+## Regulatory / Practical Readiness
+
+A newer therapy-landscape perspective adds an important reality check: even if adjunctive drugs become available, they are unlikely to be approved first for all patients with celiac disease. The most likely early-use population is adults with:
+- persistent symptoms
+- persistent [[villous-atrophy|villous atrophy]]
+- strong confirmation that they truly have celiac disease and are already trying to follow a [[gluten-free-diet]]
+
+That same perspective emphasizes that the field still lacks ideal objective markers of disease severity and that future drug approval will likely depend on both **symptom improvement** and **histologic improvement**, not just patient-reported relief.
+
 ## Finetuning / Synthetic Data (CONOPS Note)
 As per the project plan, future directions could include exploring synthetic data generation + fine-tuning LLMs to encode celiac knowledge in model weights, enabling more efficient Q&A without large context windows.
 
 ## Source Basis
-Current synthesis now also incorporates `raw/PIIS0016508524004165.pdf` (*How Future Pharmacologic Therapies for Celiac Disease Will Complement the Gluten-Free Diet*, 2024), which is especially useful for organizing the therapy landscape by where each intervention acts.
+Current synthesis now also incorporates:
+- `raw/PIIS0016508524004165.pdf` (*How Future Pharmacologic Therapies for Celiac Disease Will Complement the Gluten-Free Diet*, 2024), which is especially useful for organizing the therapy landscape by where each intervention acts
+- `raw/PIIS0016508524001677.pdf` (*A Look Into the Future: Are We Ready for an Approved Therapy in Celiac Disease?*, 2024), which is especially useful for regulatory framing, likely first-use populations, and the practical limits of drug-readiness
 
 ## Backlinks
 [[overview]] | [[mechanism]] | [[management]] | [[diagnosis]]

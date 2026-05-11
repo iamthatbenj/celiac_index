@@ -1,0 +1,40 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-disease a dcterms:BibliographicResource ;
+  dcterms:title "A Look Into the Future: Are We Ready for an Approved Therapy in Celiac Disease?"@en ;
+  dcterms:creator "Robert P. Anderson; Ritu Verma; Michael Schumann"@en ;
+  dcterms:date "2024"^^xsd:gYear ;
+  dcterms:identifier "doi:10.1053/j.gastro.2024.02.005"@en ;
+  dcterms:source <raw/PIIS0016508524001677.pdf> ;
+  dcterms:description "Perspective article on whether celiac care is ready for approved adjunctive therapies, emphasizing FDA-style co-primary endpoints, persistent villous atrophy plus symptoms as likely initial target population, and the need for better diagnostics and monitoring."@en .
+
+kb:celiac-disease cel:treatedBy kb:gluten-free-diet ;
+  dcterms:source src:paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-disease .
+
+kb:celiac-disease cel:monitoredBy kb:serology ;
+  dcterms:source src:paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-disease .
+
+kb:celiac-disease cel:monitoredBy kb:endoscopy-biopsy ;
+  dcterms:source src:paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-disease .
+
+kb:celiac-disease cel:monitoredBy kb:marsh-classification ;
+  dcterms:source src:paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-disease .
+
+kb:glutenases cel:associatedWith kb:gluten-free-diet ;
+  dcterms:source src:paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-disease .
+
+kb:larazotide-acetate cel:associatedWith kb:gluten-free-diet ;
+  dcterms:source src:paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-disease .
+
+kb:tolerance-induction cel:associatedWith kb:gluten-free-diet ;
+  dcterms:source src:paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-disease .
+
+kb:il-15-inhibitors cel:associatedWith kb:refractory-celiac ;
+  dcterms:source src:paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-disease .
+
+kb:gluten-free-diet cel:attenuates kb:villous-atrophy ;
+  dcterms:source src:paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-disease .

@@ -36,7 +36,7 @@ Glutenases are designed as **adjuncts to GFD**, not replacements. A 2024 therapy
 - Efficacy depends on acting before gluten crosses the epithelial barrier — timing and dosing are critical
 - They don't address the [[hla-dq2-dq8|HLA]]/[[cd4-t-cells|T cell]] sensitisation that already exists — the immune response is primed and waiting
 
-The realistic use case is protection against **inadvertent gluten exposure** (restaurant meals, cross-contamination), not intentional gluten consumption.
+The realistic use case is protection against **inadvertent gluten exposure** (restaurant meals, cross-contamination), not intentional gluten consumption. A second 2024 perspective reinforces that this adjunctive framing is also likely to be how regulators think about early approved therapies: as support for carefully defined patient subgroups, not as a general license to relax the diet.
 
 ## Comparison to Other Approaches
 

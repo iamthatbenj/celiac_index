@@ -112,6 +112,7 @@ src:paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet a cel:Pa
 src:paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls a cel:PaperExtraction .
 src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up a cel:PaperExtraction .
 src:paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet a cel:PaperExtraction .
+src:paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-disease a cel:PaperExtraction .
 # -----------------------------------------------------------------------------
 # Typed concepts
 # -----------------------------------------------------------------------------
