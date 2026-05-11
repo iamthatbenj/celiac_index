@@ -24,5 +24,3 @@ kb:cytokines cel:causes kb:osteoporosis ;
 kb:gluten-free-diet cel:attenuates kb:osteoporosis ;
   dcterms:source src:paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls .
 
-kb:osteoporosis cel:associatedWith kb:small-intestine ;
-  dcterms:source src:paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls .

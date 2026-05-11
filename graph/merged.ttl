@@ -999,7 +999,7 @@ src:paper-advances-in-nonresponsive-and-refractory-celiac-disease a dcterms:Bibl
   dcterms:source <raw/1-s2.0-S0016508524003603-main.pdf> ;
   dcterms:description "Gastroenterology review on nonresponsive and refractory celiac disease, emphasizing differential diagnosis, follow-up, OCB treatment, and RCeDII as a low-grade intraepithelial lymphoma."@en .
 
-kb:non-responsive-celiac cel:associatedWith kb:gluten-free-diet ;
+kb:non-responsive-celiac cel:treatedBy kb:gluten-free-diet ;
   dcterms:source src:paper-advances-in-nonresponsive-and-refractory-celiac-disease .
 
 kb:non-responsive-celiac cel:mimics kb:refractory-celiac ;
@@ -1011,7 +1011,7 @@ kb:non-responsive-celiac cel:associatedWith kb:villous-atrophy ;
 kb:non-responsive-celiac cel:associatedWith kb:sibo ;
   dcterms:source src:paper-advances-in-nonresponsive-and-refractory-celiac-disease .
 
-kb:non-responsive-celiac cel:associatedWith kb:ttg-iga ;
+kb:non-responsive-celiac cel:monitoredBy kb:ttg-iga ;
   dcterms:source src:paper-advances-in-nonresponsive-and-refractory-celiac-disease .
 
 kb:gluten-free-diet cel:attenuates kb:villous-atrophy ;
@@ -1038,10 +1038,7 @@ kb:il-15-inhibitors cel:targets kb:il-15 ;
 kb:il-15 cel:activates kb:intraepithelial-lymphocytes ;
   dcterms:source src:paper-advances-in-nonresponsive-and-refractory-celiac-disease .
 
-kb:refractory-celiac cel:associatedWith kb:malabsorption ;
-  dcterms:source src:paper-advances-in-nonresponsive-and-refractory-celiac-disease .
-
-kb:eatl cel:associatedWith kb:refractory-celiac ;
+kb:refractory-celiac cel:hasComplication kb:malabsorption ;
   dcterms:source src:paper-advances-in-nonresponsive-and-refractory-celiac-disease .
 # --- END extractions/paper-advances-in-nonresponsive-and-refractory-celiac-disease.ttl ---
 
@@ -1093,25 +1090,13 @@ kb:celiac-disease cel:monitoredBy kb:serology ;
 kb:celiac-disease cel:monitoredBy kb:ttg-iga ;
   dcterms:source src:paper-follow-up-of-celiac-disease-in-adults .
 
-kb:celiac-disease cel:monitoredBy kb:gluten-free-diet ;
-  dcterms:source src:paper-follow-up-of-celiac-disease-in-adults .
-
 kb:celiac-disease cel:monitoredBy kb:osteoporosis ;
   dcterms:source src:paper-follow-up-of-celiac-disease-in-adults .
 
 kb:celiac-disease cel:treatedBy kb:gluten-free-diet ;
   dcterms:source src:paper-follow-up-of-celiac-disease-in-adults .
 
-kb:management cel:associatedWith kb:celiac-disease ;
-  dcterms:source src:paper-follow-up-of-celiac-disease-in-adults .
-
-kb:gluten-free-diet cel:associatedWith kb:celiac-disease ;
-  dcterms:source src:paper-follow-up-of-celiac-disease-in-adults .
-
-kb:gluten-free-diet cel:associatedWith kb:malabsorption ;
-  dcterms:source src:paper-follow-up-of-celiac-disease-in-adults .
-
-kb:non-responsive-celiac cel:associatedWith kb:celiac-disease ;
+kb:gluten-free-diet cel:attenuates kb:malabsorption ;
   dcterms:source src:paper-follow-up-of-celiac-disease-in-adults .
 # --- END extractions/paper-follow-up-of-celiac-disease-in-adults.ttl ---
 
@@ -1130,40 +1115,29 @@ src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease a dcterms:Bib
   dcterms:source <raw/nutrients-12-02095.pdf> ;
   dcterms:description "Review paper extraction focused on gluten-degrading enzymes as adjunctive therapy for celiac disease."@en .
 
-kb:glutenases cel:associatedWith kb:celiac-disease ;
-  dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease .
-
 kb:glutenases cel:targets kb:prolamins ;
   dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease .
 
 kb:glutenases cel:targets kb:gliadin ;
   dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease .
 
-kb:latiglutenase cel:associatedWith kb:glutenases ;
-  dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease ;
-  cel:hasComponent kb:ep-b2, kb:sc-pep ;
-  cel:targets kb:gliadin .
-
-kb:an-pep cel:associatedWith kb:glutenases ;
+kb:latiglutenase cel:hasComponent kb:ep-b2, kb:sc-pep ;
   dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease ;
   cel:targets kb:gliadin .
 
-kb:ep-b2 cel:associatedWith kb:glutenases ;
-  dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease ;
-  cel:targets kb:prolamins .
-
-kb:sc-pep cel:associatedWith kb:glutenases ;
-  dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease ;
-  cel:targets kb:gliadin .
-
-kb:kuma030 cel:associatedWith kb:glutenases ;
-  dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease ;
-  cel:targets kb:gliadin .
-
-kb:celiac-disease cel:treatedBy kb:gluten-free-diet ;
+kb:an-pep cel:targets kb:gliadin ;
   dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease .
 
-kb:celiac-disease cel:associatedWith kb:glutenases ;
+kb:ep-b2 cel:targets kb:prolamins ;
+  dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease .
+
+kb:sc-pep cel:targets kb:gliadin ;
+  dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease .
+
+kb:kuma030 cel:targets kb:gliadin ;
+  dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease .
+
+kb:celiac-disease cel:treatedBy kb:gluten-free-diet ;
   dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease .
 # --- END extractions/paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease.ttl ---
 
@@ -1202,12 +1176,6 @@ kb:latiglutenase cel:attenuates kb:villous-atrophy ;
 
 kb:latiglutenase cel:attenuates kb:intraepithelial-lymphocytes ;
   dcterms:source src:paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury .
-
-kb:latiglutenase cel:associatedWith kb:celiac-disease ;
-  dcterms:source src:paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury .
-
-kb:glutenases cel:associatedWith kb:celiac-disease ;
-  dcterms:source src:paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury .
 # --- END extractions/paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury.ttl ---
 
 # --- BEGIN extractions/paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up.ttl ---
@@ -1237,10 +1205,7 @@ kb:celiac-disease cel:monitoredBy kb:osteoporosis ;
 kb:gluten-free-diet cel:associatedWith kb:cross-contamination ;
   dcterms:source src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up .
 
-kb:gluten-free-diet cel:associatedWith kb:malabsorption ;
-  dcterms:source src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up .
-
-kb:follow-up cel:associatedWith kb:celiac-disease ;
+kb:gluten-free-diet cel:attenuates kb:malabsorption ;
   dcterms:source src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up .
 # --- END extractions/paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up.ttl ---
 
@@ -1259,19 +1224,19 @@ src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease a
   dcterms:source <raw/jcm-14-06934.pdf> ;
   dcterms:description "Review article emphasizing a hierarchical diagnostic approach to NRCD and RCD, objective assessment of gluten exposure, and specialist-center management of RCD-II."@en .
 
-kb:non-responsive-celiac cel:associatedWith kb:gluten-free-diet ;
+kb:non-responsive-celiac cel:treatedBy kb:gluten-free-diet ;
   dcterms:source src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease .
 
-kb:non-responsive-celiac cel:associatedWith kb:ttg-iga ;
+kb:non-responsive-celiac cel:monitoredBy kb:ttg-iga ;
   dcterms:source src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease .
 
-kb:non-responsive-celiac cel:associatedWith kb:endoscopy-biopsy ;
+kb:non-responsive-celiac cel:diagnosedBy kb:endoscopy-biopsy ;
   dcterms:source src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease .
 
 kb:non-responsive-celiac cel:mimics kb:refractory-celiac ;
   dcterms:source src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease .
 
-kb:refractory-celiac cel:associatedWith kb:intraepithelial-lymphocytes ;
+kb:refractory-celiac cel:diagnosedBy kb:intraepithelial-lymphocytes ;
   dcterms:source src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease .
 
 kb:refractory-celiac cel:treatedBy kb:gluten-free-diet ;
@@ -1305,13 +1270,10 @@ kb:malabsorption cel:causes kb:iron-deficiency-anaemia ;
 kb:gluten-free-diet cel:attenuates kb:malabsorption ;
   dcterms:source src:paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet .
 
-kb:gluten-free-diet cel:associatedWith kb:iron-deficiency-anaemia ;
+kb:gluten-free-diet cel:attenuates kb:iron-deficiency-anaemia ;
   dcterms:source src:paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet .
 
-kb:gluten-free-diet cel:associatedWith kb:osteoporosis ;
-  dcterms:source src:paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet .
-
-kb:celiac-disease cel:monitoredBy kb:gluten-free-diet ;
+kb:gluten-free-diet cel:attenuates kb:osteoporosis ;
   dcterms:source src:paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet .
 # --- END extractions/paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet.ttl ---
 
@@ -1341,9 +1303,6 @@ kb:cytokines cel:causes kb:osteoporosis ;
 
 kb:gluten-free-diet cel:attenuates kb:osteoporosis ;
   dcterms:source src:paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls .
-
-kb:osteoporosis cel:associatedWith kb:small-intestine ;
-  dcterms:source src:paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls .
 # --- END extractions/paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls.ttl ---
 
 # --- BEGIN extractions/paper-safety-of-adding-oats-to-a-gluten-free-diet.ttl ---
@@ -1364,17 +1323,12 @@ src:paper-safety-of-adding-oats-to-a-gluten-free-diet a dcterms:BibliographicRes
 kb:oats cel:associatedWith kb:gluten-free-diet ;
   dcterms:source src:paper-safety-of-adding-oats-to-a-gluten-free-diet .
 
-kb:oats cel:associatedWith kb:celiac-disease ;
-  dcterms:source src:paper-safety-of-adding-oats-to-a-gluten-free-diet .
-
 kb:oats cel:associatedWith kb:prolamins ;
   dcterms:source src:paper-safety-of-adding-oats-to-a-gluten-free-diet .
 
 kb:oats cel:associatedWith kb:intraepithelial-lymphocytes ;
   dcterms:source src:paper-safety-of-adding-oats-to-a-gluten-free-diet .
 
-kb:gluten-free-diet cel:associatedWith kb:oats ;
-  dcterms:source src:paper-safety-of-adding-oats-to-a-gluten-free-diet .
 
 kb:oats cel:attenuates kb:malabsorption ;
   dcterms:source src:paper-safety-of-adding-oats-to-a-gluten-free-diet .
@@ -1402,12 +1356,6 @@ kb:cross-contamination cel:associatedWith kb:non-responsive-celiac ;
   dcterms:source src:paper-understanding-cross-contamination-in-a-gluten-free-diet .
 
 kb:cross-contamination cel:associatedWith kb:oats ;
-  dcterms:source src:paper-understanding-cross-contamination-in-a-gluten-free-diet .
-
-kb:gluten-free-diet cel:associatedWith kb:cross-contamination ;
-  dcterms:source src:paper-understanding-cross-contamination-in-a-gluten-free-diet .
-
-kb:oats cel:associatedWith kb:cross-contamination ;
   dcterms:source src:paper-understanding-cross-contamination-in-a-gluten-free-diet .
 # --- END extractions/paper-understanding-cross-contamination-in-a-gluten-free-diet.ttl ---
 
@@ -1438,10 +1386,10 @@ kb:celiac-disease cel:monitoredBy kb:serology ;
 kb:celiac-disease cel:hasComplication kb:osteoporosis ;
   dcterms:source src:paper-what-is-new-in-the-management-of-celiac-disease .
 
-kb:celiac-disease cel:associatedWith kb:non-responsive-celiac ;
+kb:celiac-disease cel:hasSubtype kb:non-responsive-celiac ;
   dcterms:source src:paper-what-is-new-in-the-management-of-celiac-disease .
 
-kb:celiac-disease cel:associatedWith kb:refractory-celiac ;
+kb:celiac-disease cel:hasSubtype kb:refractory-celiac ;
   dcterms:source src:paper-what-is-new-in-the-management-of-celiac-disease .
 # --- END extractions/paper-what-is-new-in-the-management-of-celiac-disease.ttl ---
 
@@ -1495,8 +1443,6 @@ kb:celiac-disease cel:locatedIn kb:small-intestine ;
 kb:serology cel:usesBiomarker kb:ttg-iga ;
   dcterms:source src:wiki-core .
 
-kb:ttg-iga cel:monitoredBy kb:gluten-free-diet ;
-  dcterms:source src:wiki-core .
 
 kb:non-responsive-celiac cel:mimics kb:refractory-celiac ;
   dcterms:source src:wiki-core .

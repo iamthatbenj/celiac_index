@@ -12,19 +12,19 @@ src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease a
   dcterms:source <raw/jcm-14-06934.pdf> ;
   dcterms:description "Review article emphasizing a hierarchical diagnostic approach to NRCD and RCD, objective assessment of gluten exposure, and specialist-center management of RCD-II."@en .
 
-kb:non-responsive-celiac cel:associatedWith kb:gluten-free-diet ;
+kb:non-responsive-celiac cel:treatedBy kb:gluten-free-diet ;
   dcterms:source src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease .
 
-kb:non-responsive-celiac cel:associatedWith kb:ttg-iga ;
+kb:non-responsive-celiac cel:monitoredBy kb:ttg-iga ;
   dcterms:source src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease .
 
-kb:non-responsive-celiac cel:associatedWith kb:endoscopy-biopsy ;
+kb:non-responsive-celiac cel:diagnosedBy kb:endoscopy-biopsy ;
   dcterms:source src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease .
 
 kb:non-responsive-celiac cel:mimics kb:refractory-celiac ;
   dcterms:source src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease .
 
-kb:refractory-celiac cel:associatedWith kb:intraepithelial-lymphocytes ;
+kb:refractory-celiac cel:diagnosedBy kb:intraepithelial-lymphocytes ;
   dcterms:source src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease .
 
 kb:refractory-celiac cel:treatedBy kb:gluten-free-diet ;

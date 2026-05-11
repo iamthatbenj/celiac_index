@@ -47,8 +47,6 @@ kb:celiac-disease cel:locatedIn kb:small-intestine ;
 kb:serology cel:usesBiomarker kb:ttg-iga ;
   dcterms:source src:wiki-core .
 
-kb:ttg-iga cel:monitoredBy kb:gluten-free-diet ;
-  dcterms:source src:wiki-core .
 
 kb:non-responsive-celiac cel:mimics kb:refractory-celiac ;
   dcterms:source src:wiki-core .

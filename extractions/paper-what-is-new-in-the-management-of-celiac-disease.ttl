@@ -24,8 +24,8 @@ kb:celiac-disease cel:monitoredBy kb:serology ;
 kb:celiac-disease cel:hasComplication kb:osteoporosis ;
   dcterms:source src:paper-what-is-new-in-the-management-of-celiac-disease .
 
-kb:celiac-disease cel:associatedWith kb:non-responsive-celiac ;
+kb:celiac-disease cel:hasSubtype kb:non-responsive-celiac ;
   dcterms:source src:paper-what-is-new-in-the-management-of-celiac-disease .
 
-kb:celiac-disease cel:associatedWith kb:refractory-celiac ;
+kb:celiac-disease cel:hasSubtype kb:refractory-celiac ;
   dcterms:source src:paper-what-is-new-in-the-management-of-celiac-disease .

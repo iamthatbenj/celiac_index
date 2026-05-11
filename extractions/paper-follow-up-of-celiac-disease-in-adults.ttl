@@ -18,23 +18,11 @@ kb:celiac-disease cel:monitoredBy kb:serology ;
 kb:celiac-disease cel:monitoredBy kb:ttg-iga ;
   dcterms:source src:paper-follow-up-of-celiac-disease-in-adults .
 
-kb:celiac-disease cel:monitoredBy kb:gluten-free-diet ;
-  dcterms:source src:paper-follow-up-of-celiac-disease-in-adults .
-
 kb:celiac-disease cel:monitoredBy kb:osteoporosis ;
   dcterms:source src:paper-follow-up-of-celiac-disease-in-adults .
 
 kb:celiac-disease cel:treatedBy kb:gluten-free-diet ;
   dcterms:source src:paper-follow-up-of-celiac-disease-in-adults .
 
-kb:management cel:associatedWith kb:celiac-disease ;
-  dcterms:source src:paper-follow-up-of-celiac-disease-in-adults .
-
-kb:gluten-free-diet cel:associatedWith kb:celiac-disease ;
-  dcterms:source src:paper-follow-up-of-celiac-disease-in-adults .
-
-kb:gluten-free-diet cel:associatedWith kb:malabsorption ;
-  dcterms:source src:paper-follow-up-of-celiac-disease-in-adults .
-
-kb:non-responsive-celiac cel:associatedWith kb:celiac-disease ;
+kb:gluten-free-diet cel:attenuates kb:malabsorption ;
   dcterms:source src:paper-follow-up-of-celiac-disease-in-adults .

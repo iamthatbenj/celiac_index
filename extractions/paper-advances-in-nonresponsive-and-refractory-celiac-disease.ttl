@@ -12,7 +12,7 @@ src:paper-advances-in-nonresponsive-and-refractory-celiac-disease a dcterms:Bibl
   dcterms:source <raw/1-s2.0-S0016508524003603-main.pdf> ;
   dcterms:description "Gastroenterology review on nonresponsive and refractory celiac disease, emphasizing differential diagnosis, follow-up, OCB treatment, and RCeDII as a low-grade intraepithelial lymphoma."@en .
 
-kb:non-responsive-celiac cel:associatedWith kb:gluten-free-diet ;
+kb:non-responsive-celiac cel:treatedBy kb:gluten-free-diet ;
   dcterms:source src:paper-advances-in-nonresponsive-and-refractory-celiac-disease .
 
 kb:non-responsive-celiac cel:mimics kb:refractory-celiac ;
@@ -24,7 +24,7 @@ kb:non-responsive-celiac cel:associatedWith kb:villous-atrophy ;
 kb:non-responsive-celiac cel:associatedWith kb:sibo ;
   dcterms:source src:paper-advances-in-nonresponsive-and-refractory-celiac-disease .
 
-kb:non-responsive-celiac cel:associatedWith kb:ttg-iga ;
+kb:non-responsive-celiac cel:monitoredBy kb:ttg-iga ;
   dcterms:source src:paper-advances-in-nonresponsive-and-refractory-celiac-disease .
 
 kb:gluten-free-diet cel:attenuates kb:villous-atrophy ;
@@ -51,8 +51,5 @@ kb:il-15-inhibitors cel:targets kb:il-15 ;
 kb:il-15 cel:activates kb:intraepithelial-lymphocytes ;
   dcterms:source src:paper-advances-in-nonresponsive-and-refractory-celiac-disease .
 
-kb:refractory-celiac cel:associatedWith kb:malabsorption ;
-  dcterms:source src:paper-advances-in-nonresponsive-and-refractory-celiac-disease .
-
-kb:eatl cel:associatedWith kb:refractory-celiac ;
+kb:refractory-celiac cel:hasComplication kb:malabsorption ;
   dcterms:source src:paper-advances-in-nonresponsive-and-refractory-celiac-disease .

@@ -24,8 +24,5 @@ kb:celiac-disease cel:monitoredBy kb:osteoporosis ;
 kb:gluten-free-diet cel:associatedWith kb:cross-contamination ;
   dcterms:source src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up .
 
-kb:gluten-free-diet cel:associatedWith kb:malabsorption ;
-  dcterms:source src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up .
-
-kb:follow-up cel:associatedWith kb:celiac-disease ;
+kb:gluten-free-diet cel:attenuates kb:malabsorption ;
   dcterms:source src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up .

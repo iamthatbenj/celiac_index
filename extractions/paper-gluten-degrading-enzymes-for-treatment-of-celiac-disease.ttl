@@ -12,38 +12,28 @@ src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease a dcterms:Bib
   dcterms:source <raw/nutrients-12-02095.pdf> ;
   dcterms:description "Review paper extraction focused on gluten-degrading enzymes as adjunctive therapy for celiac disease."@en .
 
-kb:glutenases cel:associatedWith kb:celiac-disease ;
-  dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease .
-
 kb:glutenases cel:targets kb:prolamins ;
   dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease .
 
 kb:glutenases cel:targets kb:gliadin ;
   dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease .
 
-kb:latiglutenase cel:associatedWith kb:glutenases ;
-  dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease ;
-  cel:hasComponent kb:ep-b2, kb:sc-pep ;
-  cel:targets kb:gliadin .
-
-kb:an-pep cel:associatedWith kb:glutenases ;
+kb:latiglutenase cel:hasComponent kb:ep-b2, kb:sc-pep ;
   dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease ;
   cel:targets kb:gliadin .
 
-kb:ep-b2 cel:associatedWith kb:glutenases ;
-  dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease ;
-  cel:targets kb:prolamins .
+kb:an-pep cel:targets kb:gliadin ;
+  dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease .
 
-kb:sc-pep cel:associatedWith kb:glutenases ;
-  dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease ;
-  cel:targets kb:gliadin .
+kb:ep-b2 cel:targets kb:prolamins ;
+  dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease .
 
-kb:kuma030 cel:associatedWith kb:glutenases ;
-  dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease ;
-  cel:targets kb:gliadin .
+kb:sc-pep cel:targets kb:gliadin ;
+  dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease .
+
+kb:kuma030 cel:targets kb:gliadin ;
+  dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease .
 
 kb:celiac-disease cel:treatedBy kb:gluten-free-diet ;
   dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease .
 
-kb:celiac-disease cel:associatedWith kb:glutenases ;
-  dcterms:source src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease .

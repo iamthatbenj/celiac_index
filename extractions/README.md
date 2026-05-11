@@ -30,6 +30,7 @@ Do not encode:
 - Use page-level wiki extractions (`diagnosis.ttl`, `management.ttl`, etc.) for page-specific structure, not for reasserting the same overview triples.
 - If a page only repeats an existing canonical edge, prefer adding prose to the wiki page rather than another graph triple.
 - Reserve multiple supporting sources for paper- or guideline-level evidence where provenance multiplicity is genuinely informative.
+- When auditing edges, prefer replacing weak `cel:associatedWith` links with stronger directional predicates before adding more triples.
 
 ## Next Likely Files
 

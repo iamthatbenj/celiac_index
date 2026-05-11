@@ -20,9 +20,3 @@ kb:cross-contamination cel:associatedWith kb:non-responsive-celiac ;
 
 kb:cross-contamination cel:associatedWith kb:oats ;
   dcterms:source src:paper-understanding-cross-contamination-in-a-gluten-free-diet .
-
-kb:gluten-free-diet cel:associatedWith kb:cross-contamination ;
-  dcterms:source src:paper-understanding-cross-contamination-in-a-gluten-free-diet .
-
-kb:oats cel:associatedWith kb:cross-contamination ;
-  dcterms:source src:paper-understanding-cross-contamination-in-a-gluten-free-diet .
