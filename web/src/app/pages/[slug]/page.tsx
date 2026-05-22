@@ -11,7 +11,7 @@ export default async function WikiPage({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   try {
     const page = await getWikiPage(slug);
-    const map = getPageConceptEntry(slug);
+    const map = await getPageConceptEntry(slug);
     const primary = map?.primaryConcepts?.[0]?.replace(/^kb:/, "") ?? slug;
     const [summary, rows, sources, edges] = await Promise.all([
       getConceptSummary(primary),

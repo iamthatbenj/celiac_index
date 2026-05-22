@@ -1,10 +1,22 @@
-import map from "../../../app/page-concept-map.json";
+import { promises as fs } from "fs";
+import path from "path";
+
+const ROOT = path.resolve(process.cwd(), "..");
+const PAGE_CONCEPT_MAP = path.join(ROOT, "app", "page-concept-map.json");
 
 export type PageConceptEntry = {
   primaryConcepts: string[];
   secondaryConcepts: string[];
 };
 
-export function getPageConceptEntry(slug: string): PageConceptEntry | null {
-  return (map as Record<string, PageConceptEntry>)[slug] ?? null;
+export type PageConceptMap = Record<string, PageConceptEntry>;
+
+export async function loadPageConceptMap(): Promise<PageConceptMap> {
+  const content = await fs.readFile(PAGE_CONCEPT_MAP, "utf8");
+  return JSON.parse(content) as PageConceptMap;
+}
+
+export async function getPageConceptEntry(slug: string): Promise<PageConceptEntry | null> {
+  const map = await loadPageConceptMap();
+  return map[slug] ?? null;
 }

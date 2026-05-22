@@ -1,14 +1,12 @@
 import { promises as fs } from "fs";
 import path from "path";
-import map from "../../../app/page-concept-map.json";
 import { humanizeTerm } from "@/lib/sparql";
+import { loadPageConceptMap } from "@/lib/pageConceptMap";
 
 const ROOT = path.resolve(process.cwd(), "..");
 const WIKI_DIR = path.join(ROOT, "wiki");
 const EXTRACTIONS_DIR = path.join(ROOT, "extractions");
 const SKOS_LEXICON = path.join(WIKI_DIR, "skos-lexicon.ttl");
-
-type PageConceptMap = Record<string, { primaryConcepts?: string[]; secondaryConcepts?: string[] }>;
 
 type SkosConcept = {
   slug: string;
@@ -84,7 +82,7 @@ export async function listSkosConcepts(): Promise<SkosConcept[]> {
 
 export async function getHomeStats() {
   const [pages, sources] = await Promise.all([listWikiPages(), listExtractionSources()]);
-  const conceptMap = map as PageConceptMap;
+  const conceptMap = await loadPageConceptMap();
   const concepts = new Set<string>();
   Object.values(conceptMap).forEach((entry) => {
     (entry.primaryConcepts ?? []).forEach((c) => concepts.add(c));

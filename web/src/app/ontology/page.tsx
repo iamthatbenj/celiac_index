@@ -3,16 +3,16 @@ import { SearchBar } from "@/components/SearchBar";
 import { OntologyBrowser } from "@/components/OntologyBrowser";
 import { getHomeClusters, getConceptSummary, getConceptTaxonomy } from "@/lib/concepts";
 import { listWikiPages } from "@/lib/catalog";
-import pageMap from "../../../../app/page-concept-map.json";
+import { loadPageConceptMap } from "@/lib/pageConceptMap";
 import { humanizeTerm } from "@/lib/sparql";
 
 export default async function OntologyPage() {
-  const [clusters, pages] = await Promise.all([getHomeClusters(), listWikiPages()]);
+  const [clusters, pages, pageMap] = await Promise.all([getHomeClusters(), listWikiPages(), loadPageConceptMap()]);
   const pageBySlug = new Map(pages.map((page) => [page.slug, page.title]));
   const conceptToPages = new Map<string, Array<{ slug: string; title: string }>>();
   const conceptToRelated = new Map<string, Set<string>>();
 
-  for (const [pageSlug, entry] of Object.entries(pageMap as Record<string, { primaryConcepts?: string[]; secondaryConcepts?: string[] }>)) {
+  for (const [pageSlug, entry] of Object.entries(pageMap)) {
     const concepts = [...(entry.primaryConcepts ?? []), ...(entry.secondaryConcepts ?? [])].map((item) => item.replace(/^kb:/, ""));
     for (const concept of concepts) {
       if (!conceptToPages.has(concept)) conceptToPages.set(concept, []);
