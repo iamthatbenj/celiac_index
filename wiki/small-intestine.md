@@ -26,7 +26,7 @@ The proximal small intestine receives the highest concentration of [[gliadin]] f
 ## Structure Relevant to Celiac
 
 - **[[Villi]]** — finger-like projections maximising absorptive surface area; destroyed in [[villous-atrophy]]
-- **[[Crypts of Lieberkühn|Crypts]]** — produce replacement [[enterocytes]]; enlarge in [[crypt-hyperplasia]]
+- **Crypts of Lieberkühn** — produce replacement [[enterocytes]]; enlarge in [[crypt-hyperplasia]]
 - **[[Tight-junctions]]** — seal gaps between [[enterocytes|enterocytes]]; loosened by [[zonulin]]
 - **Lamina propria** — connective tissue beneath the epithelium; contains immune cells (T cells, plasma cells, macrophages) that drive the immune attack
 - **[[Intraepithelial-lymphocytes|IELs]]** — immune sentinels embedded in the epithelium

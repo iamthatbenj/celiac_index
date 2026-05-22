@@ -56,6 +56,8 @@ Bone density partially recovers on GFD — significantly better in children and 
 Current synthesis incorporates:
 - `raw/nutrients-15-01089.pdf` (*Osteoporosis and Celiac Disease: Updates and Hidden Pitfalls*, 2023), which emphasizes the multifactorial nature of bone loss and the need to think beyond simple malabsorption
 - `raw/223_2021_Article_938.pdf` (*Newly Diagnosed Celiac Disease and Bone Health in Young Adults: A Systematic Literature Review*, 2022), which emphasizes that reduced bone density may already be present early in adulthood at diagnosis and can improve over years on a strict gluten-free diet
+- `raw/0640433.pdf` (*Management of bone health in patients with celiac disease*, 2018), which adds practical clinician-oriented monitoring guidance around BMD testing, vitamin D, calcium, GFD counseling, and bone-health follow-up
+- `raw/s41598-025-95438-4.pdf` (*Optimal age for screening lumbar osteoporosis in celiac disease*, 2025), parked as additional screening-timing evidence for future osteoporosis-page refinement
 
 ## Referenced In
 [[symptoms]] | [[management]] | [[mechanism]] | [[glossary]]

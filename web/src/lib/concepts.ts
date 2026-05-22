@@ -24,6 +24,7 @@ export type SourceCardData = {
   title: string;
   identifier?: string;
   date?: string;
+  evidenceRole?: string;
   description?: string;
   sourceClass?: string;
 };
@@ -117,6 +118,7 @@ export async function getConceptSources(slug: string): Promise<SourceCardData[]>
           title: getBinding(row, "sourceTitle") ?? shortForm(source),
           identifier: getBinding(row, "identifier") ?? undefined,
           date: getBinding(row, "date") ?? undefined,
+          evidenceRole: getBinding(row, "evidenceRole") ?? undefined,
           description: getBinding(row, "description") ?? undefined,
           sourceClass: getBinding(row, "sourceClass") ?? undefined,
         });

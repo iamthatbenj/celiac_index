@@ -1,0 +1,14 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-patient-perspectives-on-the-long-term-management-of-celiac-disease a dcterms:BibliographicResource ;
+  dcterms:title "Patient Perspectives on the Long-Term Management of Celiac Disease"@en ;
+  dcterms:creator "Evan D. Elias; Jocelyn A. Silvester; Charles N. Bernstein; Lisa N. Rigaux; Lesley A. Graff; Donald R. Duerksen"@en ;
+  dcterms:date "2022"^^xsd:gYear ;
+  dcterms:identifier "doi:10.1097/MCG.0000000000001584"@en ;
+  cel:evidenceRole "Trial or Study"@en ;
+  dcterms:source <raw/nihms-1758545.pdf> ;
+  dcterms:description "Qualitative patient-perspectives study on long-term celiac disease management; parked as future source for lived-experience and management-burden synthesis."@en .

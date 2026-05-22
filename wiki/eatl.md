@@ -6,7 +6,7 @@ Enteropathy-associated T-cell lymphoma (EATL) is an aggressive cancer of T lymph
 
 ## Connection to Celiac Disease
 
-EATL develops along a recognisable continuum:
+EATL develops along a recognizable continuum:
 
 ```
 Normal celiac disease on GFD
@@ -30,7 +30,7 @@ Strict long-term GFD adherence significantly reduces but does not eliminate EATL
 ## Presentation
 
 EATL often presents with:
-- Abdominal pain, weight loss, diarrhoea (overlapping with active celiac)
+- Abdominal pain, weight loss, diarrhea (overlapping with active celiac)
 - Ulceration, perforation of the [[small-intestine|small intestine]]
 - Constitutional symptoms: fever, night sweats
 - New deterioration after previous disease control

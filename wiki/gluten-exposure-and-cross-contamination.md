@@ -92,3 +92,5 @@ Current synthesis incorporates:
 - `raw/ijerph-21-00124-v2.pdf` (*Celiac Disease: Risks of Cross-Contamination and Strategies for Gluten Removal in Food Environments*, 2024)
 - `raw/1-s2.0-S2405457725031602-main.pdf` (*Understanding cross-contamination in a gluten-free diet: A scoping review*, 2026)
 - `raw/1-s2.0-S0002916523278806-main.pdf` (*A prospective, double-blind, placebo-controlled trial to establish a safe gluten threshold for patients with celiac disease*, 2007)
+- `raw/bidmc-avoiding-cross-contact-with-gluten.pdf` (*Avoiding Cross-Contact (Contamination) with Gluten*, 2026), which supports practical risk-reduction framing without treating every possible trace exposure as equally important
+- `raw/nutrients-16-01198.pdf` (*Risk of Gluten Cross-Contamination Due to Food Handling Practices*, 2024), which adds food-handling-practice background for shared and food-service environments

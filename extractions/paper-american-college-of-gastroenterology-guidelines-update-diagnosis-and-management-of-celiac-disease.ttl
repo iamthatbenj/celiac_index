@@ -1,0 +1,41 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease a dcterms:BibliographicResource ;
+  dcterms:title "American College of Gastroenterology Guidelines Update: Diagnosis and Management of Celiac Disease"@en ;
+  dcterms:creator "Alberto Rubio-Tapia; Ivor D. Hill; Carol Semrad; Ciarán P. Kelly; Katarina B. Greer; Berkeley N. Limketkai; Benjamin Lebwohl"@en ;
+  dcterms:date "2023"^^xsd:gYear ;
+  dcterms:identifier "doi:10.14309/ajg.0000000000002075"@en ;
+  cel:evidenceRole "Guideline"@en ;
+  dcterms:source <raw/american_college_of_gastroenterology_guidelines.17.pdf> ;
+  dcterms:description "ACG guideline update covering celiac disease testing, biopsy and non-biopsy diagnostic strategies, gluten-free diet management, monitoring, preventive care, oats, and non-responsive/refractory celiac disease workup."@en .
+
+kb:celiac-disease cel:diagnosedBy kb:serology, kb:endoscopy-biopsy ;
+  dcterms:source src:paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease .
+
+kb:serology cel:usesBiomarker kb:ttg-iga ;
+  dcterms:source src:paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease .
+
+kb:celiac-disease cel:diagnosedBy kb:hla-dq2-dq8 ;
+  dcterms:source src:paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease .
+
+kb:celiac-disease cel:treatedBy kb:gluten-free-diet ;
+  dcterms:source src:paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease .
+
+kb:gluten-free-diet cel:attenuates kb:villous-atrophy ;
+  dcterms:source src:paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease .
+
+kb:celiac-disease cel:monitoredBy kb:serology, kb:endoscopy-biopsy ;
+  dcterms:source src:paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease .
+
+kb:non-responsive-celiac cel:hasDifferentialDiagnosis kb:sibo ;
+  dcterms:source src:paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease .
+
+kb:refractory-celiac cel:predisposesTo kb:eatl ;
+  dcterms:source src:paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease .
+
+kb:refractory-celiac cel:treatedBy kb:budesonide, kb:cladribine ;
+  dcterms:source src:paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease .

@@ -12,13 +12,13 @@ src:paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celi
   dcterms:source <raw/ijms-24-12800.pdf> ;
   dcterms:description "Review of older and emerging adjunctive therapies with unusually strong focus on refractory celiac disease management, reinforcing open-capsule budesonide as first-line for both RCD subtypes, selective use of thiopurines in RCD-I, cladribine/transplant escalation in RCD-II, and the still-preliminary status of most novel therapies."@en .
 
-kb:refractory-celiac cel:treatedWith kb:budesonide ;
+kb:refractory-celiac cel:treatedBy kb:budesonide ;
   dcterms:source src:paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease .
 
-kb:refractory-celiac cel:treatedWith kb:cladribine ;
+kb:refractory-celiac cel:treatedBy kb:cladribine ;
   dcterms:source src:paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease .
 
-kb:refractory-celiac cel:treatedWith kb:azathioprine ;
+kb:refractory-celiac cel:treatedBy kb:azathioprine ;
   dcterms:source src:paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease .
 
 kb:il-15-inhibitors cel:attenuates kb:il-15 ;

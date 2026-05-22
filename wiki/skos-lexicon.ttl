@@ -6,13 +6,13 @@ kb:scheme a skos:ConceptScheme ;
   dcterms:title "Celiac Disease Knowledge Base Lexicon" ;
   dcterms:description "A SKOS lexicon distilled from the current celiac/celiac corpus in this repository." ;
   skos:prefLabel "Celiac disease lexicon"@en ;
-  skos:hasTopConcept kb:celiac-disease, kb:pathogenesis, kb:diagnosis, kb:management, kb:complications, kb:gluten-related-disorders, kb:therapeutics-research .
+  skos:hasTopConcept kb:celiac-disease, kb:pathogenesis, kb:diagnosis, kb:management, kb:complications, kb:manifestations, kb:gluten-related-disorders, kb:therapeutics-research .
 
 kb:celiac-disease a skos:Concept ;
   skos:inScheme kb:scheme ;
   skos:topConceptOf kb:scheme ;
   skos:prefLabel "celiac disease"@en ;
-  skos:altLabel "celiac disease"@en, "celiac sprue"@en, "gluten enteropathy"@en ;
+  skos:altLabel "celiac sprue"@en, "gluten enteropathy"@en ;
   skos:definition "A chronic autoimmune enteropathy triggered by dietary gluten in genetically predisposed individuals."@en ;
   skos:related kb:small-intestine, kb:gluten-free-diet, kb:hla-dq2-dq8 .
 
@@ -35,20 +35,27 @@ kb:management a skos:Concept ;
   skos:topConceptOf kb:scheme ;
   skos:prefLabel "management"@en ;
   skos:definition "Clinical management anchored by a lifelong gluten-free diet plus monitoring for persistence, deficiency, and complications."@en ;
-  skos:narrower kb:gluten-free-diet, kb:non-responsive-celiac, kb:refractory-celiac .
+  skos:narrower kb:gluten-free-diet, kb:follow-up, kb:non-responsive-celiac, kb:refractory-celiac .
 
 kb:complications a skos:Concept ;
   skos:inScheme kb:scheme ;
   skos:topConceptOf kb:scheme ;
   skos:prefLabel "complications"@en ;
-  skos:definition "Major extraintestinal or malignant outcomes associated with celiac disease."@en ;
-  skos:narrower kb:dermatitis-herpetiformis, kb:eatl, kb:osteoporosis, kb:iron-deficiency-anaemia, kb:peripheral-neuropathy, kb:gluten-ataxia .
+  skos:definition "Major downstream harms associated with celiac disease or its consequences."@en ;
+  skos:narrower kb:eatl, kb:osteoporosis, kb:micronutrient-deficiency, kb:iron-deficiency-anaemia, kb:vitamin-b12-deficiency, kb:folate-deficiency, kb:vitamin-d-deficiency, kb:zinc-deficiency, kb:calcium-deficiency, kb:magnesium-deficiency, kb:peripheral-neuropathy .
+
+kb:manifestations a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:topConceptOf kb:scheme ;
+  skos:prefLabel "manifestations"@en ;
+  skos:definition "Clinical or biological ways celiac disease or gluten-related disease can present."@en ;
+  skos:narrower kb:dermatitis-herpetiformis, kb:gluten-ataxia .
 
 kb:gluten-related-disorders a skos:Concept ;
   skos:inScheme kb:scheme ;
   skos:topConceptOf kb:scheme ;
   skos:prefLabel "gluten-related disorders"@en ;
-  skos:definition "The boundary region around celiac disease including mimics, adjacent disorders, and partial overlaps."@en ;
+  skos:definition "A broad navigation category for conditions and manifestations near celiac disease, including mimics, adjacent disorders, and partial overlaps."@en ;
   skos:narrower kb:ncgs, kb:wheat-allergy, kb:sibo, kb:dermatitis-herpetiformis, kb:gluten-ataxia .
 
 kb:therapeutics-research a skos:Concept ;
@@ -56,7 +63,7 @@ kb:therapeutics-research a skos:Concept ;
   skos:topConceptOf kb:scheme ;
   skos:prefLabel "therapeutics research"@en ;
   skos:definition "Experimental strategies intended to supplement or replace strict dietary treatment."@en ;
-  skos:narrower kb:glutenases, kb:latiglutenase, kb:an-pep, kb:ep-b2, kb:sc-pep, kb:kuma030, kb:larazotide-acetate, kb:tolerance-induction, kb:il-15-inhibitors, kb:zed1227, kb:nexvax2, kb:kan-101 .
+  skos:narrower kb:glutenases, kb:latiglutenase, kb:an-pep, kb:ep-b2, kb:sc-pep, kb:kuma030, kb:larazotide-acetate, kb:tolerance-induction, kb:il-15-inhibitors, kb:zed1227, kb:nexvax2, kb:kan-101, kb:budesonide, kb:azathioprine, kb:cladribine .
 
 kb:small-intestine a skos:Concept ;
   skos:inScheme kb:scheme ;
@@ -98,7 +105,7 @@ kb:malabsorption a skos:Concept ;
   skos:prefLabel "malabsorption"@en ;
   skos:definition "Failure of nutrient absorption secondary to mucosal injury."@en ;
   skos:broader kb:pathogenesis ;
-  skos:related kb:iron-deficiency-anaemia, kb:osteoporosis, kb:peripheral-neuropathy .
+  skos:related kb:micronutrient-deficiency, kb:iron-deficiency-anaemia, kb:vitamin-b12-deficiency, kb:folate-deficiency, kb:vitamin-d-deficiency, kb:osteoporosis, kb:peripheral-neuropathy .
 
 kb:prolamins a skos:Concept ;
   skos:inScheme kb:scheme ;
@@ -213,7 +220,7 @@ kb:autoantibodies a skos:Concept ;
 kb:ttg-iga a skos:Concept ;
   skos:inScheme kb:scheme ;
   skos:prefLabel "TTG IgA"@en ;
-  skos:altLabel "tTG IgA"@en, "TG2 IgA"@en ;
+  skos:altLabel "TG2 IgA"@en ;
   skos:definition "First-line blood test for active celiac disease."@en ;
   skos:broader kb:diagnosis ;
   skos:related kb:iga-deficiency, kb:endoscopy-biopsy, kb:gluten-free-diet .
@@ -247,6 +254,14 @@ kb:gluten-challenge a skos:Concept ;
   skos:definition "Reintroduction of gluten before testing when a patient has already started a gluten-free diet."@en ;
   skos:broader kb:diagnosis ;
   skos:related kb:ttg-iga, kb:hla-dq2-dq8, kb:ncgs .
+
+kb:follow-up a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "follow-up"@en ;
+  skos:altLabel "post-diagnosis monitoring"@en, "long-term monitoring"@en ;
+  skos:definition "Management subtopic for monitoring symptoms, serology, mucosal recovery, diet adherence, nutrient status, bone health, complications, and persistent symptoms after diagnosis."@en ;
+  skos:broader kb:management ;
+  skos:related kb:gluten-free-diet, kb:serology, kb:endoscopy-biopsy, kb:micronutrient-deficiency, kb:osteoporosis, kb:non-responsive-celiac .
 
 kb:gluten-free-diet a skos:Concept ;
   skos:inScheme kb:scheme ;
@@ -291,14 +306,14 @@ kb:refractory-celiac a skos:Concept ;
   skos:prefLabel "refractory celiac disease"@en ;
   skos:altLabel "RCD"@en ;
   skos:definition "Persistent villous atrophy and malabsorption despite a strict gluten-free diet."@en ;
-  skos:broader kb:management ;
+  skos:broader kb:management, kb:non-responsive-celiac ;
   skos:related kb:intraepithelial-lymphocytes, kb:il-15, kb:eatl .
 
 kb:dermatitis-herpetiformis a skos:Concept ;
   skos:inScheme kb:scheme ;
   skos:prefLabel "dermatitis herpetiformis"@en ;
   skos:definition "Cutaneous manifestation of gluten sensitivity marked by IgA deposition in skin."@en ;
-  skos:broader kb:complications ;
+  skos:broader kb:manifestations ;
   skos:related kb:autoantibodies, kb:gluten-free-diet .
 
 kb:eatl a skos:Concept ;
@@ -316,12 +331,62 @@ kb:osteoporosis a skos:Concept ;
   skos:broader kb:complications ;
   skos:related kb:malabsorption, kb:cytokines, kb:gluten-free-diet .
 
+kb:micronutrient-deficiency a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "micronutrient deficiency"@en ;
+  skos:definition "Insufficient vitamin or mineral status that can persist at diagnosis or during long-term gluten-free diet management."@en ;
+  skos:broader kb:complications ;
+  skos:related kb:malabsorption, kb:gluten-free-diet, kb:vitamin-b12-deficiency, kb:folate-deficiency, kb:vitamin-d-deficiency, kb:zinc-deficiency, kb:calcium-deficiency, kb:magnesium-deficiency .
+
 kb:iron-deficiency-anaemia a skos:Concept ;
   skos:inScheme kb:scheme ;
-  skos:prefLabel "iron-deficiency anaemia"@en ;
+  skos:prefLabel "iron-deficiency anemia"@en ;
+  skos:altLabel "iron-deficiency anaemia"@en ;
   skos:definition "Common extraintestinal presentation produced by proximal small-bowel malabsorption."@en ;
-  skos:broader kb:complications ;
+  skos:broader kb:micronutrient-deficiency ;
   skos:related kb:malabsorption, kb:small-intestine .
+
+kb:vitamin-b12-deficiency a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "vitamin B12 deficiency"@en ;
+  skos:definition "Low vitamin B12 status relevant to neurological symptoms and long-term nutritional follow-up in celiac disease."@en ;
+  skos:broader kb:micronutrient-deficiency ;
+  skos:related kb:malabsorption, kb:peripheral-neuropathy, kb:gluten-free-diet .
+
+kb:folate-deficiency a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "folate deficiency"@en ;
+  skos:definition "Low folate status that can contribute to anemia and remains relevant during nutritional follow-up."@en ;
+  skos:broader kb:micronutrient-deficiency ;
+  skos:related kb:malabsorption, kb:gluten-free-diet .
+
+kb:vitamin-d-deficiency a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "vitamin D deficiency"@en ;
+  skos:definition "Low vitamin D status relevant to bone health, calcium metabolism, and long-term celiac disease follow-up."@en ;
+  skos:broader kb:micronutrient-deficiency ;
+  skos:related kb:malabsorption, kb:osteoporosis, kb:gluten-free-diet .
+
+kb:zinc-deficiency a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "zinc deficiency"@en ;
+  skos:definition "Low zinc status considered in nutritional assessment during celiac disease follow-up."@en ;
+  skos:broader kb:micronutrient-deficiency ;
+  skos:related kb:malabsorption, kb:gluten-free-diet .
+
+kb:calcium-deficiency a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "calcium deficiency"@en ;
+  skos:definition "Low calcium status relevant to bone health and nutritional follow-up in celiac disease."@en ;
+  skos:broader kb:micronutrient-deficiency ;
+  skos:related kb:malabsorption, kb:osteoporosis, kb:gluten-free-diet .
+
+kb:magnesium-deficiency a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "magnesium deficiency"@en ;
+  skos:definition "Low magnesium status considered as part of broader micronutrient follow-up in long-term gluten-free diet management."@en ;
+  skos:broader kb:micronutrient-deficiency ;
+  skos:related kb:malabsorption, kb:gluten-free-diet .
 
 kb:peripheral-neuropathy a skos:Concept ;
   skos:inScheme kb:scheme ;
@@ -334,7 +399,7 @@ kb:gluten-ataxia a skos:Concept ;
   skos:inScheme kb:scheme ;
   skos:prefLabel "gluten ataxia"@en ;
   skos:definition "Cerebellar autoimmune manifestation associated with gluten sensitivity."@en ;
-  skos:broader kb:complications ;
+  skos:broader kb:manifestations ;
   skos:related kb:peripheral-neuropathy, kb:gluten-related-disorders .
 
 kb:ncgs a skos:Concept ;
@@ -448,3 +513,24 @@ kb:kan-101 a skos:Concept ;
   skos:definition "Liver-targeted antigen-delivery therapy intended to induce immune tolerance to gluten."@en ;
   skos:broader kb:tolerance-induction ;
   skos:related kb:cd4-t-cells, kb:gliadin .
+
+kb:budesonide a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "budesonide"@en ;
+  skos:definition "A corticosteroid used in some refractory celiac disease management contexts."@en ;
+  skos:broader kb:therapeutics-research ;
+  skos:related kb:refractory-celiac .
+
+kb:azathioprine a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "azathioprine"@en ;
+  skos:definition "An immunosuppressive thiopurine considered in selected refractory celiac disease management contexts."@en ;
+  skos:broader kb:therapeutics-research ;
+  skos:related kb:refractory-celiac .
+
+kb:cladribine a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "cladribine"@en ;
+  skos:definition "A purine analog considered in selected refractory celiac disease management contexts."@en ;
+  skos:broader kb:therapeutics-research ;
+  skos:related kb:refractory-celiac .

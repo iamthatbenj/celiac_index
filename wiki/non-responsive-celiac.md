@@ -18,15 +18,15 @@ Most NRCD resolves once the true underlying cause is identified and addressed.
 - Patient misunderstanding of the GFD
 
 **2. [[SIBO|Small intestinal bacterial overgrowth (SIBO)]]**
-- Independently causes bloating, diarrhoea, [[malabsorption|malabsorption]]
+- Independently causes bloating, diarrhea, [[malabsorption|malabsorption]]
 - Treated with antibiotics (rifaximin); symptoms resolve independent of GFD
 
-**3. [[FODMAP|FODMAP intolerance]]**
-- Fermentable carbohydrates cause gas and diarrhoea — symptoms identical to active celiac
+**3. FODMAP intolerance**
+- Fermentable carbohydrates cause gas and diarrhea — symptoms identical to active celiac
 - Requires a low-FODMAP diet as an additional intervention alongside GFD
 
 **4. Microscopic colitis**
-- Coexists with celiac; causes watery diarrhoea despite normal colonoscopy
+- Coexists with celiac; causes watery diarrhea despite normal colonoscopy
 - Requires separate treatment (budesonide)
 
 **5. Lactose intolerance**
@@ -63,6 +63,9 @@ When NRCD is identified:
 Current synthesis incorporates:
 - `raw/1-s2.0-S0016508524003603-main.pdf` (*Advances in Nonresponsive and Refractory Celiac Disease*, 2024), which emphasizes that most NRCD is due to ongoing gluten exposure or slow response, and that persistent villous atrophy in adults deserves careful follow-up
 - `raw/jcm-14-06934.pdf` (*Management Strategy for Non-Responsive and Refractory Celiac Disease in Adults*, 2025), which sharpens the stepwise algorithm, the role of expert dietitian review, and the value of GIP testing
+- `raw/bidmc-non-responsive-celiac-disease.pdf` (*Non Responsive Celiac Disease*, 2026), which reinforces the practical patient-facing sequence: review the original diagnosis, assess accidental gluten exposure with expert dietitian support, remember normal serology does not exclude cross-contact, and reserve refractory celiac disease for the narrower persistent-villous-atrophy category
+- `raw/J of Gastro and Hepatol - 2024 - Aggarwal - Prevalence and etiologies of non‐responsive celiac disease A systematic review.pdf` (*Prevalence and etiologies of non-responsive celiac disease*, 2024), which adds meta-analytic support for the frequency and cause-framing of NRCD
+- `raw/nutrients-12-00216.pdf` (*Non-Responsive Celiac Disease: A Comprehensive Review...*, 2020), parked as referral-center background on diagnostic review, gluten exposure assessment, alternative causes, and RCD triage
 
 ## Referenced In
 [[terminology]] | [[management]] | [[diagnosis]] | [[glossary]]

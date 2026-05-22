@@ -149,10 +149,10 @@ A sign or symptom that is unique to and diagnostic of a specific disease — if 
 Gluten triggers intestinal and extraintestinal symptoms, but the mechanism is different — no autoimmune antibodies, no [[villous-atrophy|villous atrophy]]. Diagnosed by exclusion. Symptoms tend to resolve faster on GFD and return faster on reintroduction than celiac.
 
 **[[sibo|SIBO]] (Small intestinal bacterial overgrowth)**
-An abnormal increase in bacteria in the [[small-intestine|small intestine]]. Causes bloating, diarrhoea, and [[malabsorption|malabsorption]] — symptoms that overlap significantly with celiac. A common cause of [[non-responsive-celiac|non-responsive celiac disease]] (NRCD), because it can persist even after starting a GFD.
+An abnormal increase in bacteria in the [[small-intestine|small intestine]]. Causes bloating, diarrhea, and [[malabsorption|malabsorption]] — symptoms that overlap significantly with celiac. A common cause of [[non-responsive-celiac|non-responsive celiac disease]] (NRCD), because it can persist even after starting a GFD.
 
 **FODMAP**
-Fermentable Oligosaccharides, Disaccharides, Monosaccharides, And Polyols — a group of short-chain carbohydrates that are poorly absorbed and rapidly fermented by gut bacteria, causing bloating and diarrhoea in sensitive individuals. FODMAP intolerance is another common cause of NRCD symptoms that persists on a GFD.
+Fermentable Oligosaccharides, Disaccharides, Monosaccharides, And Polyols — a group of short-chain carbohydrates that are poorly absorbed and rapidly fermented by gut bacteria, causing bloating and diarrhea in sensitive individuals. FODMAP intolerance is another common cause of NRCD symptoms that persists on a GFD.
 
 **[[eatl|EATL]] (Enteropathy-associated T-cell lymphoma)**
 A rare but serious cancer of T cells in the intestine, strongly associated with celiac disease — especially untreated or refractory celiac (RCD type 2). Poor prognosis. The main cancer risk driving the urgency of strict GFD adherence. See [[management#Refractory Celiac Disease (RCD)|RCD]] and [[management#Outlook / Cancer Risk|outlook]].
@@ -181,7 +181,7 @@ Liver enzymes that leak into the bloodstream when liver cells are damaged. Mildl
 
 **CVID** — Common Variable Immunodeficiency. An immune disorder causing low antibody levels. Relevant as a differential diagnosis — CVID can cause [[villous-atrophy|villous atrophy]] and [[malabsorption|malabsorption]] mimicking celiac.
 
-**IBS** — Irritable Bowel Syndrome. A functional gut disorder with overlapping symptoms (bloating, diarrhoea, abdominal pain). NICE recommends celiac testing in adults with IBS because the two are frequently confused.
+**IBS** — Irritable Bowel Syndrome. A functional gut disorder with overlapping symptoms (bloating, diarrhea, abdominal pain). NICE recommends celiac testing in adults with IBS because the two are frequently confused.
 
 ---
 

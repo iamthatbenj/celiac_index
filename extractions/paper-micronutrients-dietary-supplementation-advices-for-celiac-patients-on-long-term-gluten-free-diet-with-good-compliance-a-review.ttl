@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-micronutrients-dietary-supplementation-advices-for-celiac-patients-on-long-term-gluten-free-diet-with-good-compliance-a-review a dcterms:BibliographicResource ;
+  dcterms:title "Micronutrients Dietary Supplementation Advices for Celiac Patients on Long-Term Gluten-Free Diet with Good Compliance: A Review"@en ;
+  dcterms:creator "Mariangela Rondanelli; Milena A. Faliva; Clara Gasparri; Gabriella Peroni; Maurizio Naso; Giulia Picciotto; Antonella Riva; Mara Nichetti; Vittoria Infantino; Tariq A. Alalwan; Simone Perna"@en ;
+  dcterms:date "2019"^^xsd:gYear ;
+  dcterms:identifier "doi:10.3390/medicina55070337"@en ;
+  cel:evidenceRole "Review"@en ;
+  dcterms:source <raw/medicina-55-00337.pdf> ;
+  dcterms:description "Narrative review of micronutrient deficiencies reported in people with celiac disease on a long-term gluten-free diet with good compliance, focusing on vitamin B12, iron, folate, vitamin D, zinc, calcium, and magnesium."@en .
+
+kb:celiac-disease cel:hasComplication kb:micronutrient-deficiency ;
+  dcterms:source src:paper-micronutrients-dietary-supplementation-advices-for-celiac-patients-on-long-term-gluten-free-diet-with-good-compliance-a-review .
+
+kb:malabsorption cel:causes kb:vitamin-b12-deficiency, kb:folate-deficiency, kb:vitamin-d-deficiency, kb:zinc-deficiency, kb:calcium-deficiency, kb:magnesium-deficiency ;
+  dcterms:source src:paper-micronutrients-dietary-supplementation-advices-for-celiac-patients-on-long-term-gluten-free-diet-with-good-compliance-a-review .
+
+kb:micronutrient-deficiency cel:relatedConcept kb:gluten-free-diet ;
+  dcterms:source src:paper-micronutrients-dietary-supplementation-advices-for-celiac-patients-on-long-term-gluten-free-diet-with-good-compliance-a-review .
+
+kb:vitamin-d-deficiency cel:complicates kb:osteoporosis ;
+  dcterms:source src:paper-micronutrients-dietary-supplementation-advices-for-celiac-patients-on-long-term-gluten-free-diet-with-good-compliance-a-review .
+
+kb:calcium-deficiency cel:complicates kb:osteoporosis ;
+  dcterms:source src:paper-micronutrients-dietary-supplementation-advices-for-celiac-patients-on-long-term-gluten-free-diet-with-good-compliance-a-review .
+
+kb:vitamin-b12-deficiency cel:hasManifestation kb:peripheral-neuropathy ;
+  dcterms:source src:paper-micronutrients-dietary-supplementation-advices-for-celiac-patients-on-long-term-gluten-free-diet-with-good-compliance-a-review .

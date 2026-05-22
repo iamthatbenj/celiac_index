@@ -64,6 +64,8 @@ Current synthesis incorporates:
 - `raw/1-s2.0-S0016508524003603-main.pdf` (*Advances in Nonresponsive and Refractory Celiac Disease*, 2024), which strongly frames RCD type 2 as a low-grade intraepithelial lymphoma and highlights open-capsule budesonide as current first-line therapy for both subtypes
 - `raw/jcm-14-06934.pdf` (*Management Strategy for Non-Responsive and Refractory Celiac Disease in Adults*, 2025), which reinforces the hierarchical workup, specialist-center management, and the distinction between RCD-I and RCD-II
 - `raw/ijms-24-12800.pdf` (*Old and New Adjunctive Therapies in Celiac Disease and Refractory Celiac Disease: A Review*, 2023), which is especially useful for older-drug treatment hierarchy, budesonide response patterns, and how differently RCD-I and RCD-II behave under thiopurine-style therapy
+- `raw/nihms176819.pdf` (*Classification and Management of Refractory Celiac Disease*, 2010), parked as historical classification and management background
+- `raw/f1000research-5-9741.pdf` (*Approach to patients with refractory celiac disease*, 2016), parked as additional clinical-review background
 
 ## Referenced In
 [[terminology]] | [[management]] | [[research_plan]] | [[glossary]]

@@ -1,0 +1,14 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-characteristics-and-long-term-prognosis-of-celiac-disease-comparisons-between-patients-diagnosed-either-in-childhood-or-adulthood a dcterms:BibliographicResource ;
+  dcterms:title "Characteristics and Long-Term Prognosis of Celiac Disease: Comparisons between Patients Diagnosed either in Childhood or Adulthood"@en ;
+  dcterms:creator "Sara Koskimaa; Samuli Nurminen; Teea Salmi; Heini Huhtala; Katri Kaukinen; Kalle Kurppa; Laura Kivelä"@en ;
+  dcterms:date "2025"^^xsd:gYear ;
+  dcterms:identifier "doi:10.1159/000549568"@en ;
+  cel:evidenceRole "Trial or Study"@en ;
+  dcterms:source <raw/000549568.pdf> ;
+  dcterms:description "Long-term prognosis study comparing adults diagnosed with celiac disease in childhood versus adulthood, useful as background for timing of diagnosis, adherence, comorbidities, and quality-of-life framing."@en .

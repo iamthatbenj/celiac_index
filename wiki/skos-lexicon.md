@@ -1,6 +1,6 @@
 # SKOS Lexicon — Celiac Disease Corpus
 
-This file is the human-readable companion to [[skos-lexicon.ttl]]. It records the concept-selection threshold and the patterns that emerge from the current corpus.
+This file is the human-readable companion to `skos-lexicon.ttl`. It records the concept-selection threshold and the patterns that emerge from the current corpus.
 
 ## Inclusion Threshold
 
@@ -18,7 +18,7 @@ Excluded for now:
 ## Core Concept Clusters
 
 ### 1. Disease Core
-- celiac disease / celiac disease
+- celiac disease
 - small intestine
 - gluten-free diet
 
@@ -49,7 +49,7 @@ Excluded for now:
 
 ### 4. Management / Failure States
 - gluten-free diet
-- cross-contamination
+- cross-contact
 - non-responsive celiac disease
 - refractory celiac disease
 
@@ -57,7 +57,7 @@ Excluded for now:
 - dermatitis herpetiformis
 - enteropathy-associated T-cell lymphoma
 - osteoporosis
-- iron-deficiency anaemia
+- iron-deficiency anemia
 - peripheral neuropathy
 - gluten ataxia
 

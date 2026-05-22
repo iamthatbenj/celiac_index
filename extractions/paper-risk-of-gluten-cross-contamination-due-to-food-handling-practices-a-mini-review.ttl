@@ -1,0 +1,20 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-risk-of-gluten-cross-contamination-due-to-food-handling-practices-a-mini-review a dcterms:BibliographicResource ;
+  dcterms:title "Risk of Gluten Cross-Contamination Due to Food Handling Practices: A Mini-Review"@en ;
+  dcterms:creator "Renatta Pereira B. Damasceno; Renata Puppin Zandonadi; Marcela Mendes; Luis Carlos Cunha Junior; António Raposo; Edite Teixeira-Lemos; Cláudia Chaves; Priscila Farage"@en ;
+  dcterms:date "2024"^^xsd:gYear ;
+  dcterms:identifier "doi:10.3390/nu16081198"@en ;
+  cel:evidenceRole "Review"@en ;
+  dcterms:source <raw/nutrients-16-01198.pdf> ;
+  dcterms:description "Mini-review of gluten cross-contamination risk from food-handling practices in domestic, food-service, and shared-preparation environments."@en .
+
+kb:cross-contamination cel:complicates kb:gluten-free-diet ;
+  dcterms:source src:paper-risk-of-gluten-cross-contamination-due-to-food-handling-practices-a-mini-review .
+
+kb:cross-contamination cel:complicates kb:non-responsive-celiac ;
+  dcterms:source src:paper-risk-of-gluten-cross-contamination-due-to-food-handling-practices-a-mini-review .

@@ -6,16 +6,16 @@ const navSections = [
     links: [
       { href: "/", label: "Home" },
       { href: "/search", label: "Search" },
-      { href: "/ontology", label: "Ontology" },
       { href: "/pages/overview", label: "Overview" },
+      { href: "/ontology", label: "Ontology" },
     ],
   },
   {
     title: "Understand the disease",
     links: [
+      { href: "/pages/causes", label: "Causes" },
       { href: "/pages/mechanism", label: "Mechanism" },
-      { href: "/pages/diagnosis", label: "Diagnosis" },
-      { href: "/pages/celiac-serology", label: "Serology" },
+      { href: "/pages/antigen-presentation", label: "Antigen presentation" },
       { href: "/pages/gluten-related-disorders", label: "Related disorders" },
     ],
   },
@@ -26,7 +26,8 @@ const navSections = [
       { href: "/pages/follow-up-after-diagnosis", label: "Follow-up" },
       { href: "/follow-up", label: "Follow-up dashboard" },
       { href: "/pages/gluten-free-diet", label: "Gluten-free diet" },
-      { href: "/pages/gluten-exposure-and-cross-contamination", label: "Cross-contamination" },
+      { href: "/pages/gluten-exposure-and-cross-contamination", label: "Cross-contact" },
+      { href: "/pages/gluten-thresholds", label: "Gluten thresholds" },
       { href: "/pages/oats", label: "Oats" },
     ],
   },
@@ -35,7 +36,7 @@ const navSections = [
     links: [
       { href: "/pages/non-responsive-celiac", label: "Non-responsive celiac" },
       { href: "/pages/refractory-celiac", label: "Refractory celiac" },
-      { href: "/pages/iron-deficiency-anaemia", label: "Iron deficiency anaemia" },
+      { href: "/pages/iron-deficiency-anaemia", label: "Iron deficiency anemia" },
       { href: "/pages/osteoporosis-celiac", label: "Bone disease" },
     ],
   },
@@ -43,6 +44,8 @@ const navSections = [
     title: "Therapies and evidence",
     links: [
       { href: "/pages/glutenases", label: "Glutenases" },
+      { href: "/pages/larazotide-acetate", label: "Larazotide acetate" },
+      { href: "/pages/il-15-inhibitors", label: "IL-15 inhibitors" },
       { href: "/concepts/latiglutenase", label: "Concept: latiglutenase" },
       { href: "/sources/paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury", label: "Source: ALV003 trial" },
     ],

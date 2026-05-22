@@ -1,0 +1,23 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-the-follow-up-of-patients-with-celiac-disease a dcterms:BibliographicResource ;
+  dcterms:title "The follow-up of patients with celiac disease"@en ;
+  dcterms:creator "Marco Di Tola; Antonio Picarelli; Maria Teresa Bardella; Umberto Volta"@en ;
+  dcterms:date "2025"^^xsd:gYear ;
+  dcterms:identifier "doi:10.1016/j.jtauto.2025.100278"@en ;
+  cel:evidenceRole "Review"@en ;
+  dcterms:source <raw/1-s2.0-S2589909025000139-main.pdf> ;
+  dcterms:description "Review focused on follow-up after celiac disease diagnosis, including diet adherence, symptoms, serology, mucosal recovery, nutritional status, complications, and long-term monitoring."@en .
+
+kb:celiac-disease cel:monitoredBy kb:follow-up ;
+  dcterms:source src:paper-the-follow-up-of-patients-with-celiac-disease .
+
+kb:follow-up cel:monitoredBy kb:serology, kb:ttg-iga, kb:endoscopy-biopsy ;
+  dcterms:source src:paper-the-follow-up-of-patients-with-celiac-disease .
+
+kb:follow-up cel:relatedConcept kb:micronutrient-deficiency, kb:osteoporosis, kb:non-responsive-celiac ;
+  dcterms:source src:paper-the-follow-up-of-patients-with-celiac-disease .

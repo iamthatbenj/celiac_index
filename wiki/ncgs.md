@@ -20,10 +20,10 @@ Non-celiac gluten sensitivity (NCGS) is a condition in which consuming gluten tr
 ## Symptoms
 
 Symptoms of NCGS overlap significantly with celiac:
-- Bloating, abdominal pain, diarrhoea
+- Bloating, abdominal pain, diarrhea
 - Brain fog, headache, fatigue
 - Joint pain, skin rash, numbness
-- Often rapid resolution when gluten removed, rapid return when re-introduced
+- Often rapid resolution when gluten is removed, rapid return when reintroduced
 
 ## The Diagnostic Challenge
 

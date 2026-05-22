@@ -26,6 +26,10 @@ export default async function ConceptPage({ params }: { params: Promise<{ slug: 
     >
       <div className="kicker">Concept</div>
       <h1 className="title">{concept.label}</h1>
+      <div className="card">
+        <div className="kicker">Concept role</div>
+        <p>Concept pages collect graph assertions and source-backed context around one learning unit. They are a drill-down layer around wiki prose, not a replacement for the article narrative.</p>
+      </div>
       <p>{concept.definition}</p>
       {concept.aliases.length ? <p className="muted">Aliases: {concept.aliases.join("; ")}</p> : null}
       {concept.types.length ? <p className="muted">Types: {concept.types.join(", ")}</p> : null}

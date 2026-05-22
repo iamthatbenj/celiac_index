@@ -61,6 +61,12 @@ cel:PaperExtraction a rdfs:Class ;
   rdfs:comment "A source record derived from an external paper, review, guideline, or trial report."@en ;
   rdfs:subClassOf cel:SourceRecord .
 
+cel:evidenceRole a rdf:Property ;
+  rdfs:label "evidence role"@en ;
+  rdfs:comment "Display/workflow source role. Allowed values: Background Reference, Reputable Medical Resource, Review, Guideline, Trial or Study, Internal Synthesis."@en ;
+  rdfs:domain cel:SourceRecord ;
+  rdfs:range rdfs:Literal .
+
 # -----------------------------------------------------------------------------
 # Lightweight constraints / expectations
 # -----------------------------------------------------------------------------
@@ -120,6 +126,33 @@ src:paper-risks-of-cross-contamination-and-strategies-for-gluten-removal-in-food
 src:paper-newly-diagnosed-celiac-disease-and-bone-health-in-young-adults a cel:PaperExtraction .
 src:paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet a cel:PaperExtraction .
 src:paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease a cel:PaperExtraction .
+src:paper-current-guidelines-for-the-management-of-celiac-disease-a-systematic-review-with-comparative-analysis a cel:PaperExtraction .
+src:paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease a cel:PaperExtraction .
+src:paper-micronutrients-dietary-supplementation-advices-for-celiac-patients-on-long-term-gluten-free-diet-with-good-compliance-a-review a cel:PaperExtraction .
+src:paper-avoiding-cross-contact-contamination-with-gluten a cel:PaperExtraction .
+src:paper-consumption-of-pure-oats-by-individuals-with-celiac-disease-a-position-statement-by-the-canadian-celiac-association a cel:PaperExtraction .
+src:paper-diagnosis-and-management-of-celiac-disease-guidelines-from-the-american-college-of-gastroenterology a cel:PaperExtraction .
+src:paper-non-responsive-celiac-disease a cel:PaperExtraction .
+src:paper-new-therapies-in-celiac-disease a cel:PaperExtraction .
+src:paper-management-of-bone-health-in-patients-with-celiac-disease a cel:PaperExtraction .
+src:paper-the-follow-up-of-patients-with-celiac-disease a cel:PaperExtraction .
+src:paper-prevalence-and-etiologies-of-non-responsive-celiac-disease-a-systematic-review-and-meta-analysis a cel:PaperExtraction .
+src:paper-non-responsive-celiac-disease-a-comprehensive-review-from-the-nhs-england-national-centre-for-refractory-celiac-disease a cel:PaperExtraction .
+src:paper-classification-and-management-of-refractory-celiac-disease a cel:PaperExtraction .
+src:paper-micronutrient-deficiencies-in-patients-with-celiac-disease-a-systematic-review-and-meta-analysis a cel:PaperExtraction .
+src:paper-vitamin-and-trace-elements-imbalance-are-very-common-in-adult-patients-with-newly-diagnosed-celiac-disease a cel:PaperExtraction .
+src:paper-risk-of-gluten-cross-contamination-due-to-food-handling-practices-a-mini-review a cel:PaperExtraction .
+src:paper-the-pros-and-cons-of-using-oat-in-a-gluten-free-diet-for-celiac-patients a cel:PaperExtraction .
+src:paper-upcoming-treatments-in-celiac-disease-from-luminal-enzymes-to-oral-immune-tolerance a cel:PaperExtraction .
+src:paper-characteristics-and-long-term-prognosis-of-celiac-disease-comparisons-between-patients-diagnosed-either-in-childhood-or-adulthood a cel:PaperExtraction .
+src:paper-prospects-of-clinical-trials-for-novel-therapeutic-approaches-in-celiac-disease a cel:PaperExtraction .
+src:paper-approach-to-patients-with-refractory-celiac-disease a cel:PaperExtraction .
+src:paper-celiac-disease-gluten-free-diet-and-bone-mass-density a cel:PaperExtraction .
+src:paper-commercial-oats-and-patients-with-celiac-disease a cel:PaperExtraction .
+src:paper-patient-perspectives-on-the-long-term-management-of-celiac-disease a cel:PaperExtraction .
+src:paper-safe-gluten-threshold-for-patients-with-celiac-disease-some-patients-are-more-tolerant-than-others a cel:PaperExtraction .
+src:paper-optimal-age-for-screening-lumbar-osteoporosis-in-celiac-disease a cel:PaperExtraction .
+src:paper-role-of-oats-in-celiac-disease a cel:PaperExtraction .
 # -----------------------------------------------------------------------------
 # Typed concepts
 # -----------------------------------------------------------------------------
@@ -148,6 +181,7 @@ kb:cytokines a skos:Concept, cel:ImmuneEntity .
 kb:il-15 a skos:Concept, cel:ImmuneEntity, cel:ResearchTarget .
 kb:autoantibodies a skos:Concept, cel:Biomarker, cel:ImmuneEntity .
 
+kb:follow-up a skos:Concept, cel:ManagementFactor .
 kb:cross-contamination a skos:Concept, cel:ManagementFactor .
 kb:gluten-threshold a skos:Concept, cel:ManagementFactor .
 
@@ -161,7 +195,7 @@ kb:intestinal-permeability a skos:Concept, cel:Condition .
 
 kb:ttg-iga a skos:Concept, cel:Biomarker .
 kb:serology a skos:Concept, cel:DiagnosticMethod .
-kb:endoscopy-biopsy a skos:Concept, cel:DiagnosticMethod .
+kb:endoscopy-biopsyl:DiagnosticMethod .
 kb:marsh-classification a skos:Concept, cel:DiagnosticMethod .
 kb:gluten-challenge a skos:Concept, cel:DiagnosticMethod .
 kb:iga-deficiency a skos:Concept, cel:Condition .
@@ -179,3 +213,6 @@ kb:tolerance-induction a skos:Concept, cel:Therapy .
 kb:nexvax2 a skos:Concept, cel:Therapy .
 kb:kan-101 a skos:Concept, cel:Therapy .
 kb:il-15-inhibitors a skos:Concept, cel:Therapy .
+kb:budesonide a skos:Concept, cel:Therapy .
+kb:azathioprine a skos:Concept, cel:Therapy .
+kb:cladribine a skos:Concept, cel:Therapy .

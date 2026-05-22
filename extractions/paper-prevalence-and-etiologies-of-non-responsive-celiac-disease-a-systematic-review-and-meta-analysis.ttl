@@ -1,0 +1,23 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-prevalence-and-etiologies-of-non-responsive-celiac-disease-a-systematic-review-and-meta-analysis a dcterms:BibliographicResource ;
+  dcterms:title "Prevalence and etiologies of non-responsive celiac disease: A systematic review and meta-analysis"@en ;
+  dcterms:creator "Nishant Aggarwal; Unnati Bhatia; Vignesh Dwarakanathan; Achintya Dinesh Singh; Prashant Singh; Vineet Ahuja; Govind K. Makharia"@en ;
+  dcterms:date "2024"^^xsd:gYear ;
+  dcterms:identifier "doi:10.1111/jgh.16808"@en ;
+  cel:evidenceRole "Review"@en ;
+  dcterms:source "raw/J of Gastro and Hepatol - 2024 - Aggarwal - Prevalence and etiologies of non‐responsive celiac disease A systematic review.pdf"@en ;
+  dcterms:description "Systematic review and meta-analysis of the prevalence and causes of non-responsive celiac disease."@en .
+
+kb:non-responsive-celiac cel:hasDifferentialDiagnosis kb:sibo ;
+  dcterms:source src:paper-prevalence-and-etiologies-of-non-responsive-celiac-disease-a-systematic-review-and-meta-analysis .
+
+kb:cross-contamination cel:causes kb:non-responsive-celiac ;
+  dcterms:source src:paper-prevalence-and-etiologies-of-non-responsive-celiac-disease-a-systematic-review-and-meta-analysis .
+
+kb:non-responsive-celiac cel:hasSubtype kb:refractory-celiac ;
+  dcterms:source src:paper-prevalence-and-etiologies-of-non-responsive-celiac-disease-a-systematic-review-and-meta-analysis .

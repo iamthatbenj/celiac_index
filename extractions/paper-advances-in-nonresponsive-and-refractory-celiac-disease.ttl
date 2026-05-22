@@ -15,7 +15,7 @@ src:paper-advances-in-nonresponsive-and-refractory-celiac-disease a dcterms:Bibl
 kb:non-responsive-celiac cel:treatedBy kb:gluten-free-diet ;
   dcterms:source src:paper-advances-in-nonresponsive-and-refractory-celiac-disease .
 
-kb:non-responsive-celiac cel:mimics kb:refractory-celiac ;
+kb:non-responsive-celiac cel:hasSubtype kb:refractory-celiac ;
   dcterms:source src:paper-advances-in-nonresponsive-and-refractory-celiac-disease .
 
 kb:non-responsive-celiac cel:associatedWith kb:villous-atrophy ;

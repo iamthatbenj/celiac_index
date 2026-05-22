@@ -1,3 +1,5 @@
+import { groupByRelationship, normalizePredicate } from "@/lib/relationshipGroups";
+
 type ContextRow = {
   section: string;
   predicate: string;
@@ -11,21 +13,14 @@ type SourceCardData = {
   title: string;
   identifier?: string;
   date?: string;
+  evidenceRole?: string;
 };
 
-const groups = [
-  { title: "Why this matters", predicates: ["causes", "has Complication", "associated With", "triggers"] },
-  { title: "What to check or do next", predicates: ["diagnosed By", "treated By", "attenuates", "targets"] },
-];
-
-function normalize(value: string) {
-  return value.toLowerCase().replace(/\s+/g, " ").trim();
-}
 
 function dedupeRows(rows: ContextRow[]) {
   const seen = new Set<string>();
   return rows.filter((row) => {
-    const key = `${normalize(row.predicate)}|${normalize(row.neighborLabel ?? row.neighbor)}`;
+    const key = `${normalizePredicate(row.predicate)}|${normalizePredicate(row.neighborLabel ?? row.neighbor)}`;
     if (seen.has(key)) return false;
     seen.add(key);
     return true;
@@ -65,17 +60,14 @@ export function ConceptSidebar({
         {summary ? <p className="muted">{summary}</p> : null}
       </div>
 
-      {groups.map((group) => {
-        const filtered = items.filter((row) => group.predicates.map(normalize).includes(normalize(row.predicate)));
-        if (!filtered.length) return null;
-        return (
-          <div className="card" key={group.title}>
-            <div className="kicker">Guided context</div>
-            <h4 className="title">{group.title}</h4>
-            <div className="list">{renderRows(filtered, 2)}</div>
-          </div>
-        );
-      })}
+      {groupByRelationship(items).slice(0, 3).map(({ group, items: groupItems }) => (
+        <div className="card" key={group.name}>
+          <div className="kicker">Guided context</div>
+          <h4 className="title">{group.name}</h4>
+          <p className="muted">{group.description}</p>
+          <div className="list">{renderRows(groupItems, 2)}</div>
+        </div>
+      ))}
 
       <div className="card">
         <div className="kicker">Key sources</div>
@@ -84,6 +76,7 @@ export function ConceptSidebar({
           {(sources ?? []).slice(0, 4).map((source) => (
             <div key={source.source}>
               <a href={`/sources/${source.source}`}>{source.title}</a>
+              {source.evidenceRole ? <div className="muted">{source.evidenceRole}</div> : null}
               {source.date ? <div className="muted">{source.date}</div> : null}
               {source.identifier ? <div className="muted">{source.identifier}</div> : null}
             </div>

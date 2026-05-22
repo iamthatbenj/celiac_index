@@ -1,0 +1,23 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-consumption-of-pure-oats-by-individuals-with-celiac-disease-a-position-statement-by-the-canadian-celiac-association a dcterms:BibliographicResource ;
+  dcterms:title "Consumption of pure oats by individuals with celiac disease: A position statement by the Canadian Celiac Association"@en ;
+  dcterms:creator "Mohsin Rashid; Decker Butzner; Vernon Burrows; Marion Zarkadas; Shelley Case; Mavis Molloy; Ralph Warren; Olga Pulido; Connie Switzer"@en ;
+  dcterms:date "2007"^^xsd:gYear ;
+  dcterms:identifier "doi:10.1155/2007/340591"@en ;
+  cel:evidenceRole "Guideline"@en ;
+  dcterms:source <raw/cjg21649.pdf> ;
+  dcterms:description "Canadian Celiac Association position statement that pure, uncontaminated oats in limited quantities are safe for most people with celiac disease, while emphasizing purity requirements, contamination control, and monitoring for the minority who may react."@en .
+
+kb:oats cel:complicates kb:gluten-free-diet ;
+  dcterms:source src:paper-consumption-of-pure-oats-by-individuals-with-celiac-disease-a-position-statement-by-the-canadian-celiac-association .
+
+kb:cross-contamination cel:complicates kb:oats ;
+  dcterms:source src:paper-consumption-of-pure-oats-by-individuals-with-celiac-disease-a-position-statement-by-the-canadian-celiac-association .
+
+kb:oats cel:hasComponent kb:prolamins ;
+  dcterms:source src:paper-consumption-of-pure-oats-by-individuals-with-celiac-disease-a-position-statement-by-the-canadian-celiac-association .

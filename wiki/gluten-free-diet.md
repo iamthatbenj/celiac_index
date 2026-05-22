@@ -65,7 +65,7 @@ Dietitian referral is recommended at diagnosis. Many patients also need suppleme
 
 ## When It Doesn't Work
 
-~20–40% experience [[non-responsive-celiac|non-responsive celiac disease (NRCD)]] — persistent symptoms despite ≥6–12 months on GFD. Usually caused by inadvertent gluten ingestion or a concurrent condition ([[sibo]], [[fodmap|FODMAP intolerance]], etc.), not true treatment failure. True failure (persistent [[villous-atrophy]]) = [[refractory-celiac]].
+~20–40% experience [[non-responsive-celiac|non-responsive celiac disease (NRCD)]] — persistent symptoms despite ≥6–12 months on GFD. Usually caused by inadvertent gluten ingestion or a concurrent condition ([[sibo]], FODMAP intolerance, etc.), not true treatment failure. True failure (persistent [[villous-atrophy]]) = [[refractory-celiac]].
 
 ## Related Concepts
 [[prolamins]] | [[gliadin]] | [[malabsorption]] | [[villous-atrophy]] | [[non-responsive-celiac]] | [[refractory-celiac]] | [[sibo]] | [[osteoporosis-celiac]]

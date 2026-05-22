@@ -6,7 +6,7 @@ A gluten challenge is a supervised period during which a person who has already 
 
 ## Why It's Necessary
 
-Both [[ttg-iga-test|TTG IgA antibodies]] and [[endoscopy-biopsy|biopsy]] evidence of [[villous-atrophy]] normalise over weeks to months on a [[gluten-free-diet]]. A patient who has already started a GFD before being tested will appear to have no disease — leading to a false-negative diagnosis. The gluten challenge "reloads" the immune system's response so that blood tests and biopsies can detect active disease.
+Both [[ttg-iga-test|TTG IgA antibodies]] and [[endoscopy-biopsy|biopsy]] evidence of [[villous-atrophy]] normalize over weeks to months on a [[gluten-free-diet]]. A patient who has already started a GFD before being tested will appear to have no disease — leading to a false-negative diagnosis. The gluten challenge "reloads" the immune system's response so that blood tests and biopsies can detect active disease.
 
 ## Protocol
 
@@ -29,7 +29,7 @@ Standard gluten challenge:
 
 ## Risks
 
-Gluten challenge causes genuine intestinal inflammation — it's not benign. Symptoms (diarrhoea, fatigue, abdominal pain) often return. Patients should be counselled that this is expected and monitored throughout.
+Gluten challenge causes genuine intestinal inflammation — it's not benign. Symptoms (diarrhea, fatigue, abdominal pain) often return. Patients should be counseled that this is expected and monitored throughout.
 
 ## HLA Testing as an Alternative
 

@@ -1,0 +1,14 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-celiac-disease-gluten-free-diet-and-bone-mass-density a dcterms:BibliographicResource ;
+  dcterms:title "Celiac Disease, Gluten-Free Diet, and Bone Mass Density"@en ;
+  dcterms:creator "Vidat Mohammad Paras; Zamzam Paknahad"@en ;
+  dcterms:date "2017"^^xsd:gYear ;
+  dcterms:identifier "raw:J_Nutr_Food_Secur_2017_2_1_127_134.pdf"@en ;
+  cel:evidenceRole "Review"@en ;
+  dcterms:source <raw/J_Nutr_Food_Secur_2017_2_1_127_134.pdf> ;
+  dcterms:description "Review on gluten-free diet and bone mass density in celiac disease; parked as bone-health background alongside newer bone-health reviews and practical guidance."@en .

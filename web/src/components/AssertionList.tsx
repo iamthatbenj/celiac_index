@@ -1,3 +1,5 @@
+import { groupByRelationship } from "@/lib/relationshipGroups";
+
 type Assertion = {
   predicate: string;
   target: string;
@@ -23,7 +25,12 @@ export function AssertionList({ items }: { items: Assertion[] }) {
       <div className="kicker">Assertions</div>
       <div className="muted" style={{ marginBottom: "0.5rem" }}>Paper-supported assertions are preferred when available.</div>
       <div className="list">
-        {primary.map(renderItem)}
+        {groupByRelationship(primary).map(({ group, items }) => (
+          <div key={group.name}>
+            <div className="kicker" style={{ marginBottom: "0.35rem" }}>{group.name}</div>
+            <div className="list">{items.map(renderItem)}</div>
+          </div>
+        ))}
       </div>
       {broad.length ? (
         <details style={{ marginTop: "0.75rem" }}>

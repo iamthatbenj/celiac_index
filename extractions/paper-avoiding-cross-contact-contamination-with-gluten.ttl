@@ -1,0 +1,23 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-avoiding-cross-contact-contamination-with-gluten a dcterms:BibliographicResource ;
+  dcterms:title "Avoiding Cross-Contact (Contamination) with Gluten"@en ;
+  dcterms:creator "BIDMC Celiac Center"@en ;
+  dcterms:date "2026"^^xsd:gYear ;
+  dcterms:identifier "raw:bidmc-avoiding-cross-contact-with-gluten.pdf"@en ;
+  cel:evidenceRole "Reputable Medical Resource"@en ;
+  dcterms:source <raw/bidmc-avoiding-cross-contact-with-gluten.pdf> ;
+  dcterms:description "BIDMC Celiac Center practical guidance explaining gluten cross-contact across home, travel, restaurants, and shared food-preparation settings, with emphasis on risk reduction without unnecessary anxiety."@en .
+
+kb:cross-contamination cel:complicates kb:gluten-free-diet ;
+  dcterms:source src:paper-avoiding-cross-contact-contamination-with-gluten .
+
+kb:cross-contamination cel:complicates kb:non-responsive-celiac ;
+  dcterms:source src:paper-avoiding-cross-contact-contamination-with-gluten .
+
+kb:cross-contamination cel:triggers kb:villous-atrophy ;
+  dcterms:source src:paper-avoiding-cross-contact-contamination-with-gluten .

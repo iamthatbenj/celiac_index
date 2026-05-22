@@ -113,6 +113,14 @@ html[data-theme="dark"] .mini-graph text { fill: #f8fbff; }
 .sidebar-brand { margin-bottom: 1rem; }
 .topbar { display: flex; justify-content: flex-end; align-items: center; margin-bottom: 1rem; }
 .topbar-spacer { flex: 1; }
+.site-footer {
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  margin-top: 2rem;
+  padding-top: 1rem;
+  line-height: 1.45;
+  font-size: 0.9rem;
+}
 .theme-toggle {
   display: inline-flex;
   align-items: center;

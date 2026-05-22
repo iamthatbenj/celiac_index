@@ -1,0 +1,50 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-new-therapies-in-celiac-disease a dcterms:BibliographicResource ;
+  dcterms:title "New therapies in celiac disease"@en ;
+  dcterms:creator "Antonella Santonicola; Carlo Soldaini; Carolina Ciacci"@en ;
+  dcterms:date "2025"^^xsd:gYear ;
+  dcterms:identifier "doi:10.1097/MOG.0000000000001080"@en ;
+  cel:evidenceRole "Review"@en ;
+  dcterms:source <raw/cogas-41-124.pdf> ;
+  dcterms:description "Review of advanced and emerging non-dietary celiac therapies, organized around gluten digestion/sequestration, barrier modulation, transglutaminase inhibition, tolerance induction, lymphocyte trafficking, and IL-15 targeting."@en .
+
+kb:latiglutenase cel:degrades kb:gliadin, kb:prolamins ;
+  dcterms:source src:paper-new-therapies-in-celiac-disease .
+
+kb:latiglutenase cel:attenuates kb:villous-atrophy, kb:intraepithelial-lymphocytes ;
+  dcterms:source src:paper-new-therapies-in-celiac-disease .
+
+kb:kuma030 cel:degrades kb:gliadin, kb:prolamins ;
+  dcterms:source src:paper-new-therapies-in-celiac-disease .
+
+kb:larazotide-acetate cel:targets kb:tight-junctions ;
+  dcterms:source src:paper-new-therapies-in-celiac-disease .
+
+kb:larazotide-acetate cel:attenuates kb:intestinal-permeability ;
+  dcterms:source src:paper-new-therapies-in-celiac-disease .
+
+kb:zed1227 cel:targets kb:tissue-transglutaminase ;
+  dcterms:source src:paper-new-therapies-in-celiac-disease .
+
+kb:zed1227 cel:attenuates kb:deamidation ;
+  dcterms:source src:paper-new-therapies-in-celiac-disease .
+
+kb:kan-101 cel:targets kb:cd4-t-cells ;
+  dcterms:source src:paper-new-therapies-in-celiac-disease .
+
+kb:tolerance-induction cel:attenuates kb:cd4-t-cells ;
+  dcterms:source src:paper-new-therapies-in-celiac-disease .
+
+kb:nexvax2 cel:targets kb:cd4-t-cells ;
+  dcterms:source src:paper-new-therapies-in-celiac-disease .
+
+kb:il-15-inhibitors cel:targets kb:il-15 ;
+  dcterms:source src:paper-new-therapies-in-celiac-disease .
+
+kb:il-15-inhibitors cel:attenuates kb:intraepithelial-lymphocytes ;
+  dcterms:source src:paper-new-therapies-in-celiac-disease .

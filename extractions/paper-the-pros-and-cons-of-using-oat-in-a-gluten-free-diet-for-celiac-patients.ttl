@@ -1,0 +1,23 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-the-pros-and-cons-of-using-oat-in-a-gluten-free-diet-for-celiac-patients a dcterms:BibliographicResource ;
+  dcterms:title "The Pros and Cons of Using Oat in a Gluten-Free Diet for Celiac Patients"@en ;
+  dcterms:creator "Iva Hoffmanová; Daniel Sánchez; Adéla Szczepanková; Helena Tlaskalová-Hogenová"@en ;
+  dcterms:date "2019"^^xsd:gYear ;
+  dcterms:identifier "doi:10.3390/nu11102345"@en ;
+  cel:evidenceRole "Review"@en ;
+  dcterms:source <raw/nutrients-11-02345.pdf> ;
+  dcterms:description "Review discussing nutritional benefits, contamination risks, avenin biology, and patient heterogeneity around oats in the gluten-free diet."@en .
+
+kb:oats cel:complicates kb:gluten-free-diet ;
+  dcterms:source src:paper-the-pros-and-cons-of-using-oat-in-a-gluten-free-diet-for-celiac-patients .
+
+kb:oats cel:hasComponent kb:prolamins ;
+  dcterms:source src:paper-the-pros-and-cons-of-using-oat-in-a-gluten-free-diet-for-celiac-patients .
+
+kb:cross-contamination cel:complicates kb:oats ;
+  dcterms:source src:paper-the-pros-and-cons-of-using-oat-in-a-gluten-free-diet-for-celiac-patients .

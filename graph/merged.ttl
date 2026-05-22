@@ -9,13 +9,13 @@ kb:scheme a skos:ConceptScheme ;
   dcterms:title "Celiac Disease Knowledge Base Lexicon" ;
   dcterms:description "A SKOS lexicon distilled from the current celiac/celiac corpus in this repository." ;
   skos:prefLabel "Celiac disease lexicon"@en ;
-  skos:hasTopConcept kb:celiac-disease, kb:pathogenesis, kb:diagnosis, kb:management, kb:complications, kb:gluten-related-disorders, kb:therapeutics-research .
+  skos:hasTopConcept kb:celiac-disease, kb:pathogenesis, kb:diagnosis, kb:management, kb:complications, kb:manifestations, kb:gluten-related-disorders, kb:therapeutics-research .
 
 kb:celiac-disease a skos:Concept ;
   skos:inScheme kb:scheme ;
   skos:topConceptOf kb:scheme ;
   skos:prefLabel "celiac disease"@en ;
-  skos:altLabel "celiac disease"@en, "celiac sprue"@en, "gluten enteropathy"@en ;
+  skos:altLabel "celiac sprue"@en, "gluten enteropathy"@en ;
   skos:definition "A chronic autoimmune enteropathy triggered by dietary gluten in genetically predisposed individuals."@en ;
   skos:related kb:small-intestine, kb:gluten-free-diet, kb:hla-dq2-dq8 .
 
@@ -38,20 +38,27 @@ kb:management a skos:Concept ;
   skos:topConceptOf kb:scheme ;
   skos:prefLabel "management"@en ;
   skos:definition "Clinical management anchored by a lifelong gluten-free diet plus monitoring for persistence, deficiency, and complications."@en ;
-  skos:narrower kb:gluten-free-diet, kb:non-responsive-celiac, kb:refractory-celiac .
+  skos:narrower kb:gluten-free-diet, kb:follow-up, kb:non-responsive-celiac, kb:refractory-celiac .
 
 kb:complications a skos:Concept ;
   skos:inScheme kb:scheme ;
   skos:topConceptOf kb:scheme ;
   skos:prefLabel "complications"@en ;
-  skos:definition "Major extraintestinal or malignant outcomes associated with celiac disease."@en ;
-  skos:narrower kb:dermatitis-herpetiformis, kb:eatl, kb:osteoporosis, kb:iron-deficiency-anaemia, kb:peripheral-neuropathy, kb:gluten-ataxia .
+  skos:definition "Major downstream harms associated with celiac disease or its consequences."@en ;
+  skos:narrower kb:eatl, kb:osteoporosis, kb:micronutrient-deficiency, kb:iron-deficiency-anaemia, kb:vitamin-b12-deficiency, kb:folate-deficiency, kb:vitamin-d-deficiency, kb:zinc-deficiency, kb:calcium-deficiency, kb:magnesium-deficiency, kb:peripheral-neuropathy .
+
+kb:manifestations a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:topConceptOf kb:scheme ;
+  skos:prefLabel "manifestations"@en ;
+  skos:definition "Clinical or biological ways celiac disease or gluten-related disease can present."@en ;
+  skos:narrower kb:dermatitis-herpetiformis, kb:gluten-ataxia .
 
 kb:gluten-related-disorders a skos:Concept ;
   skos:inScheme kb:scheme ;
   skos:topConceptOf kb:scheme ;
   skos:prefLabel "gluten-related disorders"@en ;
-  skos:definition "The boundary region around celiac disease including mimics, adjacent disorders, and partial overlaps."@en ;
+  skos:definition "A broad navigation category for conditions and manifestations near celiac disease, including mimics, adjacent disorders, and partial overlaps."@en ;
   skos:narrower kb:ncgs, kb:wheat-allergy, kb:sibo, kb:dermatitis-herpetiformis, kb:gluten-ataxia .
 
 kb:therapeutics-research a skos:Concept ;
@@ -59,7 +66,7 @@ kb:therapeutics-research a skos:Concept ;
   skos:topConceptOf kb:scheme ;
   skos:prefLabel "therapeutics research"@en ;
   skos:definition "Experimental strategies intended to supplement or replace strict dietary treatment."@en ;
-  skos:narrower kb:glutenases, kb:latiglutenase, kb:an-pep, kb:ep-b2, kb:sc-pep, kb:kuma030, kb:larazotide-acetate, kb:tolerance-induction, kb:il-15-inhibitors, kb:zed1227, kb:nexvax2, kb:kan-101 .
+  skos:narrower kb:glutenases, kb:latiglutenase, kb:an-pep, kb:ep-b2, kb:sc-pep, kb:kuma030, kb:larazotide-acetate, kb:tolerance-induction, kb:il-15-inhibitors, kb:zed1227, kb:nexvax2, kb:kan-101, kb:budesonide, kb:azathioprine, kb:cladribine .
 
 kb:small-intestine a skos:Concept ;
   skos:inScheme kb:scheme ;
@@ -101,7 +108,7 @@ kb:malabsorption a skos:Concept ;
   skos:prefLabel "malabsorption"@en ;
   skos:definition "Failure of nutrient absorption secondary to mucosal injury."@en ;
   skos:broader kb:pathogenesis ;
-  skos:related kb:iron-deficiency-anaemia, kb:osteoporosis, kb:peripheral-neuropathy .
+  skos:related kb:micronutrient-deficiency, kb:iron-deficiency-anaemia, kb:vitamin-b12-deficiency, kb:folate-deficiency, kb:vitamin-d-deficiency, kb:osteoporosis, kb:peripheral-neuropathy .
 
 kb:prolamins a skos:Concept ;
   skos:inScheme kb:scheme ;
@@ -216,7 +223,7 @@ kb:autoantibodies a skos:Concept ;
 kb:ttg-iga a skos:Concept ;
   skos:inScheme kb:scheme ;
   skos:prefLabel "TTG IgA"@en ;
-  skos:altLabel "tTG IgA"@en, "TG2 IgA"@en ;
+  skos:altLabel "TG2 IgA"@en ;
   skos:definition "First-line blood test for active celiac disease."@en ;
   skos:broader kb:diagnosis ;
   skos:related kb:iga-deficiency, kb:endoscopy-biopsy, kb:gluten-free-diet .
@@ -250,6 +257,14 @@ kb:gluten-challenge a skos:Concept ;
   skos:definition "Reintroduction of gluten before testing when a patient has already started a gluten-free diet."@en ;
   skos:broader kb:diagnosis ;
   skos:related kb:ttg-iga, kb:hla-dq2-dq8, kb:ncgs .
+
+kb:follow-up a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "follow-up"@en ;
+  skos:altLabel "post-diagnosis monitoring"@en, "long-term monitoring"@en ;
+  skos:definition "Management subtopic for monitoring symptoms, serology, mucosal recovery, diet adherence, nutrient status, bone health, complications, and persistent symptoms after diagnosis."@en ;
+  skos:broader kb:management ;
+  skos:related kb:gluten-free-diet, kb:serology, kb:endoscopy-biopsy, kb:micronutrient-deficiency, kb:osteoporosis, kb:non-responsive-celiac .
 
 kb:gluten-free-diet a skos:Concept ;
   skos:inScheme kb:scheme ;
@@ -294,14 +309,14 @@ kb:refractory-celiac a skos:Concept ;
   skos:prefLabel "refractory celiac disease"@en ;
   skos:altLabel "RCD"@en ;
   skos:definition "Persistent villous atrophy and malabsorption despite a strict gluten-free diet."@en ;
-  skos:broader kb:management ;
+  skos:broader kb:management, kb:non-responsive-celiac ;
   skos:related kb:intraepithelial-lymphocytes, kb:il-15, kb:eatl .
 
 kb:dermatitis-herpetiformis a skos:Concept ;
   skos:inScheme kb:scheme ;
   skos:prefLabel "dermatitis herpetiformis"@en ;
   skos:definition "Cutaneous manifestation of gluten sensitivity marked by IgA deposition in skin."@en ;
-  skos:broader kb:complications ;
+  skos:broader kb:manifestations ;
   skos:related kb:autoantibodies, kb:gluten-free-diet .
 
 kb:eatl a skos:Concept ;
@@ -319,12 +334,62 @@ kb:osteoporosis a skos:Concept ;
   skos:broader kb:complications ;
   skos:related kb:malabsorption, kb:cytokines, kb:gluten-free-diet .
 
+kb:micronutrient-deficiency a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "micronutrient deficiency"@en ;
+  skos:definition "Insufficient vitamin or mineral status that can persist at diagnosis or during long-term gluten-free diet management."@en ;
+  skos:broader kb:complications ;
+  skos:related kb:malabsorption, kb:gluten-free-diet, kb:vitamin-b12-deficiency, kb:folate-deficiency, kb:vitamin-d-deficiency, kb:zinc-deficiency, kb:calcium-deficiency, kb:magnesium-deficiency .
+
 kb:iron-deficiency-anaemia a skos:Concept ;
   skos:inScheme kb:scheme ;
-  skos:prefLabel "iron-deficiency anaemia"@en ;
+  skos:prefLabel "iron-deficiency anemia"@en ;
+  skos:altLabel "iron-deficiency anaemia"@en ;
   skos:definition "Common extraintestinal presentation produced by proximal small-bowel malabsorption."@en ;
-  skos:broader kb:complications ;
+  skos:broader kb:micronutrient-deficiency ;
   skos:related kb:malabsorption, kb:small-intestine .
+
+kb:vitamin-b12-deficiency a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "vitamin B12 deficiency"@en ;
+  skos:definition "Low vitamin B12 status relevant to neurological symptoms and long-term nutritional follow-up in celiac disease."@en ;
+  skos:broader kb:micronutrient-deficiency ;
+  skos:related kb:malabsorption, kb:peripheral-neuropathy, kb:gluten-free-diet .
+
+kb:folate-deficiency a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "folate deficiency"@en ;
+  skos:definition "Low folate status that can contribute to anemia and remains relevant during nutritional follow-up."@en ;
+  skos:broader kb:micronutrient-deficiency ;
+  skos:related kb:malabsorption, kb:gluten-free-diet .
+
+kb:vitamin-d-deficiency a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "vitamin D deficiency"@en ;
+  skos:definition "Low vitamin D status relevant to bone health, calcium metabolism, and long-term celiac disease follow-up."@en ;
+  skos:broader kb:micronutrient-deficiency ;
+  skos:related kb:malabsorption, kb:osteoporosis, kb:gluten-free-diet .
+
+kb:zinc-deficiency a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "zinc deficiency"@en ;
+  skos:definition "Low zinc status considered in nutritional assessment during celiac disease follow-up."@en ;
+  skos:broader kb:micronutrient-deficiency ;
+  skos:related kb:malabsorption, kb:gluten-free-diet .
+
+kb:calcium-deficiency a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "calcium deficiency"@en ;
+  skos:definition "Low calcium status relevant to bone health and nutritional follow-up in celiac disease."@en ;
+  skos:broader kb:micronutrient-deficiency ;
+  skos:related kb:malabsorption, kb:osteoporosis, kb:gluten-free-diet .
+
+kb:magnesium-deficiency a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "magnesium deficiency"@en ;
+  skos:definition "Low magnesium status considered as part of broader micronutrient follow-up in long-term gluten-free diet management."@en ;
+  skos:broader kb:micronutrient-deficiency ;
+  skos:related kb:malabsorption, kb:gluten-free-diet .
 
 kb:peripheral-neuropathy a skos:Concept ;
   skos:inScheme kb:scheme ;
@@ -337,7 +402,7 @@ kb:gluten-ataxia a skos:Concept ;
   skos:inScheme kb:scheme ;
   skos:prefLabel "gluten ataxia"@en ;
   skos:definition "Cerebellar autoimmune manifestation associated with gluten sensitivity."@en ;
-  skos:broader kb:complications ;
+  skos:broader kb:manifestations ;
   skos:related kb:peripheral-neuropathy, kb:gluten-related-disorders .
 
 kb:ncgs a skos:Concept ;
@@ -451,6 +516,27 @@ kb:kan-101 a skos:Concept ;
   skos:definition "Liver-targeted antigen-delivery therapy intended to induce immune tolerance to gluten."@en ;
   skos:broader kb:tolerance-induction ;
   skos:related kb:cd4-t-cells, kb:gliadin .
+
+kb:budesonide a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "budesonide"@en ;
+  skos:definition "A corticosteroid used in some refractory celiac disease management contexts."@en ;
+  skos:broader kb:therapeutics-research ;
+  skos:related kb:refractory-celiac .
+
+kb:azathioprine a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "azathioprine"@en ;
+  skos:definition "An immunosuppressive thiopurine considered in selected refractory celiac disease management contexts."@en ;
+  skos:broader kb:therapeutics-research ;
+  skos:related kb:refractory-celiac .
+
+kb:cladribine a skos:Concept ;
+  skos:inScheme kb:scheme ;
+  skos:prefLabel "cladribine"@en ;
+  skos:definition "A purine analog considered in selected refractory celiac disease management contexts."@en ;
+  skos:broader kb:therapeutics-research ;
+  skos:related kb:refractory-celiac .
 # --- END wiki/skos-lexicon.ttl ---
 
 # --- BEGIN ontology/relation-vocabulary.ttl ---
@@ -628,6 +714,20 @@ cel:mimics a rdf:Property, owl:ObjectProperty ;
   rdfs:domain skos:Concept ;
   rdfs:range skos:Concept .
 
+cel:hasDifferentialDiagnosis a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "has differential diagnosis"@en ;
+  rdfs:comment "Links a condition, symptom pattern, or diagnostic situation to an alternative condition considered as an explanation."@en ;
+  rdfs:subPropertyOf cel:associatedWith ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+cel:hasManifestation a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "has manifestation"@en ;
+  rdfs:comment "Links a condition to a clinical or biological way it can present or appear."@en ;
+  rdfs:subPropertyOf cel:relatedConcept ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
 # -----------------------------------------------------------------------------
 # Normalization guidance (comment only; not machine-enforced)
 # -----------------------------------------------------------------------------
@@ -704,6 +804,12 @@ cel:PaperExtraction a rdfs:Class ;
   rdfs:comment "A source record derived from an external paper, review, guideline, or trial report."@en ;
   rdfs:subClassOf cel:SourceRecord .
 
+cel:evidenceRole a rdf:Property ;
+  rdfs:label "evidence role"@en ;
+  rdfs:comment "Display/workflow source role. Allowed values: Background Reference, Reputable Medical Resource, Review, Guideline, Trial or Study, Internal Synthesis."@en ;
+  rdfs:domain cel:SourceRecord ;
+  rdfs:range rdfs:Literal .
+
 # -----------------------------------------------------------------------------
 # Lightweight constraints / expectations
 # -----------------------------------------------------------------------------
@@ -763,6 +869,33 @@ src:paper-risks-of-cross-contamination-and-strategies-for-gluten-removal-in-food
 src:paper-newly-diagnosed-celiac-disease-and-bone-health-in-young-adults a cel:PaperExtraction .
 src:paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet a cel:PaperExtraction .
 src:paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease a cel:PaperExtraction .
+src:paper-current-guidelines-for-the-management-of-celiac-disease-a-systematic-review-with-comparative-analysis a cel:PaperExtraction .
+src:paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease a cel:PaperExtraction .
+src:paper-micronutrients-dietary-supplementation-advices-for-celiac-patients-on-long-term-gluten-free-diet-with-good-compliance-a-review a cel:PaperExtraction .
+src:paper-avoiding-cross-contact-contamination-with-gluten a cel:PaperExtraction .
+src:paper-consumption-of-pure-oats-by-individuals-with-celiac-disease-a-position-statement-by-the-canadian-celiac-association a cel:PaperExtraction .
+src:paper-diagnosis-and-management-of-celiac-disease-guidelines-from-the-american-college-of-gastroenterology a cel:PaperExtraction .
+src:paper-non-responsive-celiac-disease a cel:PaperExtraction .
+src:paper-new-therapies-in-celiac-disease a cel:PaperExtraction .
+src:paper-management-of-bone-health-in-patients-with-celiac-disease a cel:PaperExtraction .
+src:paper-the-follow-up-of-patients-with-celiac-disease a cel:PaperExtraction .
+src:paper-prevalence-and-etiologies-of-non-responsive-celiac-disease-a-systematic-review-and-meta-analysis a cel:PaperExtraction .
+src:paper-non-responsive-celiac-disease-a-comprehensive-review-from-the-nhs-england-national-centre-for-refractory-celiac-disease a cel:PaperExtraction .
+src:paper-classification-and-management-of-refractory-celiac-disease a cel:PaperExtraction .
+src:paper-micronutrient-deficiencies-in-patients-with-celiac-disease-a-systematic-review-and-meta-analysis a cel:PaperExtraction .
+src:paper-vitamin-and-trace-elements-imbalance-are-very-common-in-adult-patients-with-newly-diagnosed-celiac-disease a cel:PaperExtraction .
+src:paper-risk-of-gluten-cross-contamination-due-to-food-handling-practices-a-mini-review a cel:PaperExtraction .
+src:paper-the-pros-and-cons-of-using-oat-in-a-gluten-free-diet-for-celiac-patients a cel:PaperExtraction .
+src:paper-upcoming-treatments-in-celiac-disease-from-luminal-enzymes-to-oral-immune-tolerance a cel:PaperExtraction .
+src:paper-characteristics-and-long-term-prognosis-of-celiac-disease-comparisons-between-patients-diagnosed-either-in-childhood-or-adulthood a cel:PaperExtraction .
+src:paper-prospects-of-clinical-trials-for-novel-therapeutic-approaches-in-celiac-disease a cel:PaperExtraction .
+src:paper-approach-to-patients-with-refractory-celiac-disease a cel:PaperExtraction .
+src:paper-celiac-disease-gluten-free-diet-and-bone-mass-density a cel:PaperExtraction .
+src:paper-commercial-oats-and-patients-with-celiac-disease a cel:PaperExtraction .
+src:paper-patient-perspectives-on-the-long-term-management-of-celiac-disease a cel:PaperExtraction .
+src:paper-safe-gluten-threshold-for-patients-with-celiac-disease-some-patients-are-more-tolerant-than-others a cel:PaperExtraction .
+src:paper-optimal-age-for-screening-lumbar-osteoporosis-in-celiac-disease a cel:PaperExtraction .
+src:paper-role-of-oats-in-celiac-disease a cel:PaperExtraction .
 # -----------------------------------------------------------------------------
 # Typed concepts
 # -----------------------------------------------------------------------------
@@ -791,6 +924,7 @@ kb:cytokines a skos:Concept, cel:ImmuneEntity .
 kb:il-15 a skos:Concept, cel:ImmuneEntity, cel:ResearchTarget .
 kb:autoantibodies a skos:Concept, cel:Biomarker, cel:ImmuneEntity .
 
+kb:follow-up a skos:Concept, cel:ManagementFactor .
 kb:cross-contamination a skos:Concept, cel:ManagementFactor .
 kb:gluten-threshold a skos:Concept, cel:ManagementFactor .
 
@@ -804,7 +938,7 @@ kb:intestinal-permeability a skos:Concept, cel:Condition .
 
 kb:ttg-iga a skos:Concept, cel:Biomarker .
 kb:serology a skos:Concept, cel:DiagnosticMethod .
-kb:endoscopy-biopsy a skos:Concept, cel:DiagnosticMethod .
+kb:endoscopy-biopsyl:DiagnosticMethod .
 kb:marsh-classification a skos:Concept, cel:DiagnosticMethod .
 kb:gluten-challenge a skos:Concept, cel:DiagnosticMethod .
 kb:iga-deficiency a skos:Concept, cel:Condition .
@@ -822,6 +956,9 @@ kb:tolerance-induction a skos:Concept, cel:Therapy .
 kb:nexvax2 a skos:Concept, cel:Therapy .
 kb:kan-101 a skos:Concept, cel:Therapy .
 kb:il-15-inhibitors a skos:Concept, cel:Therapy .
+kb:budesonide a skos:Concept, cel:Therapy .
+kb:azathioprine a skos:Concept, cel:Therapy .
+kb:cladribine a skos:Concept, cel:Therapy .
 # --- END ontology/domain-ontology.ttl ---
 
 # --- BEGIN extractions/TEMPLATE-paper.ttl ---
@@ -836,6 +973,7 @@ src:paper-REPLACE_ME a dcterms:BibliographicResource ;
   dcterms:creator "REPLACE_ME"@en ;
   dcterms:date "REPLACE_ME"^^xsd:gYear ;
   dcterms:identifier "DOI_OR_PMID_OR_FILENAME"@en ;
+  cel:evidenceRole "Review"@en ;
   dcterms:source <raw/REPLACE_ME.pdf> ;
   dcterms:description "Paper-level extraction for celiac knowledge graph ingestion."@en .
 
@@ -850,180 +988,6 @@ src:paper-REPLACE_ME a dcterms:BibliographicResource ;
 # kb:larazotide-acetate cel:targets kb:zonulin ;
 #   dcterms:source src:paper-REPLACE_ME .
 # --- END extractions/TEMPLATE-paper.ttl ---
-
-# --- BEGIN extractions/TEST-extraction-01.ttl ---
-@prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix cel: <https://benjosefson.net/ontology/celiac/> .
-@prefix kb: <https://benjosefson.net/kb/celiac/> .
-@prefix src: <https://benjosefson.net/source/celiac/> .
-
-src:test-extraction-01 a dcterms:BibliographicResource ;
-  dcterms:title "Test extraction 01 from current wiki"@en ;
-  dcterms:source <wiki/celiac-serology.md> ;
-  dcterms:description "Small test extraction to validate the paper-extraction pattern against an existing wiki page."@en .
-
-kb:serology cel:usesBiomarker kb:ttg-iga ;
-  dcterms:source src:test-extraction-01 .
-
-kb:iga-deficiency cel:associatedWith kb:ttg-iga ;
-  dcterms:source src:test-extraction-01 .
-
-kb:gluten-challenge cel:associatedWith kb:serology ;
-  dcterms:source src:test-extraction-01 .
-# --- END extractions/TEST-extraction-01.ttl ---
-
-# --- BEGIN extractions/TEST-extraction-02.ttl ---
-@prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix cel: <https://benjosefson.net/ontology/celiac/> .
-@prefix kb: <https://benjosefson.net/kb/celiac/> .
-@prefix src: <https://benjosefson.net/source/celiac/> .
-
-src:test-extraction-02 a dcterms:BibliographicResource ;
-  dcterms:title "Test extraction 02 from current wiki"@en ;
-  dcterms:source <wiki/antigen-presentation.md> ;
-  dcterms:description "Second small test extraction to exercise mechanism-oriented assertions."@en .
-
-kb:tissue-transglutaminase cel:modifies kb:gliadin ;
-  dcterms:source src:test-extraction-02 .
-
-kb:deamidation cel:bindsTo kb:hla-dq2-dq8 ;
-  dcterms:source src:test-extraction-02 .
-
-kb:antigen-presentation cel:activates kb:cd4-t-cells ;
-  dcterms:source src:test-extraction-02 .
-# --- END extractions/TEST-extraction-02.ttl ---
-
-# --- BEGIN extractions/diagnosis.ttl ---
-@prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix cel: <https://benjosefson.net/ontology/celiac/> .
-@prefix kb: <https://benjosefson.net/kb/celiac/> .
-@prefix src: <https://benjosefson.net/source/celiac/> .
-
-src:wiki-diagnosis a dcterms:BibliographicResource ;
-  dcterms:title "Extraction from wiki/diagnosis.md"@en ;
-  dcterms:source <wiki/diagnosis.md> ;
-  dcterms:isPartOf src:wiki-core ;
-  dcterms:description "Page-level assertions for diagnosis, serology, biopsy, and differential logic."@en .
-
-kb:iga-deficiency cel:associatedWith kb:ttg-iga ;
-  dcterms:source src:wiki-diagnosis .
-
-kb:gluten-challenge cel:associatedWith kb:gluten-free-diet ;
-  dcterms:source src:wiki-diagnosis .
-
-kb:marsh-classification cel:associatedWith kb:intraepithelial-lymphocytes ;
-  dcterms:source src:wiki-diagnosis .
-
-kb:marsh-classification cel:associatedWith kb:crypt-hyperplasia ;
-  dcterms:source src:wiki-diagnosis .
-
-kb:marsh-classification cel:associatedWith kb:villous-atrophy ;
-  dcterms:source src:wiki-diagnosis .
-
-kb:hla-dq2-dq8 cel:associatedWith kb:celiac-disease ;
-  dcterms:source src:wiki-diagnosis .
-
-kb:ncgs cel:mimics kb:celiac-disease ;
-  dcterms:source src:wiki-diagnosis .
-
-kb:sibo cel:mimics kb:celiac-disease ;
-  dcterms:source src:wiki-diagnosis .
-
-kb:wheat-allergy cel:mimics kb:celiac-disease ;
-  dcterms:source src:wiki-diagnosis .
-# --- END extractions/diagnosis.ttl ---
-
-# --- BEGIN extractions/management.ttl ---
-@prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix cel: <https://benjosefson.net/ontology/celiac/> .
-@prefix kb: <https://benjosefson.net/kb/celiac/> .
-@prefix src: <https://benjosefson.net/source/celiac/> .
-
-src:wiki-management a dcterms:BibliographicResource ;
-  dcterms:title "Extraction from wiki/management.md"@en ;
-  dcterms:source <wiki/management.md> ;
-  dcterms:isPartOf src:wiki-core ;
-  dcterms:description "Page-level assertions for treatment, monitoring, persistence, and complications."@en .
-
-kb:gluten-free-diet cel:associatedWith kb:oats ;
-  dcterms:source src:wiki-management .
-
-kb:gluten-free-diet cel:monitoredBy kb:ttg-iga ;
-  dcterms:source src:wiki-management .
-
-kb:celiac-disease cel:monitoredBy kb:ttg-iga ;
-  dcterms:source src:wiki-management .
-
-kb:celiac-disease cel:monitoredBy kb:osteoporosis ;
-  dcterms:source src:wiki-management .
-
-kb:non-responsive-celiac cel:associatedWith kb:sibo ;
-  dcterms:source src:wiki-management .
-
-kb:refractory-celiac cel:associatedWith kb:malabsorption ;
-  dcterms:source src:wiki-management .
-
-kb:refractory-celiac cel:associatedWith kb:villous-atrophy ;
-  dcterms:source src:wiki-management .
-
-kb:refractory-celiac cel:hasComplication kb:eatl ;
-  dcterms:source src:wiki-management .
-# --- END extractions/management.ttl ---
-
-# --- BEGIN extractions/mechanism.ttl ---
-@prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix cel: <https://benjosefson.net/ontology/celiac/> .
-@prefix kb: <https://benjosefson.net/kb/celiac/> .
-@prefix src: <https://benjosefson.net/source/celiac/> .
-
-src:wiki-mechanism a dcterms:BibliographicResource ;
-  dcterms:title "Extraction from wiki/mechanism.md"@en ;
-  dcterms:source <wiki/mechanism.md> ;
-  dcterms:isPartOf src:wiki-core ;
-  dcterms:description "Page-level assertions for the pathogenesis and lesion-development pathway."@en .
-
-kb:prolamins cel:associatedWith kb:gliadin ;
-  dcterms:source src:wiki-mechanism .
-
-kb:prolamins cel:triggers kb:intestinal-permeability ;
-  dcterms:source src:wiki-mechanism .
-
-kb:gliadin cel:triggers kb:zonulin ;
-  dcterms:source src:wiki-mechanism .
-
-kb:zonulin cel:causes kb:intestinal-permeability ;
-  dcterms:source src:wiki-mechanism .
-
-kb:tissue-transglutaminase cel:modifies kb:gliadin ;
-  dcterms:source src:wiki-mechanism .
-
-kb:deamidation cel:bindsTo kb:hla-dq2-dq8 ;
-  dcterms:source src:wiki-mechanism .
-
-kb:antigen-presentation cel:activates kb:cd4-t-cells ;
-  dcterms:source src:wiki-mechanism .
-
-kb:hla-dq2-dq8 cel:bindsTo kb:gliadin ;
-  dcterms:source src:wiki-mechanism .
-
-kb:cd4-t-cells cel:activates kb:cytokines ;
-  dcterms:source src:wiki-mechanism .
-
-kb:il-15 cel:activates kb:intraepithelial-lymphocytes ;
-  dcterms:source src:wiki-mechanism .
-
-kb:cytokines cel:causes kb:villous-atrophy ;
-  dcterms:source src:wiki-mechanism .
-
-kb:il-15 cel:causes kb:crypt-hyperplasia ;
-  dcterms:source src:wiki-mechanism .
-
-kb:villous-atrophy cel:causes kb:malabsorption ;
-  dcterms:source src:wiki-mechanism .
-
-kb:malabsorption cel:hasComplication kb:osteoporosis ;
-  dcterms:source src:wiki-mechanism .
-# --- END extractions/mechanism.ttl ---
 
 # --- BEGIN extractions/paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-disease.ttl ---
 @prefix dcterms: <http://purl.org/dc/terms/> .
@@ -1086,7 +1050,7 @@ src:paper-advances-in-nonresponsive-and-refractory-celiac-disease a dcterms:Bibl
 kb:non-responsive-celiac cel:treatedBy kb:gluten-free-diet ;
   dcterms:source src:paper-advances-in-nonresponsive-and-refractory-celiac-disease .
 
-kb:non-responsive-celiac cel:mimics kb:refractory-celiac ;
+kb:non-responsive-celiac cel:hasSubtype kb:refractory-celiac ;
   dcterms:source src:paper-advances-in-nonresponsive-and-refractory-celiac-disease .
 
 kb:non-responsive-celiac cel:associatedWith kb:villous-atrophy ;
@@ -1126,6 +1090,275 @@ kb:refractory-celiac cel:hasComplication kb:malabsorption ;
   dcterms:source src:paper-advances-in-nonresponsive-and-refractory-celiac-disease .
 # --- END extractions/paper-advances-in-nonresponsive-and-refractory-celiac-disease.ttl ---
 
+# --- BEGIN extractions/paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease a dcterms:BibliographicResource ;
+  dcterms:title "American College of Gastroenterology Guidelines Update: Diagnosis and Management of Celiac Disease"@en ;
+  dcterms:creator "Alberto Rubio-Tapia; Ivor D. Hill; Carol Semrad; Ciarán P. Kelly; Katarina B. Greer; Berkeley N. Limketkai; Benjamin Lebwohl"@en ;
+  dcterms:date "2023"^^xsd:gYear ;
+  dcterms:identifier "doi:10.14309/ajg.0000000000002075"@en ;
+  cel:evidenceRole "Guideline"@en ;
+  dcterms:source <raw/american_college_of_gastroenterology_guidelines.17.pdf> ;
+  dcterms:description "ACG guideline update covering celiac disease testing, biopsy and non-biopsy diagnostic strategies, gluten-free diet management, monitoring, preventive care, oats, and non-responsive/refractory celiac disease workup."@en .
+
+kb:celiac-disease cel:diagnosedBy kb:serology, kb:endoscopy-biopsy ;
+  dcterms:source src:paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease .
+
+kb:serology cel:usesBiomarker kb:ttg-iga ;
+  dcterms:source src:paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease .
+
+kb:celiac-disease cel:diagnosedBy kb:hla-dq2-dq8 ;
+  dcterms:source src:paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease .
+
+kb:celiac-disease cel:treatedBy kb:gluten-free-diet ;
+  dcterms:source src:paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease .
+
+kb:gluten-free-diet cel:attenuates kb:villous-atrophy ;
+  dcterms:source src:paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease .
+
+kb:celiac-disease cel:monitoredBy kb:serology, kb:endoscopy-biopsy ;
+  dcterms:source src:paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease .
+
+kb:non-responsive-celiac cel:hasDifferentialDiagnosis kb:sibo ;
+  dcterms:source src:paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease .
+
+kb:refractory-celiac cel:predisposesTo kb:eatl ;
+  dcterms:source src:paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease .
+
+kb:refractory-celiac cel:treatedBy kb:budesonide, kb:cladribine ;
+  dcterms:source src:paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease .
+# --- END extractions/paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease.ttl ---
+
+# --- BEGIN extractions/paper-approach-to-patients-with-refractory-celiac-disease.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-approach-to-patients-with-refractory-celiac-disease a dcterms:BibliographicResource ;
+  dcterms:title "Approach to patients with refractory celiac disease"@en ;
+  dcterms:creator "Ikram Nasr; Iman Nasr; Hannah Campling; Paul J. Ciclitira"@en ;
+  dcterms:date "2016"^^xsd:gYear ;
+  dcterms:identifier "raw:f1000research-5-9741.pdf"@en ;
+  cel:evidenceRole "Review"@en ;
+  dcterms:source <raw/f1000research-5-9741.pdf> ;
+  dcterms:description "Clinical review on approaching refractory celiac disease; parked as background because newer refractory and non-responsive celiac disease reviews are already integrated."@en .
+# --- END extractions/paper-approach-to-patients-with-refractory-celiac-disease.ttl ---
+
+# --- BEGIN extractions/paper-avoiding-cross-contact-contamination-with-gluten.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-avoiding-cross-contact-contamination-with-gluten a dcterms:BibliographicResource ;
+  dcterms:title "Avoiding Cross-Contact (Contamination) with Gluten"@en ;
+  dcterms:creator "BIDMC Celiac Center"@en ;
+  dcterms:date "2026"^^xsd:gYear ;
+  dcterms:identifier "raw:bidmc-avoiding-cross-contact-with-gluten.pdf"@en ;
+  cel:evidenceRole "Reputable Medical Resource"@en ;
+  dcterms:source <raw/bidmc-avoiding-cross-contact-with-gluten.pdf> ;
+  dcterms:description "BIDMC Celiac Center practical guidance explaining gluten cross-contact across home, travel, restaurants, and shared food-preparation settings, with emphasis on risk reduction without unnecessary anxiety."@en .
+
+kb:cross-contamination cel:complicates kb:gluten-free-diet ;
+  dcterms:source src:paper-avoiding-cross-contact-contamination-with-gluten .
+
+kb:cross-contamination cel:complicates kb:non-responsive-celiac ;
+  dcterms:source src:paper-avoiding-cross-contact-contamination-with-gluten .
+
+kb:cross-contamination cel:triggers kb:villous-atrophy ;
+  dcterms:source src:paper-avoiding-cross-contact-contamination-with-gluten .
+# --- END extractions/paper-avoiding-cross-contact-contamination-with-gluten.ttl ---
+
+# --- BEGIN extractions/paper-celiac-disease-gluten-free-diet-and-bone-mass-density.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-celiac-disease-gluten-free-diet-and-bone-mass-density a dcterms:BibliographicResource ;
+  dcterms:title "Celiac Disease, Gluten-Free Diet, and Bone Mass Density"@en ;
+  dcterms:creator "Vidat Mohammad Paras; Zamzam Paknahad"@en ;
+  dcterms:date "2017"^^xsd:gYear ;
+  dcterms:identifier "raw:J_Nutr_Food_Secur_2017_2_1_127_134.pdf"@en ;
+  cel:evidenceRole "Review"@en ;
+  dcterms:source <raw/J_Nutr_Food_Secur_2017_2_1_127_134.pdf> ;
+  dcterms:description "Review on gluten-free diet and bone mass density in celiac disease; parked as bone-health background alongside newer bone-health reviews and practical guidance."@en .
+# --- END extractions/paper-celiac-disease-gluten-free-diet-and-bone-mass-density.ttl ---
+
+# --- BEGIN extractions/paper-characteristics-and-long-term-prognosis-of-celiac-disease-comparisons-between-patients-diagnosed-either-in-childhood-or-adulthood.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-characteristics-and-long-term-prognosis-of-celiac-disease-comparisons-between-patients-diagnosed-either-in-childhood-or-adulthood a dcterms:BibliographicResource ;
+  dcterms:title "Characteristics and Long-Term Prognosis of Celiac Disease: Comparisons between Patients Diagnosed either in Childhood or Adulthood"@en ;
+  dcterms:creator "Sara Koskimaa; Samuli Nurminen; Teea Salmi; Heini Huhtala; Katri Kaukinen; Kalle Kurppa; Laura Kivelä"@en ;
+  dcterms:date "2025"^^xsd:gYear ;
+  dcterms:identifier "doi:10.1159/000549568"@en ;
+  cel:evidenceRole "Trial or Study"@en ;
+  dcterms:source <raw/000549568.pdf> ;
+  dcterms:description "Long-term prognosis study comparing adults diagnosed with celiac disease in childhood versus adulthood, useful as background for timing of diagnosis, adherence, comorbidities, and quality-of-life framing."@en .
+# --- END extractions/paper-characteristics-and-long-term-prognosis-of-celiac-disease-comparisons-between-patients-diagnosed-either-in-childhood-or-adulthood.ttl ---
+
+# --- BEGIN extractions/paper-classification-and-management-of-refractory-celiac-disease.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-classification-and-management-of-refractory-celiac-disease a dcterms:BibliographicResource ;
+  dcterms:title "Classification and Management of Refractory Celiac Disease"@en ;
+  dcterms:creator "Alberto Rubio-Tapia; Joseph A. Murray"@en ;
+  dcterms:date "2010"^^xsd:gYear ;
+  dcterms:identifier "doi:10.1136/gut.2009.195131"@en ;
+  cel:evidenceRole "Review"@en ;
+  dcterms:source <raw/nihms176819.pdf> ;
+  dcterms:description "Review of refractory celiac disease classification and management, including type 1/type 2 distinction, abnormal intraepithelial lymphocytes, lymphoma risk, and treatment escalation."@en .
+
+kb:non-responsive-celiac cel:hasSubtype kb:refractory-celiac ;
+  dcterms:source src:paper-classification-and-management-of-refractory-celiac-disease .
+
+kb:refractory-celiac cel:hasComplication kb:eatl ;
+  dcterms:source src:paper-classification-and-management-of-refractory-celiac-disease .
+
+kb:refractory-celiac cel:treatedBy kb:budesonide, kb:azathioprine, kb:cladribine ;
+  dcterms:source src:paper-classification-and-management-of-refractory-celiac-disease .
+
+kb:refractory-celiac cel:relatedConcept kb:intraepithelial-lymphocytes ;
+  dcterms:source src:paper-classification-and-management-of-refractory-celiac-disease .
+# --- END extractions/paper-classification-and-management-of-refractory-celiac-disease.ttl ---
+
+# --- BEGIN extractions/paper-commercial-oats-and-patients-with-celiac-disease.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-commercial-oats-and-patients-with-celiac-disease a dcterms:BibliographicResource ;
+  dcterms:title "Commercial Oats and Patients With Celiac Disease"@en ;
+  dcterms:creator "Letter to the editor"@en ;
+  dcterms:date "2023"^^xsd:gYear ;
+  dcterms:identifier "raw:letter-commercial-oats-patients-with-celiac-disease.pdf"@en ;
+  cel:evidenceRole "Reputable Medical Resource"@en ;
+  dcterms:source <raw/letter-commercial-oats-patients-with-celiac-disease.pdf> ;
+  dcterms:description "Short letter on commercial oats and celiac disease; parked as oats-context background because stronger oats review and position-statement sources are integrated."@en .
+# --- END extractions/paper-commercial-oats-and-patients-with-celiac-disease.ttl ---
+
+# --- BEGIN extractions/paper-consumption-of-pure-oats-by-individuals-with-celiac-disease-a-position-statement-by-the-canadian-celiac-association.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-consumption-of-pure-oats-by-individuals-with-celiac-disease-a-position-statement-by-the-canadian-celiac-association a dcterms:BibliographicResource ;
+  dcterms:title "Consumption of pure oats by individuals with celiac disease: A position statement by the Canadian Celiac Association"@en ;
+  dcterms:creator "Mohsin Rashid; Decker Butzner; Vernon Burrows; Marion Zarkadas; Shelley Case; Mavis Molloy; Ralph Warren; Olga Pulido; Connie Switzer"@en ;
+  dcterms:date "2007"^^xsd:gYear ;
+  dcterms:identifier "doi:10.1155/2007/340591"@en ;
+  cel:evidenceRole "Guideline"@en ;
+  dcterms:source <raw/cjg21649.pdf> ;
+  dcterms:description "Canadian Celiac Association position statement that pure, uncontaminated oats in limited quantities are safe for most people with celiac disease, while emphasizing purity requirements, contamination control, and monitoring for the minority who may react."@en .
+
+kb:oats cel:complicates kb:gluten-free-diet ;
+  dcterms:source src:paper-consumption-of-pure-oats-by-individuals-with-celiac-disease-a-position-statement-by-the-canadian-celiac-association .
+
+kb:cross-contamination cel:complicates kb:oats ;
+  dcterms:source src:paper-consumption-of-pure-oats-by-individuals-with-celiac-disease-a-position-statement-by-the-canadian-celiac-association .
+
+kb:oats cel:hasComponent kb:prolamins ;
+  dcterms:source src:paper-consumption-of-pure-oats-by-individuals-with-celiac-disease-a-position-statement-by-the-canadian-celiac-association .
+# --- END extractions/paper-consumption-of-pure-oats-by-individuals-with-celiac-disease-a-position-statement-by-the-canadian-celiac-association.ttl ---
+
+# --- BEGIN extractions/paper-current-guidelines-for-the-management-of-celiac-disease-a-systematic-review-with-comparative-analysis.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-current-guidelines-for-the-management-of-celiac-disease-a-systematic-review-with-comparative-analysis a dcterms:BibliographicResource ;
+  dcterms:title "Current guidelines for the management of celiac disease: A systematic review with comparative analysis"@en ;
+  dcterms:creator "Alberto Raiteri; Alessandro Granito; Alice Giamperoli; Teresa Catenaro; Giulia Negrini; Francesco Tovoli"@en ;
+  dcterms:date "2022"^^xsd:gYear ;
+  dcterms:identifier "doi:10.3748/wjg.v28.i1.154"@en ;
+  cel:evidenceRole "Review"@en ;
+  dcterms:source <raw/WJG-28-154.pdf> ;
+  dcterms:description "Systematic review comparing major celiac disease guidelines, emphasizing diagnostic pathways, HLA testing, follow-up, gluten-free diet monitoring, oats, and areas of guideline divergence."@en .
+
+kb:celiac-disease cel:diagnosedBy kb:serology, kb:endoscopy-biopsy ;
+  dcterms:source src:paper-current-guidelines-for-the-management-of-celiac-disease-a-systematic-review-with-comparative-analysis .
+
+kb:serology cel:usesBiomarker kb:ttg-iga ;
+  dcterms:source src:paper-current-guidelines-for-the-management-of-celiac-disease-a-systematic-review-with-comparative-analysis .
+
+kb:diagnosis cel:diagnosedBy kb:hla-dq2-dq8 ;
+  dcterms:source src:paper-current-guidelines-for-the-management-of-celiac-disease-a-systematic-review-with-comparative-analysis .
+
+kb:celiac-disease cel:treatedBy kb:gluten-free-diet ;
+  dcterms:source src:paper-current-guidelines-for-the-management-of-celiac-disease-a-systematic-review-with-comparative-analysis .
+
+kb:celiac-disease cel:monitoredBy kb:serology, kb:endoscopy-biopsy ;
+  dcterms:source src:paper-current-guidelines-for-the-management-of-celiac-disease-a-systematic-review-with-comparative-analysis .
+
+kb:gluten-free-diet cel:attenuates kb:villous-atrophy ;
+  dcterms:source src:paper-current-guidelines-for-the-management-of-celiac-disease-a-systematic-review-with-comparative-analysis .
+
+kb:cross-contamination cel:complicates kb:gluten-free-diet ;
+  dcterms:source src:paper-current-guidelines-for-the-management-of-celiac-disease-a-systematic-review-with-comparative-analysis .
+
+kb:celiac-disease cel:hasComplication kb:osteoporosis ;
+  dcterms:source src:paper-current-guidelines-for-the-management-of-celiac-disease-a-systematic-review-with-comparative-analysis .
+
+kb:non-responsive-celiac cel:hasSubtype kb:refractory-celiac ;
+  dcterms:source src:paper-current-guidelines-for-the-management-of-celiac-disease-a-systematic-review-with-comparative-analysis .
+# --- END extractions/paper-current-guidelines-for-the-management-of-celiac-disease-a-systematic-review-with-comparative-analysis.ttl ---
+
+# --- BEGIN extractions/paper-diagnosis-and-management-of-celiac-disease-guidelines-from-the-american-college-of-gastroenterology.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-diagnosis-and-management-of-celiac-disease-guidelines-from-the-american-college-of-gastroenterology a dcterms:BibliographicResource ;
+  dcterms:title "Diagnosis and Management of Celiac Disease: Guidelines From the American College of Gastroenterology"@en ;
+  dcterms:creator "American Family Physician editors"@en ;
+  dcterms:date "2024"^^xsd:gYear ;
+  dcterms:identifier "url:https://www.aafp.org/pubs/afp/issues/2024/0100/practice-guidelines-celiac-disease.html"@en ;
+  cel:evidenceRole "Reputable Medical Resource"@en ;
+  dcterms:source <raw/practice-guidelines-celiac-disease.pdf> ;
+  dcterms:description "Concise practice-guideline summary of the ACG diagnosis and management guideline, emphasizing serology, total IgA, biopsy when suspicion remains high, HLA exclusion when already gluten-free, gluten-free diet treatment, and follow-up."@en .
+
+kb:celiac-disease cel:diagnosedBy kb:serology, kb:endoscopy-biopsy ;
+  dcterms:source src:paper-diagnosis-and-management-of-celiac-disease-guidelines-from-the-american-college-of-gastroenterology .
+
+kb:serology cel:usesBiomarker kb:ttg-iga ;
+  dcterms:source src:paper-diagnosis-and-management-of-celiac-disease-guidelines-from-the-american-college-of-gastroenterology .
+
+kb:celiac-disease cel:diagnosedBy kb:hla-dq2-dq8 ;
+  dcterms:source src:paper-diagnosis-and-management-of-celiac-disease-guidelines-from-the-american-college-of-gastroenterology .
+
+kb:celiac-disease cel:treatedBy kb:gluten-free-diet ;
+  dcterms:source src:paper-diagnosis-and-management-of-celiac-disease-guidelines-from-the-american-college-of-gastroenterology .
+
+kb:celiac-disease cel:monitoredBy kb:serology, kb:endoscopy-biopsy ;
+  dcterms:source src:paper-diagnosis-and-management-of-celiac-disease-guidelines-from-the-american-college-of-gastroenterology .
+# --- END extractions/paper-diagnosis-and-management-of-celiac-disease-guidelines-from-the-american-college-of-gastroenterology.ttl ---
+
 # --- BEGIN extractions/paper-dose-response-study-to-assess-the-gluten-threshold-in-celiac-disease.ttl ---
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
@@ -1153,33 +1386,6 @@ kb:gluten-threshold cel:associatedWith kb:villous-atrophy ;
 kb:gluten-threshold cel:associatedWith kb:ttg-iga ;
   dcterms:source src:paper-dose-response-study-to-assess-the-gluten-threshold-in-celiac-disease .
 # --- END extractions/paper-dose-response-study-to-assess-the-gluten-threshold-in-celiac-disease.ttl ---
-
-# --- BEGIN extractions/paper-extraction-test-paper.ttl ---
-@prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-@prefix cel: <https://benjosefson.net/ontology/celiac/> .
-@prefix kb: <https://benjosefson.net/kb/celiac/> .
-@prefix src: <https://benjosefson.net/source/celiac/> .
-
-src:paper-extraction-test-paper a dcterms:BibliographicResource ;
-  dcterms:title "Extraction Test Paper"@en ;
-  dcterms:creator "REPLACE_ME"@en ;
-  dcterms:date "2024"^^xsd:gYear ;
-  dcterms:identifier "extraction-test-paper.pdf"@en ;
-  dcterms:source <raw/extraction-test-paper.pdf> ;
-  dcterms:description "Paper-level extraction for celiac knowledge graph ingestion."@en .
-
-# Assertion pattern:
-# kb:subject cel:predicate kb:object ;
-#   dcterms:source src:paper-extraction-test-paper .
-
-# Example assertions:
-# kb:gliadin cel:triggers kb:zonulin ;
-#   dcterms:source src:paper-extraction-test-paper .
-#
-# kb:larazotide-acetate cel:targets kb:zonulin ;
-#   dcterms:source src:paper-extraction-test-paper .
-# --- END extractions/paper-extraction-test-paper.ttl ---
 
 # --- BEGIN extractions/paper-follow-up-of-celiac-disease-in-adults.ttl ---
 @prefix dcterms: <http://purl.org/dc/terms/> .
@@ -1265,6 +1471,7 @@ src:paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury a dcterms:Bi
   dcterms:creator "Marja-Leena Lähdeaho; Katri Kaukinen; Kaija Laurila; Pekka Vuotikka; Olli-Pekka Koivurova; Tiina Kärjä-Lahdensuu; Annette Marcantonio; Daniel C. Adelman; Markku Mäki"@en ;
   dcterms:date "2014"^^xsd:gYear ;
   dcterms:identifier "doi:10.1053/j.gastro.2014.02.031"@en, "NCT00959114"@en, "NCT01255696"@en ;
+  cel:evidenceRole "Trial or Study"@en ;
   dcterms:source <raw/PIIS001650851400242X.pdf> ;
   dcterms:description "Phase 2 gluten-challenge trial showing that ALV003 attenuated gluten-induced mucosal injury but did not significantly change symptoms over 6 weeks."@en .
 
@@ -1367,6 +1574,38 @@ kb:refractory-celiac cel:treatedBy kb:il-15-inhibitors ;
   dcterms:source src:paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet .
 # --- END extractions/paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet.ttl ---
 
+# --- BEGIN extractions/paper-management-of-bone-health-in-patients-with-celiac-disease.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-management-of-bone-health-in-patients-with-celiac-disease a dcterms:BibliographicResource ;
+  dcterms:title "Management of bone health in patients with celiac disease"@en ;
+  dcterms:creator "Donald Duerksen; Maria Ines Pinto-Sanchez; Alexandra Anca; Joyce Schnetzler; Shelley Case; Jenni Zelin; Adrianna Smallwood; Justine Turner; Elena Verdú; J. Decker Butzner; Mohsin Rashid"@en ;
+  dcterms:date "2018"^^xsd:gYear ;
+  dcterms:identifier "raw:0640433.pdf"@en ;
+  cel:evidenceRole "Guideline"@en ;
+  dcterms:source <raw/0640433.pdf> ;
+  dcterms:description "Practical clinician guide to bone-health assessment and monitoring in celiac disease, emphasizing BMD testing, vitamin D monitoring, calcium/vitamin D optimization, and gluten-free diet adherence."@en .
+
+kb:celiac-disease cel:hasComplication kb:osteoporosis ;
+  dcterms:source src:paper-management-of-bone-health-in-patients-with-celiac-disease .
+
+kb:osteoporosis cel:complicates kb:celiac-disease ;
+  dcterms:source src:paper-management-of-bone-health-in-patients-with-celiac-disease .
+
+kb:vitamin-d-deficiency cel:complicates kb:osteoporosis ;
+  dcterms:source src:paper-management-of-bone-health-in-patients-with-celiac-disease .
+
+kb:calcium-deficiency cel:complicates kb:osteoporosis ;
+  dcterms:source src:paper-management-of-bone-health-in-patients-with-celiac-disease .
+
+kb:follow-up cel:monitoredBy kb:endoscopy-biopsy ;
+  dcterms:source src:paper-management-of-bone-health-in-patients-with-celiac-disease .
+# --- END extractions/paper-management-of-bone-health-in-patients-with-celiac-disease.ttl ---
+
 # --- BEGIN extractions/paper-management-strategy-for-non-responsive-and-refractory-celiac-disease.ttl ---
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
@@ -1391,7 +1630,7 @@ kb:non-responsive-celiac cel:monitoredBy kb:ttg-iga ;
 kb:non-responsive-celiac cel:diagnosedBy kb:endoscopy-biopsy ;
   dcterms:source src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease .
 
-kb:non-responsive-celiac cel:mimics kb:refractory-celiac ;
+kb:non-responsive-celiac cel:hasSubtype kb:refractory-celiac ;
   dcterms:source src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease .
 
 kb:refractory-celiac cel:diagnosedBy kb:intraepithelial-lymphocytes ;
@@ -1435,6 +1674,64 @@ kb:gluten-free-diet cel:attenuates kb:osteoporosis ;
   dcterms:source src:paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet .
 # --- END extractions/paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet.ttl ---
 
+# --- BEGIN extractions/paper-micronutrient-deficiencies-in-patients-with-celiac-disease-a-systematic-review-and-meta-analysis.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-micronutrient-deficiencies-in-patients-with-celiac-disease-a-systematic-review-and-meta-analysis a dcterms:BibliographicResource ;
+  dcterms:title "Micronutrient deficiencies in patients with celiac disease: A systematic review and meta-analysis"@en ;
+  dcterms:creator "Saad Lamjadli; Ider Oujamaa; Ikram Souli; Fatima ezzohra Eddehbi; Nadia Lakhouaja; Bouchra M'raouni; Abdelmouine Salami; Morad Guennouni; Moulay Yassine Belghali; Raja Hazime; Brahim Admou"@en ;
+  dcterms:date "2025"^^xsd:gYear ;
+  dcterms:identifier "doi:10.1177/03946320241313426"@en ;
+  cel:evidenceRole "Review"@en ;
+  dcterms:source <raw/10.1177_03946320241313426.pdf> ;
+  dcterms:description "Systematic review and meta-analysis of micronutrient deficiencies in celiac disease, reporting lower iron, ferritin, folate, vitamin D, and zinc levels compared with controls."@en .
+
+kb:celiac-disease cel:hasComplication kb:micronutrient-deficiency ;
+  dcterms:source src:paper-micronutrient-deficiencies-in-patients-with-celiac-disease-a-systematic-review-and-meta-analysis .
+
+kb:malabsorption cel:causes kb:micronutrient-deficiency, kb:folate-deficiency, kb:vitamin-d-deficiency, kb:zinc-deficiency ;
+  dcterms:source src:paper-micronutrient-deficiencies-in-patients-with-celiac-disease-a-systematic-review-and-meta-analysis .
+# --- END extractions/paper-micronutrient-deficiencies-in-patients-with-celiac-disease-a-systematic-review-and-meta-analysis.ttl ---
+
+# --- BEGIN extractions/paper-micronutrients-dietary-supplementation-advices-for-celiac-patients-on-long-term-gluten-free-diet-with-good-compliance-a-review.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-micronutrients-dietary-supplementation-advices-for-celiac-patients-on-long-term-gluten-free-diet-with-good-compliance-a-review a dcterms:BibliographicResource ;
+  dcterms:title "Micronutrients Dietary Supplementation Advices for Celiac Patients on Long-Term Gluten-Free Diet with Good Compliance: A Review"@en ;
+  dcterms:creator "Mariangela Rondanelli; Milena A. Faliva; Clara Gasparri; Gabriella Peroni; Maurizio Naso; Giulia Picciotto; Antonella Riva; Mara Nichetti; Vittoria Infantino; Tariq A. Alalwan; Simone Perna"@en ;
+  dcterms:date "2019"^^xsd:gYear ;
+  dcterms:identifier "doi:10.3390/medicina55070337"@en ;
+  cel:evidenceRole "Review"@en ;
+  dcterms:source <raw/medicina-55-00337.pdf> ;
+  dcterms:description "Narrative review of micronutrient deficiencies reported in people with celiac disease on a long-term gluten-free diet with good compliance, focusing on vitamin B12, iron, folate, vitamin D, zinc, calcium, and magnesium."@en .
+
+kb:celiac-disease cel:hasComplication kb:micronutrient-deficiency ;
+  dcterms:source src:paper-micronutrients-dietary-supplementation-advices-for-celiac-patients-on-long-term-gluten-free-diet-with-good-compliance-a-review .
+
+kb:malabsorption cel:causes kb:vitamin-b12-deficiency, kb:folate-deficiency, kb:vitamin-d-deficiency, kb:zinc-deficiency, kb:calcium-deficiency, kb:magnesium-deficiency ;
+  dcterms:source src:paper-micronutrients-dietary-supplementation-advices-for-celiac-patients-on-long-term-gluten-free-diet-with-good-compliance-a-review .
+
+kb:micronutrient-deficiency cel:relatedConcept kb:gluten-free-diet ;
+  dcterms:source src:paper-micronutrients-dietary-supplementation-advices-for-celiac-patients-on-long-term-gluten-free-diet-with-good-compliance-a-review .
+
+kb:vitamin-d-deficiency cel:complicates kb:osteoporosis ;
+  dcterms:source src:paper-micronutrients-dietary-supplementation-advices-for-celiac-patients-on-long-term-gluten-free-diet-with-good-compliance-a-review .
+
+kb:calcium-deficiency cel:complicates kb:osteoporosis ;
+  dcterms:source src:paper-micronutrients-dietary-supplementation-advices-for-celiac-patients-on-long-term-gluten-free-diet-with-good-compliance-a-review .
+
+kb:vitamin-b12-deficiency cel:hasManifestation kb:peripheral-neuropathy ;
+  dcterms:source src:paper-micronutrients-dietary-supplementation-advices-for-celiac-patients-on-long-term-gluten-free-diet-with-good-compliance-a-review .
+# --- END extractions/paper-micronutrients-dietary-supplementation-advices-for-celiac-patients-on-long-term-gluten-free-diet-with-good-compliance-a-review.ttl ---
+
 # --- BEGIN extractions/paper-new-developments-in-celiac-disease-treatments.ttl ---
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
@@ -1475,6 +1772,59 @@ kb:gluten-free-diet cel:attenuates kb:villous-atrophy ;
   dcterms:source src:paper-new-developments-in-celiac-disease-treatments .
 # --- END extractions/paper-new-developments-in-celiac-disease-treatments.ttl ---
 
+# --- BEGIN extractions/paper-new-therapies-in-celiac-disease.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-new-therapies-in-celiac-disease a dcterms:BibliographicResource ;
+  dcterms:title "New therapies in celiac disease"@en ;
+  dcterms:creator "Antonella Santonicola; Carlo Soldaini; Carolina Ciacci"@en ;
+  dcterms:date "2025"^^xsd:gYear ;
+  dcterms:identifier "doi:10.1097/MOG.0000000000001080"@en ;
+  cel:evidenceRole "Review"@en ;
+  dcterms:source <raw/cogas-41-124.pdf> ;
+  dcterms:description "Review of advanced and emerging non-dietary celiac therapies, organized around gluten digestion/sequestration, barrier modulation, transglutaminase inhibition, tolerance induction, lymphocyte trafficking, and IL-15 targeting."@en .
+
+kb:latiglutenase cel:degrades kb:gliadin, kb:prolamins ;
+  dcterms:source src:paper-new-therapies-in-celiac-disease .
+
+kb:latiglutenase cel:attenuates kb:villous-atrophy, kb:intraepithelial-lymphocytes ;
+  dcterms:source src:paper-new-therapies-in-celiac-disease .
+
+kb:kuma030 cel:degrades kb:gliadin, kb:prolamins ;
+  dcterms:source src:paper-new-therapies-in-celiac-disease .
+
+kb:larazotide-acetate cel:targets kb:tight-junctions ;
+  dcterms:source src:paper-new-therapies-in-celiac-disease .
+
+kb:larazotide-acetate cel:attenuates kb:intestinal-permeability ;
+  dcterms:source src:paper-new-therapies-in-celiac-disease .
+
+kb:zed1227 cel:targets kb:tissue-transglutaminase ;
+  dcterms:source src:paper-new-therapies-in-celiac-disease .
+
+kb:zed1227 cel:attenuates kb:deamidation ;
+  dcterms:source src:paper-new-therapies-in-celiac-disease .
+
+kb:kan-101 cel:targets kb:cd4-t-cells ;
+  dcterms:source src:paper-new-therapies-in-celiac-disease .
+
+kb:tolerance-induction cel:attenuates kb:cd4-t-cells ;
+  dcterms:source src:paper-new-therapies-in-celiac-disease .
+
+kb:nexvax2 cel:targets kb:cd4-t-cells ;
+  dcterms:source src:paper-new-therapies-in-celiac-disease .
+
+kb:il-15-inhibitors cel:targets kb:il-15 ;
+  dcterms:source src:paper-new-therapies-in-celiac-disease .
+
+kb:il-15-inhibitors cel:attenuates kb:intraepithelial-lymphocytes ;
+  dcterms:source src:paper-new-therapies-in-celiac-disease .
+# --- END extractions/paper-new-therapies-in-celiac-disease.ttl ---
+
 # --- BEGIN extractions/paper-newly-diagnosed-celiac-disease-and-bone-health-in-young-adults.ttl ---
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
@@ -1500,6 +1850,67 @@ kb:gluten-free-diet cel:attenuates kb:osteoporosis ;
   dcterms:source src:paper-newly-diagnosed-celiac-disease-and-bone-health-in-young-adults .
 # --- END extractions/paper-newly-diagnosed-celiac-disease-and-bone-health-in-young-adults.ttl ---
 
+# --- BEGIN extractions/paper-non-responsive-celiac-disease-a-comprehensive-review-from-the-nhs-england-national-centre-for-refractory-celiac-disease.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-non-responsive-celiac-disease-a-comprehensive-review-from-the-nhs-england-national-centre-for-refractory-celiac-disease a dcterms:BibliographicResource ;
+  dcterms:title "Non-Responsive Celiac Disease: A Comprehensive Review from the NHS England National Centre for Refractory Celiac Disease"@en ;
+  dcterms:creator "Hugo A. Penny; Elisabeth M. R. Baggus; Anupam Rej; John A. Snowden; David S. Sanders"@en ;
+  dcterms:date "2020"^^xsd:gYear ;
+  dcterms:identifier "doi:10.3390/nu12010216"@en ;
+  cel:evidenceRole "Review"@en ;
+  dcterms:source <raw/nutrients-12-00216.pdf> ;
+  dcterms:description "Comprehensive review of non-responsive celiac disease from a refractory celiac disease referral center, emphasizing diagnostic review, gluten exposure assessment, alternative causes, and refractory disease triage."@en .
+
+kb:non-responsive-celiac cel:diagnosedBy kb:serology, kb:endoscopy-biopsy ;
+  dcterms:source src:paper-non-responsive-celiac-disease-a-comprehensive-review-from-the-nhs-england-national-centre-for-refractory-celiac-disease .
+
+kb:cross-contamination cel:causes kb:non-responsive-celiac ;
+  dcterms:source src:paper-non-responsive-celiac-disease-a-comprehensive-review-from-the-nhs-england-national-centre-for-refractory-celiac-disease .
+
+kb:non-responsive-celiac cel:hasDifferentialDiagnosis kb:sibo ;
+  dcterms:source src:paper-non-responsive-celiac-disease-a-comprehensive-review-from-the-nhs-england-national-centre-for-refractory-celiac-disease .
+
+kb:non-responsive-celiac cel:hasSubtype kb:refractory-celiac ;
+  dcterms:source src:paper-non-responsive-celiac-disease-a-comprehensive-review-from-the-nhs-england-national-centre-for-refractory-celiac-disease .
+# --- END extractions/paper-non-responsive-celiac-disease-a-comprehensive-review-from-the-nhs-england-national-centre-for-refractory-celiac-disease.ttl ---
+
+# --- BEGIN extractions/paper-non-responsive-celiac-disease.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-non-responsive-celiac-disease a dcterms:BibliographicResource ;
+  dcterms:title "Non Responsive Celiac Disease"@en ;
+  dcterms:creator "BIDMC Celiac Center"@en ;
+  dcterms:date "2026"^^xsd:gYear ;
+  dcterms:identifier "raw:bidmc-non-responsive-celiac-disease.pdf"@en ;
+  cel:evidenceRole "Reputable Medical Resource"@en ;
+  dcterms:source <raw/bidmc-non-responsive-celiac-disease.pdf> ;
+  dcterms:description "BIDMC Celiac Center practical guidance on non-responsive celiac disease, emphasizing review of the original diagnosis, dietitian-led assessment for gluten exposure, serology limits, repeat biopsy when appropriate, common alternative explanations such as SIBO, and the narrower role of refractory celiac disease."@en .
+
+kb:non-responsive-celiac cel:hasDifferentialDiagnosis kb:sibo ;
+  dcterms:source src:paper-non-responsive-celiac-disease .
+
+kb:cross-contamination cel:causes kb:non-responsive-celiac ;
+  dcterms:source src:paper-non-responsive-celiac-disease .
+
+kb:non-responsive-celiac cel:diagnosedBy kb:serology, kb:endoscopy-biopsy ;
+  dcterms:source src:paper-non-responsive-celiac-disease .
+
+kb:non-responsive-celiac cel:hasSubtype kb:refractory-celiac ;
+  dcterms:source src:paper-non-responsive-celiac-disease .
+
+kb:refractory-celiac cel:hasComplication kb:eatl ;
+  dcterms:source src:paper-non-responsive-celiac-disease .
+# --- END extractions/paper-non-responsive-celiac-disease.ttl ---
+
 # --- BEGIN extractions/paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease.ttl ---
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
@@ -1515,13 +1926,13 @@ src:paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celi
   dcterms:source <raw/ijms-24-12800.pdf> ;
   dcterms:description "Review of older and emerging adjunctive therapies with unusually strong focus on refractory celiac disease management, reinforcing open-capsule budesonide as first-line for both RCD subtypes, selective use of thiopurines in RCD-I, cladribine/transplant escalation in RCD-II, and the still-preliminary status of most novel therapies."@en .
 
-kb:refractory-celiac cel:treatedWith kb:budesonide ;
+kb:refractory-celiac cel:treatedBy kb:budesonide ;
   dcterms:source src:paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease .
 
-kb:refractory-celiac cel:treatedWith kb:cladribine ;
+kb:refractory-celiac cel:treatedBy kb:cladribine ;
   dcterms:source src:paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease .
 
-kb:refractory-celiac cel:treatedWith kb:azathioprine ;
+kb:refractory-celiac cel:treatedBy kb:azathioprine ;
   dcterms:source src:paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease .
 
 kb:il-15-inhibitors cel:attenuates kb:il-15 ;
@@ -1533,6 +1944,23 @@ kb:zed1227 cel:attenuates kb:deamidation ;
 kb:latiglutenase cel:attenuates kb:gliadin ;
   dcterms:source src:paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease .
 # --- END extractions/paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease.ttl ---
+
+# --- BEGIN extractions/paper-optimal-age-for-screening-lumbar-osteoporosis-in-celiac-disease.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-optimal-age-for-screening-lumbar-osteoporosis-in-celiac-disease a dcterms:BibliographicResource ;
+  dcterms:title "Optimal age for screening lumbar osteoporosis in celiac disease"@en ;
+  dcterms:creator "Azita Ganji; Sara Samadi; Masoumeh Sadeghi; Nikta Baniasadi; Vahid Ghavami; Reza Ganji"@en ;
+  dcterms:date "2025"^^xsd:gYear ;
+  dcterms:identifier "raw:s41598-025-95438-4.pdf"@en ;
+  cel:evidenceRole "Trial or Study"@en ;
+  dcterms:source <raw/s41598-025-95438-4.pdf> ;
+  dcterms:description "Study on age and lumbar osteoporosis screening in celiac disease; parked as bone-health background pending deeper osteoporosis-page synthesis."@en .
+# --- END extractions/paper-optimal-age-for-screening-lumbar-osteoporosis-in-celiac-disease.ttl ---
 
 # --- BEGIN extractions/paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls.ttl ---
 @prefix dcterms: <http://purl.org/dc/terms/> .
@@ -1561,6 +1989,66 @@ kb:cytokines cel:causes kb:osteoporosis ;
 kb:gluten-free-diet cel:attenuates kb:osteoporosis ;
   dcterms:source src:paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls .
 # --- END extractions/paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls.ttl ---
+
+# --- BEGIN extractions/paper-patient-perspectives-on-the-long-term-management-of-celiac-disease.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-patient-perspectives-on-the-long-term-management-of-celiac-disease a dcterms:BibliographicResource ;
+  dcterms:title "Patient Perspectives on the Long-Term Management of Celiac Disease"@en ;
+  dcterms:creator "Evan D. Elias; Jocelyn A. Silvester; Charles N. Bernstein; Lisa N. Rigaux; Lesley A. Graff; Donald R. Duerksen"@en ;
+  dcterms:date "2022"^^xsd:gYear ;
+  dcterms:identifier "doi:10.1097/MCG.0000000000001584"@en ;
+  cel:evidenceRole "Trial or Study"@en ;
+  dcterms:source <raw/nihms-1758545.pdf> ;
+  dcterms:description "Qualitative patient-perspectives study on long-term celiac disease management; parked as future source for lived-experience and management-burden synthesis."@en .
+# --- END extractions/paper-patient-perspectives-on-the-long-term-management-of-celiac-disease.ttl ---
+
+# --- BEGIN extractions/paper-prevalence-and-etiologies-of-non-responsive-celiac-disease-a-systematic-review-and-meta-analysis.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-prevalence-and-etiologies-of-non-responsive-celiac-disease-a-systematic-review-and-meta-analysis a dcterms:BibliographicResource ;
+  dcterms:title "Prevalence and etiologies of non-responsive celiac disease: A systematic review and meta-analysis"@en ;
+  dcterms:creator "Nishant Aggarwal; Unnati Bhatia; Vignesh Dwarakanathan; Achintya Dinesh Singh; Prashant Singh; Vineet Ahuja; Govind K. Makharia"@en ;
+  dcterms:date "2024"^^xsd:gYear ;
+  dcterms:identifier "doi:10.1111/jgh.16808"@en ;
+  cel:evidenceRole "Review"@en ;
+  dcterms:source "raw/J of Gastro and Hepatol - 2024 - Aggarwal - Prevalence and etiologies of non‐responsive celiac disease A systematic review.pdf"@en ;
+  dcterms:description "Systematic review and meta-analysis of the prevalence and causes of non-responsive celiac disease."@en .
+
+kb:non-responsive-celiac cel:hasDifferentialDiagnosis kb:sibo ;
+  dcterms:source src:paper-prevalence-and-etiologies-of-non-responsive-celiac-disease-a-systematic-review-and-meta-analysis .
+
+kb:cross-contamination cel:causes kb:non-responsive-celiac ;
+  dcterms:source src:paper-prevalence-and-etiologies-of-non-responsive-celiac-disease-a-systematic-review-and-meta-analysis .
+
+kb:non-responsive-celiac cel:hasSubtype kb:refractory-celiac ;
+  dcterms:source src:paper-prevalence-and-etiologies-of-non-responsive-celiac-disease-a-systematic-review-and-meta-analysis .
+# --- END extractions/paper-prevalence-and-etiologies-of-non-responsive-celiac-disease-a-systematic-review-and-meta-analysis.ttl ---
+
+# --- BEGIN extractions/paper-prospects-of-clinical-trials-for-novel-therapeutic-approaches-in-celiac-disease.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-prospects-of-clinical-trials-for-novel-therapeutic-approaches-in-celiac-disease a dcterms:BibliographicResource ;
+  dcterms:title "Prospects of clinical trials for novel therapeutic approaches in celiac disease"@en ;
+  dcterms:creator "Anmar AL-Taie"@en ;
+  dcterms:date "2025"^^xsd:gYear ;
+  dcterms:identifier "raw:1-s2.0-S2949752325000615-main.pdf"@en ;
+  cel:evidenceRole "Review"@en ;
+  dcterms:source <raw/1-s2.0-S2949752325000615-main.pdf> ;
+  dcterms:description "Review of clinical-trial prospects for novel celiac disease therapies; parked as therapy-landscape background because Batch 3 already integrated stronger therapy review sources."@en .
+# --- END extractions/paper-prospects-of-clinical-trials-for-novel-therapeutic-approaches-in-celiac-disease.ttl ---
 
 # --- BEGIN extractions/paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet.ttl ---
 @prefix dcterms: <http://purl.org/dc/terms/> .
@@ -1596,6 +2084,29 @@ kb:nexvax2 cel:attenuates kb:cd4-t-cells ;
   dcterms:source src:paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet .
 # --- END extractions/paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet.ttl ---
 
+# --- BEGIN extractions/paper-risk-of-gluten-cross-contamination-due-to-food-handling-practices-a-mini-review.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-risk-of-gluten-cross-contamination-due-to-food-handling-practices-a-mini-review a dcterms:BibliographicResource ;
+  dcterms:title "Risk of Gluten Cross-Contamination Due to Food Handling Practices: A Mini-Review"@en ;
+  dcterms:creator "Renatta Pereira B. Damasceno; Renata Puppin Zandonadi; Marcela Mendes; Luis Carlos Cunha Junior; António Raposo; Edite Teixeira-Lemos; Cláudia Chaves; Priscila Farage"@en ;
+  dcterms:date "2024"^^xsd:gYear ;
+  dcterms:identifier "doi:10.3390/nu16081198"@en ;
+  cel:evidenceRole "Review"@en ;
+  dcterms:source <raw/nutrients-16-01198.pdf> ;
+  dcterms:description "Mini-review of gluten cross-contamination risk from food-handling practices in domestic, food-service, and shared-preparation environments."@en .
+
+kb:cross-contamination cel:complicates kb:gluten-free-diet ;
+  dcterms:source src:paper-risk-of-gluten-cross-contamination-due-to-food-handling-practices-a-mini-review .
+
+kb:cross-contamination cel:complicates kb:non-responsive-celiac ;
+  dcterms:source src:paper-risk-of-gluten-cross-contamination-due-to-food-handling-practices-a-mini-review .
+# --- END extractions/paper-risk-of-gluten-cross-contamination-due-to-food-handling-practices-a-mini-review.ttl ---
+
 # --- BEGIN extractions/paper-risks-of-cross-contamination-and-strategies-for-gluten-removal-in-food-environments.ttl ---
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
@@ -1623,6 +2134,40 @@ kb:cross-contamination cel:associatedWith kb:oats ;
 kb:cross-contamination cel:associatedWith kb:gluten-threshold ;
   dcterms:source src:paper-risks-of-cross-contamination-and-strategies-for-gluten-removal-in-food-environments .
 # --- END extractions/paper-risks-of-cross-contamination-and-strategies-for-gluten-removal-in-food-environments.ttl ---
+
+# --- BEGIN extractions/paper-role-of-oats-in-celiac-disease.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-role-of-oats-in-celiac-disease a dcterms:BibliographicResource ;
+  dcterms:title "Role of oats in celiac disease"@en ;
+  dcterms:creator "Isabel Comino; María de Lourdes Moreno; Carolina Sousa"@en ;
+  dcterms:date "2015"^^xsd:gYear ;
+  dcterms:identifier "doi:10.3748/wjg.v21.i41.11825"@en ;
+  cel:evidenceRole "Review"@en ;
+  dcterms:source <raw/WJG-21-11825.pdf> ;
+  dcterms:description "Review on oats in celiac disease, emphasizing nutritional value, cultivar-dependent immunoreactivity, and contamination; parked as background alongside integrated oats position and meta-analysis sources."@en .
+# --- END extractions/paper-role-of-oats-in-celiac-disease.ttl ---
+
+# --- BEGIN extractions/paper-safe-gluten-threshold-for-patients-with-celiac-disease-some-patients-are-more-tolerant-than-others.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-safe-gluten-threshold-for-patients-with-celiac-disease-some-patients-are-more-tolerant-than-others a dcterms:BibliographicResource ;
+  dcterms:title "Safe gluten threshold for patients with celiac disease: some patients are more tolerant than others"@en ;
+  dcterms:creator "Pekka Collin; Markku Mäki; Katri Kaukinen"@en ;
+  dcterms:date "2023"^^xsd:gYear ;
+  dcterms:identifier "raw:PIIS0002916523274341.pdf"@en ;
+  cel:evidenceRole "Reputable Medical Resource"@en ;
+  dcterms:source <raw/PIIS0002916523274341.pdf> ;
+  dcterms:description "Letter discussing variability in gluten threshold tolerance; parked as contextual commentary alongside integrated gluten-threshold trial sources."@en .
+# --- END extractions/paper-safe-gluten-threshold-for-patients-with-celiac-disease-some-patients-are-more-tolerant-than-others.ttl ---
 
 # --- BEGIN extractions/paper-safe-gluten-threshold-for-patients-with-celiac-disease.ttl ---
 @prefix dcterms: <http://purl.org/dc/terms/> .
@@ -1667,22 +2212,71 @@ src:paper-safety-of-adding-oats-to-a-gluten-free-diet a dcterms:BibliographicRes
   dcterms:creator "María Inés Pinto-Sánchez; Natalia Causada-Calo; Premysl Bercik; Alexander C. Ford; Joseph A. Murray; David Armstrong; Carol Semrad; Sonia S. Kupfer; Armin Alaedini; Paul Moayyedi; Daniel A. Leffler; Elena F. Verdú; Peter Green"@en ;
   dcterms:date "2017"^^xsd:gYear ;
   dcterms:identifier "doi:10.1053/j.gastro.2017.04.009"@en ;
+  cel:evidenceRole "Review"@en ;
   dcterms:source <raw/PIIS0016508517354744.pdf> ;
   dcterms:description "Systematic review and meta-analysis concluding that pure/uncontaminated oats did not worsen symptoms, histology, IEL counts, or serology over 12 months, though evidence quality was low."@en .
 
-kb:oats cel:associatedWith kb:gluten-free-diet ;
+kb:oats cel:complicates kb:gluten-free-diet ;
   dcterms:source src:paper-safety-of-adding-oats-to-a-gluten-free-diet .
 
-kb:oats cel:associatedWith kb:prolamins ;
+kb:cross-contamination cel:complicates kb:oats ;
   dcterms:source src:paper-safety-of-adding-oats-to-a-gluten-free-diet .
 
-kb:oats cel:associatedWith kb:intraepithelial-lymphocytes ;
-  dcterms:source src:paper-safety-of-adding-oats-to-a-gluten-free-diet .
-
-
-kb:oats cel:attenuates kb:malabsorption ;
+kb:oats cel:hasComponent kb:prolamins ;
   dcterms:source src:paper-safety-of-adding-oats-to-a-gluten-free-diet .
 # --- END extractions/paper-safety-of-adding-oats-to-a-gluten-free-diet.ttl ---
+
+# --- BEGIN extractions/paper-the-follow-up-of-patients-with-celiac-disease.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-the-follow-up-of-patients-with-celiac-disease a dcterms:BibliographicResource ;
+  dcterms:title "The follow-up of patients with celiac disease"@en ;
+  dcterms:creator "Marco Di Tola; Antonio Picarelli; Maria Teresa Bardella; Umberto Volta"@en ;
+  dcterms:date "2025"^^xsd:gYear ;
+  dcterms:identifier "doi:10.1016/j.jtauto.2025.100278"@en ;
+  cel:evidenceRole "Review"@en ;
+  dcterms:source <raw/1-s2.0-S2589909025000139-main.pdf> ;
+  dcterms:description "Review focused on follow-up after celiac disease diagnosis, including diet adherence, symptoms, serology, mucosal recovery, nutritional status, complications, and long-term monitoring."@en .
+
+kb:celiac-disease cel:monitoredBy kb:follow-up ;
+  dcterms:source src:paper-the-follow-up-of-patients-with-celiac-disease .
+
+kb:follow-up cel:monitoredBy kb:serology, kb:ttg-iga, kb:endoscopy-biopsy ;
+  dcterms:source src:paper-the-follow-up-of-patients-with-celiac-disease .
+
+kb:follow-up cel:relatedConcept kb:micronutrient-deficiency, kb:osteoporosis, kb:non-responsive-celiac ;
+  dcterms:source src:paper-the-follow-up-of-patients-with-celiac-disease .
+# --- END extractions/paper-the-follow-up-of-patients-with-celiac-disease.ttl ---
+
+# --- BEGIN extractions/paper-the-pros-and-cons-of-using-oat-in-a-gluten-free-diet-for-celiac-patients.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-the-pros-and-cons-of-using-oat-in-a-gluten-free-diet-for-celiac-patients a dcterms:BibliographicResource ;
+  dcterms:title "The Pros and Cons of Using Oat in a Gluten-Free Diet for Celiac Patients"@en ;
+  dcterms:creator "Iva Hoffmanová; Daniel Sánchez; Adéla Szczepanková; Helena Tlaskalová-Hogenová"@en ;
+  dcterms:date "2019"^^xsd:gYear ;
+  dcterms:identifier "doi:10.3390/nu11102345"@en ;
+  cel:evidenceRole "Review"@en ;
+  dcterms:source <raw/nutrients-11-02345.pdf> ;
+  dcterms:description "Review discussing nutritional benefits, contamination risks, avenin biology, and patient heterogeneity around oats in the gluten-free diet."@en .
+
+kb:oats cel:complicates kb:gluten-free-diet ;
+  dcterms:source src:paper-the-pros-and-cons-of-using-oat-in-a-gluten-free-diet-for-celiac-patients .
+
+kb:oats cel:hasComponent kb:prolamins ;
+  dcterms:source src:paper-the-pros-and-cons-of-using-oat-in-a-gluten-free-diet-for-celiac-patients .
+
+kb:cross-contamination cel:complicates kb:oats ;
+  dcterms:source src:paper-the-pros-and-cons-of-using-oat-in-a-gluten-free-diet-for-celiac-patients .
+# --- END extractions/paper-the-pros-and-cons-of-using-oat-in-a-gluten-free-diet-for-celiac-patients.ttl ---
 
 # --- BEGIN extractions/paper-understanding-cross-contamination-in-a-gluten-free-diet.ttl ---
 @prefix dcterms: <http://purl.org/dc/terms/> .
@@ -1696,18 +2290,71 @@ src:paper-understanding-cross-contamination-in-a-gluten-free-diet a dcterms:Bibl
   dcterms:creator "Diana Studerus; Anne Roland Lee; Tabea Hugo; Philippe Heim; Jacqueline Jossen; Michael Scharl; Jonas Zeitz"@en ;
   dcterms:date "2026"^^xsd:gYear ;
   dcterms:identifier "doi:10.1016/j.clnesp.2025.102847"@en ;
+  cel:evidenceRole "Review"@en ;
   dcterms:source <raw/1-s2.0-S2405457725031602-main.pdf> ;
   dcterms:description "Scoping review of measured gluten cross-contamination in real-world foods, emphasizing that contamination above 20 ppm is not rare but clinically very high levels are uncommon."@en .
 
-kb:cross-contamination cel:associatedWith kb:gluten-free-diet ;
+kb:cross-contamination cel:complicates kb:gluten-free-diet ;
   dcterms:source src:paper-understanding-cross-contamination-in-a-gluten-free-diet .
 
-kb:cross-contamination cel:associatedWith kb:non-responsive-celiac ;
+kb:cross-contamination cel:complicates kb:non-responsive-celiac ;
   dcterms:source src:paper-understanding-cross-contamination-in-a-gluten-free-diet .
 
-kb:cross-contamination cel:associatedWith kb:oats ;
+kb:cross-contamination cel:complicates kb:oats ;
   dcterms:source src:paper-understanding-cross-contamination-in-a-gluten-free-diet .
 # --- END extractions/paper-understanding-cross-contamination-in-a-gluten-free-diet.ttl ---
+
+# --- BEGIN extractions/paper-upcoming-treatments-in-celiac-disease-from-luminal-enzymes-to-oral-immune-tolerance.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-upcoming-treatments-in-celiac-disease-from-luminal-enzymes-to-oral-immune-tolerance a dcterms:BibliographicResource ;
+  dcterms:title "Upcoming Treatments in Celiac Disease: From Luminal Enzymes to Oral Immune Tolerance"@en ;
+  dcterms:creator "Juha Taavela; Luca Elli; Gerd Bouma; Jason A. Tye-Din; Detlef Schuppan; Knut E. A. Lundin"@en ;
+  dcterms:date "2026"^^xsd:gYear ;
+  dcterms:identifier "raw:UEG2-14-e70222.pdf"@en ;
+  cel:evidenceRole "Review"@en ;
+  dcterms:source <raw/UEG2-14-e70222.pdf> ;
+  dcterms:description "Review of upcoming celiac treatments from luminal enzymes through immune-tolerance approaches, emphasizing adjunctive therapies rather than replacement of the gluten-free diet."@en .
+
+kb:glutenases cel:targets kb:gliadin, kb:prolamins ;
+  dcterms:source src:paper-upcoming-treatments-in-celiac-disease-from-luminal-enzymes-to-oral-immune-tolerance .
+
+kb:larazotide-acetate cel:targets kb:tight-junctions ;
+  dcterms:source src:paper-upcoming-treatments-in-celiac-disease-from-luminal-enzymes-to-oral-immune-tolerance .
+
+kb:zed1227 cel:targets kb:tissue-transglutaminase ;
+  dcterms:source src:paper-upcoming-treatments-in-celiac-disease-from-luminal-enzymes-to-oral-immune-tolerance .
+
+kb:tolerance-induction cel:attenuates kb:cd4-t-cells ;
+  dcterms:source src:paper-upcoming-treatments-in-celiac-disease-from-luminal-enzymes-to-oral-immune-tolerance .
+# --- END extractions/paper-upcoming-treatments-in-celiac-disease-from-luminal-enzymes-to-oral-immune-tolerance.ttl ---
+
+# --- BEGIN extractions/paper-vitamin-and-trace-elements-imbalance-are-very-common-in-adult-patients-with-newly-diagnosed-celiac-disease.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-vitamin-and-trace-elements-imbalance-are-very-common-in-adult-patients-with-newly-diagnosed-celiac-disease a dcterms:BibliographicResource ;
+  dcterms:title "Vitamin and trace elements imbalance are very common in adult patients with newly diagnosed Celiac disease"@en ;
+  dcterms:creator "Kailibinuer Nuermaimaiti; Ting Li; Na Li; Tian Shi; Weidong Liu; Paziliya Abulaiti"@en ;
+  dcterms:date "2025"^^xsd:gYear ;
+  dcterms:identifier "raw:s41598-025-12631-1.pdf"@en ;
+  cel:evidenceRole "Trial or Study"@en ;
+  dcterms:source <raw/s41598-025-12631-1.pdf> ;
+  dcterms:description "Observational study reporting frequent vitamin and trace-element imbalance in adults newly diagnosed with celiac disease."@en .
+
+kb:celiac-disease cel:hasComplication kb:micronutrient-deficiency ;
+  dcterms:source src:paper-vitamin-and-trace-elements-imbalance-are-very-common-in-adult-patients-with-newly-diagnosed-celiac-disease .
+
+kb:malabsorption cel:causes kb:vitamin-d-deficiency, kb:vitamin-b12-deficiency, kb:zinc-deficiency ;
+  dcterms:source src:paper-vitamin-and-trace-elements-imbalance-are-very-common-in-adult-patients-with-newly-diagnosed-celiac-disease .
+# --- END extractions/paper-vitamin-and-trace-elements-imbalance-are-very-common-in-adult-patients-with-newly-diagnosed-celiac-disease.ttl ---
 
 # --- BEGIN extractions/paper-what-is-new-in-the-management-of-celiac-disease.ttl ---
 @prefix dcterms: <http://purl.org/dc/terms/> .
@@ -1721,6 +2368,7 @@ src:paper-what-is-new-in-the-management-of-celiac-disease a dcterms:Bibliographi
   dcterms:creator "Mohamed G. Shiha; David S. Sanders"@en ;
   dcterms:date "2025"^^xsd:gYear ;
   dcterms:identifier "doi:10.1016/j.ejim.2025.01.028"@en ;
+  cel:evidenceRole "Review"@en ;
   dcterms:source <raw/PIIS095362052500038X.pdf> ;
   dcterms:description "Invited review on modern celiac disease management, including persistent symptoms, monitoring limits of serology, and multidisciplinary care."@en .
 
@@ -1786,15 +2434,16 @@ kb:celiac-disease cel:locatedIn kb:small-intestine ;
   dcterms:source src:wiki-core ;
   cel:diagnosedBy kb:serology, kb:endoscopy-biopsy, kb:marsh-classification ;
   cel:treatedBy kb:gluten-free-diet ;
-  cel:hasComplication kb:dermatitis-herpetiformis, kb:eatl, kb:osteoporosis, kb:iron-deficiency-anaemia, kb:gluten-ataxia ;
-  cel:hasSubtype kb:non-responsive-celiac, kb:refractory-celiac ;
+  cel:hasComplication kb:eatl, kb:osteoporosis, kb:iron-deficiency-anaemia ;
+  cel:hasManifestation kb:dermatitis-herpetiformis, kb:gluten-ataxia ;
+  cel:hasSubtype kb:non-responsive-celiac ;
   cel:associatedWith kb:hla-dq2-dq8 .
 
 kb:serology cel:usesBiomarker kb:ttg-iga ;
   dcterms:source src:wiki-core .
 
 
-kb:non-responsive-celiac cel:mimics kb:refractory-celiac ;
+kb:non-responsive-celiac cel:hasSubtype kb:refractory-celiac ;
   dcterms:source src:wiki-core .
 
 kb:sibo cel:mimics kb:celiac-disease ;
@@ -1815,3 +2464,135 @@ kb:tolerance-induction cel:targets kb:cd4-t-cells ;
 kb:il-15-inhibitors cel:targets kb:il-15 ;
   dcterms:source src:wiki-core .
 # --- END extractions/wiki-core.ttl ---
+
+# --- BEGIN extractions/wiki-diagnosis.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:wiki-diagnosis a dcterms:BibliographicResource ;
+  dcterms:title "Extraction from wiki/diagnosis.md"@en ;
+  dcterms:source <wiki/diagnosis.md> ;
+  dcterms:isPartOf src:wiki-core ;
+  dcterms:description "Page-level assertions for diagnosis, serology, biopsy, and differential logic."@en .
+
+kb:iga-deficiency cel:associatedWith kb:ttg-iga ;
+  dcterms:source src:wiki-diagnosis .
+
+kb:gluten-challenge cel:associatedWith kb:gluten-free-diet ;
+  dcterms:source src:wiki-diagnosis .
+
+kb:marsh-classification cel:associatedWith kb:intraepithelial-lymphocytes ;
+  dcterms:source src:wiki-diagnosis .
+
+kb:marsh-classification cel:associatedWith kb:crypt-hyperplasia ;
+  dcterms:source src:wiki-diagnosis .
+
+kb:marsh-classification cel:associatedWith kb:villous-atrophy ;
+  dcterms:source src:wiki-diagnosis .
+
+kb:hla-dq2-dq8 cel:associatedWith kb:celiac-disease ;
+  dcterms:source src:wiki-diagnosis .
+
+kb:ncgs cel:mimics kb:celiac-disease ;
+  dcterms:source src:wiki-diagnosis .
+
+kb:sibo cel:mimics kb:celiac-disease ;
+  dcterms:source src:wiki-diagnosis .
+
+kb:wheat-allergy cel:mimics kb:celiac-disease ;
+  dcterms:source src:wiki-diagnosis .
+# --- END extractions/wiki-diagnosis.ttl ---
+
+# --- BEGIN extractions/wiki-management.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:wiki-management a dcterms:BibliographicResource ;
+  dcterms:title "Extraction from wiki/management.md"@en ;
+  dcterms:source <wiki/management.md> ;
+  dcterms:isPartOf src:wiki-core ;
+  dcterms:description "Page-level assertions for treatment, monitoring, persistence, and complications."@en .
+
+kb:gluten-free-diet cel:associatedWith kb:oats ;
+  dcterms:source src:wiki-management .
+
+kb:gluten-free-diet cel:monitoredBy kb:ttg-iga ;
+  dcterms:source src:wiki-management .
+
+kb:celiac-disease cel:monitoredBy kb:ttg-iga ;
+  dcterms:source src:wiki-management .
+
+kb:celiac-disease cel:monitoredBy kb:osteoporosis ;
+  dcterms:source src:wiki-management .
+
+kb:non-responsive-celiac cel:associatedWith kb:sibo ;
+  dcterms:source src:wiki-management .
+
+kb:refractory-celiac cel:associatedWith kb:malabsorption ;
+  dcterms:source src:wiki-management .
+
+kb:refractory-celiac cel:associatedWith kb:villous-atrophy ;
+  dcterms:source src:wiki-management .
+
+kb:refractory-celiac cel:hasComplication kb:eatl ;
+  dcterms:source src:wiki-management .
+# --- END extractions/wiki-management.ttl ---
+
+# --- BEGIN extractions/wiki-mechanism.ttl ---
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:wiki-mechanism a dcterms:BibliographicResource ;
+  dcterms:title "Extraction from wiki/mechanism.md"@en ;
+  dcterms:source <wiki/mechanism.md> ;
+  dcterms:isPartOf src:wiki-core ;
+  dcterms:description "Page-level assertions for the pathogenesis and lesion-development pathway."@en .
+
+kb:prolamins cel:associatedWith kb:gliadin ;
+  dcterms:source src:wiki-mechanism .
+
+kb:prolamins cel:triggers kb:intestinal-permeability ;
+  dcterms:source src:wiki-mechanism .
+
+kb:gliadin cel:triggers kb:zonulin ;
+  dcterms:source src:wiki-mechanism .
+
+kb:zonulin cel:causes kb:intestinal-permeability ;
+  dcterms:source src:wiki-mechanism .
+
+kb:tissue-transglutaminase cel:modifies kb:gliadin ;
+  dcterms:source src:wiki-mechanism .
+
+kb:deamidation cel:bindsTo kb:hla-dq2-dq8 ;
+  dcterms:source src:wiki-mechanism .
+
+kb:antigen-presentation cel:activates kb:cd4-t-cells ;
+  dcterms:source src:wiki-mechanism .
+
+kb:hla-dq2-dq8 cel:bindsTo kb:gliadin ;
+  dcterms:source src:wiki-mechanism .
+
+kb:cd4-t-cells cel:activates kb:cytokines ;
+  dcterms:source src:wiki-mechanism .
+
+kb:il-15 cel:activates kb:intraepithelial-lymphocytes ;
+  dcterms:source src:wiki-mechanism .
+
+kb:cytokines cel:causes kb:villous-atrophy ;
+  dcterms:source src:wiki-mechanism .
+
+kb:il-15 cel:causes kb:crypt-hyperplasia ;
+  dcterms:source src:wiki-mechanism .
+
+kb:villous-atrophy cel:causes kb:malabsorption ;
+  dcterms:source src:wiki-mechanism .
+
+kb:malabsorption cel:hasComplication kb:osteoporosis ;
+  dcterms:source src:wiki-mechanism .
+# --- END extractions/wiki-mechanism.ttl ---

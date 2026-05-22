@@ -1,0 +1,26 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-classification-and-management-of-refractory-celiac-disease a dcterms:BibliographicResource ;
+  dcterms:title "Classification and Management of Refractory Celiac Disease"@en ;
+  dcterms:creator "Alberto Rubio-Tapia; Joseph A. Murray"@en ;
+  dcterms:date "2010"^^xsd:gYear ;
+  dcterms:identifier "doi:10.1136/gut.2009.195131"@en ;
+  cel:evidenceRole "Review"@en ;
+  dcterms:source <raw/nihms176819.pdf> ;
+  dcterms:description "Review of refractory celiac disease classification and management, including type 1/type 2 distinction, abnormal intraepithelial lymphocytes, lymphoma risk, and treatment escalation."@en .
+
+kb:non-responsive-celiac cel:hasSubtype kb:refractory-celiac ;
+  dcterms:source src:paper-classification-and-management-of-refractory-celiac-disease .
+
+kb:refractory-celiac cel:hasComplication kb:eatl ;
+  dcterms:source src:paper-classification-and-management-of-refractory-celiac-disease .
+
+kb:refractory-celiac cel:treatedBy kb:budesonide, kb:azathioprine, kb:cladribine ;
+  dcterms:source src:paper-classification-and-management-of-refractory-celiac-disease .
+
+kb:refractory-celiac cel:relatedConcept kb:intraepithelial-lymphocytes ;
+  dcterms:source src:paper-classification-and-management-of-refractory-celiac-disease .

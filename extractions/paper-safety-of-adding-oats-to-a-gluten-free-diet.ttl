@@ -9,18 +9,15 @@ src:paper-safety-of-adding-oats-to-a-gluten-free-diet a dcterms:BibliographicRes
   dcterms:creator "María Inés Pinto-Sánchez; Natalia Causada-Calo; Premysl Bercik; Alexander C. Ford; Joseph A. Murray; David Armstrong; Carol Semrad; Sonia S. Kupfer; Armin Alaedini; Paul Moayyedi; Daniel A. Leffler; Elena F. Verdú; Peter Green"@en ;
   dcterms:date "2017"^^xsd:gYear ;
   dcterms:identifier "doi:10.1053/j.gastro.2017.04.009"@en ;
+  cel:evidenceRole "Review"@en ;
   dcterms:source <raw/PIIS0016508517354744.pdf> ;
   dcterms:description "Systematic review and meta-analysis concluding that pure/uncontaminated oats did not worsen symptoms, histology, IEL counts, or serology over 12 months, though evidence quality was low."@en .
 
-kb:oats cel:associatedWith kb:gluten-free-diet ;
+kb:oats cel:complicates kb:gluten-free-diet ;
   dcterms:source src:paper-safety-of-adding-oats-to-a-gluten-free-diet .
 
-kb:oats cel:associatedWith kb:prolamins ;
+kb:cross-contamination cel:complicates kb:oats ;
   dcterms:source src:paper-safety-of-adding-oats-to-a-gluten-free-diet .
 
-kb:oats cel:associatedWith kb:intraepithelial-lymphocytes ;
-  dcterms:source src:paper-safety-of-adding-oats-to-a-gluten-free-diet .
-
-
-kb:oats cel:attenuates kb:malabsorption ;
+kb:oats cel:hasComponent kb:prolamins ;
   dcterms:source src:paper-safety-of-adding-oats-to-a-gluten-free-diet .

@@ -15,7 +15,7 @@
 - `ontology/relation-vocabulary.ttl` — controlled predicates
 - `ontology/domain-ontology.ttl` — lightweight class scaffold
 - `extractions/wiki-core.ttl` — pilot extraction file from the current wiki
-- `extractions/mechanism.ttl`, `extractions/diagnosis.ttl`, `extractions/management.ttl` — page-level extraction scaffolds
+- `extractions/wiki-mechanism.ttl`, `extractions/wiki-diagnosis.ttl`, `extractions/wiki-management.ttl` — page-level extraction scaffolds
 - `extractions/TEMPLATE-paper.ttl` — template for paper-level extraction files
 
 ## Workflow Intent

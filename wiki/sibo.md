@@ -1,14 +1,14 @@
 # Small Intestinal Bacterial Overgrowth (SIBO)
 
-> Bacteria colonising the wrong part of the gut — causing symptoms that look exactly like active celiac disease, and often persisting alongside it.
+> Bacteria colonizing the wrong part of the gut — causing symptoms that look exactly like active celiac disease, and often persisting alongside it.
 
-The [[small-intestine|small intestine]] normally contains relatively few bacteria compared to the large intestine. Small intestinal bacterial overgrowth (SIBO) occurs when bacteria (usually colonic species) colonise the small intestine in abnormal numbers. The resulting fermentation of carbohydrates produces gas and organic acids, causing bloating, diarrhoea, and [[malabsorption]] — symptoms that are essentially indistinguishable from active celiac disease.
+The [[small-intestine|small intestine]] normally contains relatively few bacteria compared to the large intestine. Small intestinal bacterial overgrowth (SIBO) occurs when bacteria (usually colonic species) colonize the small intestine in abnormal numbers. The resulting fermentation of carbohydrates produces gas and organic acids, causing bloating, diarrhea, and [[malabsorption]] — symptoms that are essentially indistinguishable from active celiac disease.
 
 ## Connection to Celiac Disease
 
 SIBO and celiac disease have a bidirectional relationship:
 
-1. **SIBO as a consequence of celiac** — intestinal damage alters gut motility and immune defences, creating conditions favourable to bacterial overgrowth
+1. **SIBO as a consequence of celiac** — intestinal damage alters gut motility and immune defenses, creating conditions favorable to bacterial overgrowth
 2. **SIBO as a cause of NRCD** — SIBO is the most common identifiable cause (after unintentional gluten ingestion) of [[non-responsive-celiac|non-responsive celiac disease]]
 3. **SIBO persists independently** — treating celiac (via GFD) does not treat SIBO; it requires its own intervention
 
@@ -16,7 +16,7 @@ SIBO and celiac disease have a bidirectional relationship:
 
 Both SIBO and active celiac cause:
 - Bloating, gas, abdominal distension
-- Diarrhoea (sometimes alternating with constipation)
+- Diarrhea (sometimes alternating with constipation)
 - [[Malabsorption]] of fats, vitamins
 - Weight loss, fatigue
 

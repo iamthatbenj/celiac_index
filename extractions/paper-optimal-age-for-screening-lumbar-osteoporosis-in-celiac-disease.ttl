@@ -1,0 +1,14 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-optimal-age-for-screening-lumbar-osteoporosis-in-celiac-disease a dcterms:BibliographicResource ;
+  dcterms:title "Optimal age for screening lumbar osteoporosis in celiac disease"@en ;
+  dcterms:creator "Azita Ganji; Sara Samadi; Masoumeh Sadeghi; Nikta Baniasadi; Vahid Ghavami; Reza Ganji"@en ;
+  dcterms:date "2025"^^xsd:gYear ;
+  dcterms:identifier "raw:s41598-025-95438-4.pdf"@en ;
+  cel:evidenceRole "Trial or Study"@en ;
+  dcterms:source <raw/s41598-025-95438-4.pdf> ;
+  dcterms:description "Study on age and lumbar osteoporosis screening in celiac disease; parked as bone-health background pending deeper osteoporosis-page synthesis."@en .

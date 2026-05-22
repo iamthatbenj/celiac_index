@@ -1,8 +1,8 @@
 # Terminology and Classification
 
 ## Spelling
-- **Celiac** = Commonwealth English (UK, Australia, etc.)
-- **Celiac** = North American English
+- **Celiac** is the canonical spelling used throughout this knowledge base.
+- **Coeliac** is a Commonwealth spelling but should not be used in authored prose.
 
 ## Synonyms (historical / informal)
 - Celiac sprue
@@ -23,7 +23,7 @@
 |---|---|
 | **Asymptomatic / Silent** | No symptoms; often found via screening. Asymptomatic = silent (both valid terms) |
 | **Subclinical** | Signs only detectable via labs/endoscopy; no patient-perceived symptoms |
-| **Classical (overt)** | Malabsorption, diarrhoea, weight loss, failure to thrive — typically children |
+| **Classical (overt)** | Malabsorption, diarrhea, weight loss, failure to thrive — typically children |
 | **Non-classical (atypical)** | Extraintestinal symptoms predominate; no typical malabsorption — more common in adults |
 | **Symptomatic** | Any presentation with symptoms related to gluten, classical or non-classical |
 | **Potential celiac disease** | Positive serology + positive HLA genetics, but **no villous atrophy** on biopsy |

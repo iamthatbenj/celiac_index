@@ -38,6 +38,11 @@ app/         page-to-concept mapping
 Key supporting docs:
 - `REPO_STRUCTURE.md`
 - `WEB_UI_PLAN.md`
+- `docs/INGEST_WORKFLOW.md`
+- `docs/REINGEST_READINESS.md`
+- `docs/REINGEST_BATCHES.md`
+- `docs/CORPUS_REINGEST_SUMMARY.md`
+- `docs/WEB_STORY.md`
 - `graph/README.md`
 - `scripts/README.md`
 
@@ -66,6 +71,12 @@ This keeps the repo usable both as:
 - a structured graph-backed dataset
 
 ## Quickstart
+
+### Python tooling
+
+```bash
+python -m pip install -r requirements.txt
+```
 
 ### Rebuild the merged graph
 

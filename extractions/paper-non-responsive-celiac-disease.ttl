@@ -1,0 +1,29 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-non-responsive-celiac-disease a dcterms:BibliographicResource ;
+  dcterms:title "Non Responsive Celiac Disease"@en ;
+  dcterms:creator "BIDMC Celiac Center"@en ;
+  dcterms:date "2026"^^xsd:gYear ;
+  dcterms:identifier "raw:bidmc-non-responsive-celiac-disease.pdf"@en ;
+  cel:evidenceRole "Reputable Medical Resource"@en ;
+  dcterms:source <raw/bidmc-non-responsive-celiac-disease.pdf> ;
+  dcterms:description "BIDMC Celiac Center practical guidance on non-responsive celiac disease, emphasizing review of the original diagnosis, dietitian-led assessment for gluten exposure, serology limits, repeat biopsy when appropriate, common alternative explanations such as SIBO, and the narrower role of refractory celiac disease."@en .
+
+kb:non-responsive-celiac cel:hasDifferentialDiagnosis kb:sibo ;
+  dcterms:source src:paper-non-responsive-celiac-disease .
+
+kb:cross-contamination cel:causes kb:non-responsive-celiac ;
+  dcterms:source src:paper-non-responsive-celiac-disease .
+
+kb:non-responsive-celiac cel:diagnosedBy kb:serology, kb:endoscopy-biopsy ;
+  dcterms:source src:paper-non-responsive-celiac-disease .
+
+kb:non-responsive-celiac cel:hasSubtype kb:refractory-celiac ;
+  dcterms:source src:paper-non-responsive-celiac-disease .
+
+kb:refractory-celiac cel:hasComplication kb:eatl ;
+  dcterms:source src:paper-non-responsive-celiac-disease .

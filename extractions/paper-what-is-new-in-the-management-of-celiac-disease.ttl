@@ -9,6 +9,7 @@ src:paper-what-is-new-in-the-management-of-celiac-disease a dcterms:Bibliographi
   dcterms:creator "Mohamed G. Shiha; David S. Sanders"@en ;
   dcterms:date "2025"^^xsd:gYear ;
   dcterms:identifier "doi:10.1016/j.ejim.2025.01.028"@en ;
+  cel:evidenceRole "Review"@en ;
   dcterms:source <raw/PIIS095362052500038X.pdf> ;
   dcterms:description "Invited review on modern celiac disease management, including persistent symptoms, monitoring limits of serology, and multidisciplinary care."@en .
 

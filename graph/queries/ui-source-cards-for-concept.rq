@@ -5,7 +5,7 @@ PREFIX kb: <https://benjosefson.net/kb/celiac/>
 # UI-oriented: source cards for a concept page.
 # Change the VALUES concept.
 
-SELECT DISTINCT ?source ?sourceTitle ?identifier ?date ?description ?sourceClass
+SELECT DISTINCT ?source ?sourceTitle ?identifier ?date ?evidenceRole ?description ?sourceClass
 WHERE {
   VALUES ?concept { kb:latiglutenase }
 
@@ -24,6 +24,7 @@ WHERE {
   OPTIONAL { ?source dcterms:title ?sourceTitle . }
   OPTIONAL { ?source dcterms:identifier ?identifier . }
   OPTIONAL { ?source dcterms:date ?date . }
+  OPTIONAL { ?source cel:evidenceRole ?evidenceRole . }
   OPTIONAL { ?source dcterms:description ?description . }
   OPTIONAL { ?source a ?sourceClass . FILTER(?sourceClass IN (cel:PaperExtraction, cel:WikiExtraction)) }
 }

@@ -86,3 +86,4 @@ Current synthesis incorporates:
 - `raw/nutrients-15-02048.pdf` (*Follow-Up of Celiac Disease in Adults: “When, What, Who, and Where”*, 2023), which emphasizes multidisciplinary care, practical follow-up endpoints, and 12–24 month review intervals for stable adult patients
 - `raw/PIIS095362052500038X.pdf` (*What is new in the management of celiac disease?*, 2025), which reinforces the importance of persistent-symptom reassessment and the limits of serology alone
 - `raw/nutrients-17-03530.pdf` (*High-Quality Nutritional and Medical Care in Celiac Disease Follow-Up*, 2025), which expands the picture to include psychosocial burden, metabolic risk, and structured preventive care
+- `raw/1-s2.0-S2589909025000139-main.pdf` (*The follow-up of patients with celiac disease*, 2025), which reinforces follow-up as a management layer combining diet adherence, symptoms, serology, mucosal recovery, nutrition, complications, and persistent-symptom review

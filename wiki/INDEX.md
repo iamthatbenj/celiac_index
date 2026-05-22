@@ -13,7 +13,7 @@
 |---|---|---|
 | [[overview]] | Definition, quick-reference card, key facts | autoimmune, gluten, small intestine, GFD |
 | [[terminology]] | Classification subtypes; spelling; related disorders | asymptomatic, NRCD, RCD, NCGS |
-| [[symptoms]] | GI and extraintestinal manifestations; deficiencies | diarrhoea, malabsorption, neuropathy, anaemia |
+| [[symptoms]] | GI and extraintestinal manifestations; deficiencies | diarrhea, malabsorption, neuropathy, anemia |
 | [[causes]] | Gluten proteins, HLA-DQ genetics, environmental triggers | gliadin, HLA-DQ2, HLA-DQ8, prolamins |
 | [[mechanism]] | Immune pathway from gluten ingestion to villous atrophy | tTG, deamidation, T cells, Marsh classification |
 | [[diagnosis]] | Blood tests, endoscopy, Marsh grading, differential dx | TTG IgA, biopsy, ESPGHAN guidelines |
@@ -99,7 +99,7 @@
 | [[celiac-hepatitis]] | Mildly elevated liver enzymes; resolves on GFD |
 | [[peripheral-neuropathy-celiac]] | Nerve damage from deficiency + autoimmunity |
 | [[gluten-ataxia]] | Cerebellar autoimmune damage from anti-TG6 antibodies |
-| [[iron-deficiency-anaemia]] | Most common extraintestinal presentation; frequently the only clue |
+| [[iron-deficiency-anaemia|iron-deficiency anemia]] | Most common extraintestinal presentation; frequently the only clue |
 
 ### Related Conditions
 | Page | Core Idea |

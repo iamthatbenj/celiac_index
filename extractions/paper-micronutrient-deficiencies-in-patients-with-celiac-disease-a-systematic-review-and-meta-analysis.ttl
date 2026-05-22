@@ -1,0 +1,20 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-micronutrient-deficiencies-in-patients-with-celiac-disease-a-systematic-review-and-meta-analysis a dcterms:BibliographicResource ;
+  dcterms:title "Micronutrient deficiencies in patients with celiac disease: A systematic review and meta-analysis"@en ;
+  dcterms:creator "Saad Lamjadli; Ider Oujamaa; Ikram Souli; Fatima ezzohra Eddehbi; Nadia Lakhouaja; Bouchra M'raouni; Abdelmouine Salami; Morad Guennouni; Moulay Yassine Belghali; Raja Hazime; Brahim Admou"@en ;
+  dcterms:date "2025"^^xsd:gYear ;
+  dcterms:identifier "doi:10.1177/03946320241313426"@en ;
+  cel:evidenceRole "Review"@en ;
+  dcterms:source <raw/10.1177_03946320241313426.pdf> ;
+  dcterms:description "Systematic review and meta-analysis of micronutrient deficiencies in celiac disease, reporting lower iron, ferritin, folate, vitamin D, and zinc levels compared with controls."@en .
+
+kb:celiac-disease cel:hasComplication kb:micronutrient-deficiency ;
+  dcterms:source src:paper-micronutrient-deficiencies-in-patients-with-celiac-disease-a-systematic-review-and-meta-analysis .
+
+kb:malabsorption cel:causes kb:micronutrient-deficiency, kb:folate-deficiency, kb:vitamin-d-deficiency, kb:zinc-deficiency ;
+  dcterms:source src:paper-micronutrient-deficiencies-in-patients-with-celiac-disease-a-systematic-review-and-meta-analysis .

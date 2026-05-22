@@ -1,0 +1,29 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-diagnosis-and-management-of-celiac-disease-guidelines-from-the-american-college-of-gastroenterology a dcterms:BibliographicResource ;
+  dcterms:title "Diagnosis and Management of Celiac Disease: Guidelines From the American College of Gastroenterology"@en ;
+  dcterms:creator "American Family Physician editors"@en ;
+  dcterms:date "2024"^^xsd:gYear ;
+  dcterms:identifier "url:https://www.aafp.org/pubs/afp/issues/2024/0100/practice-guidelines-celiac-disease.html"@en ;
+  cel:evidenceRole "Reputable Medical Resource"@en ;
+  dcterms:source <raw/practice-guidelines-celiac-disease.pdf> ;
+  dcterms:description "Concise practice-guideline summary of the ACG diagnosis and management guideline, emphasizing serology, total IgA, biopsy when suspicion remains high, HLA exclusion when already gluten-free, gluten-free diet treatment, and follow-up."@en .
+
+kb:celiac-disease cel:diagnosedBy kb:serology, kb:endoscopy-biopsy ;
+  dcterms:source src:paper-diagnosis-and-management-of-celiac-disease-guidelines-from-the-american-college-of-gastroenterology .
+
+kb:serology cel:usesBiomarker kb:ttg-iga ;
+  dcterms:source src:paper-diagnosis-and-management-of-celiac-disease-guidelines-from-the-american-college-of-gastroenterology .
+
+kb:celiac-disease cel:diagnosedBy kb:hla-dq2-dq8 ;
+  dcterms:source src:paper-diagnosis-and-management-of-celiac-disease-guidelines-from-the-american-college-of-gastroenterology .
+
+kb:celiac-disease cel:treatedBy kb:gluten-free-diet ;
+  dcterms:source src:paper-diagnosis-and-management-of-celiac-disease-guidelines-from-the-american-college-of-gastroenterology .
+
+kb:celiac-disease cel:monitoredBy kb:serology, kb:endoscopy-biopsy ;
+  dcterms:source src:paper-diagnosis-and-management-of-celiac-disease-guidelines-from-the-american-college-of-gastroenterology .

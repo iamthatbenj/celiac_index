@@ -6,13 +6,14 @@ PREFIX src: <https://benjosefson.net/source/celiac/>
 # UI-oriented: source detail page with source metadata and extracted assertions.
 # Change the VALUES source.
 
-SELECT DISTINCT ?sourceTitle ?identifier ?date ?description ?subject ?subjectLabel ?predicate ?object ?objectLabel
+SELECT DISTINCT ?sourceTitle ?identifier ?date ?evidenceRole ?description ?subject ?subjectLabel ?predicate ?object ?objectLabel
 WHERE {
   VALUES ?source { src:paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury }
 
   OPTIONAL { ?source dcterms:title ?sourceTitle . }
   OPTIONAL { ?source dcterms:identifier ?identifier . }
   OPTIONAL { ?source dcterms:date ?date . }
+  OPTIONAL { ?source cel:evidenceRole ?evidenceRole . }
   OPTIONAL { ?source dcterms:description ?description . }
 
   OPTIONAL {

@@ -62,6 +62,7 @@ The first is a review-level treatment landscape source; the second is a primary 
 This page also now draws on:
 - `raw/PIIS0016508524004165.pdf` (*How Future Pharmacologic Therapies for Celiac Disease Will Complement the Gluten-Free Diet*, 2024), which reframes glutenases as practical contamination-buffer therapies rather than true diet replacements
 - `raw/biomedicines-14-00029-v2.pdf` (*Rethinking Celiac Disease Management: Treatment Approaches Beyond the Gluten-Free Diet*, 2026), which is useful for the later mixed-trial context around latiglutenase and the broader enzyme-class landscape
+- `raw/cogas-41-124.pdf` (*New therapies in celiac disease*, 2025), which updates the enzyme-therapy picture around latiglutenase and TAK-062/Kuma030 while keeping the adjunct-to-GFD framing
 
 ## Referenced In
 [[research]] | [[research_plan]] | [[glossary]]

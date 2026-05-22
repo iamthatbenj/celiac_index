@@ -31,6 +31,10 @@ export default async function WikiPage({ params }: { params: Promise<{ slug: str
       >
         <div className="kicker">Wiki page</div>
         <h1 className="title">{summary.label}</h1>
+        <div className="card">
+          <div className="kicker">How to read this page</div>
+          <p>Start with the article narrative. Use the right sidebar to jump from prose into concept context, nearby graph relationships, and source provenance.</p>
+        </div>
         <MarkdownPage content={page.content} />
       </Layout>
     );

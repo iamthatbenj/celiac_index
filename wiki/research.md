@@ -78,6 +78,9 @@ Current synthesis now also incorporates:
 - `raw/1-s2.0-S1359644624002381-main.pdf` (*New developments in celiac disease treatments*, 2024), which is especially useful for small-molecule and barrier-regeneration framing across the treatment pipeline
 - `raw/biomedicines-14-00029-v2.pdf` (*Rethinking Celiac Disease Management: Treatment Approaches Beyond the Gluten-Free Diet*, 2026), which is especially useful for integrating therapies, microbiota-directed approaches, and translational platforms into a single beyond-GFD management picture
 - `raw/ijms-24-12800.pdf` (*Old and New Adjunctive Therapies in Celiac Disease and Refractory Celiac Disease: A Review*, 2023), which is especially useful for connecting the novel therapy pipeline back to the still-messy real treatment world of refractory celiac disease
+- `raw/cogas-41-124.pdf` (*New therapies in celiac disease*, 2025), which refreshes the advanced-therapy landscape around glutenases, TAK-062/Kuma030, larazotide, ZED1227, KAN-101, Nexvax2, and IL-15 targeting
+- `raw/UEG2-14-e70222.pdf` (*Upcoming Treatments in Celiac Disease: From Luminal Enzymes to Oral Immune Tolerance*, 2026), which provides an additional late-breaking overview of the pipeline from lumen-acting enzymes to tolerance approaches
+- `raw/1-s2.0-S2949752325000615-main.pdf` (*Prospects of clinical trials for novel therapeutic approaches in celiac disease*, 2025), parked as clinical-trial landscape background
 
 ## Backlinks
 [[overview]] | [[mechanism]] | [[management]] | [[diagnosis]]

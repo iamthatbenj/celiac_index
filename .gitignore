@@ -7,3 +7,6 @@ celiac_index/
 # Python
 __pycache__/
 *.pyc
+
+# TypeScript
+*.tsbuildinfo

@@ -1,0 +1,41 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-current-guidelines-for-the-management-of-celiac-disease-a-systematic-review-with-comparative-analysis a dcterms:BibliographicResource ;
+  dcterms:title "Current guidelines for the management of celiac disease: A systematic review with comparative analysis"@en ;
+  dcterms:creator "Alberto Raiteri; Alessandro Granito; Alice Giamperoli; Teresa Catenaro; Giulia Negrini; Francesco Tovoli"@en ;
+  dcterms:date "2022"^^xsd:gYear ;
+  dcterms:identifier "doi:10.3748/wjg.v28.i1.154"@en ;
+  cel:evidenceRole "Review"@en ;
+  dcterms:source <raw/WJG-28-154.pdf> ;
+  dcterms:description "Systematic review comparing major celiac disease guidelines, emphasizing diagnostic pathways, HLA testing, follow-up, gluten-free diet monitoring, oats, and areas of guideline divergence."@en .
+
+kb:celiac-disease cel:diagnosedBy kb:serology, kb:endoscopy-biopsy ;
+  dcterms:source src:paper-current-guidelines-for-the-management-of-celiac-disease-a-systematic-review-with-comparative-analysis .
+
+kb:serology cel:usesBiomarker kb:ttg-iga ;
+  dcterms:source src:paper-current-guidelines-for-the-management-of-celiac-disease-a-systematic-review-with-comparative-analysis .
+
+kb:diagnosis cel:diagnosedBy kb:hla-dq2-dq8 ;
+  dcterms:source src:paper-current-guidelines-for-the-management-of-celiac-disease-a-systematic-review-with-comparative-analysis .
+
+kb:celiac-disease cel:treatedBy kb:gluten-free-diet ;
+  dcterms:source src:paper-current-guidelines-for-the-management-of-celiac-disease-a-systematic-review-with-comparative-analysis .
+
+kb:celiac-disease cel:monitoredBy kb:serology, kb:endoscopy-biopsy ;
+  dcterms:source src:paper-current-guidelines-for-the-management-of-celiac-disease-a-systematic-review-with-comparative-analysis .
+
+kb:gluten-free-diet cel:attenuates kb:villous-atrophy ;
+  dcterms:source src:paper-current-guidelines-for-the-management-of-celiac-disease-a-systematic-review-with-comparative-analysis .
+
+kb:cross-contamination cel:complicates kb:gluten-free-diet ;
+  dcterms:source src:paper-current-guidelines-for-the-management-of-celiac-disease-a-systematic-review-with-comparative-analysis .
+
+kb:celiac-disease cel:hasComplication kb:osteoporosis ;
+  dcterms:source src:paper-current-guidelines-for-the-management-of-celiac-disease-a-systematic-review-with-comparative-analysis .
+
+kb:non-responsive-celiac cel:hasSubtype kb:refractory-celiac ;
+  dcterms:source src:paper-current-guidelines-for-the-management-of-celiac-disease-a-systematic-review-with-comparative-analysis .

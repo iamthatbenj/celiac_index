@@ -58,5 +58,8 @@ Oats are also where threshold thinking becomes concrete. Even if a patient is no
 Current synthesis incorporates:
 - `raw/PIIS0016508517354744.pdf` (*Safety of Adding Oats to a Gluten-Free Diet for Patients With Celiac Disease*, 2017)
 - `raw/1-s2.0-S2405457725031602-main.pdf` (*Understanding cross-contamination in a gluten-free diet: A scoping review*, 2026)
+- `raw/cjg21649.pdf` (*Consumption of pure oats by individuals with celiac disease*, 2007), a Canadian Celiac Association position statement that anchors the practical distinction between pure uncontaminated oats, limited intake, contamination controls, and monitoring for the minority who may react
+- `raw/nutrients-11-02345.pdf` (*The Pros and Cons of Using Oat in a Gluten-Free Diet for Celiac Patients*, 2019), which adds cultivar/immunoreactivity nuance to the contamination-vs-avenin distinction
+- `raw/WJG-21-11825.pdf` (*Role of oats in celiac disease*, 2015), parked as additional oats background
 
 This combination helps separate the biological oats question from the supply-chain contamination question.

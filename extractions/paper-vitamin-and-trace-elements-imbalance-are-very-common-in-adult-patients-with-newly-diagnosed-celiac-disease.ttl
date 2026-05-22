@@ -1,0 +1,20 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-vitamin-and-trace-elements-imbalance-are-very-common-in-adult-patients-with-newly-diagnosed-celiac-disease a dcterms:BibliographicResource ;
+  dcterms:title "Vitamin and trace elements imbalance are very common in adult patients with newly diagnosed Celiac disease"@en ;
+  dcterms:creator "Kailibinuer Nuermaimaiti; Ting Li; Na Li; Tian Shi; Weidong Liu; Paziliya Abulaiti"@en ;
+  dcterms:date "2025"^^xsd:gYear ;
+  dcterms:identifier "raw:s41598-025-12631-1.pdf"@en ;
+  cel:evidenceRole "Trial or Study"@en ;
+  dcterms:source <raw/s41598-025-12631-1.pdf> ;
+  dcterms:description "Observational study reporting frequent vitamin and trace-element imbalance in adults newly diagnosed with celiac disease."@en .
+
+kb:celiac-disease cel:hasComplication kb:micronutrient-deficiency ;
+  dcterms:source src:paper-vitamin-and-trace-elements-imbalance-are-very-common-in-adult-patients-with-newly-diagnosed-celiac-disease .
+
+kb:malabsorption cel:causes kb:vitamin-d-deficiency, kb:vitamin-b12-deficiency, kb:zinc-deficiency ;
+  dcterms:source src:paper-vitamin-and-trace-elements-imbalance-are-very-common-in-adult-patients-with-newly-diagnosed-celiac-disease .

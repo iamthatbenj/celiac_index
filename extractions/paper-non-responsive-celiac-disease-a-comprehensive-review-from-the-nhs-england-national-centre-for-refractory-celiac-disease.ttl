@@ -1,0 +1,26 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-non-responsive-celiac-disease-a-comprehensive-review-from-the-nhs-england-national-centre-for-refractory-celiac-disease a dcterms:BibliographicResource ;
+  dcterms:title "Non-Responsive Celiac Disease: A Comprehensive Review from the NHS England National Centre for Refractory Celiac Disease"@en ;
+  dcterms:creator "Hugo A. Penny; Elisabeth M. R. Baggus; Anupam Rej; John A. Snowden; David S. Sanders"@en ;
+  dcterms:date "2020"^^xsd:gYear ;
+  dcterms:identifier "doi:10.3390/nu12010216"@en ;
+  cel:evidenceRole "Review"@en ;
+  dcterms:source <raw/nutrients-12-00216.pdf> ;
+  dcterms:description "Comprehensive review of non-responsive celiac disease from a refractory celiac disease referral center, emphasizing diagnostic review, gluten exposure assessment, alternative causes, and refractory disease triage."@en .
+
+kb:non-responsive-celiac cel:diagnosedBy kb:serology, kb:endoscopy-biopsy ;
+  dcterms:source src:paper-non-responsive-celiac-disease-a-comprehensive-review-from-the-nhs-england-national-centre-for-refractory-celiac-disease .
+
+kb:cross-contamination cel:causes kb:non-responsive-celiac ;
+  dcterms:source src:paper-non-responsive-celiac-disease-a-comprehensive-review-from-the-nhs-england-national-centre-for-refractory-celiac-disease .
+
+kb:non-responsive-celiac cel:hasDifferentialDiagnosis kb:sibo ;
+  dcterms:source src:paper-non-responsive-celiac-disease-a-comprehensive-review-from-the-nhs-england-national-centre-for-refractory-celiac-disease .
+
+kb:non-responsive-celiac cel:hasSubtype kb:refractory-celiac ;
+  dcterms:source src:paper-non-responsive-celiac-disease-a-comprehensive-review-from-the-nhs-england-national-centre-for-refractory-celiac-disease .

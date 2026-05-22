@@ -1,0 +1,29 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-management-of-bone-health-in-patients-with-celiac-disease a dcterms:BibliographicResource ;
+  dcterms:title "Management of bone health in patients with celiac disease"@en ;
+  dcterms:creator "Donald Duerksen; Maria Ines Pinto-Sanchez; Alexandra Anca; Joyce Schnetzler; Shelley Case; Jenni Zelin; Adrianna Smallwood; Justine Turner; Elena Verdú; J. Decker Butzner; Mohsin Rashid"@en ;
+  dcterms:date "2018"^^xsd:gYear ;
+  dcterms:identifier "raw:0640433.pdf"@en ;
+  cel:evidenceRole "Guideline"@en ;
+  dcterms:source <raw/0640433.pdf> ;
+  dcterms:description "Practical clinician guide to bone-health assessment and monitoring in celiac disease, emphasizing BMD testing, vitamin D monitoring, calcium/vitamin D optimization, and gluten-free diet adherence."@en .
+
+kb:celiac-disease cel:hasComplication kb:osteoporosis ;
+  dcterms:source src:paper-management-of-bone-health-in-patients-with-celiac-disease .
+
+kb:osteoporosis cel:complicates kb:celiac-disease ;
+  dcterms:source src:paper-management-of-bone-health-in-patients-with-celiac-disease .
+
+kb:vitamin-d-deficiency cel:complicates kb:osteoporosis ;
+  dcterms:source src:paper-management-of-bone-health-in-patients-with-celiac-disease .
+
+kb:calcium-deficiency cel:complicates kb:osteoporosis ;
+  dcterms:source src:paper-management-of-bone-health-in-patients-with-celiac-disease .
+
+kb:follow-up cel:monitoredBy kb:endoscopy-biopsy ;
+  dcterms:source src:paper-management-of-bone-health-in-patients-with-celiac-disease .

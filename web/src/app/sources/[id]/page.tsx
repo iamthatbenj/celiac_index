@@ -11,7 +11,7 @@ export default async function SourcePage({ params }: { params: Promise<{ id: str
     <Layout
       aside={
         <>
-          <SourceCard title={source.title} identifier={source.identifier} description={source.description} />
+          <SourceCard title={source.title} identifier={source.identifier} evidenceRole={source.evidenceRole} date={source.date} description={source.description} />
           <div className="card">
             <div className="kicker">Linked concepts</div>
             <div className="list">
@@ -26,8 +26,13 @@ export default async function SourcePage({ params }: { params: Promise<{ id: str
       <div className="kicker">Source</div>
       <h1 className="title">{source.title}</h1>
       <div className="card">
+        <div className="kicker">How this source fits</div>
+        <p>Source pages show provenance for extracted graph assertions. Evidence Role describes the source type and learning function; it is not a confidence score or treatment recommendation.</p>
+      </div>
+      <div className="card">
         <div className="kicker">Citation details</div>
         {source.date ? <p className="muted">Year: {source.date}</p> : null}
+        {source.evidenceRole ? <p className="muted">Evidence Role: {source.evidenceRole}</p> : null}
         <p className="muted">Identifier: {source.identifier}</p>
         {source.description ? <p>{source.description}</p> : null}
       </div>

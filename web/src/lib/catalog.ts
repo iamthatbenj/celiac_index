@@ -6,8 +6,17 @@ import { humanizeTerm } from "@/lib/sparql";
 const ROOT = path.resolve(process.cwd(), "..");
 const WIKI_DIR = path.join(ROOT, "wiki");
 const EXTRACTIONS_DIR = path.join(ROOT, "extractions");
+const SKOS_LEXICON = path.join(WIKI_DIR, "skos-lexicon.ttl");
 
 type PageConceptMap = Record<string, { primaryConcepts?: string[]; secondaryConcepts?: string[] }>;
+
+type SkosConcept = {
+  slug: string;
+  iri: string;
+  prefLabel: string;
+  altLabels: string[];
+  definition?: string;
+};
 
 export type SearchResult = {
   type: "page" | "concept" | "source";
@@ -44,11 +53,33 @@ export async function listExtractionSources() {
       const title = content.match(/dcterms:title\s+"([^"]+)"@en/)?.[1] ?? humanizeTerm(id.replace(/^paper-/, ""));
       const description = content.match(/dcterms:description\s+"([^"]+)"@en/)?.[1] ?? "";
       const date = content.match(/dcterms:date\s+"([^"]+)"/)?.[1] ?? "";
+      const evidenceRole = content.match(/cel:evidenceRole\s+"([^"]+)"@en/)?.[1] ?? "";
       const stat = await fs.stat(path.join(EXTRACTIONS_DIR, file));
-      return { id, title, description, date, updatedAt: stat.mtimeMs };
+      return { id, title, description, date, evidenceRole, updatedAt: stat.mtimeMs };
     })
   );
   return sources.sort((a, b) => b.updatedAt - a.updatedAt);
+}
+
+function literalValues(block: string, predicate: string) {
+  const escaped = predicate.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const match = block.match(new RegExp(`${escaped}\\s+([^.;]+(?:,[^.;]+)*)[.;]`));
+  if (!match) return [];
+  return Array.from(match[1].matchAll(/"([^"]+)"@en/g)).map((m) => m[1]);
+}
+
+export async function listSkosConcepts(): Promise<SkosConcept[]> {
+  const content = await fs.readFile(SKOS_LEXICON, "utf8");
+  const concepts: SkosConcept[] = [];
+  for (const block of content.split(/\n(?=kb:[A-Za-z0-9-]+\s+a\s+skos:Concept\s*;)/g)) {
+    const slug = block.match(/^kb:([A-Za-z0-9-]+)\s+a\s+skos:Concept\s*;/)?.[1];
+    if (!slug) continue;
+    const prefLabel = literalValues(block, "skos:prefLabel")[0] ?? humanizeTerm(slug);
+    const altLabels = literalValues(block, "skos:altLabel");
+    const definition = literalValues(block, "skos:definition")[0];
+    concepts.push({ slug, iri: `kb:${slug}`, prefLabel, altLabels, definition });
+  }
+  return concepts;
 }
 
 export async function getHomeStats() {
@@ -66,12 +97,25 @@ export async function getHomeStats() {
   };
 }
 
+function scoreConcept(concept: SkosConcept, q: string, pages: Awaited<ReturnType<typeof listWikiPages>>) {
+  const pref = concept.prefLabel.toLowerCase();
+  const aliases = concept.altLabels.map((label) => label.toLowerCase());
+  const titleMatch = pages.find((page) => page.slug === concept.slug);
+  if (pref === q) return { score: 100, meta: "Exact primary label" };
+  if (pref.includes(q)) return { score: 90, meta: "Primary label" };
+  if (aliases.some((alias) => alias === q)) return { score: 80, meta: "Exact search alias" };
+  if (aliases.some((alias) => alias.includes(q))) return { score: 70, meta: "Search alias" };
+  if (titleMatch?.title.toLowerCase().includes(q)) return { score: 60, meta: "Page title" };
+  if (concept.definition?.toLowerCase().includes(q)) return { score: 50, meta: "Definition" };
+  if (concept.slug.includes(q)) return { score: 40, meta: "Identifier" };
+  return { score: 0, meta: "" };
+}
+
 export async function searchCatalog(query: string) {
   const q = query.trim().toLowerCase();
   if (!q) return [] as SearchResult[];
 
-  const [pages, sources] = await Promise.all([listWikiPages(), listExtractionSources()]);
-  const conceptMap = map as PageConceptMap;
+  const [pages, sources, concepts] = await Promise.all([listWikiPages(), listExtractionSources(), listSkosConcepts()]);
 
   const pageResults: SearchResult[] = pages
     .filter((page) => [page.slug, page.title, page.snippet].filter(Boolean).some((v) => v!.toLowerCase().includes(q)))
@@ -85,21 +129,19 @@ export async function searchCatalog(query: string) {
       meta: page.slug,
     }));
 
-  const conceptResults: SearchResult[] = Object.entries(conceptMap)
-    .flatMap(([pageSlug, entry]) => [...(entry.primaryConcepts ?? []), ...(entry.secondaryConcepts ?? [])].map((concept) => ({ pageSlug, concept })))
-    .filter(({ concept }) => concept.toLowerCase().includes(q) || humanizeTerm(concept).toLowerCase().includes(q))
+  const conceptResults: SearchResult[] = concepts
+    .map((concept) => ({ concept, ...scoreConcept(concept, q, pages) }))
+    .filter((item) => item.score > 0)
+    .sort((a, b) => b.score - a.score || a.concept.prefLabel.localeCompare(b.concept.prefLabel))
     .slice(0, 8)
-    .map(({ pageSlug, concept }) => {
-      const slug = concept.replace(/^kb:/, "");
-      return {
-        type: "concept" as const,
-        slug,
-        href: `/concepts/${slug}`,
-        title: humanizeTerm(slug),
-        snippet: `Primary page: ${pageSlug}`,
-        meta: concept,
-      };
-    });
+    .map(({ concept, meta }) => ({
+      type: "concept" as const,
+      slug: concept.slug,
+      href: `/concepts/${concept.slug}`,
+      title: concept.prefLabel,
+      snippet: concept.definition,
+      meta: `${meta} • ${concept.iri}`,
+    }));
 
   const sourceResults: SearchResult[] = sources
     .filter((source) => [source.id, source.title, source.description].some((v) => v.toLowerCase().includes(q)))
@@ -110,8 +152,8 @@ export async function searchCatalog(query: string) {
       href: `/sources/${source.id}`,
       title: source.title,
       snippet: source.description,
-      meta: source.date || source.id,
+      meta: [source.evidenceRole, source.date || source.id].filter(Boolean).join(" • "),
     }));
 
-  return [...pageResults, ...conceptResults, ...sourceResults].slice(0, 18);
+  return [...conceptResults, ...pageResults, ...sourceResults].slice(0, 18);
 }

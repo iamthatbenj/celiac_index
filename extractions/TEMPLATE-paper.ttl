@@ -9,6 +9,7 @@ src:paper-REPLACE_ME a dcterms:BibliographicResource ;
   dcterms:creator "REPLACE_ME"@en ;
   dcterms:date "REPLACE_ME"^^xsd:gYear ;
   dcterms:identifier "DOI_OR_PMID_OR_FILENAME"@en ;
+  cel:evidenceRole "Review"@en ;
   dcterms:source <raw/REPLACE_ME.pdf> ;
   dcterms:description "Paper-level extraction for celiac knowledge graph ingestion."@en .
 

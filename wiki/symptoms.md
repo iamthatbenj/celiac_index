@@ -8,7 +8,7 @@ Celiac disease can affect virtually every organ. Presentation falls into three b
 
 Most characteristic in young children, but can affect any age.
 
-- Chronic diarrhoea — pale, large-volume, foul-smelling
+- Chronic diarrhea — pale, large-volume, foul-smelling
 - Abdominal pain and cramping
 - Bloating and abdominal distension
 - Mouth ulcers
@@ -36,8 +36,8 @@ Celiac is a **systemic disorder** — these arise from [[malabsorption|malabsorp
 ### Nutritional Deficiencies
 | Nutrient | Consequence |
 |---|---|
-| Iron | Anaemia (most common extraintestinal presentation) |
-| Folate | Anaemia, neural tube risk |
+| Iron | Anemia (most common extraintestinal presentation) |
+| Folate | Anemia, neural tube risk |
 | Zinc | Reproductive disorders |
 | Vitamin D | Secondary hyperparathyroidism |
 | Vitamin B12 | Neurological symptoms |
@@ -64,10 +64,10 @@ Celiac is a **systemic disorder** — these arise from [[malabsorption|malabsorp
 
 ## Complications (Untreated)
 
-- Iron-deficiency anaemia
+- Iron-deficiency anemia
 - Osteoporosis
 - Infertility
-- Cancers (oropharynx, oesophagus, [[small-intestine|small intestine]] lymphoma)
+- Cancers (oropharynx, esophagus, [[small-intestine|small intestine]] lymphoma)
 - [[glossary#EATL (Enteropathy-associated T-cell lymphoma)|Enteropathy-associated T-cell lymphoma (EATL)]] — rare but serious
 
 ## Backlinks

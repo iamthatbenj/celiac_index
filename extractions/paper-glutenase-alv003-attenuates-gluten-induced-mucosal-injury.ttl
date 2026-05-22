@@ -9,6 +9,7 @@ src:paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury a dcterms:Bi
   dcterms:creator "Marja-Leena Lähdeaho; Katri Kaukinen; Kaija Laurila; Pekka Vuotikka; Olli-Pekka Koivurova; Tiina Kärjä-Lahdensuu; Annette Marcantonio; Daniel C. Adelman; Markku Mäki"@en ;
   dcterms:date "2014"^^xsd:gYear ;
   dcterms:identifier "doi:10.1053/j.gastro.2014.02.031"@en, "NCT00959114"@en, "NCT01255696"@en ;
+  cel:evidenceRole "Trial or Study"@en ;
   dcterms:source <raw/PIIS001650851400242X.pdf> ;
   dcterms:description "Phase 2 gluten-challenge trial showing that ALV003 attenuated gluten-induced mucosal injury but did not significantly change symptoms over 6 weeks."@en .
 

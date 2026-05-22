@@ -1,0 +1,26 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-upcoming-treatments-in-celiac-disease-from-luminal-enzymes-to-oral-immune-tolerance a dcterms:BibliographicResource ;
+  dcterms:title "Upcoming Treatments in Celiac Disease: From Luminal Enzymes to Oral Immune Tolerance"@en ;
+  dcterms:creator "Juha Taavela; Luca Elli; Gerd Bouma; Jason A. Tye-Din; Detlef Schuppan; Knut E. A. Lundin"@en ;
+  dcterms:date "2026"^^xsd:gYear ;
+  dcterms:identifier "raw:UEG2-14-e70222.pdf"@en ;
+  cel:evidenceRole "Review"@en ;
+  dcterms:source <raw/UEG2-14-e70222.pdf> ;
+  dcterms:description "Review of upcoming celiac treatments from luminal enzymes through immune-tolerance approaches, emphasizing adjunctive therapies rather than replacement of the gluten-free diet."@en .
+
+kb:glutenases cel:targets kb:gliadin, kb:prolamins ;
+  dcterms:source src:paper-upcoming-treatments-in-celiac-disease-from-luminal-enzymes-to-oral-immune-tolerance .
+
+kb:larazotide-acetate cel:targets kb:tight-junctions ;
+  dcterms:source src:paper-upcoming-treatments-in-celiac-disease-from-luminal-enzymes-to-oral-immune-tolerance .
+
+kb:zed1227 cel:targets kb:tissue-transglutaminase ;
+  dcterms:source src:paper-upcoming-treatments-in-celiac-disease-from-luminal-enzymes-to-oral-immune-tolerance .
+
+kb:tolerance-induction cel:attenuates kb:cd4-t-cells ;
+  dcterms:source src:paper-upcoming-treatments-in-celiac-disease-from-luminal-enzymes-to-oral-immune-tolerance .

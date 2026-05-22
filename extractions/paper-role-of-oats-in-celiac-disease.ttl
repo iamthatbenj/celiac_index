@@ -1,0 +1,14 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-role-of-oats-in-celiac-disease a dcterms:BibliographicResource ;
+  dcterms:title "Role of oats in celiac disease"@en ;
+  dcterms:creator "Isabel Comino; María de Lourdes Moreno; Carolina Sousa"@en ;
+  dcterms:date "2015"^^xsd:gYear ;
+  dcterms:identifier "doi:10.3748/wjg.v21.i41.11825"@en ;
+  cel:evidenceRole "Review"@en ;
+  dcterms:source <raw/WJG-21-11825.pdf> ;
+  dcterms:description "Review on oats in celiac disease, emphasizing nutritional value, cultivar-dependent immunoreactivity, and contamination; parked as background alongside integrated oats position and meta-analysis sources."@en .

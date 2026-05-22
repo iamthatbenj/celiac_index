@@ -172,6 +172,20 @@ cel:mimics a rdf:Property, owl:ObjectProperty ;
   rdfs:domain skos:Concept ;
   rdfs:range skos:Concept .
 
+cel:hasDifferentialDiagnosis a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "has differential diagnosis"@en ;
+  rdfs:comment "Links a condition, symptom pattern, or diagnostic situation to an alternative condition considered as an explanation."@en ;
+  rdfs:subPropertyOf cel:associatedWith ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
+cel:hasManifestation a rdf:Property, owl:ObjectProperty ;
+  rdfs:label "has manifestation"@en ;
+  rdfs:comment "Links a condition to a clinical or biological way it can present or appear."@en ;
+  rdfs:subPropertyOf cel:relatedConcept ;
+  rdfs:domain skos:Concept ;
+  rdfs:range skos:Concept .
+
 # -----------------------------------------------------------------------------
 # Normalization guidance (comment only; not machine-enforced)
 # -----------------------------------------------------------------------------

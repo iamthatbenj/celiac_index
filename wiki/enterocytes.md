@@ -16,7 +16,7 @@ In celiac disease, enterocytes are on the front line of damage:
 1. [[Gliadin]] peptides that cross the [[tight-junctions|epithelial barrier]] are processed by enterocytes and handed to immune cells below
 2. [[Tissue-transglutaminase]] (tTG), expressed on enterocyte surfaces, modifies [[gliadin|gliadin]] peptides into more immunogenic forms
 3. As the immune attack escalates, enterocytes are destroyed faster than the crypts can replace them — leading to [[villous-atrophy]]
-4. Surviving enterocytes are dysfunctional — their brush border enzymes (including lactase) are depleted, causing secondary [[lactose intolerance]]
+4. Surviving enterocytes are dysfunctional — their brush border enzymes (including lactase) are depleted, causing secondary lactose intolerance
 
 The [[marsh-classification]] counts [[intraepithelial-lymphocytes]] per 100 enterocytes as a measure of immune infiltration severity.
 

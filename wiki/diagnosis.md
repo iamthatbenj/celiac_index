@@ -112,5 +112,13 @@ Conditions that can mimic celiac disease histologically or serologically:
 - Dental enamel defects
 - Down syndrome, Turner syndrome
 
+## Source Basis
+Current synthesis incorporates guideline and guideline-summary sources including:
+- `raw/american_college_of_gastroenterology_guidelines.17.pdf` (*American College of Gastroenterology Guidelines Update: Diagnosis and Management of Celiac Disease*, 2023)
+- `raw/practice-guidelines-celiac-disease.pdf` (*Diagnosis and Management of Celiac Disease: Guidelines From the American College of Gastroenterology*, 2024)
+- `raw/WJG-28-154.pdf` (*Current guidelines for the management of celiac disease*, 2022)
+
+These sources support the diagnostic sequence of serology while eating gluten, total IgA assessment, biopsy confirmation in most cases, selective pediatric non-biopsy pathways, and HLA testing mainly as an exclusion tool when results conflict or gluten has already been removed.
+
 ## Backlinks
 [[overview]] | [[terminology]] | [[mechanism]] | [[symptoms]] | [[management]]

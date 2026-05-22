@@ -50,7 +50,9 @@ Larazotide is still not approved for celiac disease. Research interest continues
 [[zonulin]] | [[tight-junctions]] | [[gliadin]] | [[glutenases]] | [[il-15-inhibitors]] | [[tolerance-induction]] | [[non-responsive-celiac]]
 
 ## Source Basis
-This page also draws on `raw/biomedicines-14-00029-v2.pdf` (*Rethinking Celiac Disease Management: Treatment Approaches Beyond the Gluten-Free Diet*, 2026), especially for the recurring low-dose signal pattern, mixed barrier-readout results, and later-stage status framing.
+This page draws on:
+- `raw/biomedicines-14-00029-v2.pdf` (*Rethinking Celiac Disease Management: Treatment Approaches Beyond the Gluten-Free Diet*, 2026), especially for the recurring low-dose signal pattern, mixed barrier-readout results, and later-stage status framing
+- `raw/cogas-41-124.pdf` (*New therapies in celiac disease*, 2025), which refreshes the larazotide mechanism, symptom-signal, and phase-3-readiness framing inside the broader non-dietary therapy landscape
 
 ## Referenced In
 [[research]] | [[research_plan]] | [[mechanism]] | [[glossary]]

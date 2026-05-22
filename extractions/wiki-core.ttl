@@ -40,15 +40,16 @@ kb:celiac-disease cel:locatedIn kb:small-intestine ;
   dcterms:source src:wiki-core ;
   cel:diagnosedBy kb:serology, kb:endoscopy-biopsy, kb:marsh-classification ;
   cel:treatedBy kb:gluten-free-diet ;
-  cel:hasComplication kb:dermatitis-herpetiformis, kb:eatl, kb:osteoporosis, kb:iron-deficiency-anaemia, kb:gluten-ataxia ;
-  cel:hasSubtype kb:non-responsive-celiac, kb:refractory-celiac ;
+  cel:hasComplication kb:eatl, kb:osteoporosis, kb:iron-deficiency-anaemia ;
+  cel:hasManifestation kb:dermatitis-herpetiformis, kb:gluten-ataxia ;
+  cel:hasSubtype kb:non-responsive-celiac ;
   cel:associatedWith kb:hla-dq2-dq8 .
 
 kb:serology cel:usesBiomarker kb:ttg-iga ;
   dcterms:source src:wiki-core .
 
 
-kb:non-responsive-celiac cel:mimics kb:refractory-celiac ;
+kb:non-responsive-celiac cel:hasSubtype kb:refractory-celiac ;
   dcterms:source src:wiki-core .
 
 kb:sibo cel:mimics kb:celiac-disease ;

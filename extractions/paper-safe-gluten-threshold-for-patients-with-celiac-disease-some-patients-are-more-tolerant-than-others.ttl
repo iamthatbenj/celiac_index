@@ -1,0 +1,14 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-safe-gluten-threshold-for-patients-with-celiac-disease-some-patients-are-more-tolerant-than-others a dcterms:BibliographicResource ;
+  dcterms:title "Safe gluten threshold for patients with celiac disease: some patients are more tolerant than others"@en ;
+  dcterms:creator "Pekka Collin; Markku Mäki; Katri Kaukinen"@en ;
+  dcterms:date "2023"^^xsd:gYear ;
+  dcterms:identifier "raw:PIIS0002916523274341.pdf"@en ;
+  cel:evidenceRole "Reputable Medical Resource"@en ;
+  dcterms:source <raw/PIIS0002916523274341.pdf> ;
+  dcterms:description "Letter discussing variability in gluten threshold tolerance; parked as contextual commentary alongside integrated gluten-threshold trial sources."@en .

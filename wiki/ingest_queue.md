@@ -29,18 +29,36 @@ This queue prioritizes papers that best support the current goal: building a str
 - stronger RCD treatment hierarchy
 
 ### Biggest remaining gaps
-- **guideline-level synthesis** across diagnosis, follow-up, preventive care, and NRCD/RCD workup
-- practical **long-term supplementation / maintenance** advice for patients doing reasonably well on GFD
+- **page-concept mapping cleanup** for unmapped wiki pages
+- remaining **`associatedWith` predicate audit** where stronger semantics are clear
+- two concept-only therapy wiki links (`nexvax2`, `kan-101`) that need either pages or redirected prose links
+- legacy **iron-deficiency anemia identifier** migration decision
 - tighter conversion of guideline recommendations into page-level management checklists
 - better comparative framing of where different guidelines agree vs differ
 
 ### Recommended next reset
-If/when ingestion resumes, the cleanest next block is:
-1. `raw/WJG-28-154.pdf`
-2. `raw/american_college_of_gastroenterology_guidelines.17.pdf`
-3. `raw/medicina-55-00337.pdf`
+The corpus re-ingest / rule-alignment pass is complete and summarized in `docs/CORPUS_REINGEST_SUMMARY.md`.
 
-That would amount to **Sprint G — guideline consolidation / long-term maintenance care**.
+The cleanest next block is **post-reingest cleanup and guideline synthesis**:
+- complete or explicitly triage page-concept mappings for currently unmapped wiki pages
+- continue replacing weak `cel:associatedWith` links with stronger directional predicates where semantics are clear
+- decide whether to migrate legacy iron-deficiency anemia identifiers
+- convert guideline and follow-up synthesis into clearer page-level management checklists
+- rebuild `graph/merged.ttl` and run terminology/build checks after each cleanup slice
+
+---
+
+## Opportunistic Source Triage
+
+Use this section for interesting sources encountered outside a structured Learning Question. Triage first; only extract or synthesize when the source is clearly worth promoting.
+
+### Template
+- **Title:** 
+- **Locator:** DOI / URL / raw filename
+- **Evidence Role:** Background Reference / Reputable Medical Resource / Review / Guideline / Trial or Study / Internal Synthesis
+- **Why it matters:** 
+- **Related concepts/pages:** 
+- **Intended action:** Park / Extract / Synthesize / Reject / Revisit
 
 ---
 

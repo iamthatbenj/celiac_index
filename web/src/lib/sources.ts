@@ -29,6 +29,7 @@ export async function getSourceDetail(id: string) {
     const identifiers = unique(rows.map((r) => getBinding(r, "identifier")).filter(Boolean) as string[]);
     const description = rows.map((r) => getBinding(r, "description")).find(Boolean) ?? "";
     const date = rows.map((r) => getBinding(r, "date")).find(Boolean) ?? "";
+    const evidenceRole = rows.map((r) => getBinding(r, "evidenceRole")).find(Boolean) ?? "";
     const assertions: SourceAssertion[] = rows
       .filter((r) => getBinding(r, "predicate") && getBinding(r, "object"))
       .map((r) => ({
@@ -55,6 +56,7 @@ export async function getSourceDetail(id: string) {
       identifier: identifiers.join(" | "),
       description,
       date,
+      evidenceRole,
       assertions,
       concepts: Array.from(concepts.values()).sort((a, b) => a.label.localeCompare(b.label)),
     };
@@ -65,6 +67,7 @@ export async function getSourceDetail(id: string) {
       identifier: "Fuseki not connected or no source detail found.",
       description: "Source detail unavailable.",
       date: "",
+      evidenceRole: "",
       assertions: [],
       concepts: [],
     };

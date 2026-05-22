@@ -21,7 +21,7 @@ kb:non-responsive-celiac cel:monitoredBy kb:ttg-iga ;
 kb:non-responsive-celiac cel:diagnosedBy kb:endoscopy-biopsy ;
   dcterms:source src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease .
 
-kb:non-responsive-celiac cel:mimics kb:refractory-celiac ;
+kb:non-responsive-celiac cel:hasSubtype kb:refractory-celiac ;
   dcterms:source src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease .
 
 kb:refractory-celiac cel:diagnosedBy kb:intraepithelial-lymphocytes ;

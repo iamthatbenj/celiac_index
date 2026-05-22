@@ -1,8 +1,8 @@
-# Iron-Deficiency Anaemia in Celiac Disease
+# Iron-Deficiency Anemia in Celiac Disease
 
 > The most common extraintestinal presentation of celiac — and frequently the only clue that something is wrong in adults.
 
-Iron-deficiency anaemia (IDA) is the most frequent extraintestinal manifestation of celiac disease. It results from impaired iron absorption due to [[villous-atrophy]] in the duodenum — the primary site of iron uptake. In many adults, IDA is the presenting symptom that triggers a celiac workup, often years before GI symptoms become prominent.
+Iron-deficiency anemia (IDA) is the most frequent extraintestinal manifestation of celiac disease. It results from impaired iron absorption due to [[villous-atrophy]] in the duodenum — the primary site of iron uptake. In many adults, IDA is the presenting symptom that triggers a celiac workup, often years before GI symptoms become prominent.
 
 ## Why the Duodenum Matters for Iron
 
@@ -18,7 +18,7 @@ Iron absorption is highly concentrated in the duodenum and upper jejunum. The sp
 
 ## Diagnostic Significance
 
-**Unexplained iron-deficiency anaemia** — particularly in pre-menopausal women where iron loss might be attributed to menstruation — is a NICE "recommended testing" indication for celiac disease. Adults with IDA that does not respond to iron supplementation should always be investigated for celiac, as iron supplementation will fail if ongoing [[malabsorption]] is not addressed.
+**Unexplained iron-deficiency anemia** — particularly in pre-menopausal women where iron loss might be attributed to menstruation — is a NICE "recommended testing" indication for celiac disease. Adults with IDA that does not respond to iron supplementation should always be investigated for celiac, as iron supplementation will fail if ongoing [[malabsorption]] is not addressed.
 
 ## Treatment
 

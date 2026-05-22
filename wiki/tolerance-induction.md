@@ -48,6 +48,7 @@ The intended outcome of successful tolerance induction is expansion of antigen-s
 Current synthesis also incorporates:
 - `raw/PIIS0016508524004165.pdf` (*How Future Pharmacologic Therapies for Celiac Disease Will Complement the Gluten-Free Diet*, 2024), especially for framing tolerance induction as the most ambitious but also the most biologically difficult strategy
 - `raw/biomedicines-14-00029-v2.pdf` (*Rethinking Celiac Disease Management: Treatment Approaches Beyond the Gluten-Free Diet*, 2026), especially for TAK-101, KAN-101, and the more mature post-Nexvax2 framing of tolerance research
+- `raw/cogas-41-124.pdf` (*New therapies in celiac disease*, 2025), especially for updated KAN-101, TAK-101, and Nexvax2 trial-status context
 
 ## Related Concepts
 [[cd4-t-cells]] | [[hla-dq2-dq8]] | [[gliadin]] | [[glutenases]] | [[larazotide-acetate]] | [[il-15-inhibitors]] | [[cytokines-celiac]]

@@ -1,0 +1,14 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-prospects-of-clinical-trials-for-novel-therapeutic-approaches-in-celiac-disease a dcterms:BibliographicResource ;
+  dcterms:title "Prospects of clinical trials for novel therapeutic approaches in celiac disease"@en ;
+  dcterms:creator "Anmar AL-Taie"@en ;
+  dcterms:date "2025"^^xsd:gYear ;
+  dcterms:identifier "raw:1-s2.0-S2949752325000615-main.pdf"@en ;
+  cel:evidenceRole "Review"@en ;
+  dcterms:source <raw/1-s2.0-S2949752325000615-main.pdf> ;
+  dcterms:description "Review of clinical-trial prospects for novel celiac disease therapies; parked as therapy-landscape background because Batch 3 already integrated stronger therapy review sources."@en .

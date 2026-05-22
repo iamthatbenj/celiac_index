@@ -1,0 +1,14 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+@prefix src: <https://benjosefson.net/source/celiac/> .
+
+src:paper-approach-to-patients-with-refractory-celiac-disease a dcterms:BibliographicResource ;
+  dcterms:title "Approach to patients with refractory celiac disease"@en ;
+  dcterms:creator "Ikram Nasr; Iman Nasr; Hannah Campling; Paul J. Ciclitira"@en ;
+  dcterms:date "2016"^^xsd:gYear ;
+  dcterms:identifier "raw:f1000research-5-9741.pdf"@en ;
+  cel:evidenceRole "Review"@en ;
+  dcterms:source <raw/f1000research-5-9741.pdf> ;
+  dcterms:description "Clinical review on approaching refractory celiac disease; parked as background because newer refractory and non-responsive celiac disease reviews are already integrated."@en .
