@@ -1,4 +1,5 @@
 import { Layout } from "@/components/Layout";
+import { sitePath } from "@/lib/sitePath";
 import { SearchBar } from "@/components/SearchBar";
 
 const sections = [
@@ -62,7 +63,7 @@ export default function FollowUpDashboardPage() {
         {sections.map((section) => (
           <div className="card" key={section.title}>
             <div className="kicker">Follow-up area</div>
-            <h3 className="title"><a href={section.href}>{section.title}</a></h3>
+            <h3 className="title"><a href={sitePath(section.href)}>{section.title}</a></h3>
             <ul>
               {section.points.map((point) => (
                 <li key={point}>{point}</li>

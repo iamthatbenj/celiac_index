@@ -2,6 +2,7 @@ import { Layout } from "@/components/Layout";
 import { SourceCard } from "@/components/SourceCard";
 import { AssertionList } from "@/components/AssertionList";
 import { getSourceDetail } from "@/lib/sources";
+import { sitePath } from "@/lib/sitePath";
 
 export default async function SourcePage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
@@ -16,7 +17,7 @@ export default async function SourcePage({ params }: { params: Promise<{ id: str
             <div className="kicker">Linked concepts</div>
             <div className="list">
               {source.concepts.length ? source.concepts.slice(0, 10).map((concept) => (
-                <a key={concept.slug} href={`/concepts/${concept.slug}`}>{concept.label}</a>
+                <a key={concept.slug} href={sitePath(`/concepts/${concept.slug}`)}>{concept.label}</a>
               )) : <div className="muted">No linked concepts found.</div>}
             </div>
           </div>
@@ -40,7 +41,7 @@ export default async function SourcePage({ params }: { params: Promise<{ id: str
         <div className="kicker">Linked concepts</div>
         <div className="tag-list">
           {source.concepts.length ? source.concepts.map((concept) => (
-            <a className="tag" key={concept.slug} href={`/concepts/${concept.slug}`}>{concept.label}</a>
+            <a className="tag" key={concept.slug} href={sitePath(`/concepts/${concept.slug}`)}>{concept.label}</a>
           )) : <div className="muted">No linked concepts found.</div>}
         </div>
       </div>

@@ -1,6 +1,7 @@
 import { Layout } from "@/components/Layout";
 import { SearchBar } from "@/components/SearchBar";
 import { searchCatalog } from "@/lib/catalog";
+import { sitePath } from "@/lib/sitePath";
 
 export default async function SearchPage({
   searchParams,
@@ -23,7 +24,7 @@ export default async function SearchPage({
               <div className="card" key={`${result.type}-${result.slug}`}>
                 <div className="kicker">{result.type}</div>
                 <h3 className="title">
-                  <a href={result.href}>{result.title}</a>
+                  <a href={sitePath(result.href)}>{result.title}</a>
                 </h3>
                 {result.meta ? <div className="muted">{result.meta}</div> : null}
                 {result.snippet ? <p>{result.snippet}</p> : null}

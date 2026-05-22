@@ -3,6 +3,7 @@ import { ConceptSidebar } from "@/components/ConceptSidebar";
 import { AssertionList } from "@/components/AssertionList";
 import { MiniGraph } from "@/components/MiniGraph";
 import { getConceptAssertions, getConceptContext, getConceptSources, getConceptSummary, getNeighborhoodEdges, getConceptTaxonomy } from "@/lib/concepts";
+import { sitePath } from "@/lib/sitePath";
 
 export default async function ConceptPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
@@ -38,7 +39,7 @@ export default async function ConceptPage({ params }: { params: Promise<{ slug: 
           <div className="kicker">Cluster contents</div>
           <div className="tag-list">
             {taxonomy.filter((item) => item.relation === "narrower").map((item) => (
-              <a className="tag" key={item.slug} href={`/concepts/${item.slug}`}>{item.label}</a>
+              <a className="tag" key={item.slug} href={sitePath(`/concepts/${item.slug}`)}>{item.label}</a>
             ))}
           </div>
         </div>

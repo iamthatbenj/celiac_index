@@ -1,6 +1,8 @@
+import { sitePath } from "@/lib/sitePath";
+
 export function SearchBar({ initialQuery = "" }: { initialQuery?: string }) {
   return (
-    <form action="/search" method="get" className="card">
+    <form action={sitePath("/search")} method="get" className="card">
       <div className="kicker">Search</div>
       <input
         name="q"

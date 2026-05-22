@@ -1,4 +1,5 @@
 import { groupByRelationship, normalizePredicate } from "@/lib/relationshipGroups";
+import { sitePath } from "@/lib/sitePath";
 
 type ContextRow = {
   section: string;
@@ -75,7 +76,7 @@ export function ConceptSidebar({
         <div className="list">
           {(sources ?? []).slice(0, 4).map((source) => (
             <div key={source.source}>
-              <a href={`/sources/${source.source}`}>{source.title}</a>
+              <a href={sitePath(`/sources/${source.source}`)}>{source.title}</a>
               {source.evidenceRole ? <div className="muted">{source.evidenceRole}</div> : null}
               {source.date ? <div className="muted">{source.date}</div> : null}
               {source.identifier ? <div className="muted">{source.identifier}</div> : null}

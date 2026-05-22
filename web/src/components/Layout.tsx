@@ -1,4 +1,5 @@
 import { ThemeToggle } from "@/components/ThemeToggle";
+import { sitePath } from "@/lib/sitePath";
 
 const navSections = [
   {
@@ -66,7 +67,7 @@ export function Layout({ children, aside }: { children: React.ReactNode; aside?:
               <div className="kicker" style={{ marginBottom: "0.5rem" }}>{section.title}</div>
               <div className="list">
                 {section.links.map((link) => (
-                  <a key={link.href} href={link.href}>{link.label}</a>
+                  <a key={link.href} href={sitePath(link.href)}>{link.label}</a>
                 ))}
               </div>
             </div>

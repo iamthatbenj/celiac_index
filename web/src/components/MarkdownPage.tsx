@@ -2,6 +2,7 @@ import React, { Children, isValidElement } from "react";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { MermaidBlock } from "@/components/MermaidBlock";
+import { sitePath } from "@/lib/sitePath";
 
 function slugifyAnchor(text: string) {
   return text
@@ -67,7 +68,7 @@ export function MarkdownPage({ content }: { content: string }) {
             if (!href) return <span>{children}</span>;
             const isInternal = href.startsWith("/") || href.startsWith("#");
             return isInternal ? (
-              <a href={href}>{children}</a>
+              <a href={sitePath(href)}>{children}</a>
             ) : (
               <a href={href} target="_blank" rel="noreferrer">
                 {children}

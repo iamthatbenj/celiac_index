@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { sitePath } from "@/lib/sitePath";
 
 type ConceptRef = { slug: string; label: string };
 type PageRef = { slug: string; title: string };
@@ -95,7 +96,7 @@ export function OntologyBrowser({
               <div className="ontology-panel">
                 <h3 className="title">{selectedConceptData.label}</h3>
                 {selectedConceptData.definition ? <p className="muted">{selectedConceptData.definition}</p> : null}
-                <a href={`/concepts/${selectedConceptData.slug}`}>Open concept page</a>
+                <a href={sitePath(`/concepts/${selectedConceptData.slug}`)}>Open concept page</a>
               </div>
 
               {selectedConceptData.broader.length ? (
@@ -133,7 +134,7 @@ export function OntologyBrowser({
                 <div className="kicker">Mapped pages</div>
                 <div className="list">
                   {selectedConceptData.pages.length ? selectedConceptData.pages.map((page) => (
-                    <a key={page.slug} href={`/pages/${page.slug}`}>{page.title}</a>
+                    <a key={page.slug} href={sitePath(`/pages/${page.slug}`)}>{page.title}</a>
                   )) : <div className="muted">No direct mapped pages yet.</div>}
                 </div>
               </div>

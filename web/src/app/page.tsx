@@ -3,6 +3,7 @@ import { SearchBar } from "@/components/SearchBar";
 import { SourceCard } from "@/components/SourceCard";
 import { getHomeClusters } from "@/lib/concepts";
 import { getHomeStats, listExtractionSources } from "@/lib/catalog";
+import { sitePath } from "@/lib/sitePath";
 
 const learningJourneys = [
   {
@@ -110,7 +111,7 @@ export default async function HomePage() {
             <p>{journey.description}</p>
             <div className="tag-list">
               {journey.links.map((link) => (
-                <a className="tag" key={link.href} href={link.href}>{link.label}</a>
+                <a className="tag" key={link.href} href={sitePath(link.href)}>{link.label}</a>
               ))}
             </div>
           </div>
@@ -123,13 +124,13 @@ export default async function HomePage() {
           <div className="card" key={cluster.slug}>
             <div className="kicker">Concept cluster</div>
             <h3 className="title">
-              <a href={cluster.href}>{cluster.label}</a>
+              <a href={sitePath(cluster.href)}>{cluster.label}</a>
             </h3>
             {cluster.definition ? <p>{cluster.definition}</p> : null}
             {cluster.subtopics?.length ? (
               <div className="tag-list">
                 {cluster.subtopics.map((item) => (
-                  <a className="tag" key={item.slug} href={`/concepts/${item.slug}`}>{item.label}</a>
+                  <a className="tag" key={item.slug} href={sitePath(`/concepts/${item.slug}`)}>{item.label}</a>
                 ))}
               </div>
             ) : null}
@@ -139,12 +140,12 @@ export default async function HomePage() {
 
       <h2>Practical entry points</h2>
       <div className="card-grid">
-        <div className="card"><a href="/follow-up">Follow-up dashboard</a></div>
-        <div className="card"><a href="/ontology">Ontology reference</a></div>
-        <div className="card"><a href="/pages/follow-up-after-diagnosis">Follow-up after diagnosis</a></div>
-        <div className="card"><a href="/pages/management">Management</a></div>
-        <div className="card"><a href="/pages/non-responsive-celiac">Persistent symptoms</a></div>
-        <div className="card"><a href="/pages/osteoporosis-celiac">Bone health</a></div>
+        <div className="card"><a href={sitePath("/follow-up")}>Follow-up dashboard</a></div>
+        <div className="card"><a href={sitePath("/ontology")}>Ontology reference</a></div>
+        <div className="card"><a href={sitePath("/pages/follow-up-after-diagnosis")}>Follow-up after diagnosis</a></div>
+        <div className="card"><a href={sitePath("/pages/management")}>Management</a></div>
+        <div className="card"><a href={sitePath("/pages/non-responsive-celiac")}>Persistent symptoms</a></div>
+        <div className="card"><a href={sitePath("/pages/osteoporosis-celiac")}>Bone health</a></div>
       </div>
 
       <h2>Recent source records</h2>
@@ -152,7 +153,7 @@ export default async function HomePage() {
         {recentSources.slice(0, 4).map((source) => (
           <div className="card" key={source.id}>
             <div className="kicker">Source</div>
-            <h3 className="title"><a href={`/sources/${source.id}`}>{source.title}</a></h3>
+            <h3 className="title"><a href={sitePath(`/sources/${source.id}`)}>{source.title}</a></h3>
             {source.evidenceRole ? <div className="muted">{source.evidenceRole}</div> : null}
             {source.date ? <div className="muted">{source.date}</div> : null}
             {source.description ? <p>{source.description}</p> : null}

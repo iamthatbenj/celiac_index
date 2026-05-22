@@ -1,4 +1,5 @@
 import { NeighborhoodEdge } from "@/lib/concepts";
+import { sitePath } from "@/lib/sitePath";
 
 type NodePoint = {
   slug: string;
@@ -69,7 +70,7 @@ export function MiniGraph({
             ))}
             {nodes.map((node) => (
               <g key={node.slug}>
-                <a href={`/concepts/${node.slug}`}>
+                <a href={sitePath(`/concepts/${node.slug}`)}>
                   <circle cx={node.x} cy={node.y} r={node.central ? 20 : 14} fill={node.central ? "var(--graph-center)" : "var(--graph-node)"} stroke={node.central ? "var(--graph-center-stroke)" : "var(--graph-node-stroke)"} strokeWidth="2" />
                 </a>
                 <text x={node.x} y={node.y + (node.central ? 34 : 26)} textAnchor="middle" fontSize="10" fill="var(--text)">
