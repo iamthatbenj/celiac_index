@@ -35,9 +35,9 @@ Celiac disease involves **highly specific, well-characterised T cell responses**
 | Treatment | What It Targets | Reversibility |
 |---|---|---|
 | GFD | Removes the trigger | Lifelong; symptoms return on gluten |
-| [[Glutenases]] | Destroys gluten in gut | Only works while taking the drug |
-| [[Larazotide-acetate\|Larazotide]] | Blocks gluten uptake | Only works while taking the drug |
-| [[Il-15-inhibitors\|IL-15 inhibitors]] | Suppresses innate immune response | Only works while taking the drug |
+| [[glutenases]] | Destroys gluten in gut | Only works while taking the drug |
+| [[larazotide-acetate\|Larazotide]] | Blocks gluten uptake | Only works while taking the drug |
+| [[il-15-inhibitors\|IL-15 inhibitors]] | Suppresses innate immune response | Only works while taking the drug |
 | **Tolerance induction** | Reprograms immune memory | Potentially permanent — could allow gluten consumption |
 
 ## Regulatory T Cells (Tregs)

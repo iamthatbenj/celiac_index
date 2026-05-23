@@ -33,11 +33,11 @@ Not a gluten disorder at all, but a key mimic and one of the most important expl
 | Entity | Immune mode | Villous atrophy | Autoantibodies | Main use in differential |
 |---|---|---|---|---|
 | Celiac disease | Autoimmune | Yes | Yes | Core diagnosis |
-| [[ncgs|NCGS]] | Unclear / heterogeneous | No | No | Borderline symptom syndrome |
-| [[wheat-allergy|Wheat allergy]] | Allergic | No | No celiac pattern | Fast allergic differential |
-| [[dermatitis-herpetiformis|Dermatitis herpetiformis]] | Autoimmune / cutaneous | May coexist | IgA tissue deposition | Skin route into diagnosis |
-| [[gluten-ataxia|Gluten ataxia]] | Autoimmune / neurological | Variable gut involvement | Distinct neural targets | Neurological route into the construct |
-| [[sibo|SIBO]] | Microbial | No | No | Persistent-symptom mimic |
+| [[ncgs\|NCGS]] | Unclear / heterogeneous | No | No | Borderline symptom syndrome |
+| [[wheat-allergy\|Wheat allergy]] | Allergic | No | No celiac pattern | Fast allergic differential |
+| [[dermatitis-herpetiformis\|Dermatitis herpetiformis]] | Autoimmune / cutaneous | May coexist | IgA tissue deposition | Skin route into diagnosis |
+| [[gluten-ataxia\|Gluten ataxia]] | Autoimmune / neurological | Variable gut involvement | Distinct neural targets | Neurological route into the construct |
+| [[sibo\|SIBO]] | Microbial | No | No | Persistent-symptom mimic |
 
 ## Why This Cluster Matters
 

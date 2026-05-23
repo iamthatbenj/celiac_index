@@ -20,7 +20,7 @@ Zonulin-mediated permeability is not unique to celiac disease — it's also stud
 
 ## As a Drug Target
 
-[[Larazotide-acetate]] (AT-1001) works by blocking zonulin's action on [[tight-junctions|tight junctions]] — essentially preventing the gate from opening. Early trials showed symptom reduction even without full dietary gluten elimination, suggesting that keeping the barrier closed can reduce immunological exposure. Phase 3 results were mixed (see [[larazotide-acetate]]).
+[[larazotide-acetate]] (AT-1001) works by blocking zonulin's action on [[tight-junctions|tight junctions]] — essentially preventing the gate from opening. Early trials showed symptom reduction even without full dietary gluten elimination, suggesting that keeping the barrier closed can reduce immunological exposure. Phase 3 results were mixed (see [[larazotide-acetate]]).
 
 ## Related Concepts
 [[tight-junctions]] | [[gliadin]] | [[enterocytes]] | [[larazotide-acetate]] | [[intestinal-permeability]] | [[tissue-transglutaminase]]

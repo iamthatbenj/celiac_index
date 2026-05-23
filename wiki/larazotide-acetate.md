@@ -6,7 +6,7 @@ Larazotide acetate (developmental name AT-1001) is a synthetic octapeptide (8 am
 
 ## Mechanism
 
-1. [[Gliadin]] normally triggers release of [[zonulin]] from [[enterocytes|enterocytes]]
+1. [[gliadin]] normally triggers release of [[zonulin]] from [[enterocytes|enterocytes]]
 2. Zonulin loosens [[tight-junctions|tight junctions]] → paracellular gaps open → gluten peptides cross
 3. **Larazotide** binds to the same receptor that [[zonulin|zonulin]] acts on, competitively blocking zonulin's tight junction-loosening effect
 4. Result: tighter epithelial barrier → less gluten crosses → reduced immune activation
@@ -41,10 +41,10 @@ Larazotide is still not approved for celiac disease. Research interest continues
 
 | Treatment Type | Goal |
 |---|---|
-| [[Glutenases]] | Destroy gluten before it crosses |
+| [[glutenases]] | Destroy gluten before it crosses |
 | **Larazotide** | Block gluten from crossing |
-| [[Il-15-inhibitors\|IL-15 inhibitors]] | Suppress innate immune response after crossing |
-| [[Tolerance-induction]] | Teach T cells to ignore gluten |
+| [[il-15-inhibitors\|IL-15 inhibitors]] | Suppress innate immune response after crossing |
+| [[tolerance-induction]] | Teach T cells to ignore gluten |
 
 ## Related Concepts
 [[zonulin]] | [[tight-junctions]] | [[gliadin]] | [[glutenases]] | [[il-15-inhibitors]] | [[tolerance-induction]] | [[non-responsive-celiac]]

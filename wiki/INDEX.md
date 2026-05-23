@@ -99,7 +99,7 @@
 | [[celiac-hepatitis]] | Mildly elevated liver enzymes; resolves on GFD |
 | [[peripheral-neuropathy-celiac]] | Nerve damage from deficiency + autoimmunity |
 | [[gluten-ataxia]] | Cerebellar autoimmune damage from anti-TG6 antibodies |
-| [[iron-deficiency-anaemia|iron-deficiency anemia]] | Most common extraintestinal presentation; frequently the only clue |
+| [[iron-deficiency-anaemia\|iron-deficiency anemia]] | Most common extraintestinal presentation; frequently the only clue |
 
 ### Related Conditions
 | Page | Core Idea |

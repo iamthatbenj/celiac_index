@@ -10,7 +10,7 @@ In celiac, malabsorption is broad rather than selective — virtually everything
 
 | Nutrient | Primary Consequence |
 |---|---|
-| Iron | [[iron-deficiency-anaemia|iron-deficiency anemia]] — most common extraintestinal presentation |
+| Iron | [[iron-deficiency-anaemia\|iron-deficiency anemia]] — most common extraintestinal presentation |
 | Folate | Anemia; neural tube risk in pregnancy |
 | Vitamin D | Secondary hyperparathyroidism; bone disease |
 | Calcium | [[osteoporosis-celiac\|Osteoporosis]], fracture risk |

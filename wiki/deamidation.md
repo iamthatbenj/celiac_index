@@ -8,7 +8,7 @@ Deamidation is one of two chemical modifications that [[tissue-transglutaminase]
 
 This is not intuitive at first — a tiny chemical change causing an autoimmune disease. The reason it matters is geometry and binding:
 
-[[Hla-dq2-dq8|HLA-DQ2 and HLA-DQ8]] molecules have a peptide-binding groove with positively charged "pockets." Deamidated gluten peptides, now carrying negative charges at specific positions, fit into these pockets with dramatically higher affinity — up to ~100× tighter than unmodified peptides. A tighter, more stable HLA–peptide complex persists longer on the surface of antigen-presenting cells, giving [[cd4-t-cells]] more time to see it and a stronger signal to respond.
+[[hla-dq2-dq8|HLA-DQ2 and HLA-DQ8]] molecules have a peptide-binding groove with positively charged "pockets." Deamidated gluten peptides, now carrying negative charges at specific positions, fit into these pockets with dramatically higher affinity — up to ~100× tighter than unmodified peptides. A tighter, more stable HLA–peptide complex persists longer on the surface of antigen-presenting cells, giving [[cd4-t-cells]] more time to see it and a stronger signal to respond.
 
 Without deamidation, gluten peptides would be weak HLA binders — not enough signal to reliably trigger a full immune response. Deamidation is what converts dietary exposure into disease.
 

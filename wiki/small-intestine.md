@@ -11,7 +11,7 @@ The first and shortest segment, immediately after the stomach. This is where:
 - Pancreatic enzymes and bile are introduced to digest food
 - Most iron and calcium absorption occurs
 - The immune attack in celiac disease is most intense
-- [[Endoscopy-biopsy|Biopsies]] for celiac are taken (beyond the duodenal bulb — the very first segment)
+- [[endoscopy-biopsy|Biopsies]] for celiac are taken (beyond the duodenal bulb — the very first segment)
 
 **Jejunum** (~2.5 m)
 The middle segment. Site of most carbohydrate, protein, and fat-soluble vitamin absorption. Also heavily affected in active celiac disease. Alternative [[endoscopy-biopsy|biopsy]] site.
@@ -25,11 +25,11 @@ The proximal small intestine receives the highest concentration of [[gliadin]] f
 
 ## Structure Relevant to Celiac
 
-- **[[Villi]]** — finger-like projections maximising absorptive surface area; destroyed in [[villous-atrophy]]
+- **[[villi]]** — finger-like projections maximising absorptive surface area; destroyed in [[villous-atrophy]]
 - **Crypts of Lieberkühn** — produce replacement [[enterocytes]]; enlarge in [[crypt-hyperplasia]]
-- **[[Tight-junctions]]** — seal gaps between [[enterocytes|enterocytes]]; loosened by [[zonulin]]
+- **[[tight-junctions]]** — seal gaps between [[enterocytes|enterocytes]]; loosened by [[zonulin]]
 - **Lamina propria** — connective tissue beneath the epithelium; contains immune cells (T cells, plasma cells, macrophages) that drive the immune attack
-- **[[Intraepithelial-lymphocytes|IELs]]** — immune sentinels embedded in the epithelium
+- **[[intraepithelial-lymphocytes|IELs]]** — immune sentinels embedded in the epithelium
 
 ## Recovery
 

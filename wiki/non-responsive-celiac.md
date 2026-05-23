@@ -17,7 +17,7 @@ Most NRCD resolves once the true underlying cause is identified and addressed.
 - [[gluten-exposure-and-cross-contamination|Cross-contamination]] at home or in restaurants
 - Patient misunderstanding of the GFD
 
-**2. [[SIBO|Small intestinal bacterial overgrowth (SIBO)]]**
+**2. [[sibo|Small intestinal bacterial overgrowth (SIBO)]]**
 - Independently causes bloating, diarrhea, [[malabsorption|malabsorption]]
 - Treated with antibiotics (rifaximin); symptoms resolve independent of GFD
 

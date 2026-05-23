@@ -14,9 +14,9 @@ In a healthy gut, [[tight-junctions]] are the primary defence against large mole
 
 ## How Celiac Disease Compromises the Barrier
 
-1. **[[Gliadin]] triggers [[zonulin]] release** → [[tight-junctions|tight junctions]] loosen → paracellular gaps open
+1. **[[gliadin]] triggers [[zonulin]] release** → [[tight-junctions|tight junctions]] loosen → paracellular gaps open
 2. **Inflammation** (from active disease) → [[cytokines-celiac|cytokines]] (TNF-α, IFN-γ) directly disrupt tight junction protein expression → sustained permeability increase
-3. **[[Villous-atrophy|Villous atrophy]]** → fewer, shorter, damaged [[enterocytes|enterocytes]] → physically compromised barrier
+3. **[[villous-atrophy|Villous atrophy]]** → fewer, shorter, damaged [[enterocytes|enterocytes]] → physically compromised barrier
 
 The result is a **vicious cycle**: more permeability → more gluten crosses → more immune activation → more inflammation → more permeability.
 
@@ -32,7 +32,7 @@ Increased intestinal permeability is sometimes called "leaky gut" in popular med
 
 ## As a Therapeutic Target
 
-[[Larazotide-acetate]] is the primary drug candidate targeting intestinal permeability. By blocking [[zonulin]]'s action on [[tight-junctions|tight junctions]], it aims to reduce paracellular gluten uptake. Mixed Phase 3 results suggest permeability modulation alone may be insufficient as a standalone therapy but could be valuable as part of a combination approach.
+[[larazotide-acetate]] is the primary drug candidate targeting intestinal permeability. By blocking [[zonulin]]'s action on [[tight-junctions|tight junctions]], it aims to reduce paracellular gluten uptake. Mixed Phase 3 results suggest permeability modulation alone may be insufficient as a standalone therapy but could be valuable as part of a combination approach.
 
 ## Related Concepts
 [[tight-junctions]] | [[zonulin]] | [[enterocytes]] | [[gliadin]] | [[larazotide-acetate]] | [[villous-atrophy]] | [[cytokines-celiac]]

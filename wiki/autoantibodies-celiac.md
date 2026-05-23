@@ -25,7 +25,7 @@ An autoantibody is an antibody directed against one of the body's own proteins. 
 
 ## Why Autoantibodies Cause Extraintestinal Disease
 
-[[Tissue-transglutaminase]] is expressed in many tissues outside the gut: liver, bone, brain, heart, and skin. Anti-tTG antibodies circulate in the bloodstream and can deposit wherever tTG is expressed:
+[[tissue-transglutaminase]] is expressed in many tissues outside the gut: liver, bone, brain, heart, and skin. Anti-tTG antibodies circulate in the bloodstream and can deposit wherever tTG is expressed:
 - **Liver** → [[celiac-hepatitis|celiac hepatitis]] (elevated transaminases)
 - **Bone** → [[osteoporosis-celiac|bone metabolism disruption]]
 - **Skin** → [[dermatitis-herpetiformis]] (IgA deposits in skin)
@@ -35,7 +35,7 @@ This systemic reach is why celiac is considered an autoimmune disease, not just 
 
 ## IgA Deficiency: A Diagnostic Trap
 
-[[Iga-and-iga-deficiency|IgA deficiency]] is ~13× more common in celiac patients. If a patient has [[iga-and-iga-deficiency|IgA deficiency]], all IgA-based autoantibody tests ([[ttg-iga-test|TTG IgA]], EMA IgA) will be falsely negative — this is the most common source of missed diagnoses in celiac serology workups.
+[[iga-and-iga-deficiency|IgA deficiency]] is ~13× more common in celiac patients. If a patient has [[iga-and-iga-deficiency|IgA deficiency]], all IgA-based autoantibody tests ([[ttg-iga-test|TTG IgA]], EMA IgA) will be falsely negative — this is the most common source of missed diagnoses in celiac serology workups.
 
 ## Related Concepts
 [[tissue-transglutaminase]] | [[ttg-iga-test]] | [[iga-and-iga-deficiency]] | [[deamidation]] | [[dermatitis-herpetiformis]] | [[celiac-hepatitis]] | [[osteoporosis-celiac]]

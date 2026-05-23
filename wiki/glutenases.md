@@ -6,7 +6,7 @@ Glutenases are enzymes designed to break down [[prolamins|prolamin]] peptides in
 
 ## The Problem They Solve
 
-[[Prolamins]] resist normal gut proteases because of their high proline content — proline creates rigid structures that block the protease active site. The most immunogenic fragment, the [[gliadin|gliadin]] 33-mer, survives the entire digestive process intact. Glutenases introduce enzymes that specifically cleave proline-glutamine bonds (prolyl endopeptidases), completing what the gut cannot do on its own.
+[[prolamins]] resist normal gut proteases because of their high proline content — proline creates rigid structures that block the protease active site. The most immunogenic fragment, the [[gliadin|gliadin]] 33-mer, survives the entire digestive process intact. Glutenases introduce enzymes that specifically cleave proline-glutamine bonds (prolyl endopeptidases), completing what the gut cannot do on its own.
 
 ## Key Candidates
 

@@ -30,7 +30,7 @@ RCD type 2 is driven by [[il-15]] and is now best thought of as a **low-grade in
 
 Before diagnosing RCD, all causes of [[non-responsive-celiac|non-responsive celiac disease (NRCD)]] must be excluded:
 - Unintentional gluten ingestion
-- [[SIBO]], giardiasis, pancreatic insufficiency
+- [[sibo]], giardiasis, pancreatic insufficiency
 - Microscopic colitis, Crohn's disease
 - Drug-induced enteropathy (olmesartan, mycophenolate, PPIs)
 - Collagenous sprue, autoimmune enteropathy

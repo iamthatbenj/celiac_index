@@ -9,7 +9,7 @@ Peripheral neuropathy is one of the most common neurological manifestations of c
 Two distinct pathways contribute, and both can operate simultaneously:
 
 **1. Nutritional Deficiency**
-[[Malabsorption]] of specific nutrients critical for nerve function:
+[[malabsorption]] of specific nutrients critical for nerve function:
 
 | Deficiency | Nerve Effect |
 |---|---|
@@ -21,11 +21,11 @@ Two distinct pathways contribute, and both can operate simultaneously:
 These deficiencies accumulate silently over years of undiagnosed or poorly managed celiac disease.
 
 **2. Direct Autoimmune Damage**
-[[Tissue-transglutaminase]] and related transglutaminases (particularly TG6) are expressed in nervous system tissue. [[Autoantibodies-celiac|Anti-tTG antibodies]] may deposit in peripheral nerves and dorsal root ganglia, causing direct immune-mediated nerve damage independent of nutritional status. This mechanism explains neuropathy in some patients with adequate nutrient levels.
+[[tissue-transglutaminase]] and related transglutaminases (particularly TG6) are expressed in nervous system tissue. [[autoantibodies-celiac|Anti-tTG antibodies]] may deposit in peripheral nerves and dorsal root ganglia, causing direct immune-mediated nerve damage independent of nutritional status. This mechanism explains neuropathy in some patients with adequate nutrient levels.
 
 ## Relationship to Gluten Ataxia
 
-[[Gluten-ataxia]] is a related but distinct condition — it involves the cerebellum (balance and coordination) rather than peripheral nerves, and is primarily autoimmune rather than nutritional. Both are part of the spectrum of "gluten-related neurological disorders."
+[[gluten-ataxia]] is a related but distinct condition — it involves the cerebellum (balance and coordination) rather than peripheral nerves, and is primarily autoimmune rather than nutritional. Both are part of the spectrum of "gluten-related neurological disorders."
 
 ## Diagnosis
 
@@ -37,7 +37,7 @@ Neurological symptoms may be the **presenting complaint** of celiac in adults �
 
 ## Treatment
 
-1. **[[Gluten-free-diet]]** — halts ongoing immune-mediated damage; allows partial recovery
+1. **[[gluten-free-diet]]** — halts ongoing immune-mediated damage; allows partial recovery
 2. **Supplementation** — B12, folate, and other deficient nutrients
 3. Recovery is incomplete if nerve damage has been present for years
 

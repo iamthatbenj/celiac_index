@@ -32,10 +32,10 @@ Unlike [[glutenases]] or [[larazotide-acetate]] (which try to reduce how much gl
 | Approach | Stage | Best For |
 |---|---|---|
 | GFD | Standard of care | All celiac patients |
-| [[Glutenases]] | Phase 2/3 | Inadvertent exposure protection |
-| [[Larazotide-acetate\|Larazotide]] | Phase 3 (failed) | Intestinal permeability |
+| [[glutenases]] | Phase 2/3 | Inadvertent exposure protection |
+| [[larazotide-acetate\|Larazotide]] | Phase 3 (failed) | Intestinal permeability |
 | **AMG 714 / IL-15 inhibitors** | Phase 2 | RCD type 2, NRCD |
-| [[Tolerance-induction]] | Phase 2 | Disease modification |
+| [[tolerance-induction]] | Phase 2 | Disease modification |
 | JAK inhibitors | Early studies | RCD |
 
 A 2023 RCD-focused review adds an important caution: IL-15 pathway targeting remains intellectually attractive, but the practical RCD literature still leans much more heavily on **budesonide-first care** and selected escalation strategies than on successful cytokine-directed rescue.

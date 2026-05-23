@@ -6,7 +6,7 @@ Iron-deficiency anemia (IDA) is the most frequent extraintestinal manifestation 
 
 ## Why the Duodenum Matters for Iron
 
-Iron absorption is highly concentrated in the duodenum and upper jejunum. The specialized iron transport proteins that move dietary iron from the gut lumen into the bloodstream (DMT1, ferroportin) are expressed almost exclusively in the upper [[small-intestine|small intestinal]] epithelium. [[Villous-atrophy]] destroys exactly this tissue, eliminating the absorption machinery before the body has a chance to use it.
+Iron absorption is highly concentrated in the duodenum and upper jejunum. The specialized iron transport proteins that move dietary iron from the gut lumen into the bloodstream (DMT1, ferroportin) are expressed almost exclusively in the upper [[small-intestine|small intestinal]] epithelium. [[villous-atrophy]] destroys exactly this tissue, eliminating the absorption machinery before the body has a chance to use it.
 
 ## Presentation
 
@@ -22,7 +22,7 @@ Iron absorption is highly concentrated in the duodenum and upper jejunum. The sp
 
 ## Treatment
 
-1. **[[Gluten-free-diet]]** — addresses the underlying cause; allows duodenal epithelium to recover and iron absorption to resume
+1. **[[gluten-free-diet]]** — addresses the underlying cause; allows duodenal epithelium to recover and iron absorption to resume
 2. **Iron supplementation** — needed at diagnosis to replenish stores; often parenteral (IV) iron is required if oral absorption remains poor during early GFD
 3. Recovery of iron stores typically takes months after starting GFD, but persistent low ferritin or iron despite treatment should trigger reassessment of adherence, recovery pace, and competing causes
 

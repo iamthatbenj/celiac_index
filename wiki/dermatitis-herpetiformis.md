@@ -6,7 +6,7 @@ Dermatitis herpetiformis is a chronic blistering skin condition caused by IgA an
 
 ## Why It Happens
 
-[[Tissue-transglutaminase]] is expressed not only in the gut but also in skin tissue. Anti-[[ttg-iga-test|tTG IgA]] antibodies circulating in the blood can deposit in the papillary dermis (the upper layer of skin), triggering an inflammatory reaction that causes the characteristic blistering.
+[[tissue-transglutaminase]] is expressed not only in the gut but also in skin tissue. Anti-[[ttg-iga-test|tTG IgA]] antibodies circulating in the blood can deposit in the papillary dermis (the upper layer of skin), triggering an inflammatory reaction that causes the characteristic blistering.
 
 ## Clinical Features
 
@@ -24,7 +24,7 @@ Importantly, patients with DH may have **minimal or no GI symptoms** — the ski
 
 ## Treatment
 
-1. **[[Gluten-free-diet]]** — first-line; resolves the rash over months as antibody levels fall
+1. **[[gluten-free-diet]]** — first-line; resolves the rash over months as antibody levels fall
 2. **Dapsone** — a medication that rapidly suppresses the skin inflammation while the GFD takes effect; does not treat the underlying celiac disease
 
 ## Relationship to Celiac Disease

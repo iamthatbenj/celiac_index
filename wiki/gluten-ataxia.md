@@ -6,7 +6,7 @@ Gluten ataxia is a neurological condition in which antibodies triggered by glute
 
 ## Mechanism
 
-[[Tissue-transglutaminase|Transglutaminase 6 (TG6)]] — a form of tTG expressed specifically in neural tissue — is the primary autoimmune target in gluten ataxia. Anti-TG6 [[autoantibodies-celiac|antibodies]] produced in response to gluten exposure deposit in the cerebellum, causing Purkinje cell loss (Purkinje cells are the dominant neurons in the cerebellum responsible for motor coordination).
+[[tissue-transglutaminase|Transglutaminase 6 (TG6)]] — a form of tTG expressed specifically in neural tissue — is the primary autoimmune target in gluten ataxia. Anti-TG6 [[autoantibodies-celiac|antibodies]] produced in response to gluten exposure deposit in the cerebellum, causing Purkinje cell loss (Purkinje cells are the dominant neurons in the cerebellum responsible for motor coordination).
 
 Unlike nutritional neuropathy, this mechanism can occur even with normal nutrient levels — it is driven by the immune response, not [[malabsorption|malabsorption]].
 
@@ -39,7 +39,7 @@ The absence of GI symptoms is what makes gluten ataxia frequently missed.
 
 ## Treatment
 
-**[[Gluten-free-diet]]** — the primary treatment. Neurological improvement occurs if GFD is started early, before irreversible Purkinje cell loss has occurred. Recovery is partial in established ataxia; symptoms stabilise but rarely fully resolve.
+**[[gluten-free-diet]]** — the primary treatment. Neurological improvement occurs if GFD is started early, before irreversible Purkinje cell loss has occurred. Recovery is partial in established ataxia; symptoms stabilise but rarely fully resolve.
 
 Intravenous immunoglobulin (IVIg) is sometimes used in severe cases.
 

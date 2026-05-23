@@ -7,7 +7,7 @@ Osteoporosis (and its precursor, osteopenia) is among the most common extraintes
 ## Why Celiac Causes Bone Loss (Multiple Mechanisms)
 
 **1. Calcium and Vitamin D Malabsorption**
-[[Malabsorption]] from [[villous-atrophy]] directly impairs calcium uptake in the duodenum — the primary site of calcium absorption. Without adequate calcium, bone density cannot be maintained. Vitamin D deficiency (also malabsorbed) compounds this by reducing calcium absorption from the gut and impairing bone mineralisation.
+[[malabsorption]] from [[villous-atrophy]] directly impairs calcium uptake in the duodenum — the primary site of calcium absorption. Without adequate calcium, bone density cannot be maintained. Vitamin D deficiency (also malabsorbed) compounds this by reducing calcium absorption from the gut and impairing bone mineralisation.
 
 **2. Secondary Hyperparathyroidism**
 Vitamin D deficiency → low calcium signal → parathyroid glands ramp up PTH (parathyroid hormone) production → PTH mobilises calcium from bone → accelerated bone resorption. This is a compensatory response that sacrifices bone to maintain blood calcium levels.
@@ -16,7 +16,7 @@ Vitamin D deficiency → low calcium signal → parathyroid glands ramp up PTH (
 Pro-inflammatory [[cytokines-celiac|cytokines]] (IFN-γ, IL-18) activate osteoclasts — the cells that break down bone — independently of calcium status. Active celiac disease creates a systemic inflammatory environment that tips the bone remodelling balance toward resorption.
 
 **4. tTG Autoimmunity**
-[[Tissue-transglutaminase]] is expressed in bone tissue. Anti-tTG [[autoantibodies-celiac|autoantibodies]] can deposit in bone, potentially contributing to impaired bone cell function independently of other mechanisms.
+[[tissue-transglutaminase]] is expressed in bone tissue. Anti-tTG [[autoantibodies-celiac|autoantibodies]] can deposit in bone, potentially contributing to impaired bone cell function independently of other mechanisms.
 
 **5. Other Deficiencies**
 Zinc, selenium, and estrogen deficiency (from malnutrition-related hormonal disruption) further impair bone formation and maintenance.
@@ -40,7 +40,7 @@ That review also found:
 
 ## Treatment
 
-1. **[[Gluten-free-diet]]** — the foundation; halts ongoing loss and allows partial recovery
+1. **[[gluten-free-diet]]** — the foundation; halts ongoing loss and allows partial recovery
 2. **Calcium + Vitamin D supplementation** — often needed, particularly at diagnosis
 3. **Bisphosphonates** (alendronate, etc.) — if osteoporosis is established and GFD alone is insufficient
 4. Weight-bearing exercise

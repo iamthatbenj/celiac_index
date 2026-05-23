@@ -13,8 +13,8 @@ Enterocytes live only 2–5 days. They are continuously produced in the [[crypt-
 ## Role in Celiac Disease
 
 In celiac disease, enterocytes are on the front line of damage:
-1. [[Gliadin]] peptides that cross the [[tight-junctions|epithelial barrier]] are processed by enterocytes and handed to immune cells below
-2. [[Tissue-transglutaminase]] (tTG), expressed on enterocyte surfaces, modifies [[gliadin|gliadin]] peptides into more immunogenic forms
+1. [[gliadin]] peptides that cross the [[tight-junctions|epithelial barrier]] are processed by enterocytes and handed to immune cells below
+2. [[tissue-transglutaminase]] (tTG), expressed on enterocyte surfaces, modifies [[gliadin|gliadin]] peptides into more immunogenic forms
 3. As the immune attack escalates, enterocytes are destroyed faster than the crypts can replace them — leading to [[villous-atrophy]]
 4. Surviving enterocytes are dysfunctional — their brush border enzymes (including lactase) are depleted, causing secondary lactose intolerance
 

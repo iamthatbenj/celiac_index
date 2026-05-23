@@ -17,7 +17,7 @@ SIBO and celiac disease have a bidirectional relationship:
 Both SIBO and active celiac cause:
 - Bloating, gas, abdominal distension
 - Diarrhea (sometimes alternating with constipation)
-- [[Malabsorption]] of fats, vitamins
+- [[malabsorption]] of fats, vitamins
 - Weight loss, fatigue
 
 The distinction matters because treatment is different. Continuing to tighten GFD adherence won't resolve SIBO.

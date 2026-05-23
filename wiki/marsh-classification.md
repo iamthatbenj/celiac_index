@@ -26,7 +26,7 @@ Each [[endoscopy-biopsy|biopsy]] is scored on three histological features:
 ## Important Caveats
 
 The Marsh features are **not specific to celiac disease** — they can be caused by other conditions including:
-- [[NCGS]] (elevated [[intraepithelial-lymphocytes|IELs]] without atrophy)
+- [[ncgs]] (elevated [[intraepithelial-lymphocytes|IELs]] without atrophy)
 - H. pylori infection
 - NSAIDs, olmesartan, methotrexate (drug-induced)
 - Crohn's disease, lymphoma, tropical sprue, Whipple disease
@@ -39,7 +39,7 @@ The ESPGHAN 2020 paediatric guideline allows [[endoscopy-biopsy|biopsy]] to be s
 
 ## Marsh Score and Treatment Response
 
-[[Gluten-free-diet|GFD]] response is tracked partly by repeat [[endoscopy-biopsy|biopsy]]. Mucosal healing (improvement in Marsh score) typically takes:
+[[gluten-free-diet|GFD]] response is tracked partly by repeat [[endoscopy-biopsy|biopsy]]. Mucosal healing (improvement in Marsh score) typically takes:
 - Children: 6–12 months
 - Adults: 1–3 years or longer
 

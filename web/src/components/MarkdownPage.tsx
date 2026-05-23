@@ -16,11 +16,12 @@ function slugifyAnchor(text: string) {
 
 function convertWikiLinks(content: string) {
   return content.replace(/\[\[([^\]]+)\]\]/g, (_match, inner: string) => {
-    const parts = inner.split(/(?<!\\)\|/);
-    const targetRaw = parts[0] ?? "";
-    const labelRaw = parts.slice(1).join("|");
-    const target = targetRaw.replace(/\\\|/g, "|").trim();
-    const label = (labelRaw || target).replace(/\\\|/g, "|").trim();
+    const normalizedInner = inner.replace(/\\\|/g, "|");
+    const normalizedParts = normalizedInner.split("|");
+    const normalizedTargetRaw = normalizedParts[0] ?? "";
+    const normalizedLabelRaw = normalizedParts.slice(1).join("|");
+    const target = normalizedTargetRaw.trim();
+    const label = (normalizedLabelRaw || target).trim();
     const [slug, anchor] = target.split("#");
     const href = slug ? `/pages/${slug}${anchor ? `#${slugifyAnchor(anchor)}` : ""}` : "#";
     return `[${label}](${href})`;

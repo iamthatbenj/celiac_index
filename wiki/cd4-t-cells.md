@@ -8,7 +8,7 @@ In celiac disease, CD4+ T cells are the central drivers of chronic intestinal da
 
 ## How They Get Activated in Celiac
 
-1. [[Gliadin]] peptides cross the intestinal barrier and are modified by [[tissue-transglutaminase]] ([[deamidation|deamidated]])
+1. [[gliadin]] peptides cross the intestinal barrier and are modified by [[tissue-transglutaminase]] ([[deamidation|deamidated]])
 2. Antigen-presenting cells (APCs) pick up the modified peptides and display them in their [[hla-dq2-dq8|HLA-DQ2 or DQ8]] groove
 3. CD4+ T cells with the matching T cell receptor (TCR) recognise the HLA–peptide complex
 4. The T cells activate, proliferate, and release [[cytokines-celiac|cytokines]] (IFN-γ, IL-21, etc.)
@@ -26,7 +26,7 @@ Researchers have developed **HLA-DQ–gluten tetramers** — engineered molecule
 
 ## Role in Tolerance Induction Research
 
-[[Tolerance-induction]] therapies (e.g. [[nexvax2]], [[kan-101]]) aim to re-train CD4+ T cells to ignore gluten peptides — turning an immune reaction into tolerance. This is the most ambitious research direction as it would be genuinely disease-modifying.
+[[tolerance-induction]] therapies (e.g. Nexvax2, KAN-101) aim to re-train CD4+ T cells to ignore gluten peptides — turning an immune reaction into tolerance. This is the most ambitious research direction as it would be genuinely disease-modifying.
 
 ## Related Concepts
 [[hla-dq2-dq8]] | [[gliadin]] | [[deamidation]] | [[tissue-transglutaminase]] | [[cytokines-celiac]] | [[il-15]] | [[intraepithelial-lymphocytes]] | [[tolerance-induction]]

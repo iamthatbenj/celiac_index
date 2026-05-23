@@ -10,8 +10,8 @@ Wheat allergy is distinct from celiac disease. In this corpus it matters mainly 
 |---|---|---|
 | Immune mode | Autoimmune, T-cell-driven | Allergic, typically IgE-mediated |
 | Main trigger frame | Gluten-driven mucosal autoimmunity | Wheat-protein allergy |
-| [[autoantibodies-celiac|Celiac autoantibodies]] | Present | Absent |
-| [[villous-atrophy|Villous atrophy]] | Present | Absent |
+| [[autoantibodies-celiac\|Celiac autoantibodies]] | Present | Absent |
+| [[villous-atrophy\|Villous atrophy]] | Present | Absent |
 | Time course | Chronic | Often rapid after exposure |
 | Long-term frame | Lifelong enteropathy | Allergy framework |
 
