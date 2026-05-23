@@ -6,6 +6,7 @@ import { MiniGraph } from "@/components/MiniGraph";
 import { getWikiPage } from "@/lib/pages";
 import { getPageConceptEntry } from "@/lib/pageConceptMap";
 import { getConceptContext, getConceptSources, getConceptSummary, getNeighborhoodEdges } from "@/lib/concepts";
+import { sitePath } from "@/lib/sitePath";
 
 export default async function WikiPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
@@ -29,6 +30,7 @@ export default async function WikiPage({ params }: { params: Promise<{ slug: str
           </>
         }
       >
+        <a className="tag" href={sitePath("/")} style={{ display: "inline-flex", marginBottom: "1rem" }}>← Home</a>
         <div className="kicker">Wiki page</div>
         <h1 className="title">{summary.label}</h1>
         <div className="card">
