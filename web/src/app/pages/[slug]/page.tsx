@@ -4,11 +4,13 @@ import { Layout } from "@/components/Layout";
 import { MarkdownPage } from "@/components/MarkdownPage";
 import { ConceptSidebar } from "@/components/ConceptSidebar";
 import { MiniGraph } from "@/components/MiniGraph";
+import { ResearchHorizonBand } from "@/components/ResearchHorizonBand";
 import { getWikiPage } from "@/lib/pages";
 import { listWikiPages } from "@/lib/catalog";
 import { getPageConceptEntry } from "@/lib/pageConceptMap";
 import { getConceptContext, getConceptSources, getConceptSummary, getNeighborhoodEdges } from "@/lib/concepts";
 import { loadGraphData } from "@/lib/graphData";
+import { getResearchForPage, listResearchItems } from "@/lib/research";
 import { findReadingPathPosition } from "@/lib/readingPaths";
 import { sitePath } from "@/lib/sitePath";
 
@@ -29,11 +31,13 @@ export async function generateMetadata({
 export default async function WikiPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   try {
-    const [page, map, graph, allPages] = await Promise.all([
+    const [page, map, graph, allPages, pageResearch, allResearch] = await Promise.all([
       getWikiPage(slug),
       getPageConceptEntry(slug),
       loadGraphData(),
       listWikiPages(),
+      getResearchForPage(slug),
+      listResearchItems(),
     ]);
     const pageTitles = Object.fromEntries(allPages.map((p) => [p.slug, p.title]));
     const primary = map?.primaryConcepts?.[0]?.replace(/^kb:/, "") ?? slug;
@@ -95,6 +99,12 @@ export default async function WikiPage({ params }: { params: Promise<{ slug: str
         ) : null}
 
         <MarkdownPage content={page.body} rawToSourceId={graph.rawToSourceId} pageTitles={pageTitles} />
+
+        <ResearchHorizonBand
+          items={pageResearch}
+          totalResearchCount={allResearch.length}
+          currentPageSlug={slug}
+        />
 
         {pathPos ? (
           <nav className="path-pager" aria-label={`Continue reading ${pathPos.path.title}`}>

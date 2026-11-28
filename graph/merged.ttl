@@ -2587,3 +2587,32 @@ kb:villous-atrophy cel:causes kb:malabsorption ;
 kb:malabsorption cel:hasComplication kb:osteoporosis ;
   dcterms:source src:wiki-mechanism .
 # --- END extractions/wiki-mechanism.ttl ---
+
+# --- BEGIN research/*.json assertions ---
+@prefix cel: <https://benjosefson.net/ontology/celiac/> .
+@prefix kb: <https://benjosefson.net/kb/celiac/> .
+
+# Concept assertions contributed by synoptic research dossiers (citations remain display-only in research/*.json)
+kb:prolamins cel:triggers kb:intestinal-permeability .
+kb:cross-contamination cel:complicates kb:gluten-free-diet .
+kb:celiac-disease cel:hasComplication kb:osteoporosis .
+kb:gluten-free-diet cel:attenuates kb:osteoporosis .
+kb:glutenases cel:degrades kb:gliadin .
+kb:latiglutenase cel:attenuates kb:villous-atrophy .
+kb:kuma030 cel:targets kb:gliadin .
+kb:gluten-free-diet cel:monitoredBy kb:serology .
+kb:cross-contamination cel:causes kb:non-responsive-celiac .
+kb:il-15-inhibitors cel:targets kb:il-15 .
+kb:refractory-celiac cel:treatedBy kb:il-15-inhibitors .
+kb:tolerance-induction cel:targets kb:cd4-t-cells .
+kb:kan-101 cel:targets kb:cd4-t-cells .
+kb:gluten-threshold cel:triggers kb:cytokines .
+kb:cross-contamination cel:causes kb:villous-atrophy .
+kb:prolamins cel:hasSubtype kb:gliadin .
+kb:celiac-disease cel:diagnosedBy kb:serology .
+kb:cd4-t-cells cel:activates kb:cytokines .
+kb:zed1227 cel:targets kb:tissue-transglutaminase .
+kb:zed1227 cel:attenuates kb:villous-atrophy .
+kb:larazotide-acetate cel:targets kb:zonulin .
+kb:larazotide-acetate cel:attenuates kb:intestinal-permeability .
+# --- END research/*.json assertions ---

@@ -1,5 +1,13 @@
 import { promises as fs } from "fs";
 import path from "path";
+import type {
+  ResearchCitation,
+  ResearchItem,
+  ResearchPerspectiveId,
+  ResearchStageTone,
+} from "@/lib/researchMeta";
+
+export type { ResearchCitation, ResearchItem, ResearchPerspectiveId, ResearchStageTone };
 
 export type GraphConcept = {
   slug: string;
@@ -39,6 +47,7 @@ export type GraphData = {
   sources: Record<string, GraphSource>;
   rawToSourceId: Record<string, string>;
   assertions: GraphAssertion[];
+  researchItems?: ResearchItem[];
 };
 
 const ROOT = path.resolve(process.cwd(), "..");

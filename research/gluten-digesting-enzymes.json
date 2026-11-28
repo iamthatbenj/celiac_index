@@ -1,0 +1,60 @@
+{
+  "slug": "gluten-digesting-enzymes",
+  "title": "Gluten-Digesting Enzymes (Latiglutenase, TAK-062, AN-PEP)",
+  "perspectives": ["drug-candidates", "diet"],
+  "stage": "Phase 2–3 trials",
+  "stageTone": "clinical-trials",
+  "summary": "Oral enzyme pills ('glutenases') are taken with meals to chop up tough gluten fragments in the stomach before they reach the small intestine. They are designed as a safety net against accidental cross-contact — not a replacement for the gluten-free diet.",
+  "whatsKnown": [
+    "Latiglutenase (ALV003, combining EP-B2 and SC-PEP) reduced gluten-induced mucosal injury in a 2014 Phase 2 challenge trial, though larger real-world symptom trials have shown mixed results.",
+    "TAK-062 (Kuma030), an engineered acid-active enzyme, degrades immunogenic gliadin rapidly in stomach acid and has advanced into Phase 2 clinical testing.",
+    "Over-the-counter AN-PEP supplements are sold in some regions, but lack robust clinical proof of mucosal protection in celiac disease."
+  ],
+  "openQuestions": [
+    "No glutenase is FDA- or EMA-approved for celiac disease yet; regulators typically look for both symptom improvement and biopsy-confirmed mucosal protection.",
+    "Enzymes cannot neutralize large gluten meals and depend heavily on timing and mixing with food in the stomach."
+  ],
+  "relatedPages": ["management", "gluten-free-diet", "glutenases", "gluten-exposure-and-cross-contamination"],
+  "deepDivePage": "/pages/glutenases",
+  "conceptSlug": "glutenases",
+  "graphAssertions": [
+    { "subject": "glutenases", "predicate": "degrades", "object": "gliadin" },
+    { "subject": "latiglutenase", "predicate": "attenuates", "object": "villous-atrophy" },
+    { "subject": "kuma030", "predicate": "targets", "object": "gliadin" }
+  ],
+  "lastReviewed": "2026-11-28",
+  "citations": [
+    {
+      "title": "Glutenase ALV003 Attenuates Gluten-Induced Mucosal Injury in Patients With Celiac Disease",
+      "authors": "Lähdeaho ML, Kaukinen K, Laurila K, et al.",
+      "year": "2014",
+      "type": "Trial or Study",
+      "doi": "10.1053/j.gastro.2014.02.031",
+      "sourceId": "paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury"
+    },
+    {
+      "title": "How Future Pharmacologic Therapies for Celiac Disease Will Complement the Gluten-Free Diet",
+      "authors": "Discepolo V, Kelly CP, Koning F, Schuppan D",
+      "year": "2024",
+      "type": "Review",
+      "doi": "10.1053/j.gastro.2024.02.050",
+      "sourceId": "paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet"
+    },
+    {
+      "title": "New therapies in celiac disease",
+      "authors": "Santonicola A, Soldaini C, et al.",
+      "year": "2025",
+      "type": "Review",
+      "doi": "10.1097/MOG.0000000000001080",
+      "sourceId": "paper-new-therapies-in-celiac-disease"
+    },
+    {
+      "title": "Rethinking Celiac Disease Management: Treatment Approaches Beyond the Gluten-Free Diet",
+      "authors": "Kounatidis D, Pavlou A, Evangelopoulos A, et al.",
+      "year": "2026",
+      "type": "Review",
+      "doi": "10.3390/biomedicines14010029",
+      "sourceId": "paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet"
+    }
+  ]
+}

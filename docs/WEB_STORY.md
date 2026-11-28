@@ -44,10 +44,12 @@ The reading flow is **narrative-first and concept-augmented**:
 - **Source page (`/sources/[id]`)**: displays publication details, DOI link, source type, related plain-English articles, and extracted relationships.
 - **Follow-up checklist (`/follow-up`)**: practical orientation to what is commonly monitored after diagnosis.
 - **Topic atlas (`/ontology`)**: columnar reference browser for exploring the full topic hierarchy.
+- **Active research hub (`/research`)**: synoptic dossiers aggregating active studies by perspective (Diagnosis, Diet & Exposure, Drug Candidates, Complications & Recovery, Biology & Mechanism) and maturity stage.
+- **Per-article research band**: visually differentiated *"What researchers are exploring"* section embedded below established guide prose on relevant pages so readers never confuse experimental work with standard care today.
 
-## Data flow for newly ingested sources
+## Data flow for newly ingested sources and research dossiers
 
-Running `python scripts/merge_graph.py` updates both `graph/merged.ttl` (for SPARQL/Fuseki) and `graph/graph-data.json` (used directly by the Next.js app with no runtime database dependency). A newly ingested source automatically appears in:
+Running `python scripts/merge_graph.py` updates both `graph/merged.ttl` (for SPARQL/Fuseki) and `graph/graph-data.json` (used directly by the Next.js app with no runtime database dependency). It folds both paper extractions (`extractions/*.ttl`) and concept-level assertions from synoptic research dossiers (`research/*.json`) into the graph while keeping research dossier citations as lightweight display-only bibliography.
 
 - search results and recent research on the home page
 - source cards and source detail pages with its source type (`cel:evidenceRole`) and DOI link

@@ -1,14 +1,13 @@
 import { Layout } from "@/components/Layout";
 import { getHomeClusters } from "@/lib/concepts";
-import { getHomeStats, listExtractionSources } from "@/lib/catalog";
+import { getHomeStats } from "@/lib/catalog";
 import { READING_PATHS } from "@/lib/readingPaths";
 import { sitePath } from "@/lib/sitePath";
 
 export default async function HomePage() {
-  const [clusters, stats, recentSources] = await Promise.all([
+  const [clusters, stats] = await Promise.all([
     getHomeClusters(),
     getHomeStats(),
-    listExtractionSources(),
   ]);
 
   return (
@@ -33,6 +32,8 @@ export default async function HomePage() {
           </div>
           <p className="home-corpus-meta">
             <span>{stats.pageCount} plain-language guides</span>
+            <span aria-hidden="true">·</span>
+            <span>{stats.researchCount} active research areas</span>
             <span aria-hidden="true">·</span>
             <span>{stats.conceptCount} connected topics</span>
             <span aria-hidden="true">·</span>
@@ -84,28 +85,6 @@ export default async function HomePage() {
               </a>
             ))}
           </div>
-        </section>
-
-        <section className="home-section" aria-labelledby="recent-research-heading">
-          <div className="home-section-header">
-            <h2 id="recent-research-heading">Recent research in the library</h2>
-            <p className="muted">Published guidelines, reviews, and clinical studies cited across the guide.</p>
-          </div>
-          <ul className="research-list">
-            {recentSources.slice(0, 4).map((source) => (
-              <li className="research-item" key={source.id}>
-                <h3 className="research-title">
-                  <a href={sitePath(`/sources/${source.id}`)}>{source.title}</a>
-                </h3>
-                <div className="research-meta muted small-meta">
-                  {[source.evidenceRole || "Research", source.date ? `Published ${source.date}` : null]
-                    .filter(Boolean)
-                    .join(" · ")}
-                </div>
-                {source.description ? <p className="research-summary">{source.description}</p> : null}
-              </li>
-            ))}
-          </ul>
         </section>
       </div>
     </Layout>

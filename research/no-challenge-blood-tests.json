@@ -1,0 +1,49 @@
+{
+  "slug": "no-challenge-blood-tests",
+  "title": "No-Gluten-Challenge Blood Tests (IL-2 & Tetramers)",
+  "perspectives": ["diagnosis"],
+  "stage": "Clinical research",
+  "stageTone": "clinical-trials",
+  "summary": "Researchers are testing blood assays that detect gluten-reactive T cells or rapid immune signals (such as serum IL-2) so people already eating gluten-free might eventually be tested without weeks of painful gluten reintroduction.",
+  "whatsKnown": [
+    "HLA-DQ–gluten tetramer assays can identify gluten-specific CD4+ T cells directly in blood samples, even in patients following a strict gluten-free diet.",
+    "Serum interleukin-2 (IL-2) spikes within hours of a small gluten exposure, offering an objective acute immune readout that is far more sensitive than waiting for symptoms or antibody changes."
+  ],
+  "openQuestions": [
+    "Specialized tetramer and IL-2 assays are not yet widely available in routine commercial labs.",
+    "Standard guidelines still require eating gluten before conventional TTG IgA and duodenal biopsy testing."
+  ],
+  "relatedPages": ["diagnosis", "gluten-challenge", "celiac-serology", "ttg-iga-test"],
+  "conceptSlug": "serology",
+  "graphAssertions": [
+    { "subject": "celiac-disease", "predicate": "diagnosedBy", "object": "serology" },
+    { "subject": "cd4-t-cells", "predicate": "activates", "object": "cytokines" }
+  ],
+  "lastReviewed": "2026-11-28",
+  "citations": [
+    {
+      "title": "A Randomized Double-Blind, Placebo-Controlled Dose-Response Study to Assess the Gluten Threshold Dose in Celiac Disease",
+      "authors": "Daveson AJM, Craig E, Vitak A, et al.",
+      "year": "2026",
+      "type": "Trial or Study",
+      "doi": "10.1053/j.gastro.2026.02.647",
+      "sourceId": "paper-dose-response-study-to-assess-the-gluten-threshold-in-celiac-disease"
+    },
+    {
+      "title": "A Look Into the Future: Are We Ready for an Approved Therapy in Celiac Disease?",
+      "authors": "Anderson RP, Verma R, Schumann M",
+      "year": "2024",
+      "type": "Review",
+      "doi": "10.1053/j.gastro.2024.02.005",
+      "sourceId": "paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-disease"
+    },
+    {
+      "title": "American College of Gastroenterology Guidelines Update: Diagnosis and Management of Celiac Disease",
+      "authors": "Rubio-Tapia A, Hill ID, Semrad C, et al.",
+      "year": "2023",
+      "type": "Guideline",
+      "doi": "10.14309/ajg.0000000000002075",
+      "sourceId": "paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease"
+    }
+  ]
+}

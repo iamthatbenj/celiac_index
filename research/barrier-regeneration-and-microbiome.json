@@ -1,0 +1,40 @@
+{
+  "slug": "barrier-regeneration-and-microbiome",
+  "title": "Barrier Regeneration & Gut Microbiome Modulation",
+  "perspectives": ["mechanism", "complications"],
+  "stage": "Preclinical & early trials",
+  "stageTone": "early",
+  "summary": "Beyond blocking gluten or calming T cells, researchers are investigating how gut bacteria influence gluten digestion and inflammation — and whether probiotics, postbiotics, or epithelial-repair agents could help restore the intestinal lining.",
+  "whatsKnown": [
+    "People with celiac disease frequently show altered small-intestinal and stool microbiome patterns, some of which persist even after adopting a gluten-free diet.",
+    "Certain commensal bacteria carry enzymes that help degrade gluten peptides or dampen barrier inflammation in laboratory and early pilot studies."
+  ],
+  "openQuestions": [
+    "No specific probiotic or microbiome therapy is currently recommended by guidelines to treat celiac disease or prevent mucosal damage.",
+    "Researchers are still untangling which microbiome shifts help trigger disease versus which are simply downstream effects of intestinal inflammation and dietary change."
+  ],
+  "relatedPages": ["mechanism", "causes", "intestinal-permeability", "sibo", "villi"],
+  "conceptSlug": "intestinal-permeability",
+  "graphAssertions": [
+    { "subject": "prolamins", "predicate": "triggers", "object": "intestinal-permeability" }
+  ],
+  "lastReviewed": "2026-11-28",
+  "citations": [
+    {
+      "title": "New developments in celiac disease treatments",
+      "authors": "Buriánek F, Gege C, Marinković P",
+      "year": "2024",
+      "type": "Review",
+      "doi": "10.1016/j.drudis.2024.104113",
+      "sourceId": "paper-new-developments-in-celiac-disease-treatments"
+    },
+    {
+      "title": "Rethinking Celiac Disease Management: Treatment Approaches Beyond the Gluten-Free Diet",
+      "authors": "Kounatidis D, Pavlou A, Evangelopoulos A, et al.",
+      "year": "2026",
+      "type": "Review",
+      "doi": "10.3390/biomedicines14010029",
+      "sourceId": "paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet"
+    }
+  ]
+}

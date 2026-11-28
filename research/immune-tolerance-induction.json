@@ -1,0 +1,50 @@
+{
+  "slug": "immune-tolerance-induction",
+  "title": "Immune Tolerance Induction (KAN-101, TAK-101, Nexvax2)",
+  "perspectives": ["drug-candidates", "mechanism"],
+  "stage": "Phase 1–2 trials",
+  "stageTone": "clinical-trials",
+  "summary": "The most ambitious strategy in celiac research aims to re-educate the immune system to ignore gluten — potentially modifying the disease itself rather than only buffering accidental exposure. Earlier vaccine attempts failed, but newer liver- and nanoparticle-targeted delivery platforms are in active Phase 1–2 trials.",
+  "whatsKnown": [
+    "Nexvax2 (an intradermal peptide vaccine) failed in Phase 2 after triggering more symptoms than placebo during gluten challenge, showing how finely balanced dosing and delivery must be.",
+    "TAK-101 (gliadin-loaded nanoparticles) reduced gliadin-specific inflammatory T-cell signals and showed mucosal protection signals in early challenge testing.",
+    "KAN-101 directs gluten peptides to the liver — an organ naturally tuned to promote immune tolerance — and has reported encouraging early safety and biomarker results."
+  ],
+  "openQuestions": [
+    "No tolerance therapy has yet demonstrated durable, long-term real-world gluten tolerance in large Phase 3 trials.",
+    "It remains uncertain how long induced tolerance lasts and whether periodic booster doses would be required."
+  ],
+  "relatedPages": ["mechanism", "management", "tolerance-induction", "cd4-t-cells", "antigen-presentation"],
+  "deepDivePage": "/pages/tolerance-induction",
+  "conceptSlug": "tolerance-induction",
+  "graphAssertions": [
+    { "subject": "tolerance-induction", "predicate": "targets", "object": "cd4-t-cells" },
+    { "subject": "kan-101", "predicate": "targets", "object": "cd4-t-cells" }
+  ],
+  "lastReviewed": "2026-11-28",
+  "citations": [
+    {
+      "title": "How Future Pharmacologic Therapies for Celiac Disease Will Complement the Gluten-Free Diet",
+      "authors": "Discepolo V, Kelly CP, Koning F, Schuppan D",
+      "year": "2024",
+      "type": "Review",
+      "doi": "10.1053/j.gastro.2024.02.050",
+      "sourceId": "paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet"
+    },
+    {
+      "title": "Rethinking Celiac Disease Management: Treatment Approaches Beyond the Gluten-Free Diet",
+      "authors": "Kounatidis D, Pavlou A, Evangelopoulos A, et al.",
+      "year": "2026",
+      "type": "Review",
+      "doi": "10.3390/biomedicines14010029",
+      "sourceId": "paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet"
+    },
+    {
+      "title": "Upcoming Treatments in Celiac Disease: From Luminal Enzymes to Oral Immune Tolerance",
+      "authors": "Taavela J, Elli L, Bouma G, et al.",
+      "year": "2026",
+      "type": "Review",
+      "sourceId": "paper-upcoming-treatments-in-celiac-disease-from-luminal-enzymes-to-oral-immune-tolerance"
+    }
+  ]
+}

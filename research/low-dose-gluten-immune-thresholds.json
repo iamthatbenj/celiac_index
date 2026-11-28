@@ -1,0 +1,42 @@
+{
+  "slug": "low-dose-gluten-immune-thresholds",
+  "title": "Low-Dose Gluten Thresholds & Acute Immune Signals",
+  "perspectives": ["diet", "mechanism"],
+  "stage": "Active clinical studies",
+  "stageTone": "active-evidence",
+  "summary": "Controlled dose-response studies are sharpening what 'trace gluten' means biologically: 50 mg/day can injure the intestinal lining over months, while newer blood-marker studies detect acute immune activation at much smaller single doses — even without noticeable symptoms.",
+  "whatsKnown": [
+    "In a landmark 90-day controlled microchallenge trial, 50 mg/day of gluten caused measurable worsening of intestinal villi, whereas 10 mg/day sat in an uncertain gray zone.",
+    "A 2026 adaptive dose-response trial using serum IL-2 showed measurable immune activation can happen below standard <20 ppm food-labeling levels, and symptoms are unreliable indicators at low doses."
+  ],
+  "openQuestions": [
+    "It is not yet clear whether a brief, isolated low-dose IL-2 immune signal translates into long-term intestinal damage when exposure is occasional rather than daily.",
+    "There is still no universally proven 'zero-risk' milligram threshold that applies identically to every person with celiac disease."
+  ],
+  "relatedPages": ["gluten-thresholds", "gluten-free-diet", "gluten-exposure-and-cross-contamination"],
+  "deepDivePage": "/pages/gluten-thresholds",
+  "conceptSlug": "gluten-threshold",
+  "graphAssertions": [
+    { "subject": "gluten-threshold", "predicate": "triggers", "object": "cytokines" },
+    { "subject": "cross-contamination", "predicate": "causes", "object": "villous-atrophy" }
+  ],
+  "lastReviewed": "2026-11-28",
+  "citations": [
+    {
+      "title": "A Randomized Double-Blind, Placebo-Controlled Dose-Response Study to Assess the Gluten Threshold Dose in Celiac Disease",
+      "authors": "Daveson AJM, Craig E, Vitak A, et al.",
+      "year": "2026",
+      "type": "Trial or Study",
+      "doi": "10.1053/j.gastro.2026.02.647",
+      "sourceId": "paper-dose-response-study-to-assess-the-gluten-threshold-in-celiac-disease"
+    },
+    {
+      "title": "A prospective, double-blind, placebo-controlled trial to establish a safe gluten threshold for patients with celiac disease",
+      "authors": "Catassi C, Fabiani E, Iacono G, et al.",
+      "year": "2007",
+      "type": "Trial or Study",
+      "doi": "10.1093/ajcn/85.1.160",
+      "sourceId": "paper-safe-gluten-threshold-for-patients-with-celiac-disease"
+    }
+  ]
+}

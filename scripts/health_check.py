@@ -10,6 +10,8 @@ from rdflib import Graph
 
 ROOT = Path(__file__).resolve().parents[1]
 GRAPH = ROOT / "graph" / "merged.ttl"
+GRAPH_JSON = ROOT / "graph" / "graph-data.json"
+RESEARCH = ROOT / "research"
 PAGE_CONCEPT_MAP = ROOT / "app" / "page-concept-map.json"
 SKOS = ROOT / "wiki" / "skos-lexicon.ttl"
 RELATIONS = ROOT / "ontology" / "relation-vocabulary.ttl"
@@ -48,11 +50,16 @@ def check_ttl_syntax():
 
 
 def check_stale_graph():
-    if not GRAPH.exists():
-        warn("graph/merged.ttl does not exist; run python scripts/merge_graph.py")
+    if not GRAPH.exists() or not GRAPH_JSON.exists():
+        warn("graph/merged.ttl or graph/graph-data.json does not exist; run python scripts/merge_graph.py")
         return
-    graph_mtime = GRAPH.stat().st_mtime
-    inputs = [path for path in EXTRACTIONS.glob("*.ttl") if not path.name.startswith("TEMPLATE-")] + list(ONTOLOGY.glob("*.ttl")) + [SKOS]
+    graph_mtime = min(GRAPH.stat().st_mtime, GRAPH_JSON.stat().st_mtime)
+    inputs = (
+        [path for path in EXTRACTIONS.glob("*.ttl") if not path.name.startswith("TEMPLATE-")]
+        + list(ONTOLOGY.glob("*.ttl"))
+        + [SKOS]
+        + (list(RESEARCH.glob("*.json")) if RESEARCH.exists() else [])
+    )
     stale = [path.relative_to(ROOT) for path in inputs if path.exists() and path.stat().st_mtime > graph_mtime]
     if stale:
         warn("graph/merged.ttl is older than graph inputs; run python scripts/merge_graph.py")
@@ -324,6 +331,43 @@ def check_associated_with_usage():
             print(f"  ... and {len(rows) - 20} more")
 
 
+def check_research_dossiers():
+    if not RESEARCH.exists():
+        return
+    valid_perspectives = {"diagnosis", "diet", "drug-candidates", "complications", "mechanism"}
+    concepts = skos_concepts()
+    predicates = {p.replace("cel:", "", 1) for p in declared_predicates()}
+    pages = wiki_page_slugs()
+
+    for path in sorted(RESEARCH.glob("*.json")):
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except Exception as exc:
+            warn(f"invalid JSON in {path.relative_to(ROOT)}: {exc}")
+            continue
+        for req in ("slug", "title", "perspectives", "stage", "summary"):
+            if not data.get(req):
+                warn(f"research dossier {path.relative_to(ROOT)} is missing required field '{req}'")
+        if data.get("slug") and data["slug"] != path.stem:
+            warn(f"research dossier {path.relative_to(ROOT)} slug '{data['slug']}' does not match filename")
+        for perspective in data.get("perspectives", []):
+            if perspective not in valid_perspectives:
+                warn(f"research dossier {path.relative_to(ROOT)} has unknown perspective '{perspective}'")
+        concept_slug = data.get("conceptSlug")
+        if concept_slug and concept_slug not in concepts:
+            warn(f"research dossier {path.relative_to(ROOT)} conceptSlug kb:{concept_slug} not in SKOS lexicon")
+        for page_slug in data.get("relatedPages", []):
+            if page_slug not in pages:
+                warn(f"research dossier {path.relative_to(ROOT)} relatedPages references missing wiki/{page_slug}.md")
+        for edge in data.get("graphAssertions", []):
+            if edge.get("subject") not in concepts:
+                warn(f"research dossier {path.relative_to(ROOT)} assertion subject kb:{edge.get('subject')} not in SKOS")
+            if edge.get("object") not in concepts:
+                warn(f"research dossier {path.relative_to(ROOT)} assertion object kb:{edge.get('object')} not in SKOS")
+            if edge.get("predicate") not in predicates:
+                warn(f"research dossier {path.relative_to(ROOT)} assertion predicate cel:{edge.get('predicate')} not declared")
+
+
 def main() -> int:
     print("Celiac Index health check (warning-only)")
     check_ttl_syntax()
@@ -340,6 +384,7 @@ def main() -> int:
     check_web_page_routes()
     check_unmapped_wiki_pages()
     check_associated_with_usage()
+    check_research_dossiers()
     print(f"Done. {WARNING_COUNT} warning group(s), {NOTE_COUNT} note group(s).")
     return 0
 

@@ -62,14 +62,15 @@ export const READING_PATHS: ReadingPath[] = [
   },
   {
     id: "emerging-therapies",
-    title: "Explore Emerging Therapies",
-    href: "/pages/research",
-    description: "See which experimental treatments are being studied alongside the gluten-free diet — and where the evidence stands.",
+    title: "Explore Active Research",
+    href: "/research",
+    description: "See what scientists and trials are testing across diagnosis, gluten thresholds, drug candidates, and recovery.",
     links: [
-      { href: "/pages/research", label: "Research overview" },
-      { href: "/pages/glutenases", label: "Gluten-digesting enzymes" },
-      { href: "/pages/larazotide-acetate", label: "Larazotide (barrier)" },
-      { href: "/pages/tolerance-induction", label: "Tolerance induction" },
+      { href: "/research?perspective=diagnosis", label: "Diagnosis & testing" },
+      { href: "/research?perspective=diet", label: "Diet & exposure" },
+      { href: "/research?perspective=drug-candidates", label: "Drug candidates" },
+      { href: "/research?perspective=complications", label: "Complications & recovery" },
+      { href: "/research?perspective=mechanism", label: "Biology & mechanism" },
     ],
   },
 ];

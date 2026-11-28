@@ -1,0 +1,41 @@
+{
+  "slug": "early-bone-health-screening",
+  "title": "Bone-Density Screening Timing in Newly Diagnosed Adults",
+  "perspectives": ["complications"],
+  "stage": "Active clinical evidence",
+  "stageTone": "active-evidence",
+  "summary": "Recent systematic reviews and screening studies are clarifying when adults newly diagnosed with celiac disease — including young adults in their 20s and 30s — should receive a baseline DEXA bone scan and how much bone density recovers on a gluten-free diet alone.",
+  "whatsKnown": [
+    "Low bone mineral density is surprisingly common even in newly diagnosed young adults (ages ~20–35), driven by both nutrient malabsorption and inflammatory signaling.",
+    "Strict adherence to a gluten-free diet improves bone density substantially over several years, especially when mucosal healing occurs."
+  ],
+  "openQuestions": [
+    "Guidelines still vary on whether every newly diagnosed adult needs an immediate DEXA scan or whether screening should be prioritized by age and risk factors.",
+    "Evidence remains limited on whether routine antiresorptive medications add meaningful benefit beyond diet and vitamin D/calcium correction in young adults."
+  ],
+  "relatedPages": ["osteoporosis-celiac", "follow-up-after-diagnosis", "malabsorption", "management"],
+  "deepDivePage": "/pages/osteoporosis-celiac",
+  "conceptSlug": "osteoporosis",
+  "graphAssertions": [
+    { "subject": "celiac-disease", "predicate": "hasComplication", "object": "osteoporosis" },
+    { "subject": "gluten-free-diet", "predicate": "attenuates", "object": "osteoporosis" }
+  ],
+  "lastReviewed": "2026-11-28",
+  "citations": [
+    {
+      "title": "Newly Diagnosed Celiac Disease and Bone Health in Young Adults: A Systematic Literature Review",
+      "authors": "Mosca C, Thorsteinsdottir F, Abrahamsen B, Rumessen JJ, Händel MN",
+      "year": "2022",
+      "type": "Review",
+      "doi": "10.1007/s00223-021-00938-w",
+      "sourceId": "paper-newly-diagnosed-celiac-disease-and-bone-health-in-young-adults"
+    },
+    {
+      "title": "Optimal age for screening lumbar osteoporosis in celiac disease",
+      "authors": "Ganji A, Samadi S, Sadeghi M, et al.",
+      "year": "2025",
+      "type": "Trial or Study",
+      "sourceId": "paper-optimal-age-for-screening-lumbar-osteoporosis-in-celiac-disease"
+    }
+  ]
+}

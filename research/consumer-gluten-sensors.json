@@ -1,0 +1,40 @@
+{
+  "slug": "consumer-gluten-sensors",
+  "title": "Portable Consumer Gluten Food Sensors",
+  "perspectives": ["diet"],
+  "stage": "Consumer tool — evidence limited",
+  "stageTone": "emerging-tool",
+  "summary": "Handheld food testers (such as antibody-based portable sensors) aim to check restaurant meals for hidden gluten on the spot, but clinical guidelines warn they have major blind spots and can sometimes increase anxiety rather than safety.",
+  "whatsKnown": [
+    "Portable sensors can only test the tiny food sample placed inside the capsule, so uneven cross-contact on another part of the plate is easily missed.",
+    "Fermented or hydrolyzed gluten (as in soy sauce or beer) is difficult for rapid antibody strips to detect reliably."
+  ],
+  "openQuestions": [
+    "Major guidelines (including ACG 2023) do not recommend routine reliance on consumer gluten sensors over proven kitchen-safety practices and clear restaurant communication.",
+    "Researchers continue exploring whether faster, broader-spectrum point-of-use detection can be made reliable without promoting hypervigilance."
+  ],
+  "relatedPages": ["gluten-free-diet", "gluten-exposure-and-cross-contamination"],
+  "conceptSlug": "cross-contamination",
+  "graphAssertions": [
+    { "subject": "cross-contamination", "predicate": "complicates", "object": "gluten-free-diet" }
+  ],
+  "lastReviewed": "2026-11-28",
+  "citations": [
+    {
+      "title": "American College of Gastroenterology Guidelines Update: Diagnosis and Management of Celiac Disease",
+      "authors": "Rubio-Tapia A, Hill ID, Semrad C, et al.",
+      "year": "2023",
+      "type": "Guideline",
+      "doi": "10.14309/ajg.0000000000002075",
+      "sourceId": "paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease"
+    },
+    {
+      "title": "Understanding cross-contamination in a gluten-free diet: A scoping review",
+      "authors": "Studerus D, Lee AR, Hugo T, et al.",
+      "year": "2026",
+      "type": "Review",
+      "doi": "10.1016/j.clnesp.2025.102847",
+      "sourceId": "paper-understanding-cross-contamination-in-a-gluten-free-diet"
+    }
+  ]
+}

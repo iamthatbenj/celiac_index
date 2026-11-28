@@ -24,7 +24,7 @@ export type WikiPageCatalogItem = {
 };
 
 export type SearchResult = {
-  type: "page" | "concept" | "source";
+  type: "page" | "concept" | "source" | "research";
   slug: string;
   href: string;
   title: string;
@@ -103,6 +103,7 @@ export async function getHomeStats() {
     pageCount: pages.length,
     conceptCount: Object.keys(graph.concepts).length,
     sourceCount: paperCount,
+    researchCount: (graph.researchItems ?? []).length,
   };
 }
 
@@ -167,6 +168,31 @@ export async function searchCatalog(query: string) {
       meta,
     }));
 
+  const researchResults: SearchResult[] = (graph.researchItems ?? [])
+    .filter((item) =>
+      [
+        item.slug,
+        item.title,
+        item.summary,
+        item.stage,
+        ...item.perspectives,
+        ...item.whatsKnown,
+        ...item.openQuestions,
+      ]
+        .join(" ")
+        .toLowerCase()
+        .includes(q)
+    )
+    .slice(0, 6)
+    .map((item) => ({
+      type: "research",
+      slug: item.slug,
+      href: `/research#${item.slug}`,
+      title: item.title,
+      snippet: item.summary,
+      meta: item.stage,
+    }));
+
   const sourceResults: SearchResult[] = sources
     .filter((source) =>
       [source.id, source.title, source.description, source.creator, source.evidenceRole, source.identifier]
@@ -183,5 +209,5 @@ export async function searchCatalog(query: string) {
       meta: [source.evidenceRole, source.date].filter(Boolean).join(" • "),
     }));
 
-  return [...pageResults, ...conceptResults, ...sourceResults].slice(0, 22);
+  return [...pageResults, ...researchResults, ...conceptResults, ...sourceResults].slice(0, 24);
 }

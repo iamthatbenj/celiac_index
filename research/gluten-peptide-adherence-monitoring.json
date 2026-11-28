@@ -1,0 +1,49 @@
+{
+  "slug": "gluten-peptide-adherence-monitoring",
+  "title": "Urine & Stool Gluten Peptide (GIP) Monitoring",
+  "perspectives": ["diagnosis", "diet"],
+  "stage": "Emerging clinical tool",
+  "stageTone": "emerging-tool",
+  "summary": "Tests that detect gluten immunogenic peptides (GIP) in urine or stool offer an objective snapshot of recent accidental gluten exposure — helping fill the blind spot left when blood antibodies look normal despite ongoing symptoms.",
+  "whatsKnown": [
+    "Standard blood antibodies (TTG IgA) often miss low-level or intermittent gluten exposure and do not reliably confirm full intestinal healing.",
+    "Urine and stool GIP tests directly detect gluten fragments passing through the body over the prior 1–4 days and are increasingly studied in follow-up and persistent-symptom workups."
+  ],
+  "openQuestions": [
+    "Guidelines remain cautious about routine GIP testing in every patient because optimal testing frequency and how results should alter day-to-day care are still being standardized.",
+    "A single negative test only reflects recent days and cannot rule out occasional exposures."
+  ],
+  "relatedPages": ["follow-up-after-diagnosis", "management", "non-responsive-celiac", "gluten-free-diet"],
+  "conceptSlug": "follow-up",
+  "graphAssertions": [
+    { "subject": "gluten-free-diet", "predicate": "monitoredBy", "object": "serology" },
+    { "subject": "cross-contamination", "predicate": "causes", "object": "non-responsive-celiac" }
+  ],
+  "lastReviewed": "2026-11-28",
+  "citations": [
+    {
+      "title": "What is new in the management of celiac disease?",
+      "authors": "Shiha MG, Sanders DS",
+      "year": "2025",
+      "type": "Review",
+      "doi": "10.1016/j.ejim.2025.01.028",
+      "sourceId": "paper-what-is-new-in-the-management-of-celiac-disease"
+    },
+    {
+      "title": "American College of Gastroenterology Guidelines Update: Diagnosis and Management of Celiac Disease",
+      "authors": "Rubio-Tapia A, Hill ID, Semrad C, et al.",
+      "year": "2023",
+      "type": "Guideline",
+      "doi": "10.14309/ajg.0000000000002075",
+      "sourceId": "paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease"
+    },
+    {
+      "title": "Management Strategy for Non-Responsive and Refractory Celiac Disease in Adults",
+      "authors": "Al-Toma A",
+      "year": "2025",
+      "type": "Review",
+      "doi": "10.3390/jcm14196934",
+      "sourceId": "paper-management-strategy-for-non-responsive-and-refractory-celiac-disease"
+    }
+  ]
+}
