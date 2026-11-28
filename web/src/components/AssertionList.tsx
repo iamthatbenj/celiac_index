@@ -38,9 +38,11 @@ export function AssertionList({ items, showSubject = false }: { items: Assertion
             const sid = item.sourceIds?.[idx];
             return (
               <span key={`${title}-${idx}`}>
-                {idx > 0 ? " • " : ""}
+                {idx > 0 ? " · " : ""}
                 {sid ? (
-                  <a href={sitePath(`/sources/${sid}`)} className="muted-link">{title}</a>
+                  <a href={sitePath(`/sources/${sid}`)} className="muted-link">
+                    {title}
+                  </a>
                 ) : (
                   title
                 )}
@@ -53,26 +55,26 @@ export function AssertionList({ items, showSubject = false }: { items: Assertion
   );
 
   return (
-    <div className="card">
-      <div className="kicker">Key relationships</div>
-      <div className="list" style={{ marginTop: "0.5rem" }}>
+    <section className="card" aria-labelledby="key-relationships-heading">
+      <h2 id="key-relationships-heading" className="card-heading">
+        Key relationships
+      </h2>
+      <div className="list stack-sm">
         {groupByRelationship(primary).map(({ group, items: groupItems }) => (
           <div key={group.name}>
-            <div className="kicker" style={{ marginBottom: "0.35rem" }}>{group.name}</div>
+            <h3 className="group-subheading">{group.name}</h3>
             <div className="list">{groupItems.map(renderItem)}</div>
           </div>
         ))}
       </div>
       {broad.length ? (
-        <details style={{ marginTop: "0.75rem" }}>
-          <summary className="muted" style={{ cursor: "pointer" }}>
+        <details className="details-disclosure">
+          <summary className="muted details-summary">
             Show broader associations ({broad.length})
           </summary>
-          <div className="list" style={{ marginTop: "0.75rem" }}>
-            {broad.map(renderItem)}
-          </div>
+          <div className="list stack-md">{broad.map(renderItem)}</div>
         </details>
       ) : null}
-    </div>
+    </section>
   );
 }

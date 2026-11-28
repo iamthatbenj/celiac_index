@@ -2,12 +2,12 @@ import { loadGraphData } from "@/lib/graphData";
 import { loadPageConceptMap } from "@/lib/pageConceptMap";
 import { listWikiPages } from "@/lib/catalog";
 import { humanizeTerm } from "@/lib/sparql";
+import { formatDisplayLabel } from "@/lib/concepts";
 
 export type SourceAssertion = {
   predicate: string;
   target: string;
   targetLabel?: string;
-  sourceTitle?: string;
   subject?: string;
   subjectLabel?: string;
 };
@@ -21,6 +21,16 @@ export type LinkedPage = {
   slug: string;
   title: string;
 };
+
+export function sanitizePublicIdentifier(identifier?: string): string {
+  if (!identifier) return "";
+  const cleaned = identifier
+    .split("|")
+    .map((part) => part.trim())
+    .filter((part) => part && !part.toLowerCase().startsWith("raw:"))
+    .join(" | ");
+  return cleaned;
+}
 
 export function doiUrl(identifier: string): string | undefined {
   const match = identifier.match(/doi:\s*([^\s|]+)/i);
@@ -39,7 +49,8 @@ export async function getSourceDetail(id: string) {
     return null;
   }
 
-  const conceptLabel = (slug: string) => graph.concepts[slug]?.label ?? humanizeTerm(slug);
+  const conceptLabel = (slug: string) =>
+    formatDisplayLabel(graph.concepts[slug]?.label ?? humanizeTerm(slug), slug);
   const matchingAssertions = graph.assertions.filter((a) => a.sourceId === id);
 
   const assertions: SourceAssertion[] = matchingAssertions.map((a) => ({
@@ -48,7 +59,6 @@ export async function getSourceDetail(id: string) {
     targetLabel: conceptLabel(a.object),
     subject: a.subject,
     subjectLabel: conceptLabel(a.subject),
-    sourceTitle: conceptLabel(a.subject),
   }));
 
   const conceptsMap = new Map<string, LinkedConcept>();
@@ -68,16 +78,17 @@ export async function getSourceDetail(id: string) {
     }
   }
 
+  const publicIdentifier = sanitizePublicIdentifier(source.identifier);
+
   return {
     id: source.id,
     title: source.title,
     creator: source.creator,
-    identifier: source.identifier,
-    doiHref: doiUrl(source.identifier),
+    identifier: publicIdentifier,
+    doiHref: doiUrl(publicIdentifier),
     description: source.description,
     date: source.date,
     evidenceRole: source.evidenceRole,
-    locator: source.locator,
     sourceClass: source.sourceClass,
     assertions,
     concepts: Array.from(conceptsMap.values()).sort((a, b) => a.label.localeCompare(b.label)),

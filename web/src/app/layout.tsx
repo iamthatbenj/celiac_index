@@ -16,9 +16,25 @@ export const metadata: Metadata = {
     "An approachable, research-backed guide to celiac disease — from plain-language basics to diagnosis, daily life, and emerging therapies.",
 };
 
+const themeInitScript = `
+(function() {
+  try {
+    var saved = window.localStorage.getItem("celiac-index-theme");
+    var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+    var theme = saved === "dark" || saved === "light" ? saved : (prefersDark ? "dark" : "light");
+    document.documentElement.dataset.theme = theme;
+  } catch (e) {
+    document.documentElement.dataset.theme = "light";
+  }
+})();
+`;
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" data-theme="light" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
+      </head>
       <body>{children}</body>
     </html>
   );

@@ -58,8 +58,27 @@ export type TaxonomyLink = {
   label: string;
 };
 
+const CANONICAL_LABEL_OVERRIDES: Record<string, string> = {
+  "gluten-cross-contamination": "Cross-contact",
+  "cross-contamination": "Cross-contact",
+};
+
+export function formatDisplayLabel(label: string, slug?: string) {
+  const normalizedSlug = slug?.toLowerCase();
+  if (normalizedSlug && CANONICAL_LABEL_OVERRIDES[normalizedSlug]) {
+    return CANONICAL_LABEL_OVERRIDES[normalizedSlug];
+  }
+  const trimmed = label.trim();
+  if (!trimmed) return trimmed;
+  if (trimmed.toLowerCase() === "gluten cross-contamination") {
+    return "Cross-contact";
+  }
+  return trimmed.charAt(0).toUpperCase() + trimmed.slice(1);
+}
+
 function conceptLabel(graph: GraphData, slug: string) {
-  return graph.concepts[slug]?.label ?? humanizeTerm(slug);
+  const raw = graph.concepts[slug]?.label ?? humanizeTerm(slug);
+  return formatDisplayLabel(raw, slug);
 }
 
 function sourcePriority(sourceClass?: string) {
@@ -101,7 +120,7 @@ export async function getConceptSummary(slug: string): Promise<ConceptSummary> {
     return {
       slug,
       iri: `kb:${slug}`,
-      label: humanizeTerm(slug),
+      label: formatDisplayLabel(humanizeTerm(slug), slug),
       definition: undefined,
       aliases: [],
       types: [],
@@ -111,7 +130,7 @@ export async function getConceptSummary(slug: string): Promise<ConceptSummary> {
   return {
     slug: concept.slug,
     iri: concept.iri,
-    label: concept.label,
+    label: formatDisplayLabel(concept.label, concept.slug),
     definition: concept.definition || undefined,
     aliases: concept.aliases,
     types: concept.types,
@@ -274,7 +293,7 @@ export async function getHomeClusters() {
       if (!concept) return null;
       return {
         slug,
-        label: concept.label,
+        label: formatDisplayLabel(concept.label, slug),
         definition: concept.definition,
         href: clusterPageMap[slug] ?? `/concepts/${slug}`,
         subtopics: concept.narrower.slice(0, 5).map((child) => ({

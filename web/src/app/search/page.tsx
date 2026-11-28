@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 };
 
 const typeLabel: Record<string, string> = {
-  page: "Article",
+  page: "Guide",
   concept: "Topic",
   source: "Research paper",
 };
@@ -20,46 +20,62 @@ export default async function SearchPage({
   searchParams: Promise<{ q?: string }>;
 }) {
   const { q = "" } = await searchParams;
-  const results = q ? await searchCatalog(q) : [];
+  const trimmedQuery = q.trim();
+  const results = trimmedQuery ? await searchCatalog(trimmedQuery) : [];
 
   return (
-    <Layout>
-      <a className="tag" href={sitePath("/")} style={{ display: "inline-flex", marginBottom: "0.85rem" }}>
-        ← Home
-      </a>
-      <div className="kicker">Search</div>
-      <h1 className="title">Search Celiac Index</h1>
-      <p className="muted">Search full article text, medical terms, aliases, and research papers.</p>
-      <SearchBar initialQuery={q} />
-      {q ? (
-        <div className="list" style={{ marginTop: "1rem" }}>
-          {results.length ? (
-            results.map((result) => (
-              <div className="card" key={`${result.type}-${result.slug}`}>
-                <div className="kicker">{typeLabel[result.type] ?? result.type}</div>
-                <h3 className="title">
-                  <a href={sitePath(result.href)}>{result.title}</a>
-                </h3>
-                {result.meta ? <div className="muted small-meta">{result.meta}</div> : null}
-                {result.snippet ? <p>{result.snippet}</p> : null}
+    <Layout hideTopbarSearch>
+      <div className="reference-shell">
+        <a className="tag back-link" href={sitePath("/")}>
+          ← Home
+        </a>
+        <h1 className="page-title">Search Celiac Index</h1>
+        <p className="muted">Search full guide text, medical terms, everyday aliases, and research papers.</p>
+        <SearchBar initialQuery={trimmedQuery} />
+        {trimmedQuery ? (
+          <section className="stack-lg" aria-labelledby="search-results-heading">
+            <h2 id="search-results-heading" className="section-subheading">
+              {results.length
+                ? `${results.length} ${results.length === 1 ? "match" : "matches"} for “${trimmedQuery}”`
+                : `No matches for “${trimmedQuery}”`}
+            </h2>
+            {results.length ? (
+              <div className="list">
+                {results.map((result) => (
+                  <article className="card" key={`${result.type}-${result.slug}`}>
+                    <h3 className="card-heading">
+                      <a href={sitePath(result.href)}>{result.title}</a>
+                    </h3>
+                    <div className="muted small-meta stack-xs">
+                      {[typeLabel[result.type] ?? result.type, result.meta].filter(Boolean).join(" · ")}
+                    </div>
+                    {result.snippet ? <p>{result.snippet}</p> : null}
+                  </article>
+                ))}
               </div>
-            ))
-          ) : (
-            <div className="card">
-              <div className="muted">No matches found for “{q}”. Try a broader term like “oats”, “biopsy”, “anemia”, or “gluten”.</div>
+            ) : (
+              <div className="card">
+                <p className="muted">
+                  Try a broader word like “oats”, “biopsy”, “anemia”, “cross-contact”, or “gluten”.
+                </p>
+              </div>
+            )}
+          </section>
+        ) : (
+          <section className="card stack-lg" aria-labelledby="suggested-searches-heading">
+            <h2 id="suggested-searches-heading" className="card-heading">
+              Popular starting searches
+            </h2>
+            <div className="tag-list stack-sm">
+              {["symptoms", "TTG IgA", "oats", "cross-contact", "bone health", "anemia", "glutenases"].map((term) => (
+                <a className="tag" key={term} href={sitePath(`/search?q=${encodeURIComponent(term)}`)}>
+                  {term}
+                </a>
+              ))}
             </div>
-          )}
-        </div>
-      ) : (
-        <div className="card" style={{ marginTop: "1rem" }}>
-          <div className="kicker">Try searching for</div>
-          <div className="tag-list" style={{ marginTop: "0.45rem" }}>
-            {["symptoms", "TTG IgA", "oats", "cross-contact", "bone health", "anemia", "glutenases"].map((term) => (
-              <a className="tag" key={term} href={sitePath(`/search?q=${encodeURIComponent(term)}`)}>{term}</a>
-            ))}
-          </div>
-        </div>
-      )}
+          </section>
+        )}
+      </div>
     </Layout>
   );
 }

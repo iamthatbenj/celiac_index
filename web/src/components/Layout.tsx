@@ -1,4 +1,5 @@
 import { MobileNavDrawer, type ResolvedNavSection } from "@/components/MobileNavDrawer";
+import { SidebarNav } from "@/components/SidebarNav";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { sitePath } from "@/lib/sitePath";
 
@@ -49,31 +50,22 @@ const navSections = [
     links: [
       { href: "/pages/research", label: "Research overview" },
       { href: "/pages/glutenases", label: "Gluten-digesting enzymes" },
-      { href: "/pages/larazotide-acetate", label: "Larazotide acetate" },
-      { href: "/pages/il-15-inhibitors", label: "IL-15 inhibitors" },
+      { href: "/pages/larazotide-acetate", label: "Larazotide (barrier)" },
+      { href: "/pages/il-15-inhibitors", label: "IL-15 blockers (immune)" },
       { href: "/ontology", label: "Topic atlas" },
     ],
   },
 ];
 
-function NavLinks() {
-  return (
-    <div className="list">
-      {navSections.map((section) => (
-        <div key={section.title}>
-          <div className="kicker" style={{ marginBottom: "0.45rem" }}>{section.title}</div>
-          <div className="nav-group">
-            {section.links.map((link) => (
-              <a key={link.href} href={sitePath(link.href)}>{link.label}</a>
-            ))}
-          </div>
-        </div>
-      ))}
-    </div>
-  );
-}
-
-export function Layout({ children, aside }: { children: React.ReactNode; aside?: React.ReactNode }) {
+export function Layout({
+  children,
+  aside,
+  hideTopbarSearch = false,
+}: {
+  children: React.ReactNode;
+  aside?: React.ReactNode;
+  hideTopbarSearch?: boolean;
+}) {
   const resolvedSections: ResolvedNavSection[] = navSections.map((section) => ({
     title: section.title,
     links: section.links.map((link) => ({
@@ -84,36 +76,56 @@ export function Layout({ children, aside }: { children: React.ReactNode; aside?:
 
   return (
     <div className={aside ? "layout" : "layout layout-no-aside"}>
+      <a className="skip-link" href="#main-content">
+        Skip to main content
+      </a>
       <nav className="sidebar" aria-label="Main navigation">
         <div className="sidebar-brand">
-          <div className="kicker">Celiac Index</div>
-          <h2 className="title">
-            <a href={sitePath("/")} style={{ color: "inherit" }}>Celiac Guide</a>
-          </h2>
+          <a className="sidebar-brand-link" href={sitePath("/")}>
+            Celiac Index
+          </a>
         </div>
-        <NavLinks />
+        <SidebarNav sections={resolvedSections} />
       </nav>
-      <main className="main">
-        <div className="topbar">
-          <a className="mobile-brand" href={sitePath("/")}>Celiac Index</a>
-          <form action={sitePath("/search")} method="get" className="topbar-search" role="search">
-            <input
-              name="q"
-              type="search"
-              placeholder="Search symptoms, tests, diet, studies..."
-              aria-label="Search Celiac Index"
-              className="search-input topbar-search-input"
-            />
-            <button type="submit" className="search-button">Search</button>
-          </form>
+      <main id="main-content" tabIndex={-1} className="main">
+        <header className="topbar">
+          <a className="mobile-brand" href={sitePath("/")}>
+            Celiac Index
+          </a>
+          {hideTopbarSearch ? (
+            <div className="topbar-spacer" aria-hidden="true" />
+          ) : (
+            <form
+              action={sitePath("/search")}
+              method="get"
+              className="topbar-search"
+              role="search"
+              aria-label="Site search"
+            >
+              <input
+                name="q"
+                type="search"
+                placeholder="Search symptoms, tests, diet, studies..."
+                aria-label="Search Celiac Index"
+                className="search-input topbar-search-input"
+              />
+              <button type="submit" className="search-button">
+                Search
+              </button>
+            </form>
+          )}
           <div className="topbar-actions">
             <ThemeToggle />
             <MobileNavDrawer homeHref={sitePath("/")} sections={resolvedSections} />
           </div>
-        </div>
+        </header>
         {children}
       </main>
-      {aside ? <aside className="aside" aria-label="Related context">{aside}</aside> : null}
+      {aside ? (
+        <aside className="aside" aria-label="Related context">
+          {aside}
+        </aside>
+      ) : null}
       <footer className="site-footer">
         Celiac Index is an educational resource built from published research. It is not medical advice or a substitute for clinical care.
       </footer>

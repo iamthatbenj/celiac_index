@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Layout } from "@/components/Layout";
+import { findReadingPathPosition } from "@/lib/readingPaths";
 import { sitePath } from "@/lib/sitePath";
 
 export const metadata: Metadata = {
@@ -58,28 +59,47 @@ const sections = [
 ];
 
 export default function FollowUpDashboardPage() {
+  const pathPos = findReadingPathPosition("/follow-up");
+
   return (
     <Layout>
-      <a className="tag" href={sitePath("/")} style={{ display: "inline-flex", marginBottom: "0.85rem" }}>
-        ← Home
-      </a>
-      <div className="kicker">Practical guide</div>
-      <h1 className="title">Follow-up after diagnosis</h1>
-      <p className="lead">
-        A quick overview of the main areas people and their care teams typically revisit after a celiac diagnosis.
-      </p>
-      <div className="card-grid">
-        {sections.map((section) => (
-          <div className="card" key={section.title}>
-            <div className="kicker">Key area</div>
-            <h3 className="title"><a href={sitePath(section.href)}>{section.title}</a></h3>
-            <ul>
-              {section.points.map((point) => (
-                <li key={point}>{point}</li>
-              ))}
-            </ul>
-          </div>
-        ))}
+      <div className="reference-shell">
+        <a className="tag back-link" href={sitePath("/")}>
+          ← Home
+        </a>
+        <h1 className="page-title">Follow-up after diagnosis</h1>
+        <p className="lead">
+          A quick overview of the main areas people and their care teams typically revisit after a celiac diagnosis.
+        </p>
+        <div className="card-grid">
+          {sections.map((section) => (
+            <section className="card" key={section.title}>
+              <h2 className="card-heading">
+                <a href={sitePath(section.href)}>{section.title}</a>
+              </h2>
+              <ul className="checklist-points">
+                {section.points.map((point) => (
+                  <li key={point}>{point}</li>
+                ))}
+              </ul>
+            </section>
+          ))}
+        </div>
+        {pathPos?.prev ? (
+          <nav className="path-pager" aria-label={`Continue reading ${pathPos.path.title}`}>
+            <div className="path-pager-meta muted small-meta">
+              Reading path: <strong>{pathPos.path.title}</strong> ({pathPos.index + 1} of {pathPos.total})
+            </div>
+            <div className="path-pager-links">
+              <a className="button-secondary" href={sitePath(pathPos.prev.href)}>
+                ← Previous: {pathPos.prev.label}
+              </a>
+              <a className="button-primary" href={sitePath("/")}>
+                Explore another reading path →
+              </a>
+            </div>
+          </nav>
+        ) : null}
       </div>
     </Layout>
   );

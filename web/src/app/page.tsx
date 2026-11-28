@@ -1,70 +1,8 @@
 import { Layout } from "@/components/Layout";
 import { getHomeClusters } from "@/lib/concepts";
 import { getHomeStats, listExtractionSources } from "@/lib/catalog";
+import { READING_PATHS } from "@/lib/readingPaths";
 import { sitePath } from "@/lib/sitePath";
-
-const learningJourneys = [
-  {
-    title: "Understand Celiac Disease",
-    href: "/pages/overview",
-    description: "Start with what celiac disease is, why it develops, and how gluten triggers intestinal injury.",
-    links: [
-      { href: "/pages/overview", label: "Overview" },
-      { href: "/pages/symptoms", label: "Symptoms" },
-      { href: "/pages/causes", label: "Causes & genetics" },
-      { href: "/pages/mechanism", label: "How it works" },
-    ],
-  },
-  {
-    title: "Get Oriented After Diagnosis",
-    href: "/pages/diagnosis",
-    description: "Walk through testing, starting a gluten-free diet, and what ongoing follow-up looks like.",
-    links: [
-      { href: "/pages/diagnosis", label: "Diagnosis" },
-      { href: "/pages/management", label: "Management" },
-      { href: "/pages/follow-up-after-diagnosis", label: "Follow-up" },
-      { href: "/pages/gluten-free-diet", label: "Gluten-free diet" },
-    ],
-  },
-  {
-    title: "Navigate Gluten Exposure",
-    href: "/pages/gluten-exposure-and-cross-contamination",
-    description: "Make sense of cross-contact, 20 ppm labels, oats, and what to look at if symptoms linger.",
-    links: [
-      { href: "/pages/gluten-exposure-and-cross-contamination", label: "Cross-contact" },
-      { href: "/pages/gluten-thresholds", label: "Gluten thresholds" },
-      { href: "/pages/oats", label: "Oats" },
-      { href: "/pages/non-responsive-celiac", label: "Persistent symptoms" },
-    ],
-  },
-  {
-    title: "Track Complications & Recovery",
-    href: "/pages/malabsorption",
-    description: "Understand nutrient deficiencies, iron-deficiency anemia, bone health, and long-term healing.",
-    links: [
-      { href: "/pages/malabsorption", label: "Malabsorption" },
-      { href: "/pages/iron-deficiency-anemia", label: "Iron-deficiency anemia" },
-      { href: "/pages/osteoporosis-celiac", label: "Bone health" },
-      { href: "/follow-up", label: "Follow-up checklist" },
-    ],
-  },
-  {
-    title: "Explore Emerging Therapies",
-    href: "/pages/research",
-    description: "See which experimental treatments are being studied alongside the gluten-free diet — and where the evidence stands.",
-    links: [
-      { href: "/pages/research", label: "Research overview" },
-      { href: "/pages/glutenases", label: "Glutenases" },
-      { href: "/pages/larazotide-acetate", label: "Larazotide acetate" },
-      { href: "/pages/tolerance-induction", label: "Tolerance induction" },
-    ],
-  },
-];
-
-function formatSubjectLabel(label: string) {
-  if (!label) return label;
-  return label.charAt(0).toUpperCase() + label.slice(1);
-}
 
 export default async function HomePage() {
   const [clusters, stats, recentSources] = await Promise.all([
@@ -108,8 +46,8 @@ export default async function HomePage() {
             <p className="muted">Choose a starting point based on what you want to understand next.</p>
           </div>
           <ol className="path-list">
-            {learningJourneys.map((journey) => (
-              <li className="path-item" key={journey.title}>
+            {READING_PATHS.map((journey) => (
+              <li className="path-item" key={journey.id}>
                 <div className="path-body">
                   <h3 className="path-title">
                     <a href={sitePath(journey.href)}>{journey.title}</a>
@@ -141,7 +79,7 @@ export default async function HomePage() {
           <div className="subject-grid">
             {clusters.map((cluster) => (
               <a className="subject-row" key={cluster.slug} href={sitePath(cluster.href)}>
-                <h3 className="subject-title">{formatSubjectLabel(cluster.label)}</h3>
+                <h3 className="subject-title">{cluster.label}</h3>
                 {cluster.definition ? <p className="subject-summary">{cluster.definition}</p> : null}
               </a>
             ))}

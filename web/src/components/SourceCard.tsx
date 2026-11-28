@@ -1,5 +1,4 @@
 export function SourceCard({
-  kicker = "Source",
   title,
   identifier,
   doiHref,
@@ -17,14 +16,18 @@ export function SourceCard({
 }) {
   return (
     <div className="card">
-      <div className="kicker">{kicker}</div>
-      <h4 className="title">{title}</h4>
-      {evidenceRole ? <div className="tag" style={{ marginBottom: "0.45rem" }}>{evidenceRole}</div> : null}
-      {date ? <div className="muted small-meta">Published: {date}</div> : null}
+      <h3 className="title">{title}</h3>
+      {evidenceRole || date ? (
+        <div className="muted small-meta stack-xs">
+          {[evidenceRole, date ? `Published ${date}` : null].filter(Boolean).join(" · ")}
+        </div>
+      ) : null}
       {identifier ? (
-        <div className="muted small-meta">
+        <div className="muted small-meta stack-xs">
           {doiHref ? (
-            <a href={doiHref} target="_blank" rel="noreferrer">{identifier}</a>
+            <a href={doiHref} target="_blank" rel="noreferrer">
+              {identifier}
+            </a>
           ) : (
             identifier
           )}

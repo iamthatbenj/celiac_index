@@ -7,12 +7,14 @@ const ROOT = path.resolve(process.cwd(), "..");
 const WIKI_DIR = path.join(ROOT, "wiki");
 
 // Internal maintainer/planning notes excluded from public navigation, stats, and search.
-const INTERNAL_WIKI_PAGES = new Set([
+export const INTERNAL_WIKI_PAGES = new Set([
   "INDEX",
   "ingest_queue",
   "research_plan",
   "skos-lexicon",
 ]);
+
+let cachedWikiPages: WikiPageCatalogItem[] | null = null;
 
 export type WikiPageCatalogItem = {
   slug: string;
@@ -52,6 +54,10 @@ function buildMatchSnippet(plainText: string, query: string, fallback?: string) 
 }
 
 export async function listWikiPages(): Promise<WikiPageCatalogItem[]> {
+  if (cachedWikiPages && process.env.NODE_ENV === "production") {
+    return cachedWikiPages;
+  }
+
   const files = (await fs.readdir(WIKI_DIR)).filter((file) => {
     if (!file.endsWith(".md")) return false;
     const slug = file.replace(/\.md$/, "");
@@ -76,7 +82,11 @@ export async function listWikiPages(): Promise<WikiPageCatalogItem[]> {
       };
     })
   );
-  return pages.sort((a, b) => a.title.localeCompare(b.title));
+  const sorted = pages.sort((a, b) => a.title.localeCompare(b.title));
+  if (process.env.NODE_ENV === "production") {
+    cachedWikiPages = sorted;
+  }
+  return sorted;
 }
 
 export async function listExtractionSources() {

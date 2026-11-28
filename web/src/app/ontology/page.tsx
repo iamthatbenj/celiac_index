@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Layout } from "@/components/Layout";
 import { OntologyBrowser } from "@/components/OntologyBrowser";
-import { getHomeClusters, getConceptSummary, getConceptTaxonomy } from "@/lib/concepts";
+import { formatDisplayLabel, getHomeClusters, getConceptSummary, getConceptTaxonomy } from "@/lib/concepts";
 import { listWikiPages } from "@/lib/catalog";
 import { loadPageConceptMap } from "@/lib/pageConceptMap";
 import { loadGraphData } from "@/lib/graphData";
@@ -67,7 +67,10 @@ export default async function OntologyPage() {
           pages: conceptToPages.get(slug) ?? [],
           relatedConcepts: Array.from(conceptToRelated.get(slug) ?? [])
             .slice(0, 8)
-            .map((item) => ({ slug: item, label: graph.concepts[item]?.label ?? humanizeTerm(item) })),
+            .map((item) => ({
+              slug: item,
+              label: formatDisplayLabel(graph.concepts[item]?.label ?? humanizeTerm(item), item),
+            })),
         },
       ] as const;
     })
@@ -77,13 +80,12 @@ export default async function OntologyPage() {
 
   return (
     <Layout>
-      <a className="tag" href={sitePath("/")} style={{ display: "inline-flex", marginBottom: "0.85rem" }}>
+      <a className="tag back-link" href={sitePath("/")}>
         ← Home
       </a>
-      <div className="kicker">Reference</div>
-      <h1 className="title">Topic atlas</h1>
+      <h1 className="page-title">Topic atlas</h1>
       <p className="lead">
-        Browse every subject area and subtopic in Celiac Index side-by-side to see how concepts organize into articles.
+        Browse every subject area and subtopic in Celiac Index side-by-side to see how topics organize into plain-language guides.
       </p>
       <OntologyBrowser clusters={detailedClusters} conceptDetails={conceptDetails} />
     </Layout>

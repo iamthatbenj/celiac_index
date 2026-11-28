@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { notFound } from "next/navigation";
 import { Layout } from "@/components/Layout";
 import { ConceptSidebar } from "@/components/ConceptSidebar";
 import { AssertionList } from "@/components/AssertionList";
@@ -11,6 +12,7 @@ import {
   getNeighborhoodEdges,
   getConceptTaxonomy,
 } from "@/lib/concepts";
+import { loadGraphData } from "@/lib/graphData";
 import { sitePath } from "@/lib/sitePath";
 
 export async function generateMetadata({
@@ -25,6 +27,11 @@ export async function generateMetadata({
 
 export default async function ConceptPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
+  const graph = await loadGraphData();
+  if (!graph.concepts[slug]) {
+    notFound();
+  }
+
   const [concept, rows, sources, assertions, edges, taxonomy] = await Promise.all([
     getConceptSummary(slug),
     getConceptContext(slug),
@@ -52,56 +59,65 @@ export default async function ConceptPage({ params }: { params: Promise<{ slug: 
         </>
       }
     >
-      <a className="tag" href={sitePath("/")} style={{ display: "inline-flex", marginBottom: "0.85rem" }}>
+      <a className="tag back-link" href={sitePath("/")}>
         ← Home
       </a>
-      <div className="kicker">Topic overview</div>
-      <h1 className="title">{concept.label}</h1>
+      <h1 className="page-title">{concept.label}</h1>
       {concept.definition ? <p className="lead">{concept.definition}</p> : null}
       {concept.aliases.length ? (
         <p className="muted small-meta">Also known as: {concept.aliases.join(", ")}</p>
       ) : null}
 
       {concept.pages.length ? (
-        <div className="card">
-          <div className="kicker">Read in plain English</div>
-          <div className="tag-list" style={{ marginTop: "0.45rem" }}>
+        <section className="card" aria-labelledby="read-plain-heading">
+          <h2 id="read-plain-heading" className="card-heading">
+            Read in plain English
+          </h2>
+          <div className="tag-list stack-sm">
             {concept.pages.map((page) => (
               <a className="tag" key={page.slug} href={sitePath(`/pages/${page.slug}`)}>
                 {page.title}
               </a>
             ))}
           </div>
-        </div>
+        </section>
       ) : null}
 
       {broader.length ? (
-        <div className="card">
-          <div className="kicker">Part of</div>
-          <div className="tag-list" style={{ marginTop: "0.45rem" }}>
+        <section className="card" aria-labelledby="part-of-heading">
+          <h2 id="part-of-heading" className="card-heading">
+            Part of
+          </h2>
+          <div className="tag-list stack-sm">
             {broader.map((item) => (
-              <a className="tag" key={item.slug} href={sitePath(`/concepts/${item.slug}`)}>{item.label}</a>
+              <a className="tag" key={item.slug} href={sitePath(`/concepts/${item.slug}`)}>
+                {item.label}
+              </a>
             ))}
           </div>
-        </div>
+        </section>
       ) : null}
 
       {narrower.length ? (
-        <div className="card">
-          <div className="kicker">Subtopics</div>
-          <div className="tag-list" style={{ marginTop: "0.45rem" }}>
+        <section className="card" aria-labelledby="subtopics-heading">
+          <h2 id="subtopics-heading" className="card-heading">
+            Subtopics
+          </h2>
+          <div className="tag-list stack-sm">
             {narrower.map((item) => (
-              <a className="tag" key={item.slug} href={sitePath(`/concepts/${item.slug}`)}>{item.label}</a>
+              <a className="tag" key={item.slug} href={sitePath(`/concepts/${item.slug}`)}>
+                {item.label}
+              </a>
             ))}
           </div>
-        </div>
+        </section>
       ) : null}
 
       {assertions.length ? (
         <AssertionList items={assertions} />
       ) : (
         <div className="card">
-          <div className="muted">See the sidebar for incoming connections and linked research papers on this topic.</div>
+          <div className="muted">See the related context panel for incoming connections and linked research papers on this topic.</div>
         </div>
       )}
     </Layout>

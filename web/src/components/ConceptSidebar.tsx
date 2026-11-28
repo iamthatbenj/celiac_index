@@ -31,7 +31,9 @@ function renderRows(rows: ContextRow[], limit = 3) {
       {row.sourceTitle ? (
         <div className="muted small-meta">
           {row.sourceId ? (
-            <a href={sitePath(`/sources/${row.sourceId}`)} className="muted-link">{row.sourceTitle}</a>
+            <a href={sitePath(`/sources/${row.sourceId}`)} className="muted-link">
+              {row.sourceTitle}
+            </a>
           ) : (
             row.sourceTitle
           )}
@@ -67,45 +69,43 @@ export function ConceptSidebar({
   );
 
   return (
-    <div>
-      <div className="card">
-        <div className="kicker">Key topic</div>
-        <h3 className="title">
+    <div className="aside-stack">
+      <section className="card">
+        <h2 className="card-heading">
           {conceptSlug ? <a href={sitePath(`/concepts/${conceptSlug}`)}>{title}</a> : title}
-        </h3>
+        </h2>
         {summary ? <p className="muted">{summary}</p> : null}
-      </div>
+      </section>
 
       {grouped.slice(0, 3).map(({ group, items: groupItems }) => (
-        <div className="card" key={group.name}>
-          <div className="kicker">How it connects</div>
-          <h4 className="title">{group.name}</h4>
-          <p className="muted">{group.description}</p>
-          <div className="list">{renderRows(groupItems, 3)}</div>
-        </div>
+        <section className="card" key={group.name}>
+          <h2 className="card-heading">{group.name}</h2>
+          <p className="muted small-meta">{group.description}</p>
+          <div className="list stack-sm">{renderRows(groupItems, 3)}</div>
+        </section>
       ))}
 
-      <div className="card">
-        <div className="kicker">Research & sources</div>
-        <div className="list" style={{ marginTop: "0.4rem" }}>
+      <section className="card">
+        <h2 className="card-heading">Research &amp; sources</h2>
+        <div className="list stack-sm">
           {(sources ?? []).slice(0, 5).map((source) => (
             <div key={source.source} className="relation-row">
               <a href={sitePath(`/sources/${source.source}`)}>{source.title}</a>
               <div className="muted small-meta">
-                {[source.evidenceRole, source.date].filter(Boolean).join(" • ")}
+                {[source.evidenceRole, source.date].filter(Boolean).join(" · ")}
               </div>
             </div>
           ))}
           {!(sources && sources.length) ? <div className="muted">No linked research papers yet.</div> : null}
         </div>
-      </div>
+      </section>
 
       {extraRows.length ? (
         <details className="card">
-          <summary className="kicker" style={{ cursor: "pointer" }}>
+          <summary className="details-summary">
             More connections ({extraRows.length})
           </summary>
-          <div className="list" style={{ marginTop: "0.75rem" }}>{renderRows(extraRows, 10)}</div>
+          <div className="list stack-md">{renderRows(extraRows, 10)}</div>
         </details>
       ) : null}
     </div>

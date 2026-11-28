@@ -85,6 +85,16 @@ export function MarkdownPage({
               </a>
             );
           },
+          pre: ({ children }) => {
+            const child = Children.toArray(children)[0];
+            if (
+              isValidElement<{ className?: string }>(child) &&
+              child.props.className?.includes("language-mermaid")
+            ) {
+              return <>{children}</>;
+            }
+            return <pre>{children}</pre>;
+          },
           code: ({ className, children }) => {
             const value = String(children).replace(/\n$/, "");
             if (className?.includes("language-mermaid")) {

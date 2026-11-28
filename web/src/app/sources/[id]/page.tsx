@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Layout } from "@/components/Layout";
-import { SourceCard } from "@/components/SourceCard";
 import { AssertionList } from "@/components/AssertionList";
 import { getSourceDetail } from "@/lib/sources";
 import { sitePath } from "@/lib/sitePath";
@@ -24,86 +23,88 @@ export default async function SourcePage({ params }: { params: Promise<{ id: str
   }
 
   return (
-    <Layout
-      aside={
-        <>
-          <SourceCard
-            kicker={source.evidenceRole || "Research source"}
-            title={source.title}
-            identifier={source.identifier || undefined}
-            doiHref={source.doiHref}
-            evidenceRole={source.evidenceRole || undefined}
-            date={source.date || undefined}
-            description={source.description || undefined}
-          />
-          {source.relatedPages.length ? (
-            <div className="card">
-              <div className="kicker">Related articles</div>
-              <div className="list" style={{ marginTop: "0.45rem" }}>
-                {source.relatedPages.slice(0, 8).map((page) => (
-                  <a key={page.slug} href={sitePath(`/pages/${page.slug}`)}>{page.title}</a>
-                ))}
-              </div>
-            </div>
+    <Layout>
+      <div className="reference-shell">
+        <a className="tag back-link" href={sitePath("/")}>
+          ← Home
+        </a>
+        <h1 className="page-title">{source.title}</h1>
+        {source.evidenceRole || source.date ? (
+          <p className="muted small-meta stack-xs">
+            {[source.evidenceRole || "Research source", source.date ? `Published ${source.date}` : null]
+              .filter(Boolean)
+              .join(" · ")}
+          </p>
+        ) : null}
+        {source.description ? <p className="lead">{source.description}</p> : null}
+
+        <section className="card" aria-labelledby="publication-details-heading">
+          <h2 id="publication-details-heading" className="card-heading">
+            Publication details
+          </h2>
+          {source.creator ? (
+            <p className="muted small-meta">
+              <strong>Authors:</strong> {source.creator}
+            </p>
           ) : null}
-        </>
-      }
-    >
-      <a className="tag" href={sitePath("/")} style={{ display: "inline-flex", marginBottom: "0.85rem" }}>
-        ← Home
-      </a>
-      <div className="kicker">{source.evidenceRole || "Research source"}</div>
-      <h1 className="title">{source.title}</h1>
-      {source.description ? <p className="lead">{source.description}</p> : null}
+          {source.date ? (
+            <p className="muted small-meta">
+              <strong>Year:</strong> {source.date}
+            </p>
+          ) : null}
+          {source.evidenceRole ? (
+            <p className="muted small-meta">
+              <strong>Source type:</strong> {source.evidenceRole} (describes the kind of publication, not a medical recommendation)
+            </p>
+          ) : null}
+          {source.identifier ? (
+            <p className="muted small-meta">
+              <strong>External identifier:</strong>{" "}
+              {source.doiHref ? (
+                <a href={source.doiHref} target="_blank" rel="noreferrer">
+                  {source.identifier}
+                </a>
+              ) : (
+                source.identifier
+              )}
+            </p>
+          ) : null}
+        </section>
 
-      <div className="card">
-        <div className="kicker">Publication details</div>
-        {source.creator ? <p className="muted small-meta"><strong>Authors:</strong> {source.creator}</p> : null}
-        {source.date ? <p className="muted small-meta"><strong>Year:</strong> {source.date}</p> : null}
-        {source.evidenceRole ? (
-          <p className="muted small-meta">
-            <strong>Source type:</strong> {source.evidenceRole} (describes the kind of publication, not a medical recommendation)
-          </p>
+        {source.relatedPages.length ? (
+          <section className="card" aria-labelledby="plain-english-guides-heading">
+            <h2 id="plain-english-guides-heading" className="card-heading">
+              Read the plain-English guides
+            </h2>
+            <div className="tag-list stack-sm">
+              {source.relatedPages.map((page) => (
+                <a className="tag" key={page.slug} href={sitePath(`/pages/${page.slug}`)}>
+                  {page.title}
+                </a>
+              ))}
+            </div>
+          </section>
         ) : null}
-        {source.identifier ? (
-          <p className="muted small-meta">
-            <strong>Identifier:</strong>{" "}
-            {source.doiHref ? (
-              <a href={source.doiHref} target="_blank" rel="noreferrer">{source.identifier}</a>
+
+        <section className="card" aria-labelledby="topics-covered-heading">
+          <h2 id="topics-covered-heading" className="card-heading">
+            Topics covered
+          </h2>
+          <div className="tag-list stack-sm">
+            {source.concepts.length ? (
+              source.concepts.map((concept) => (
+                <a className="tag" key={concept.slug} href={sitePath(`/concepts/${concept.slug}`)}>
+                  {concept.label}
+                </a>
+              ))
             ) : (
-              source.identifier
+              <div className="muted">No specific topic links extracted for this source yet.</div>
             )}
-          </p>
-        ) : null}
-      </div>
-
-      {source.relatedPages.length ? (
-        <div className="card">
-          <div className="kicker">Read the plain-English guides</div>
-          <div className="tag-list" style={{ marginTop: "0.45rem" }}>
-            {source.relatedPages.map((page) => (
-              <a className="tag" key={page.slug} href={sitePath(`/pages/${page.slug}`)}>{page.title}</a>
-            ))}
           </div>
-        </div>
-      ) : null}
+        </section>
 
-      <div className="card">
-        <div className="kicker">Topics covered</div>
-        <div className="tag-list" style={{ marginTop: "0.45rem" }}>
-          {source.concepts.length ? (
-            source.concepts.map((concept) => (
-              <a className="tag" key={concept.slug} href={sitePath(`/concepts/${concept.slug}`)}>{concept.label}</a>
-            ))
-          ) : (
-            <div className="muted">No specific topic links extracted for this source yet.</div>
-          )}
-        </div>
+        {source.assertions.length ? <AssertionList items={source.assertions} showSubject /> : null}
       </div>
-
-      {source.assertions.length ? (
-        <AssertionList items={source.assertions} showSubject />
-      ) : null}
     </Layout>
   );
 }
