@@ -4,6 +4,7 @@ import { useEffect, useRef } from "react";
 
 export function TopbarSearch({ action }: { action: string }) {
   const inputRef = useRef<HTMLInputElement>(null);
+  const slashPendingRef = useRef(false);
 
   useEffect(() => {
     function onKeyDown(event: KeyboardEvent) {
@@ -23,14 +24,23 @@ export function TopbarSearch({ action }: { action: string }) {
 
       if (event.key === "/" && !event.metaKey && !event.ctrlKey && !event.altKey && !isEditable) {
         event.preventDefault();
-        window.requestAnimationFrame(() => {
-          inputRef.current?.focus();
-        });
+        slashPendingRef.current = true;
+      }
+    }
+
+    function onKeyUp(event: KeyboardEvent) {
+      if (event.key === "/" && slashPendingRef.current) {
+        slashPendingRef.current = false;
+        inputRef.current?.focus();
       }
     }
 
     window.addEventListener("keydown", onKeyDown);
-    return () => window.removeEventListener("keydown", onKeyDown);
+    window.addEventListener("keyup", onKeyUp);
+    return () => {
+      window.removeEventListener("keydown", onKeyDown);
+      window.removeEventListener("keyup", onKeyUp);
+    };
   }, []);
 
   function onSubmit(event: React.FormEvent<HTMLFormElement>) {
