@@ -1,0 +1,147 @@
+"use client";
+
+import { useEffect, useRef, useState } from "react";
+
+export type ResolvedNavSection = {
+  title: string;
+  links: Array<{ href: string; label: string }>;
+};
+
+export function MobileNavDrawer({
+  homeHref,
+  sections,
+}: {
+  homeHref: string;
+  sections: ResolvedNavSection[];
+}) {
+  const [open, setOpen] = useState(false);
+  const triggerRef = useRef<HTMLButtonElement>(null);
+  const closeRef = useRef<HTMLButtonElement>(null);
+
+  useEffect(() => {
+    if (!open) return;
+
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    closeRef.current?.focus();
+
+    function onKeyDown(event: KeyboardEvent) {
+      if (event.key === "Escape") {
+        setOpen(false);
+        triggerRef.current?.focus();
+      }
+    }
+
+    window.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      window.removeEventListener("keydown", onKeyDown);
+    };
+  }, [open]);
+
+  function closeDrawer(restoreFocus = false) {
+    setOpen(false);
+    if (restoreFocus) {
+      triggerRef.current?.focus();
+    }
+  }
+
+  return (
+    <>
+      <button
+        ref={triggerRef}
+        type="button"
+        className="mobile-menu-button"
+        aria-expanded={open}
+        aria-controls="mobile-nav-drawer"
+        aria-haspopup="dialog"
+        onClick={() => setOpen(true)}
+      >
+        <svg
+          width="18"
+          height="18"
+          viewBox="0 0 18 18"
+          fill="none"
+          aria-hidden="true"
+        >
+          <path
+            d="M2.5 4.5H15.5M2.5 9H15.5M2.5 13.5H15.5"
+            stroke="currentColor"
+            strokeWidth="1.75"
+            strokeLinecap="round"
+          />
+        </svg>
+        <span>Menu</span>
+      </button>
+
+      {open ? (
+        <div className="mobile-drawer-layer">
+          <div
+            className="mobile-drawer-backdrop"
+            aria-hidden="true"
+            onClick={() => closeDrawer(true)}
+          />
+          <div
+            id="mobile-nav-drawer"
+            className="mobile-drawer"
+            role="dialog"
+            aria-modal="true"
+            aria-label="Site navigation"
+          >
+            <div className="mobile-drawer-header">
+              <a
+                className="mobile-drawer-brand"
+                href={homeHref}
+                onClick={() => closeDrawer(false)}
+              >
+                Celiac Index
+              </a>
+              <button
+                ref={closeRef}
+                type="button"
+                className="mobile-drawer-close"
+                aria-label="Close navigation menu"
+                onClick={() => closeDrawer(true)}
+              >
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 18 18"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M4 4L14 14M14 4L4 14"
+                    stroke="currentColor"
+                    strokeWidth="1.75"
+                    strokeLinecap="round"
+                  />
+                </svg>
+              </button>
+            </div>
+
+            <nav className="mobile-drawer-nav" aria-label="Mobile navigation">
+              {sections.map((section) => (
+                <div key={section.title} className="mobile-drawer-section">
+                  <div className="kicker mobile-drawer-heading">{section.title}</div>
+                  <div className="mobile-drawer-links">
+                    {section.links.map((link) => (
+                      <a
+                        key={link.href}
+                        href={link.href}
+                        className="mobile-drawer-link"
+                        onClick={() => closeDrawer(false)}
+                      >
+                        {link.label}
+                      </a>
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </nav>
+          </div>
+        </div>
+      ) : null}
+    </>
+  );
+}

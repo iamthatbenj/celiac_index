@@ -1,3 +1,4 @@
+import { MobileNavDrawer, type ResolvedNavSection } from "@/components/MobileNavDrawer";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { sitePath } from "@/lib/sitePath";
 
@@ -73,6 +74,14 @@ function NavLinks() {
 }
 
 export function Layout({ children, aside }: { children: React.ReactNode; aside?: React.ReactNode }) {
+  const resolvedSections: ResolvedNavSection[] = navSections.map((section) => ({
+    title: section.title,
+    links: section.links.map((link) => ({
+      href: sitePath(link.href),
+      label: link.label,
+    })),
+  }));
+
   return (
     <div className={aside ? "layout" : "layout layout-no-aside"}>
       <nav className="sidebar" aria-label="Main navigation">
@@ -86,15 +95,7 @@ export function Layout({ children, aside }: { children: React.ReactNode; aside?:
       </nav>
       <main className="main">
         <div className="topbar">
-          <div className="mobile-header">
-            <a className="mobile-brand" href={sitePath("/")}>Celiac Index</a>
-            <details className="mobile-nav">
-              <summary className="tag mobile-nav-trigger">Menu</summary>
-              <div className="mobile-nav-panel card">
-                <NavLinks />
-              </div>
-            </details>
-          </div>
+          <a className="mobile-brand" href={sitePath("/")}>Celiac Index</a>
           <form action={sitePath("/search")} method="get" className="topbar-search" role="search">
             <input
               name="q"
@@ -105,14 +106,17 @@ export function Layout({ children, aside }: { children: React.ReactNode; aside?:
             />
             <button type="submit" className="search-button">Search</button>
           </form>
-          <ThemeToggle />
+          <div className="topbar-actions">
+            <ThemeToggle />
+            <MobileNavDrawer homeHref={sitePath("/")} sections={resolvedSections} />
+          </div>
         </div>
         {children}
-        <footer className="site-footer">
-          Celiac Index is an educational resource built from published research. It is not medical advice or a substitute for clinical care.
-        </footer>
       </main>
-      {aside ? <aside className="aside">{aside}</aside> : null}
+      {aside ? <aside className="aside" aria-label="Related context">{aside}</aside> : null}
+      <footer className="site-footer">
+        Celiac Index is an educational resource built from published research. It is not medical advice or a substitute for clinical care.
+      </footer>
     </div>
   );
 }
