@@ -1,124 +1,107 @@
 # Diagnosis
 
-Diagnosis is based on **symptoms + blood tests + intestinal [[endoscopy-biopsy|biopsy]]**. A key challenge: gluten must be actively consumed at the time of testing — antibodies and biopsy findings normalize on a GFD.
+> **In brief:** Confirming celiac disease usually takes **two steps**: a targeted blood test (**[[ttg-iga-test|TTG IgA]]**) followed by a brief upper [[endoscopy-biopsy|endoscopy with small-intestine biopsy]]. The single most important rule for newcomers: **keep eating gluten until testing is finished.** Stopping gluten early lets antibodies and tissue changes fade, which can produce a false-negative result.
 
-> Diagnosis often takes **over a decade** after symptom onset due to diverse presentations and low clinical awareness.
+## Why Diagnosis Often Takes Years
 
-## Pre-Test Requirements
-- Patient must be **eating gluten** (at least several weeks prior)
-- Those already on GFD must undergo a **[[gluten-challenge|gluten challenge]]** (>10g/day for 3 months, or until TG2 IgA becomes positive) before testing is reliable
+Because symptoms vary widely — from classic digestive distress to silent [[iron-deficiency-anemia|iron-deficiency anemia]] or fatigue — diagnosis historically took **years (sometimes over a decade)** after symptoms began. Knowing the sequence helps make sense of what clinicians look for:
+
+1. **Stay on a gluten-containing diet** before testing (or discuss a supervised [[gluten-challenge|gluten challenge]] if you already went gluten-free).
+2. **Blood tests ([[celiac-serology|serology]]):** Check celiac-specific antibodies alongside total IgA to ensure the test isn't falsely negative.
+3. **Intestinal biopsy (standard in adults):** Confirm characteristic microscopic changes in the small intestine.
+4. **Genetic testing (optional):** Used mainly to *rule out* celiac disease when results are ambiguous.
+
+## Pre-Test Requirement: Active Gluten Intake
+
+- Antibodies and intestinal biopsy findings normalize on a [[gluten-free-diet|gluten-free diet]].
+- Anyone being tested should be **actively eating gluten** (at least several weeks prior).
+- Those who have already stopped eating gluten generally need a clinician-guided **[[gluten-challenge|gluten challenge]]** before standard blood and biopsy tests become reliable again.
 
 ## Step 1: Blood Tests ([[celiac-serology|Serology]])
 
-### First-Line: TTG IgA
-**Tissue transglutaminase IgA ([[ttg-iga-test|TTG IgA]] / TG2 IgA)**
-- [[glossary#Sensitivity vs specificity|Sensitivity]]: 92.8% | [[glossary#Sensitivity vs specificity|Specificity]]: 97.9%
-- Cost-efficient, widely available
-- Severity of intestinal damage correlates with [[ttg-iga-test|TTG IgA]] levels
-- **Test simultaneously for [[glossary#IgA deficiency|IgA deficiency]]** — more common in celiac (~1 in 40 patients vs ~1 in 500 general pop)
+### First-Line Test: TTG IgA
+**Tissue transglutaminase IgA ([[ttg-iga-test|TTG IgA]] / TG2 IgA)** is the standard starting test:
+- High accuracy (**~93% sensitivity**, **~98% specificity** in untreated disease)
+- Widely available and cost-efficient; antibody levels often rise with the extent of intestinal damage
+- **Always paired with total serum IgA** to check for **[[iga-and-iga-deficiency|selective IgA deficiency]]**, which is much more common in celiac disease (~1 in 40 patients vs. ~1 in 500 in the general population) and can cause false-negative IgA test results
 
-### If IgA Deficient: IgG-Based Tests
-- **DGP IgG** (deamidated [[gliadin|gliadin]] peptide)
-- **EMA IgG** (endomysial antibody)
-- **TTG IgG** — less accurate than IgA testing
-- IgA-based tests are unreliable in [[iga-and-iga-deficiency|IgA deficiency]]
+### If IgA Deficient: IgG-Based Alternatives
+When total IgA is low, IgA-based tests are unreliable, so clinicians switch to IgG-based assays:
+- **DGP IgG** (deamidated [[gliadin]] peptide IgG)
+- **EMA IgG** (endomysial antibody IgG)
+- **TTG IgG** (useful in IgA deficiency, though less accurate than TTG IgA in IgA-sufficient people)
 
 ### EMA (Endomysial Antibody)
-- Near 100% specificity; lower sensitivity
-- Costly, hard to interpret, observer-dependent
-- Useful to confirm borderline [[ttg-iga-test|TTG IgA]] levels
+- Near-100% specificity, though slightly lower sensitivity, higher cost, and more observer-dependent interpretation
+- Helpful for confirming borderline [[ttg-iga-test|TTG IgA]] results or fulfilling pediatric non-biopsy criteria
 
-### Deprecated Tests (No Longer Recommended)
-- Antigliadin antibodies (AGA)
-- Antireticulin antibodies (ARA)
-— superseded by more accurate tests
+### Outdated Tests (No Longer Recommended)
+- Antigliadin antibodies (AGA) and antireticulin antibodies (ARA) have been superseded by TTG IgA, EMA, and DGP.
 
-### Pediatric Shortcut ([[glossary#ESPGHAN|ESPGHAN]] 2020)
-Biopsy can be **avoided in children** if all three are present:
-1. Symptoms of celiac disease
-2. [[ttg-iga-test|TTG IgA]] ≥10× upper normal limit
-3. Positive EMA antibody
+### Pediatric No-Biopsy Option ([[glossary#ESPGHAN|ESPGHAN]] 2020)
+In **children**, European guidelines allow skipping the biopsy when **all** high-certainty criteria are met — notably **TTG IgA ≥10× the upper limit of normal** confirmed by a **positive EMA** on a second blood draw (guidelines differ somewhat on adult no-biopsy pathways, where biopsy generally remains the standard).
 
-## Step 2: Endoscopy + Biopsy
+## Step 2: Upper Endoscopy and Biopsy
 
-**Upper [[endoscopy-biopsy|endoscopy]] with duodenal biopsy** — beyond the duodenal bulb or from jejunum.
+**Upper [[endoscopy-biopsy|endoscopy with duodenal biopsy]]** remains the confirmation standard for most adults:
+- Multiple small tissue samples are taken (from both the duodenal bulb and distal duodenum) because mucosal damage can be **patchy** and a single sample can miss it.
+- **Visual endoscopic signs** can include scalloped folds, fissures, a mosaic mucosal pattern, visible submucosal vessels, or nodularity — though the lining can also look normal to the naked eye even when microscopic damage is present.
+- **Capsule endoscopy** is occasionally used when standard endoscopy is not possible or to evaluate complications.
 
-- Multiple biopsies taken (patchy involvement → single [[endoscopy-biopsy|biopsy]] may miss disease)
-- **Endoscopic features:** scalloping of folds, fissures, mosaic mucosa pattern, prominence of submucosal blood vessels, nodular mucosa
-- **Capsule [[endoscopy-biopsy|endoscopy]]** — alternative for those unable/unwilling to undergo standard endoscopy
+### Marsh-Oberhuber Classification (Microscopic Grading)
 
-### Marsh-Oberhuber Classification (Histology)
+Pathologists grade biopsy samples using the [[marsh-classification|Marsh-Oberhuber scale]]:
 
-| Type | Increased [[glossary#Intraepithelial lymphocytes (IELs)\|IELs]] (>40/100 [[glossary#Enterocytes\|enterocytes]]) | Crypt Hyperplasia | [[glossary#Villous atrophy\|Villous Atrophy]] |
+| Marsh Stage | Elevated [[intraepithelial-lymphocytes\|IELs]] (>40/100 [[enterocytes\|enterocytes]]) | [[crypt-hyperplasia\|Crypt Hyperplasia]] | [[villous-atrophy\|Villous Atrophy]] |
 |---|---|---|---|
-| 0 (normal) | No | No | No |
-| 1 (infiltrative) | Yes | No | No |
-| 2 (hyperplastic) | Yes | Yes | No |
-| 3a (destructive) | Yes | Yes | Mild |
-| 3b (destructive) | Yes | Yes | Moderate |
-| 3c (destructive) | Yes | Yes | Complete |
+| **0** (normal) | No | No | No |
+| **1** (infiltrative) | Yes | No | No |
+| **2** (hyperplastic) | Yes | Yes | No |
+| **3a** (destructive) | Yes | Yes | Mild |
+| **3b** (destructive) | Yes | Yes | Moderate |
+| **3c** (destructive) | Yes | Yes | Complete |
 
-> Note: These histological features are not exclusive to celiac — context (serology, clinical) is required.
+> Microscopic changes like villous atrophy are **not exclusive to celiac disease** — biopsy findings always have to be interpreted alongside serology and clinical context.
 
-## Step 3: Genetic Testing (Optional)
+## Step 3: Genetic Testing (Optional Rule-Out Tool)
 
-**[[hla-dq2-dq8|HLA-DQ2]] / [[hla-dq2-dq8|HLA-DQ8]] typing**
-- Not needed for routine diagnosis
-- Useful to **rule out** celiac when borderline results ([[glossary#Negative predictive value|high negative predictive value]] — if neither DQ2 nor DQ8, celiac is very unlikely)
-- Helps decide whether to perform [[gluten-challenge|gluten challenge]] in those already on GFD
+**[[hla-dq2-dq8|HLA-DQ2 / HLA-DQ8 typing]]**
+- **Cannot diagnose celiac disease on its own** (roughly 30–40% of healthy people carry these genes).
+- **Strong at ruling it out** (high [[glossary#Negative predictive value|negative predictive value]]): if a person carries neither HLA-DQ2 nor HLA-DQ8, celiac disease is very unlikely.
+- Most helpful when serology and biopsy conflict, or when someone has already been gluten-free and wants to know whether a [[gluten-challenge|gluten challenge]] makes sense.
 
-## Differential Diagnosis
+## Conditions That Can Look Similar (Differential Diagnosis)
 
-Conditions that can mimic celiac disease histologically or serologically:
-
-| Mimics with villous atrophy / elevated IELs | Positive blood tests without villous atrophy |
+| Other Causes of Villous Atrophy / Elevated IELs | Causes of Positive Blood Tests Without Villous Atrophy |
 |---|---|
-| Tropical sprue | Errors in blood collection |
-| Eosinophilic gastroenteritis | Recent infections |
-| Lactose intolerance | Congestive heart failure |
-| Lymphoma | Chronic liver disease |
-| Crohn's disease | Hypergammaglobulinemia |
-| *H. pylori* infection | |
-| Drug-induced (azathioprine, methotrexate, olmesartan, NSAIDs, PPIs) | |
-| Whipple disease, Giardiasis, tuberculosis | |
-| Zollinger–Ellison syndrome, HIV enteropathy | |
-| [[glossary#SIBO (Small intestinal bacterial overgrowth)\|SIBO]], collagenous sprue | |
-| [[glossary#CVID\|CVID]], autoimmune enteropathy | |
+| Tropical sprue, Giardiasis, *H. pylori*, Whipple disease | Lab/collection variability or low-titer false positives |
+| Medications (olmesartan, NSAIDs, PPIs, azathioprine, methotrexate) | Recent infections |
+| Crohn's disease, autoimmune enteropathy, collagenous sprue | Chronic liver disease, congestive heart failure |
+| [[sibo\|SIBO]], [[glossary#CVID\|CVID]], HIV enteropathy, lymphoma | Hypergammaglobulinemia, other autoimmune conditions |
+| Eosinophilic gastroenteritis, Zollinger–Ellison syndrome | Early/potential celiac disease |
 
-### Non-Celiac Gluten Sensitivity (NCGS)
-- Intestinal + extraintestinal symptoms triggered by gluten
-- Faster onset and offset than celiac
-- Diagnosed by **exclusion**: rule out celiac and wheat allergy, then confirm resolution on GFD
-- No autoimmune markers; no [[villous-atrophy|villous atrophy]]
+For how celiac disease differs from **[[ncgs|non-celiac gluten sensitivity (NCGS)]]** and **[[wheat-allergy|wheat allergy]]**, see [[gluten-related-disorders]].
 
-## [[glossary#NICE|NICE]] Testing Indications
+## Who Guidelines Recommend Testing (NICE / ACG Highlights)
 
-**Recommended:**
-- Persistent unexplained GI symptoms
-- Faltering growth
-- Chronic fatigue
-- Severe/persistent mouth ulcers
+**Strongly recommended:**
+- Persistent unexplained digestive symptoms or adult [[glossary#IBS|IBS]]
 - Unexplained iron, B12, or folate deficiency
-- Type 1 diabetes (at diagnosis)
-- Autoimmune thyroid disease (at diagnosis)
-- [[glossary#IBS|IBS]] in adults
-- First-degree relatives of celiac patients
+- Chronic fatigue, faltering growth, or severe recurring mouth ulcers
+- Type 1 diabetes or autoimmune thyroid disease (at diagnosis)
+- First-degree relatives of someone with celiac disease
 
-**Considered:**
-- Metabolic bone disease
-- Unexplained neurological symptoms (neuropathy, ataxia)
-- Fertility problems / recurrent miscarriage
-- Persistently raised liver enzymes
-- Dental enamel defects
-- Down syndrome, Turner syndrome
+**Also considered:**
+- Unexplained bone loss ([[osteoporosis-celiac|osteoporosis]]), peripheral neuropathy, or ataxia
+- Unexplained fertility issues or recurrent miscarriage
+- Persistently elevated liver enzymes ([[celiac-hepatitis]])
+- Dental enamel defects; Down syndrome or Turner syndrome
 
 ## Source Basis
-Current synthesis incorporates guideline and guideline-summary sources including:
 - `raw/american_college_of_gastroenterology_guidelines.17.pdf` (*American College of Gastroenterology Guidelines Update: Diagnosis and Management of Celiac Disease*, 2023)
 - `raw/practice-guidelines-celiac-disease.pdf` (*Diagnosis and Management of Celiac Disease: Guidelines From the American College of Gastroenterology*, 2024)
-- `raw/WJG-28-154.pdf` (*Current guidelines for the management of celiac disease*, 2022)
+- `raw/WJG-28-154.pdf` (*Current guidelines for the management of celiac disease: A systematic review with comparative analysis*, 2022)
+- `raw/Celiac_disease.pdf` (Wikipedia background reference)
 
-These sources support the diagnostic sequence of serology while eating gluten, total IgA assessment, biopsy confirmation in most cases, selective pediatric non-biopsy pathways, and HLA testing mainly as an exclusion tool when results conflict or gluten has already been removed.
-
-## Backlinks
-[[overview]] | [[terminology]] | [[mechanism]] | [[symptoms]] | [[management]]
+## Related Articles
+[[overview]] | [[celiac-serology]] | [[ttg-iga-test]] | [[endoscopy-biopsy]] | [[marsh-classification]] | [[gluten-challenge]] | [[gluten-related-disorders]] | [[management]]
