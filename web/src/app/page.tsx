@@ -41,7 +41,7 @@ const learningJourneys = [
     description: "Follow malabsorption, deficiencies, bone health, and monitoring over time.",
     links: [
       { href: "/pages/malabsorption", label: "Malabsorption" },
-      { href: "/pages/iron-deficiency-anaemia", label: "Iron-deficiency anemia" },
+      { href: "/pages/iron-deficiency-anemia", label: "Iron-deficiency anemia" },
       { href: "/pages/osteoporosis-celiac", label: "Bone health" },
       { href: "/follow-up", label: "Follow-up dashboard" },
     ],

@@ -9,6 +9,7 @@ src:paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-
   dcterms:creator "Valentina Discepolo; Ciarán P. Kelly; Frits Koning; Detlef Schuppan"@en ;
   dcterms:date "2024"^^xsd:gYear ;
   dcterms:identifier "doi:10.1053/j.gastro.2024.02.050"@en ;
+  cel:evidenceRole "Review"@en ;
   dcterms:source <raw/PIIS0016508524004165.pdf> ;
   dcterms:description "Broad therapy-landscape review emphasizing that future pharmacologic therapies are most likely to complement, not replace, a gluten-free diet, especially for inadvertent exposure, nonresponsive disease, and refractory disease."@en .
 

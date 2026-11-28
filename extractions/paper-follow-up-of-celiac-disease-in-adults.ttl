@@ -9,6 +9,7 @@ src:paper-follow-up-of-celiac-disease-in-adults a dcterms:BibliographicResource 
   dcterms:creator "Chris J. J. Mulder; Luca Elli; Benjamin Lebwohl; Govind K. Makharia; Kamran Rostami; Alberto Rubio-Tapia; Michael Schumann; Jason Tye-Din; Jonas Zeitz; Abdulbaqi Al-Toma"@en ;
   dcterms:date "2023"^^xsd:gYear ;
   dcterms:identifier "doi:10.3390/nu15092048"@en ;
+  cel:evidenceRole "Review"@en ;
   dcterms:source <raw/nutrients-15-02048.pdf> ;
   dcterms:description "Review focused on adult celiac follow-up, emphasizing multidisciplinary care, serology/lab monitoring, nutritional follow-up, and 12-24 month intervals for stable patients."@en .
 

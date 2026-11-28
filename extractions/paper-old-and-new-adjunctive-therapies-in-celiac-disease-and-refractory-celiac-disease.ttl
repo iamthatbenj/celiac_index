@@ -9,6 +9,7 @@ src:paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celi
   dcterms:creator "Marco Valvano; Stefano Fabiani; Sabrina Monaco; Mauro Calabrò; Antonio Mancusi; Sara Frassino; Claudia Rolandi; Marta Mosca; Susanna Faenza; Emanuele Sgamma; Nicola Cesaro; Giovanni Latella"@en ;
   dcterms:date "2023"^^xsd:gYear ;
   dcterms:identifier "doi:10.3390/ijms241612800"@en ;
+  cel:evidenceRole "Review"@en ;
   dcterms:source <raw/ijms-24-12800.pdf> ;
   dcterms:description "Review of older and emerging adjunctive therapies with unusually strong focus on refractory celiac disease management, reinforcing open-capsule budesonide as first-line for both RCD subtypes, selective use of thiopurines in RCD-I, cladribine/transplant escalation in RCD-II, and the still-preliminary status of most novel therapies."@en .
 

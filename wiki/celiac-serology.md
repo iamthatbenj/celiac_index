@@ -34,7 +34,7 @@ That is why the serology layer is really:
 - Screening symptomatic patients
 - Triaging who should proceed to [[endoscopy-biopsy|biopsy]]
 - Monitoring broad response to a [[gluten-free-diet|gluten-free diet]]
-- Supporting paediatric no-biopsy pathways in tightly defined cases
+- Supporting pediatric no-biopsy pathways in tightly defined cases
 
 ### Not good at
 - Diagnosing someone already off gluten

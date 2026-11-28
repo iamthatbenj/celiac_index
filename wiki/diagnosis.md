@@ -1,6 +1,6 @@
 # Diagnosis
 
-Diagnosis is based on **symptoms + blood tests + intestinal [[endoscopy-biopsy|biopsy]]**. A key challenge: gluten must be actively consumed at the time of testing — antibodies and biopsy findings normalise on a GFD.
+Diagnosis is based on **symptoms + blood tests + intestinal [[endoscopy-biopsy|biopsy]]**. A key challenge: gluten must be actively consumed at the time of testing — antibodies and biopsy findings normalize on a GFD.
 
 > Diagnosis often takes **over a decade** after symptom onset due to diverse presentations and low clinical awareness.
 
@@ -33,7 +33,7 @@ Diagnosis is based on **symptoms + blood tests + intestinal [[endoscopy-biopsy|b
 - Antireticulin antibodies (ARA)
 — superseded by more accurate tests
 
-### Paediatric Shortcut ([[glossary#ESPGHAN|ESPGHAN]] 2020)
+### Pediatric Shortcut ([[glossary#ESPGHAN|ESPGHAN]] 2020)
 Biopsy can be **avoided in children** if all three are present:
 1. Symptoms of celiac disease
 2. [[ttg-iga-test|TTG IgA]] ≥10× upper normal limit
@@ -77,7 +77,7 @@ Conditions that can mimic celiac disease histologically or serologically:
 | Eosinophilic gastroenteritis | Recent infections |
 | Lactose intolerance | Congestive heart failure |
 | Lymphoma | Chronic liver disease |
-| Crohn's disease | Hypergammaglobulinaemia |
+| Crohn's disease | Hypergammaglobulinemia |
 | *H. pylori* infection | |
 | Drug-induced (azathioprine, methotrexate, olmesartan, NSAIDs, PPIs) | |
 | Whipple disease, Giardiasis, tuberculosis | |

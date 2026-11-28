@@ -4,7 +4,7 @@
 
 kb:scheme a skos:ConceptScheme ;
   dcterms:title "Celiac Disease Knowledge Base Lexicon" ;
-  dcterms:description "A SKOS lexicon distilled from the current celiac/celiac corpus in this repository." ;
+  dcterms:description "A SKOS lexicon distilled from the current celiac disease corpus in this repository." ;
   skos:prefLabel "Celiac disease lexicon"@en ;
   skos:hasTopConcept kb:celiac-disease, kb:pathogenesis, kb:diagnosis, kb:management, kb:complications, kb:manifestations, kb:gluten-related-disorders, kb:therapeutics-research .
 
@@ -42,7 +42,7 @@ kb:complications a skos:Concept ;
   skos:topConceptOf kb:scheme ;
   skos:prefLabel "complications"@en ;
   skos:definition "Major downstream harms associated with celiac disease or its consequences."@en ;
-  skos:narrower kb:eatl, kb:osteoporosis, kb:micronutrient-deficiency, kb:iron-deficiency-anaemia, kb:vitamin-b12-deficiency, kb:folate-deficiency, kb:vitamin-d-deficiency, kb:zinc-deficiency, kb:calcium-deficiency, kb:magnesium-deficiency, kb:peripheral-neuropathy .
+  skos:narrower kb:eatl, kb:osteoporosis, kb:micronutrient-deficiency, kb:iron-deficiency-anemia, kb:vitamin-b12-deficiency, kb:folate-deficiency, kb:vitamin-d-deficiency, kb:zinc-deficiency, kb:calcium-deficiency, kb:magnesium-deficiency, kb:peripheral-neuropathy .
 
 kb:manifestations a skos:Concept ;
   skos:inScheme kb:scheme ;
@@ -105,7 +105,7 @@ kb:malabsorption a skos:Concept ;
   skos:prefLabel "malabsorption"@en ;
   skos:definition "Failure of nutrient absorption secondary to mucosal injury."@en ;
   skos:broader kb:pathogenesis ;
-  skos:related kb:micronutrient-deficiency, kb:iron-deficiency-anaemia, kb:vitamin-b12-deficiency, kb:folate-deficiency, kb:vitamin-d-deficiency, kb:osteoporosis, kb:peripheral-neuropathy .
+  skos:related kb:micronutrient-deficiency, kb:iron-deficiency-anemia, kb:vitamin-b12-deficiency, kb:folate-deficiency, kb:vitamin-d-deficiency, kb:osteoporosis, kb:peripheral-neuropathy .
 
 kb:prolamins a skos:Concept ;
   skos:inScheme kb:scheme ;
@@ -338,7 +338,7 @@ kb:micronutrient-deficiency a skos:Concept ;
   skos:broader kb:complications ;
   skos:related kb:malabsorption, kb:gluten-free-diet, kb:vitamin-b12-deficiency, kb:folate-deficiency, kb:vitamin-d-deficiency, kb:zinc-deficiency, kb:calcium-deficiency, kb:magnesium-deficiency .
 
-kb:iron-deficiency-anaemia a skos:Concept ;
+kb:iron-deficiency-anemia a skos:Concept ;
   skos:inScheme kb:scheme ;
   skos:prefLabel "iron-deficiency anemia"@en ;
   skos:altLabel "iron-deficiency anaemia"@en ;

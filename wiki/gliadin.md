@@ -10,7 +10,7 @@ Gliadin is roughly 30–80% proline and glutamine by amino acid content. Proline
 
 ## The Key Peptides
 
-Two gliadin-derived peptide fragments are especially well-characterised:
+Two gliadin-derived peptide fragments are especially well-characterized:
 
 **Alpha-2 gliadin 33-mer** (33 amino acids)
 - The most immunogenic gliadin fragment known

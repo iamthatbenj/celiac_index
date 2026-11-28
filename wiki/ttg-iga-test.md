@@ -33,7 +33,7 @@ Because [[iga-and-iga-deficiency|IgA deficiency]] invalidates the TTG IgA test, 
 
 TTG IgA is also used during follow-up. Rising levels on a supposedly strict GFD suggest inadvertent gluten exposure. However, a negative or low TTG IgA does **not** guarantee perfect intestinal healing — some patients have mucosal damage without detectable antibodies.
 
-## ESPGHAN Paediatric Threshold
+## ESPGHAN Pediatric Threshold
 
 In children, ESPGHAN (2020) guidelines allow [[endoscopy-biopsy|biopsy]] to be skipped if TTG IgA is **≥10× the upper limit of normal** + EMA positive + symptoms present. This "no-biopsy" pathway reduces invasive procedures in highly probable cases.
 

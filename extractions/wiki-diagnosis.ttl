@@ -5,26 +5,30 @@
 
 src:wiki-diagnosis a dcterms:BibliographicResource ;
   dcterms:title "Extraction from wiki/diagnosis.md"@en ;
+  cel:evidenceRole "Internal Synthesis"@en ;
   dcterms:source <wiki/diagnosis.md> ;
   dcterms:isPartOf src:wiki-core ;
   dcterms:description "Page-level assertions for diagnosis, serology, biopsy, and differential logic."@en .
 
-kb:iga-deficiency cel:associatedWith kb:ttg-iga ;
+kb:iga-deficiency cel:complicates kb:ttg-iga ;
   dcterms:source src:wiki-diagnosis .
 
-kb:gluten-challenge cel:associatedWith kb:gluten-free-diet ;
+kb:gluten-free-diet cel:complicates kb:diagnosis ;
   dcterms:source src:wiki-diagnosis .
 
-kb:marsh-classification cel:associatedWith kb:intraepithelial-lymphocytes ;
+kb:celiac-disease cel:diagnosedBy kb:gluten-challenge ;
   dcterms:source src:wiki-diagnosis .
 
-kb:marsh-classification cel:associatedWith kb:crypt-hyperplasia ;
+kb:marsh-classification cel:usesBiomarker kb:intraepithelial-lymphocytes ;
   dcterms:source src:wiki-diagnosis .
 
-kb:marsh-classification cel:associatedWith kb:villous-atrophy ;
+kb:marsh-classification cel:usesBiomarker kb:crypt-hyperplasia ;
   dcterms:source src:wiki-diagnosis .
 
-kb:hla-dq2-dq8 cel:associatedWith kb:celiac-disease ;
+kb:marsh-classification cel:usesBiomarker kb:villous-atrophy ;
+  dcterms:source src:wiki-diagnosis .
+
+kb:hla-dq2-dq8 cel:predisposesTo kb:celiac-disease ;
   dcterms:source src:wiki-diagnosis .
 
 kb:ncgs cel:mimics kb:celiac-disease ;

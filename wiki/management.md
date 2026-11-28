@@ -19,7 +19,7 @@ All food/drink containing:
 
 ### Thresholds
 - Individual tolerance varies: some tolerate ~35 mg/day, others cannot tolerate >10 mg/day
-- Regulatory standard for "gluten-free" labelling: **<20 ppm** (~6 mg/day at typical servings)
+- Regulatory standard for "gluten-free" labeling: **<20 ppm** (~6 mg/day at typical servings)
 - A 90-day threshold trial suggests **50 mg/day** is enough to cause measurable mucosal worsening, while **10 mg/day** remains a gray zone rather than a guaranteed safe intake
 - A newer dose-response study suggests that **acute immune activation** may occur at even lower doses, but symptoms remain unreliable and the long-term meaning of those low-level signals is still being worked out
 - The practical lesson is to think in terms of **repeated total exposure**, not ppm alone; see [[gluten-thresholds]]
@@ -32,7 +32,7 @@ All food/drink containing:
 ### Challenges
 - Requires significant education, label-reading vigilance, and lifestyle adjustment
 - **[[gluten-exposure-and-cross-contamination|Cross-contamination]]** is a major ongoing concern (eating out, shared kitchen surfaces, utensils, fryers, food-service workflow)
-- GFD can be nutritionally incomplete: common gluten-free substitutes (rice/potato/corn starch) are often lower in fibre and micronutrients, less fortified than conventional products, and sometimes higher in sugars/fats
+- GFD can be nutritionally incomplete: common gluten-free substitutes (rice/potato/corn starch) are often lower in fiber and micronutrients, less fortified than conventional products, and sometimes higher in sugars/fats
 - **Dietitian referral is recommended** at diagnosis and ongoing
 - Cost: GF foods significantly more expensive than conventional equivalents
 - Overly restrictive or hypervigilant eating can itself become a burden, so practical risk calibration matters
@@ -99,7 +99,7 @@ A newer broad management review reinforces why adjunctive therapies keep attract
 
 ## Outlook / Cancer Risk
 
-- Increased risk of GI cancers: oropharynx, oesophagus, [[small-intestine|small intestine]]
+- Increased risk of GI cancers: oropharynx, esophagus, [[small-intestine|small intestine]]
 - **[[glossary#EATL (Enteropathy-associated T-cell lymphoma)|Enteropathy-associated T-cell lymphoma (EATL)]]** — most common cancer complication; poor prognosis
 - Strict GFD adherence reduces (but does not eliminate) cancer risk
 - Overall mortality increase is inconsistent across studies

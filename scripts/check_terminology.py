@@ -34,17 +34,25 @@ TERMS = {
     r"\bAnaemia\b": "Use 'Anemia' in authored content; keep 'Anaemia' only as a Search Alias or source-original spelling.",
     r"\bdiarrhoea\b": "Use 'diarrhea' in authored content.",
     r"\bDiarrhoea\b": "Use 'Diarrhea' in authored content.",
+    r"\b[Pp]aediatric\b": "Use 'pediatric' in authored content (except official organization names like ESPGHAN).",
+    r"\b[Oo]esophagus\b": "Use 'esophagus' in authored content.",
+    r"\b[Ff]ibre\b": "Use 'fiber' in authored content.",
+    r"\b[Tt]umour\b": "Use 'tumor' in authored content.",
+    r"\b[Ll]abelling\b": "Use 'labeling' in authored content.",
+    r"\b[Nn]ormalis(e|es|ed)\b": "Use American '-ize' spelling ('normalize') in authored content.",
+    r"\b[Rr]ecognis(e|es|ed)\b": "Use American '-ize' spelling ('recognize') in authored content.",
+    r"\b[Cc]haracteris(e|es|ed)\b": "Use American '-ize' spelling ('characterize') in authored content.",
 }
 
 LEGACY_IDENTIFIER_PATTERNS = [
-    re.compile(r"\bkb:iron-deficiency-anaemia\b"),
-    re.compile(r"\biron-deficiency-anaemia\b"),
+    re.compile(r"source:\s*\"/(?:pages|concepts)/iron-deficiency-anaemia\""),
 ]
 
 ALLOWED_EXPLANATORY_LINES = [
     "coeliac spellings should not appear",
     "**Coeliac** is a Commonwealth spelling",
     "non-canonical spellings such as",
+    "European Society for Paediatric Gastroenterology",
     "r\"\\banaemia\\b\"",
     "r\"\\bAnaemia\\b\"",
     "r\"\\bdiarrhoea\\b\"",

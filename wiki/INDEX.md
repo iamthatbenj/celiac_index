@@ -1,9 +1,10 @@
 # Celiac Disease Knowledge Base — Index
 
-**Wiki articles:** 64
-**Extraction files:** 22 TTL files in `extractions/`
-**Current focus:** post-diagnosis management, follow-up, complications, and therapy landscape
-**Last compiled:** 2026-05-06
+**Wiki articles:** 64 (including `INDEX.md`)
+**Extraction files:** 51 TTL files in `extractions/` (47 paper extractions + 4 wiki extractions)
+**Source documents:** 48 files in `raw/`
+**Current focus:** post-diagnosis management, follow-up, complications, therapy landscape, and newcomer accessibility
+**Last compiled:** 2026-11-28
 
 ---
 
@@ -99,7 +100,7 @@
 | [[celiac-hepatitis]] | Mildly elevated liver enzymes; resolves on GFD |
 | [[peripheral-neuropathy-celiac]] | Nerve damage from deficiency + autoimmunity |
 | [[gluten-ataxia]] | Cerebellar autoimmune damage from anti-TG6 antibodies |
-| [[iron-deficiency-anaemia\|iron-deficiency anemia]] | Most common extraintestinal presentation; frequently the only clue |
+| [[iron-deficiency-anemia\|iron-deficiency anemia]] | Most common extraintestinal presentation; frequently the only clue |
 
 ### Related Conditions
 | Page | Core Idea |
@@ -121,9 +122,7 @@
 
 ## Source Documents
 
-| File | Type | Coverage |
-|---|---|---|
-| `raw/Celiac_disease.pdf` | Wikipedia article (PDF) | Comprehensive overview: all major topics |
+48 source documents live in `raw/` (starting from `raw/Celiac_disease.pdf` plus 47 peer-reviewed guidelines, reviews, and clinical trials), each backed by an extraction record in `extractions/`. See `docs/CORPUS_REINGEST_SUMMARY.md` and `docs/REINGEST_BATCHES.md` for corpus details.
 
 ---
 
@@ -164,6 +163,10 @@ Completed thematic blocks:
 - Sprint B — contamination / practical management update
 - Sprint C — nutrient recovery / bone / follow-up quality
 - Sprint D — therapy landscape refresh
+- Sprint E — thresholds / exposure / real-world contamination
+- Sprint F — consolidation / complications / beyond-GFD management
+- Corpus re-ingest & maintenance pass — full page-concept mapping, `cel:evidenceRole` coverage, predicate cleanup, spelling standardization
 
-Most likely next thematic block:
-- **Sprint E — thresholds / exposure / real-world contamination**
+Next priorities:
+- **Web Explorer usability** — remove hard Fuseki runtime dependency, add mobile nav, improve search and page framing
+- **Newcomer readability pass** — add plain-English takeaways and stronger sourcing to entry-level pages (`overview`, `symptoms`, `causes`, `mechanism`)

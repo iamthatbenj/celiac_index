@@ -8,7 +8,7 @@ The concept is analogous to allergen immunotherapy (allergy shots) — where inc
 
 ## The Challenge
 
-Celiac disease involves **highly specific, well-characterised T cell responses** to defined [[gliadin]] epitopes presented on [[hla-dq2-dq8|HLA-DQ2 or DQ8]]. This specificity is both an obstacle (the immune memory is precise and persistent) and an opportunity (you know exactly what to target).
+Celiac disease involves **highly specific, well-characterized T cell responses** to defined [[gliadin]] epitopes presented on [[hla-dq2-dq8|HLA-DQ2 or DQ8]]. This specificity is both an obstacle (the immune memory is precise and persistent) and an opportunity (you know exactly what to target).
 
 ## Key Candidates
 

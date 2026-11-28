@@ -6,7 +6,7 @@ Upper endoscopy (gastroscopy) combined with duodenal biopsy is the confirmatory 
 
 ## The Procedure
 
-A flexible camera (endoscope) is passed through the mouth, down the oesophagus and stomach, into the **duodenum** (first section of the [[small-intestine|small intestine]]). Multiple tissue samples (biopsies) are taken from:
+A flexible camera (endoscope) is passed through the mouth, down the esophagus and stomach, into the **duodenum** (first section of the [[small-intestine|small intestine]]). Multiple tissue samples (biopsies) are taken from:
 - Beyond the duodenal bulb (the very first segment, just after the stomach)
 - The second and third parts of the duodenum
 - Sometimes the jejunum
@@ -39,7 +39,7 @@ An alternative for patients unable or unwilling to undergo standard upper endosc
 
 ## When Biopsy Can Be Skipped
 
-Per **ESPGHAN 2020** paediatric guidelines, biopsy can be avoided in children if:
+Per **ESPGHAN 2020** pediatric guidelines, biopsy can be avoided in children if:
 1. [[ttg-iga-test|TTG IgA]] ≥10× the upper limit of normal
 2. EMA antibody positive
 3. Symptoms of celiac present

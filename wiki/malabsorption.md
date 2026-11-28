@@ -10,7 +10,7 @@ In celiac, malabsorption is broad rather than selective — virtually everything
 
 | Nutrient | Primary Consequence |
 |---|---|
-| Iron | [[iron-deficiency-anaemia\|iron-deficiency anemia]] — most common extraintestinal presentation |
+| Iron | [[iron-deficiency-anemia\|iron-deficiency anemia]] — most common extraintestinal presentation |
 | Folate | Anemia; neural tube risk in pregnancy |
 | Vitamin D | Secondary hyperparathyroidism; bone disease |
 | Calcium | [[osteoporosis-celiac\|Osteoporosis]], fracture risk |
@@ -36,7 +36,7 @@ These are the "classic" presentation of celiac disease, most visible in children
 Malabsorption is not unique to celiac — [[sibo]], pancreatic insufficiency, and other conditions can cause similar pictures. What distinguishes celiac-related malabsorption is its resolution on a [[gluten-free-diet]] and its confirmation via [[ttg-iga-test|TTG IgA serology]] and [[endoscopy-biopsy|duodenal biopsy]].
 
 ## Related Concepts
-[[villous-atrophy]] | [[villi]] | [[gluten-free-diet]] | [[osteoporosis-celiac]] | [[peripheral-neuropathy-celiac]] | [[iron-deficiency-anaemia|iron-deficiency anemia]] | [[sibo]]
+[[villous-atrophy]] | [[villi]] | [[gluten-free-diet]] | [[osteoporosis-celiac]] | [[peripheral-neuropathy-celiac]] | [[iron-deficiency-anemia|iron-deficiency anemia]] | [[sibo]]
 
 ## Source Basis
 Current synthesis incorporates:

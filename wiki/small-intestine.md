@@ -33,7 +33,7 @@ The proximal small intestine receives the highest concentration of [[gliadin]] f
 
 ## Recovery
 
-On a strict [[gluten-free-diet]], the small intestinal lining gradually regenerates. Villi regrow, crypts normalise, and [[intraepithelial-lymphocytes|IEL]] counts fall. Complete mucosal healing takes months to years — and is slower in adults than children.
+On a strict [[gluten-free-diet]], the small intestinal lining gradually regenerates. Villi regrow, crypts normalize, and [[intraepithelial-lymphocytes|IEL]] counts fall. Complete mucosal healing takes months to years — and is slower in adults than children.
 
 ## Related Concepts
 [[villi]] | [[enterocytes]] | [[villous-atrophy]] | [[malabsorption]] | [[intraepithelial-lymphocytes]] | [[endoscopy-biopsy]] | [[tight-junctions]]

@@ -22,7 +22,7 @@ Living on a GFD is demanding and touches every aspect of social life:
 
 ## Nutritional Quality of GF Substitutes
 Many commercial GF substitutes are nutritionally inferior:
-- Lower in fibre, carbohydrates, and vitamins
+- Lower in fiber, carbohydrates, and vitamins
 - Higher in sugar and fat (rice/potato/corn starch bases)
 - May contribute to deficiencies if diet is not carefully managed
 - Dietitian guidance strongly recommended

@@ -2,7 +2,7 @@
 
 > The commanders of the immune attack — they see gluten displayed by HLA molecules and order the rest of the immune system to fight.
 
-CD4+ T cells (also called helper T cells) are a type of white blood cell that coordinates the adaptive immune response. "CD4" refers to a surface protein they carry. Their job is to inspect peptide fragments displayed on [[hla-dq2-dq8|HLA-DQ molecules]] on the surface of antigen-presenting cells, and — if they recognise a threat — activate a full immune response.
+CD4+ T cells (also called helper T cells) are a type of white blood cell that coordinates the adaptive immune response. "CD4" refers to a surface protein they carry. Their job is to inspect peptide fragments displayed on [[hla-dq2-dq8|HLA-DQ molecules]] on the surface of antigen-presenting cells, and — if they recognize a threat — activate a full immune response.
 
 In celiac disease, CD4+ T cells are the central drivers of chronic intestinal damage. Once activated by deamidated [[gliadin]] peptides, they remain sensitized — responding to every future gluten exposure.
 
@@ -10,7 +10,7 @@ In celiac disease, CD4+ T cells are the central drivers of chronic intestinal da
 
 1. [[gliadin]] peptides cross the intestinal barrier and are modified by [[tissue-transglutaminase]] ([[deamidation|deamidated]])
 2. Antigen-presenting cells (APCs) pick up the modified peptides and display them in their [[hla-dq2-dq8|HLA-DQ2 or DQ8]] groove
-3. CD4+ T cells with the matching T cell receptor (TCR) recognise the HLA–peptide complex
+3. CD4+ T cells with the matching T cell receptor (TCR) recognize the HLA–peptide complex
 4. The T cells activate, proliferate, and release [[cytokines-celiac|cytokines]] (IFN-γ, IL-21, etc.)
 5. Cytokines drive inflammation, [[villous-atrophy]], and further immune cell recruitment
 

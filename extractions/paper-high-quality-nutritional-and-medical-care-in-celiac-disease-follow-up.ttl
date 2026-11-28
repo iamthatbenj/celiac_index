@@ -9,6 +9,7 @@ src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up 
   dcterms:creator "Anthony Kerbage; Claire Jansson-Knodell; Kendra Weekley; David Gardinier; Alberto Rubio-Tapia"@en ;
   dcterms:date "2025"^^xsd:gYear ;
   dcterms:identifier "doi:10.3390/nu17223530"@en ;
+  cel:evidenceRole "Review"@en ;
   dcterms:source <raw/nutrients-17-03530.pdf> ;
   dcterms:description "Narrative review on structured, multidisciplinary celiac follow-up, including nutrition, psychosocial burden, metabolic complications, and preventive care."@en .
 
@@ -21,7 +22,7 @@ kb:celiac-disease cel:monitoredBy kb:ttg-iga ;
 kb:celiac-disease cel:monitoredBy kb:osteoporosis ;
   dcterms:source src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up .
 
-kb:gluten-free-diet cel:associatedWith kb:cross-contamination ;
+kb:cross-contamination cel:complicates kb:gluten-free-diet ;
   dcterms:source src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up .
 
 kb:gluten-free-diet cel:attenuates kb:malabsorption ;

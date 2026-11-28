@@ -1,39 +1,147 @@
 {
   "overview": {
     "primaryConcepts": ["kb:celiac-disease"],
-    "secondaryConcepts": []
+    "secondaryConcepts": ["kb:pathogenesis", "kb:diagnosis", "kb:management"]
+  },
+  "causes": {
+    "primaryConcepts": ["kb:celiac-disease"],
+    "secondaryConcepts": ["kb:hla-dq2-dq8", "kb:prolamins", "kb:gliadin", "kb:pathogenesis"]
+  },
+  "epidemiology": {
+    "primaryConcepts": ["kb:celiac-disease"],
+    "secondaryConcepts": ["kb:hla-dq2-dq8", "kb:diagnosis"]
+  },
+  "history": {
+    "primaryConcepts": ["kb:celiac-disease"],
+    "secondaryConcepts": ["kb:villous-atrophy", "kb:gluten-free-diet"]
+  },
+  "symptoms": {
+    "primaryConcepts": ["kb:manifestations"],
+    "secondaryConcepts": ["kb:celiac-disease", "kb:malabsorption", "kb:complications", "kb:dermatitis-herpetiformis"]
   },
   "mechanism": {
     "primaryConcepts": ["kb:pathogenesis"],
     "secondaryConcepts": ["kb:gliadin", "kb:tissue-transglutaminase", "kb:hla-dq2-dq8", "kb:cd4-t-cells", "kb:villous-atrophy"]
   },
+  "antigen-presentation": {
+    "primaryConcepts": ["kb:antigen-presentation"],
+    "secondaryConcepts": ["kb:deamidation", "kb:hla-dq2-dq8", "kb:cd4-t-cells"]
+  },
+  "autoantibodies-celiac": {
+    "primaryConcepts": ["kb:autoantibodies"],
+    "secondaryConcepts": ["kb:tissue-transglutaminase", "kb:ttg-iga", "kb:serology"]
+  },
+  "cd4-t-cells": {
+    "primaryConcepts": ["kb:cd4-t-cells"],
+    "secondaryConcepts": ["kb:hla-dq2-dq8", "kb:antigen-presentation", "kb:cytokines"]
+  },
+  "crypt-hyperplasia": {
+    "primaryConcepts": ["kb:crypt-hyperplasia"],
+    "secondaryConcepts": ["kb:villous-atrophy", "kb:marsh-classification", "kb:enterocytes"]
+  },
+  "cytokines-celiac": {
+    "primaryConcepts": ["kb:cytokines"],
+    "secondaryConcepts": ["kb:cd4-t-cells", "kb:il-15", "kb:villous-atrophy"]
+  },
+  "deamidation": {
+    "primaryConcepts": ["kb:deamidation"],
+    "secondaryConcepts": ["kb:tissue-transglutaminase", "kb:gliadin", "kb:hla-dq2-dq8"]
+  },
+  "enterocytes": {
+    "primaryConcepts": ["kb:enterocytes"],
+    "secondaryConcepts": ["kb:villi", "kb:intraepithelial-lymphocytes", "kb:malabsorption"]
+  },
+  "gliadin": {
+    "primaryConcepts": ["kb:gliadin"],
+    "secondaryConcepts": ["kb:prolamins", "kb:tissue-transglutaminase", "kb:deamidation", "kb:zonulin"]
+  },
+  "hla-dq2-dq8": {
+    "primaryConcepts": ["kb:hla-dq2-dq8"],
+    "secondaryConcepts": ["kb:antigen-presentation", "kb:deamidation", "kb:cd4-t-cells"]
+  },
+  "il-15": {
+    "primaryConcepts": ["kb:il-15"],
+    "secondaryConcepts": ["kb:cytokines", "kb:intraepithelial-lymphocytes", "kb:refractory-celiac", "kb:il-15-inhibitors"]
+  },
+  "intestinal-permeability": {
+    "primaryConcepts": ["kb:intestinal-permeability"],
+    "secondaryConcepts": ["kb:tight-junctions", "kb:zonulin", "kb:larazotide-acetate"]
+  },
+  "intraepithelial-lymphocytes": {
+    "primaryConcepts": ["kb:intraepithelial-lymphocytes"],
+    "secondaryConcepts": ["kb:il-15", "kb:marsh-classification", "kb:refractory-celiac", "kb:eatl"]
+  },
+  "malabsorption": {
+    "primaryConcepts": ["kb:malabsorption"],
+    "secondaryConcepts": ["kb:villous-atrophy", "kb:micronutrient-deficiency", "kb:iron-deficiency-anemia", "kb:osteoporosis"]
+  },
+  "prolamins": {
+    "primaryConcepts": ["kb:prolamins"],
+    "secondaryConcepts": ["kb:gliadin", "kb:oats", "kb:glutenases"]
+  },
+  "small-intestine": {
+    "primaryConcepts": ["kb:small-intestine"],
+    "secondaryConcepts": ["kb:villi", "kb:enterocytes", "kb:villous-atrophy", "kb:endoscopy-biopsy"]
+  },
+  "tight-junctions": {
+    "primaryConcepts": ["kb:tight-junctions"],
+    "secondaryConcepts": ["kb:intestinal-permeability", "kb:zonulin", "kb:larazotide-acetate"]
+  },
+  "tissue-transglutaminase": {
+    "primaryConcepts": ["kb:tissue-transglutaminase"],
+    "secondaryConcepts": ["kb:deamidation", "kb:gliadin", "kb:autoantibodies", "kb:ttg-iga", "kb:zed1227"]
+  },
+  "villi": {
+    "primaryConcepts": ["kb:villi"],
+    "secondaryConcepts": ["kb:small-intestine", "kb:enterocytes", "kb:villous-atrophy"]
+  },
+  "villous-atrophy": {
+    "primaryConcepts": ["kb:villous-atrophy"],
+    "secondaryConcepts": ["kb:villi", "kb:crypt-hyperplasia", "kb:marsh-classification", "kb:malabsorption"]
+  },
+  "zonulin": {
+    "primaryConcepts": ["kb:zonulin"],
+    "secondaryConcepts": ["kb:tight-junctions", "kb:intestinal-permeability", "kb:gliadin", "kb:larazotide-acetate"]
+  },
   "diagnosis": {
     "primaryConcepts": ["kb:diagnosis"],
     "secondaryConcepts": ["kb:serology", "kb:ttg-iga", "kb:endoscopy-biopsy", "kb:marsh-classification", "kb:gluten-challenge"]
-  },
-  "management": {
-    "primaryConcepts": ["kb:management"],
-    "secondaryConcepts": ["kb:gluten-free-diet", "kb:non-responsive-celiac", "kb:refractory-celiac"]
-  },
-  "glutenases": {
-    "primaryConcepts": ["kb:glutenases"],
-    "secondaryConcepts": ["kb:latiglutenase", "kb:an-pep", "kb:ep-b2", "kb:sc-pep", "kb:kuma030"]
   },
   "celiac-serology": {
     "primaryConcepts": ["kb:serology"],
     "secondaryConcepts": ["kb:ttg-iga", "kb:iga-deficiency"]
   },
-  "antigen-presentation": {
-    "primaryConcepts": ["kb:antigen-presentation"],
-    "secondaryConcepts": ["kb:deamidation", "kb:hla-dq2-dq8", "kb:cd4-t-cells"]
+  "endoscopy-biopsy": {
+    "primaryConcepts": ["kb:endoscopy-biopsy"],
+    "secondaryConcepts": ["kb:marsh-classification", "kb:villous-atrophy", "kb:small-intestine"]
   },
-  "gluten-related-disorders": {
-    "primaryConcepts": ["kb:gluten-related-disorders"],
-    "secondaryConcepts": ["kb:ncgs", "kb:wheat-allergy", "kb:dermatitis-herpetiformis", "kb:gluten-ataxia", "kb:sibo"]
+  "gluten-challenge": {
+    "primaryConcepts": ["kb:gluten-challenge"],
+    "secondaryConcepts": ["kb:diagnosis", "kb:ttg-iga", "kb:endoscopy-biopsy", "kb:hla-dq2-dq8"]
   },
-  "oats": {
-    "primaryConcepts": ["kb:oats"],
-    "secondaryConcepts": ["kb:prolamins", "kb:gluten-free-diet"]
+  "iga-and-iga-deficiency": {
+    "primaryConcepts": ["kb:iga-deficiency"],
+    "secondaryConcepts": ["kb:serology", "kb:ttg-iga", "kb:diagnosis"]
+  },
+  "marsh-classification": {
+    "primaryConcepts": ["kb:marsh-classification"],
+    "secondaryConcepts": ["kb:endoscopy-biopsy", "kb:villous-atrophy", "kb:crypt-hyperplasia", "kb:intraepithelial-lymphocytes"]
+  },
+  "ttg-iga-test": {
+    "primaryConcepts": ["kb:ttg-iga"],
+    "secondaryConcepts": ["kb:serology", "kb:tissue-transglutaminase", "kb:iga-deficiency", "kb:diagnosis"]
+  },
+  "management": {
+    "primaryConcepts": ["kb:management"],
+    "secondaryConcepts": ["kb:gluten-free-diet", "kb:follow-up", "kb:non-responsive-celiac", "kb:refractory-celiac"]
+  },
+  "follow-up-after-diagnosis": {
+    "primaryConcepts": ["kb:follow-up"],
+    "secondaryConcepts": ["kb:management", "kb:gluten-free-diet", "kb:serology", "kb:osteoporosis", "kb:non-responsive-celiac"]
+  },
+  "gluten-free-diet": {
+    "primaryConcepts": ["kb:gluten-free-diet"],
+    "secondaryConcepts": ["kb:management", "kb:cross-contamination", "kb:gluten-threshold", "kb:oats"]
   },
   "gluten-exposure-and-cross-contamination": {
     "primaryConcepts": ["kb:cross-contamination"],
@@ -43,8 +151,84 @@
     "primaryConcepts": ["kb:gluten-threshold"],
     "secondaryConcepts": ["kb:gluten-free-diet", "kb:cross-contamination", "kb:oats"]
   },
+  "oats": {
+    "primaryConcepts": ["kb:oats"],
+    "secondaryConcepts": ["kb:prolamins", "kb:gluten-free-diet"]
+  },
+  "society": {
+    "primaryConcepts": ["kb:gluten-free-diet"],
+    "secondaryConcepts": ["kb:management", "kb:cross-contamination"]
+  },
+  "non-responsive-celiac": {
+    "primaryConcepts": ["kb:non-responsive-celiac"],
+    "secondaryConcepts": ["kb:management", "kb:cross-contamination", "kb:sibo", "kb:refractory-celiac"]
+  },
+  "refractory-celiac": {
+    "primaryConcepts": ["kb:refractory-celiac"],
+    "secondaryConcepts": ["kb:non-responsive-celiac", "kb:intraepithelial-lymphocytes", "kb:il-15", "kb:eatl", "kb:budesonide"]
+  },
+  "celiac-hepatitis": {
+    "primaryConcepts": ["kb:manifestations"],
+    "secondaryConcepts": ["kb:celiac-disease", "kb:autoantibodies", "kb:gluten-free-diet"]
+  },
+  "dermatitis-herpetiformis": {
+    "primaryConcepts": ["kb:dermatitis-herpetiformis"],
+    "secondaryConcepts": ["kb:manifestations", "kb:autoantibodies", "kb:gluten-free-diet"]
+  },
+  "eatl": {
+    "primaryConcepts": ["kb:eatl"],
+    "secondaryConcepts": ["kb:refractory-celiac", "kb:il-15", "kb:intraepithelial-lymphocytes"]
+  },
+  "gluten-ataxia": {
+    "primaryConcepts": ["kb:gluten-ataxia"],
+    "secondaryConcepts": ["kb:manifestations", "kb:autoantibodies", "kb:peripheral-neuropathy"]
+  },
+  "iron-deficiency-anemia": {
+    "primaryConcepts": ["kb:iron-deficiency-anemia"],
+    "secondaryConcepts": ["kb:micronutrient-deficiency", "kb:malabsorption", "kb:small-intestine"]
+  },
+  "osteoporosis-celiac": {
+    "primaryConcepts": ["kb:osteoporosis"],
+    "secondaryConcepts": ["kb:complications", "kb:malabsorption", "kb:vitamin-d-deficiency", "kb:calcium-deficiency"]
+  },
+  "peripheral-neuropathy-celiac": {
+    "primaryConcepts": ["kb:peripheral-neuropathy"],
+    "secondaryConcepts": ["kb:complications", "kb:vitamin-b12-deficiency", "kb:gluten-ataxia"]
+  },
+  "gluten-related-disorders": {
+    "primaryConcepts": ["kb:gluten-related-disorders"],
+    "secondaryConcepts": ["kb:ncgs", "kb:wheat-allergy", "kb:dermatitis-herpetiformis", "kb:gluten-ataxia", "kb:sibo"]
+  },
+  "ncgs": {
+    "primaryConcepts": ["kb:ncgs"],
+    "secondaryConcepts": ["kb:gluten-related-disorders", "kb:wheat-allergy", "kb:sibo"]
+  },
+  "sibo": {
+    "primaryConcepts": ["kb:sibo"],
+    "secondaryConcepts": ["kb:gluten-related-disorders", "kb:non-responsive-celiac", "kb:malabsorption"]
+  },
   "wheat-allergy": {
     "primaryConcepts": ["kb:wheat-allergy"],
-    "secondaryConcepts": []
+    "secondaryConcepts": ["kb:gluten-related-disorders", "kb:ncgs"]
+  },
+  "research": {
+    "primaryConcepts": ["kb:therapeutics-research"],
+    "secondaryConcepts": ["kb:glutenases", "kb:larazotide-acetate", "kb:zed1227", "kb:tolerance-induction", "kb:il-15-inhibitors"]
+  },
+  "glutenases": {
+    "primaryConcepts": ["kb:glutenases"],
+    "secondaryConcepts": ["kb:latiglutenase", "kb:an-pep", "kb:ep-b2", "kb:sc-pep", "kb:kuma030"]
+  },
+  "il-15-inhibitors": {
+    "primaryConcepts": ["kb:il-15-inhibitors"],
+    "secondaryConcepts": ["kb:il-15", "kb:refractory-celiac", "kb:therapeutics-research"]
+  },
+  "larazotide-acetate": {
+    "primaryConcepts": ["kb:larazotide-acetate"],
+    "secondaryConcepts": ["kb:zonulin", "kb:tight-junctions", "kb:intestinal-permeability", "kb:therapeutics-research"]
+  },
+  "tolerance-induction": {
+    "primaryConcepts": ["kb:tolerance-induction"],
+    "secondaryConcepts": ["kb:nexvax2", "kb:kan-101", "kb:cd4-t-cells", "kb:hla-dq2-dq8"]
   }
 }

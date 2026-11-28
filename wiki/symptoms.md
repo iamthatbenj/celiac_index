@@ -2,7 +2,7 @@
 
 Celiac disease can affect virtually every organ. Presentation falls into three broad categories: **classic**, **non-classic**, and **subclinical**.
 
-> Important: Many people consider themselves asymptomatic but have actually adapted to chronically compromised health. After starting a GFD, they retrospectively recognise symptoms they had previously accepted as normal.
+> Important: Many people consider themselves asymptomatic but have actually adapted to chronically compromised health. After starting a GFD, they retrospectively recognize symptoms they had previously accepted as normal.
 
 ## Gastrointestinal (Classic)
 

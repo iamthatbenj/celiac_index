@@ -9,17 +9,18 @@ src:paper-dose-response-study-to-assess-the-gluten-threshold-in-celiac-disease a
   dcterms:creator "A. James M. Daveson; Emma Craig; Alina Vitak; Robert S. Ware; Jennifer Schafer; Anuj Sehgal; Utpal Bose; Michelle J. Colgrave; Melinda Y. Hardy; Jason A. Tye-Din; Robert P. Anderson"@en ;
   dcterms:date "2026"^^xsd:gYear ;
   dcterms:identifier "doi:10.1053/j.gastro.2026.02.647"@en ;
+  cel:evidenceRole "Trial or Study"@en ;
   dcterms:source <raw/PIIS0016508526002647.pdf> ;
   dcterms:description "Adaptive dose-response trial using serum IL-2 as a biomarker of acute immune activation, suggesting that biologic responses can occur at gluten doses below current labeling thresholds and that symptoms are unreliable at low doses."@en .
 
-kb:gluten-threshold cel:associatedWith kb:gluten-free-diet ;
+kb:gluten-threshold cel:complicates kb:gluten-free-diet ;
   dcterms:source src:paper-dose-response-study-to-assess-the-gluten-threshold-in-celiac-disease .
 
-kb:gluten-threshold cel:associatedWith kb:cross-contamination ;
+kb:gluten-threshold cel:triggers kb:cytokines ;
   dcterms:source src:paper-dose-response-study-to-assess-the-gluten-threshold-in-celiac-disease .
 
-kb:gluten-threshold cel:associatedWith kb:villous-atrophy ;
+kb:cross-contamination cel:triggers kb:villous-atrophy ;
   dcterms:source src:paper-dose-response-study-to-assess-the-gluten-threshold-in-celiac-disease .
 
-kb:gluten-threshold cel:associatedWith kb:ttg-iga ;
+kb:celiac-disease cel:monitoredBy kb:ttg-iga ;
   dcterms:source src:paper-dose-response-study-to-assess-the-gluten-threshold-in-celiac-disease .

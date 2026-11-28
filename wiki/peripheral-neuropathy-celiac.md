@@ -13,7 +13,7 @@ Two distinct pathways contribute, and both can operate simultaneously:
 
 | Deficiency | Nerve Effect |
 |---|---|
-| Vitamin B12 | Demyelination of nerve axons — affects large fibre sensation |
+| Vitamin B12 | Demyelination of nerve axons — affects large fiber sensation |
 | Folate | Contributes to neuropathy, especially in combination with B12 deficiency |
 | Vitamin E | Peripheral nerve and cerebellar damage |
 | Copper | Motor neuropathy, myelopathy |
@@ -29,7 +29,7 @@ These deficiencies accumulate silently over years of undiagnosed or poorly manag
 
 ## Diagnosis
 
-- Nerve conduction studies / EMG — characterise type and severity
+- Nerve conduction studies / EMG — characterize type and severity
 - Serum B12, folate, vitamin E, copper
 - [[ttg-iga-test|TTG IgA]] serology if celiac not yet diagnosed
 

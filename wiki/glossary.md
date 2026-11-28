@@ -49,13 +49,13 @@ Two arms of the immune system that work together in celiac disease:
 - **Adaptive** — the slow, targeted system with memory. Requires "learning" the threat first. The [[hla-dq2-dq8|HLA-DQ2/DQ8]] + T cell pathway is the adaptive arm — it's what makes celiac a lifelong condition once established.
 
 **Antigen**
-Any molecule the immune system recognises as foreign (or mistakenly foreign). Gluten peptides — especially after modification by tTG — are the antigens driving celiac disease.
+Any molecule the immune system recognizes as foreign (or mistakenly foreign). Gluten peptides — especially after modification by tTG — are the antigens driving celiac disease.
 
 **Antigen-presenting cell (APC)**
 Immune cells (mainly dendritic cells and macrophages) that engulf foreign material, break it into peptide fragments, and display those fragments on their surface using HLA molecules. This display is what T cells inspect. Think of APCs as the immune system's surveillance cameras — they capture footage (antigens) and show it to the police (T cells).
 
 **T cells (T lymphocytes)**
-White blood cells that orchestrate the adaptive immune response. The relevant ones in celiac are **[[cd4-t-cells|CD4+ T cells]]** (also called "helper T cells") — they recognise gluten peptides displayed on [[hla-dq2-dq8|HLA-DQ2/DQ8]] and then command the broader immune attack. See [[mechanism]].
+White blood cells that orchestrate the adaptive immune response. The relevant ones in celiac are **[[cd4-t-cells|CD4+ T cells]]** (also called "helper T cells") — they recognize gluten peptides displayed on [[hla-dq2-dq8|HLA-DQ2/DQ8]] and then command the broader immune attack. See [[mechanism]].
 
 **B cells and antibodies**
 B cells produce antibodies — proteins that bind to specific targets. In celiac, B cells produce **anti-tTG antibodies** (also called autoantibodies because tTG is the body's own enzyme). These are detectable in blood and form the basis of diagnostic blood tests.
@@ -67,7 +67,7 @@ An antibody the immune system produces against one of the body's own proteins. I
 Chemical messenger proteins released by immune cells to coordinate the immune response. Like signals in a relay race — one cell releases a cytokine, neighbouring cells respond. Key celiac [[cytokines-celiac|cytokines]]: IFN-γ (interferon-gamma), [[il-15|IL-15]], IL-18, IL-21, IL-6. Their collective release causes intestinal inflammation and tissue damage.
 
 **Epitope**
-The specific portion of an antigen that an antibody or T cell receptor recognises and binds to. Gluten peptides have multiple epitopes — tTG modification ([[deamidation|deamidation]], transamidation) creates **neoepitopes** (new epitopes not present in the original unmodified protein) that are particularly potent triggers.
+The specific portion of an antigen that an antibody or T cell receptor recognizes and binds to. Gluten peptides have multiple epitopes — tTG modification ([[deamidation|deamidation]], transamidation) creates **neoepitopes** (new epitopes not present in the original unmodified protein) that are particularly potent triggers.
 
 **IgA / IgG**
 Two classes of antibody (immunoglobulin). IgA is the dominant antibody type in mucosal tissues (gut, lungs). IgG is the most abundant in blood. Celiac tests preferentially use IgA because that's where the disease lives — but [[iga-and-iga-deficiency|IgA deficiency]] (more common in celiac patients) requires switching to IgG-based tests.

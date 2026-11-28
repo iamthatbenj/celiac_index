@@ -167,7 +167,7 @@ kb:eatl a skos:Concept, cel:Complication .
 kb:dermatitis-herpetiformis a skos:Concept, cel:Complication .
 kb:gluten-ataxia a skos:Concept, cel:Complication .
 kb:osteoporosis a skos:Concept, cel:Complication .
-kb:iron-deficiency-anaemia a skos:Concept, cel:Complication .
+kb:iron-deficiency-anemia a skos:Concept, cel:Complication .
 
 kb:gliadin a skos:Concept, cel:Protein, cel:ResearchTarget .
 kb:prolamins a skos:Concept, cel:Protein, cel:ResearchTarget .

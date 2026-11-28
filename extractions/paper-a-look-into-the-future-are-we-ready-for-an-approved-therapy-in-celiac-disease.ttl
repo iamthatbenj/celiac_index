@@ -9,6 +9,7 @@ src:paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-
   dcterms:creator "Robert P. Anderson; Ritu Verma; Michael Schumann"@en ;
   dcterms:date "2024"^^xsd:gYear ;
   dcterms:identifier "doi:10.1053/j.gastro.2024.02.005"@en ;
+  cel:evidenceRole "Review"@en ;
   dcterms:source <raw/PIIS0016508524001677.pdf> ;
   dcterms:description "Perspective article on whether celiac care is ready for approved adjunctive therapies, emphasizing FDA-style co-primary endpoints, persistent villous atrophy plus symptoms as likely initial target population, and the need for better diagnostics and monitoring."@en .
 
@@ -24,16 +25,16 @@ kb:celiac-disease cel:monitoredBy kb:endoscopy-biopsy ;
 kb:celiac-disease cel:monitoredBy kb:marsh-classification ;
   dcterms:source src:paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-disease .
 
-kb:glutenases cel:associatedWith kb:gluten-free-diet ;
+kb:glutenases cel:targets kb:gliadin ;
   dcterms:source src:paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-disease .
 
-kb:larazotide-acetate cel:associatedWith kb:gluten-free-diet ;
+kb:larazotide-acetate cel:targets kb:zonulin ;
   dcterms:source src:paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-disease .
 
-kb:tolerance-induction cel:associatedWith kb:gluten-free-diet ;
+kb:tolerance-induction cel:targets kb:cd4-t-cells ;
   dcterms:source src:paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-disease .
 
-kb:il-15-inhibitors cel:associatedWith kb:refractory-celiac ;
+kb:refractory-celiac cel:treatedBy kb:il-15-inhibitors ;
   dcterms:source src:paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-disease .
 
 kb:gluten-free-diet cel:attenuates kb:villous-atrophy ;

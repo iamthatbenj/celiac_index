@@ -42,7 +42,7 @@ A 2023 RCD-focused review adds an important caution: IL-15 pathway targeting rem
 
 ## Potential Risks
 
-[[il-15|IL-15]] plays a role in normal immune surveillance (including tumour surveillance). Long-term IL-15 blockade theoretically carries infection and malignancy risks — important given that RCD type 2 already has elevated [[eatl|EATL]] risk.
+[[il-15|IL-15]] plays a role in normal immune surveillance (including tumor surveillance). Long-term IL-15 blockade theoretically carries infection and malignancy risks — important given that RCD type 2 already has elevated [[eatl|EATL]] risk.
 
 ## Source Basis
 Current synthesis also incorporates:

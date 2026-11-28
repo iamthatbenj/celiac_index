@@ -9,6 +9,7 @@ src:paper-newly-diagnosed-celiac-disease-and-bone-health-in-young-adults a dcter
   dcterms:creator "Caterina Mosca; Fanney Thorsteinsdottir; Bo Abrahamsen; Jüri Johannes Rumessen; Mina Nicole Händel"@en ;
   dcterms:date "2022"^^xsd:gYear ;
   dcterms:identifier "doi:10.1007/s00223-021-00938-w"@en ;
+  cel:evidenceRole "Review"@en ;
   dcterms:source <raw/223_2021_Article_938.pdf> ;
   dcterms:description "Systematic review focused on newly diagnosed adults aged roughly 20–35 years, finding low bone mineral density common at diagnosis, improvement with strict gluten-free diet over years, and little evidence that supplements or antiresorptive drugs add proven benefit in this age group."@en .
 

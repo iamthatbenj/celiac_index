@@ -9,6 +9,7 @@ src:paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-g
   dcterms:creator "Dimitris Kounatidis; Argyro Pavlou; Apostolos Evangelopoulos; Maria Psaroudaki; Evangelia Kotsi; Ioanna Petrakou; Panagiotis Paraskevopoulos; Vasileios Stamatopoulos; Eleni Mylona; Natalia G. Vallianou"@en ;
   dcterms:date "2026"^^xsd:gYear ;
   dcterms:identifier "doi:10.3390/biomedicines14010029"@en ;
+  cel:evidenceRole "Review"@en ;
   dcterms:source <raw/biomedicines-14-00029-v2.pdf> ;
   dcterms:description "Broad narrative review of beyond-GFD therapy classes, emphasizing persistent symptoms despite reported adherence, adjunctive positioning of most therapies, and growing interest in TG2 inhibition, tolerance-induction, IL-15 blockade, barrier modulation, microbiota interventions, and translational platforms."@en .
 

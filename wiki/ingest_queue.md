@@ -108,11 +108,11 @@ Use this section for interesting sources encountered outside a structured Learni
 - [[management]]
 - [[gluten-free-diet]]
 - [[malabsorption]]
-- [[iron-deficiency-anaemia]]
+- [[iron-deficiency-anemia]]
 - [[osteoporosis-celiac]]
 **Likely graph concepts affected:**
 - `kb:vitamin-d`
-- `kb:iron-deficiency-anaemia`
+- `kb:iron-deficiency-anemia`
 - `kb:malabsorption`
 - `kb:gluten-free-diet`
 - `kb:celiac-disease`

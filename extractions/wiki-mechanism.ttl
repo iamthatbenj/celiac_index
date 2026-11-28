@@ -5,11 +5,12 @@
 
 src:wiki-mechanism a dcterms:BibliographicResource ;
   dcterms:title "Extraction from wiki/mechanism.md"@en ;
+  cel:evidenceRole "Internal Synthesis"@en ;
   dcterms:source <wiki/mechanism.md> ;
   dcterms:isPartOf src:wiki-core ;
   dcterms:description "Page-level assertions for the pathogenesis and lesion-development pathway."@en .
 
-kb:prolamins cel:associatedWith kb:gliadin ;
+kb:prolamins cel:hasSubtype kb:gliadin ;
   dcterms:source src:wiki-mechanism .
 
 kb:prolamins cel:triggers kb:intestinal-permeability ;

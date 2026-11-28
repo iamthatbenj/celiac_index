@@ -35,7 +35,9 @@ Most patients tolerate uncontaminated "pure" oats — they contain [[prolamins|a
 
 Products labelled "gluten-free" must contain **<20 ppm** (parts per million) gluten, equivalent to roughly 6 mg gluten per day at typical serving sizes. Individual tolerance varies widely — some patients tolerate ~35 mg/day; others react to <10 mg/day.
 
-A classic 90-day microchallenge study helps explain why this standard became so important: **50 mg/day** of contaminating gluten caused measurable mucosal worsening, whereas **10 mg/day** remained a gray zone rather than a proven safe dose. A newer dose-response study adds that **immune activation can occur at even lower single-dose exposures**, below current labeling thresholds, even when symptoms are not clearly different from placebo. In practice, this means ppm labels only matter when translated into **total daily dose** and exposure pattern. See [[gluten-thresholds]].## Cross-Contamination
+A classic 90-day microchallenge study helps explain why this standard became so important: **50 mg/day** of contaminating gluten caused measurable mucosal worsening, whereas **10 mg/day** remained a gray zone rather than a proven safe dose. A newer dose-response study adds that **immune activation can occur at even lower single-dose exposures**, below current labeling thresholds, even when symptoms are not clearly different from placebo. In practice, this means ppm labels only matter when translated into **total daily dose** and exposure pattern. See [[gluten-thresholds]].
+
+## Cross-Contamination
 
 The GFD's biggest practical challenge. Gluten-containing and gluten-free foods must be prepared, stored, and cooked separately. A 2024 food-environment review reinforces that contamination risk is not just about ingredients but also about utensils, surfaces, equipment, workflow, and staff knowledge. A 2026 scoping review adds that contamination above **20 ppm** is not rare enough to ignore, but very high contamination levels are much less common. The riskiest patterns appear to involve **oats** and **restaurant meals**, both of which showed high variability.
 
@@ -50,7 +52,7 @@ The practical lesson is not that every trace scenario is equally dangerous, but 
 ## Nutritional Risks
 
 Commercial GF substitutes (based on rice, potato, or corn starch) tend to be:
-- Lower in fibre, B vitamins, and iron
+- Lower in fiber, B vitamins, and iron
 - Higher in sugar and fat
 - Less fortified than conventional grain products
 

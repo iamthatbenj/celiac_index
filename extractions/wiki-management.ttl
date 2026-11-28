@@ -5,11 +5,12 @@
 
 src:wiki-management a dcterms:BibliographicResource ;
   dcterms:title "Extraction from wiki/management.md"@en ;
+  cel:evidenceRole "Internal Synthesis"@en ;
   dcterms:source <wiki/management.md> ;
   dcterms:isPartOf src:wiki-core ;
   dcterms:description "Page-level assertions for treatment, monitoring, persistence, and complications."@en .
 
-kb:gluten-free-diet cel:associatedWith kb:oats ;
+kb:oats cel:complicates kb:gluten-free-diet ;
   dcterms:source src:wiki-management .
 
 kb:gluten-free-diet cel:monitoredBy kb:ttg-iga ;
@@ -21,13 +22,13 @@ kb:celiac-disease cel:monitoredBy kb:ttg-iga ;
 kb:celiac-disease cel:monitoredBy kb:osteoporosis ;
   dcterms:source src:wiki-management .
 
-kb:non-responsive-celiac cel:associatedWith kb:sibo ;
+kb:non-responsive-celiac cel:hasDifferentialDiagnosis kb:sibo ;
   dcterms:source src:wiki-management .
 
-kb:refractory-celiac cel:associatedWith kb:malabsorption ;
+kb:refractory-celiac cel:hasManifestation kb:malabsorption ;
   dcterms:source src:wiki-management .
 
-kb:refractory-celiac cel:associatedWith kb:villous-atrophy ;
+kb:refractory-celiac cel:hasManifestation kb:villous-atrophy ;
   dcterms:source src:wiki-management .
 
 kb:refractory-celiac cel:hasComplication kb:eatl ;

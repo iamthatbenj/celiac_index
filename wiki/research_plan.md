@@ -145,7 +145,7 @@ Environmental risk modifiers for celiac onset include gut microbiome composition
 - Does microbiome composition precede or follow disease onset?
 - Any trials using probiotics, FMT, or microbiome-targeted therapy in celiac?
 - Which specific taxa are depleted or enriched in celiac disease?
-- Does microbiome normalise on GFD?
+- Does microbiome normalize on GFD?
 
 ### Search targets 🔍
 - PubMed: `"celiac disease" microbiome review 2023 2024`

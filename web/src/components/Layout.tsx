@@ -37,7 +37,7 @@ const navSections = [
     links: [
       { href: "/pages/non-responsive-celiac", label: "Non-responsive celiac" },
       { href: "/pages/refractory-celiac", label: "Refractory celiac" },
-      { href: "/pages/iron-deficiency-anaemia", label: "Iron deficiency anemia" },
+      { href: "/pages/iron-deficiency-anemia", label: "Iron deficiency anemia" },
       { href: "/pages/osteoporosis-celiac", label: "Bone disease" },
     ],
   },

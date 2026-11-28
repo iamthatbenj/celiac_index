@@ -9,6 +9,7 @@ src:paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls a dcterms:
   dcterms:creator "Lisa Lungaro; Francesca Manza; Anna Costanzini; Marianna Barbalinardo; Denis Gentili; Fabio Caputo; Matteo Guarino; Giorgio Zoli; Umberto Volta; Roberto De Giorgio; Giacomo Caio"@en ;
   dcterms:date "2023"^^xsd:gYear ;
   dcterms:identifier "doi:10.3390/nu15051089"@en ;
+  cel:evidenceRole "Review"@en ;
   dcterms:source <raw/nutrients-15-01089.pdf> ;
   dcterms:description "Review of bone disease in celiac disease, emphasizing multifactorial bone loss, endocrine and microbiome factors, and DEXA-guided follow-up."@en .
 

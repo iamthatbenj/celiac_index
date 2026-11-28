@@ -7,7 +7,7 @@
 
 kb:scheme a skos:ConceptScheme ;
   dcterms:title "Celiac Disease Knowledge Base Lexicon" ;
-  dcterms:description "A SKOS lexicon distilled from the current celiac/celiac corpus in this repository." ;
+  dcterms:description "A SKOS lexicon distilled from the current celiac disease corpus in this repository." ;
   skos:prefLabel "Celiac disease lexicon"@en ;
   skos:hasTopConcept kb:celiac-disease, kb:pathogenesis, kb:diagnosis, kb:management, kb:complications, kb:manifestations, kb:gluten-related-disorders, kb:therapeutics-research .
 
@@ -45,7 +45,7 @@ kb:complications a skos:Concept ;
   skos:topConceptOf kb:scheme ;
   skos:prefLabel "complications"@en ;
   skos:definition "Major downstream harms associated with celiac disease or its consequences."@en ;
-  skos:narrower kb:eatl, kb:osteoporosis, kb:micronutrient-deficiency, kb:iron-deficiency-anaemia, kb:vitamin-b12-deficiency, kb:folate-deficiency, kb:vitamin-d-deficiency, kb:zinc-deficiency, kb:calcium-deficiency, kb:magnesium-deficiency, kb:peripheral-neuropathy .
+  skos:narrower kb:eatl, kb:osteoporosis, kb:micronutrient-deficiency, kb:iron-deficiency-anemia, kb:vitamin-b12-deficiency, kb:folate-deficiency, kb:vitamin-d-deficiency, kb:zinc-deficiency, kb:calcium-deficiency, kb:magnesium-deficiency, kb:peripheral-neuropathy .
 
 kb:manifestations a skos:Concept ;
   skos:inScheme kb:scheme ;
@@ -108,7 +108,7 @@ kb:malabsorption a skos:Concept ;
   skos:prefLabel "malabsorption"@en ;
   skos:definition "Failure of nutrient absorption secondary to mucosal injury."@en ;
   skos:broader kb:pathogenesis ;
-  skos:related kb:micronutrient-deficiency, kb:iron-deficiency-anaemia, kb:vitamin-b12-deficiency, kb:folate-deficiency, kb:vitamin-d-deficiency, kb:osteoporosis, kb:peripheral-neuropathy .
+  skos:related kb:micronutrient-deficiency, kb:iron-deficiency-anemia, kb:vitamin-b12-deficiency, kb:folate-deficiency, kb:vitamin-d-deficiency, kb:osteoporosis, kb:peripheral-neuropathy .
 
 kb:prolamins a skos:Concept ;
   skos:inScheme kb:scheme ;
@@ -341,7 +341,7 @@ kb:micronutrient-deficiency a skos:Concept ;
   skos:broader kb:complications ;
   skos:related kb:malabsorption, kb:gluten-free-diet, kb:vitamin-b12-deficiency, kb:folate-deficiency, kb:vitamin-d-deficiency, kb:zinc-deficiency, kb:calcium-deficiency, kb:magnesium-deficiency .
 
-kb:iron-deficiency-anaemia a skos:Concept ;
+kb:iron-deficiency-anemia a skos:Concept ;
   skos:inScheme kb:scheme ;
   skos:prefLabel "iron-deficiency anemia"@en ;
   skos:altLabel "iron-deficiency anaemia"@en ;
@@ -910,7 +910,7 @@ kb:eatl a skos:Concept, cel:Complication .
 kb:dermatitis-herpetiformis a skos:Concept, cel:Complication .
 kb:gluten-ataxia a skos:Concept, cel:Complication .
 kb:osteoporosis a skos:Concept, cel:Complication .
-kb:iron-deficiency-anaemia a skos:Concept, cel:Complication .
+kb:iron-deficiency-anemia a skos:Concept, cel:Complication .
 
 kb:gliadin a skos:Concept, cel:Protein, cel:ResearchTarget .
 kb:prolamins a skos:Concept, cel:Protein, cel:ResearchTarget .
@@ -961,34 +961,6 @@ kb:azathioprine a skos:Concept, cel:Therapy .
 kb:cladribine a skos:Concept, cel:Therapy .
 # --- END ontology/domain-ontology.ttl ---
 
-# --- BEGIN extractions/TEMPLATE-paper.ttl ---
-@prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-@prefix cel: <https://benjosefson.net/ontology/celiac/> .
-@prefix kb: <https://benjosefson.net/kb/celiac/> .
-@prefix src: <https://benjosefson.net/source/celiac/> .
-
-src:paper-REPLACE_ME a dcterms:BibliographicResource ;
-  dcterms:title "REPLACE_ME"@en ;
-  dcterms:creator "REPLACE_ME"@en ;
-  dcterms:date "REPLACE_ME"^^xsd:gYear ;
-  dcterms:identifier "DOI_OR_PMID_OR_FILENAME"@en ;
-  cel:evidenceRole "Review"@en ;
-  dcterms:source <raw/REPLACE_ME.pdf> ;
-  dcterms:description "Paper-level extraction for celiac knowledge graph ingestion."@en .
-
-# Assertion pattern:
-# kb:subject cel:predicate kb:object ;
-#   dcterms:source src:paper-REPLACE_ME .
-
-# Example assertions:
-# kb:gliadin cel:triggers kb:zonulin ;
-#   dcterms:source src:paper-REPLACE_ME .
-#
-# kb:larazotide-acetate cel:targets kb:zonulin ;
-#   dcterms:source src:paper-REPLACE_ME .
-# --- END extractions/TEMPLATE-paper.ttl ---
-
 # --- BEGIN extractions/paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-disease.ttl ---
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
@@ -1001,6 +973,7 @@ src:paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-
   dcterms:creator "Robert P. Anderson; Ritu Verma; Michael Schumann"@en ;
   dcterms:date "2024"^^xsd:gYear ;
   dcterms:identifier "doi:10.1053/j.gastro.2024.02.005"@en ;
+  cel:evidenceRole "Review"@en ;
   dcterms:source <raw/PIIS0016508524001677.pdf> ;
   dcterms:description "Perspective article on whether celiac care is ready for approved adjunctive therapies, emphasizing FDA-style co-primary endpoints, persistent villous atrophy plus symptoms as likely initial target population, and the need for better diagnostics and monitoring."@en .
 
@@ -1016,16 +989,16 @@ kb:celiac-disease cel:monitoredBy kb:endoscopy-biopsy ;
 kb:celiac-disease cel:monitoredBy kb:marsh-classification ;
   dcterms:source src:paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-disease .
 
-kb:glutenases cel:associatedWith kb:gluten-free-diet ;
+kb:glutenases cel:targets kb:gliadin ;
   dcterms:source src:paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-disease .
 
-kb:larazotide-acetate cel:associatedWith kb:gluten-free-diet ;
+kb:larazotide-acetate cel:targets kb:zonulin ;
   dcterms:source src:paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-disease .
 
-kb:tolerance-induction cel:associatedWith kb:gluten-free-diet ;
+kb:tolerance-induction cel:targets kb:cd4-t-cells ;
   dcterms:source src:paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-disease .
 
-kb:il-15-inhibitors cel:associatedWith kb:refractory-celiac ;
+kb:refractory-celiac cel:treatedBy kb:il-15-inhibitors ;
   dcterms:source src:paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-disease .
 
 kb:gluten-free-diet cel:attenuates kb:villous-atrophy ;
@@ -1044,6 +1017,7 @@ src:paper-advances-in-nonresponsive-and-refractory-celiac-disease a dcterms:Bibl
   dcterms:creator "Georgia Malamut; Craig R. Soderquist; Govind Bhagat; Nadine Cerf-Bensussan"@en ;
   dcterms:date "2024"^^xsd:gYear ;
   dcterms:identifier "doi:10.1053/j.gastro.2024.02.048"@en ;
+  cel:evidenceRole "Review"@en ;
   dcterms:source <raw/1-s2.0-S0016508524003603-main.pdf> ;
   dcterms:description "Gastroenterology review on nonresponsive and refractory celiac disease, emphasizing differential diagnosis, follow-up, OCB treatment, and RCeDII as a low-grade intraepithelial lymphoma."@en .
 
@@ -1053,10 +1027,10 @@ kb:non-responsive-celiac cel:treatedBy kb:gluten-free-diet ;
 kb:non-responsive-celiac cel:hasSubtype kb:refractory-celiac ;
   dcterms:source src:paper-advances-in-nonresponsive-and-refractory-celiac-disease .
 
-kb:non-responsive-celiac cel:associatedWith kb:villous-atrophy ;
+kb:non-responsive-celiac cel:hasManifestation kb:villous-atrophy ;
   dcterms:source src:paper-advances-in-nonresponsive-and-refractory-celiac-disease .
 
-kb:non-responsive-celiac cel:associatedWith kb:sibo ;
+kb:non-responsive-celiac cel:hasDifferentialDiagnosis kb:sibo ;
   dcterms:source src:paper-advances-in-nonresponsive-and-refractory-celiac-disease .
 
 kb:non-responsive-celiac cel:monitoredBy kb:ttg-iga ;
@@ -1065,10 +1039,10 @@ kb:non-responsive-celiac cel:monitoredBy kb:ttg-iga ;
 kb:gluten-free-diet cel:attenuates kb:villous-atrophy ;
   dcterms:source src:paper-advances-in-nonresponsive-and-refractory-celiac-disease .
 
-kb:refractory-celiac cel:hasSubtype kb:intraepithelial-lymphocytes ;
+kb:refractory-celiac cel:diagnosedBy kb:intraepithelial-lymphocytes ;
   dcterms:source src:paper-advances-in-nonresponsive-and-refractory-celiac-disease .
 
-kb:refractory-celiac cel:associatedWith kb:hla-dq2-dq8 ;
+kb:hla-dq2-dq8 cel:predisposesTo kb:refractory-celiac ;
   dcterms:source src:paper-advances-in-nonresponsive-and-refractory-celiac-disease .
 
 kb:refractory-celiac cel:treatedBy kb:il-15-inhibitors ;
@@ -1371,19 +1345,20 @@ src:paper-dose-response-study-to-assess-the-gluten-threshold-in-celiac-disease a
   dcterms:creator "A. James M. Daveson; Emma Craig; Alina Vitak; Robert S. Ware; Jennifer Schafer; Anuj Sehgal; Utpal Bose; Michelle J. Colgrave; Melinda Y. Hardy; Jason A. Tye-Din; Robert P. Anderson"@en ;
   dcterms:date "2026"^^xsd:gYear ;
   dcterms:identifier "doi:10.1053/j.gastro.2026.02.647"@en ;
+  cel:evidenceRole "Trial or Study"@en ;
   dcterms:source <raw/PIIS0016508526002647.pdf> ;
   dcterms:description "Adaptive dose-response trial using serum IL-2 as a biomarker of acute immune activation, suggesting that biologic responses can occur at gluten doses below current labeling thresholds and that symptoms are unreliable at low doses."@en .
 
-kb:gluten-threshold cel:associatedWith kb:gluten-free-diet ;
+kb:gluten-threshold cel:complicates kb:gluten-free-diet ;
   dcterms:source src:paper-dose-response-study-to-assess-the-gluten-threshold-in-celiac-disease .
 
-kb:gluten-threshold cel:associatedWith kb:cross-contamination ;
+kb:gluten-threshold cel:triggers kb:cytokines ;
   dcterms:source src:paper-dose-response-study-to-assess-the-gluten-threshold-in-celiac-disease .
 
-kb:gluten-threshold cel:associatedWith kb:villous-atrophy ;
+kb:cross-contamination cel:triggers kb:villous-atrophy ;
   dcterms:source src:paper-dose-response-study-to-assess-the-gluten-threshold-in-celiac-disease .
 
-kb:gluten-threshold cel:associatedWith kb:ttg-iga ;
+kb:celiac-disease cel:monitoredBy kb:ttg-iga ;
   dcterms:source src:paper-dose-response-study-to-assess-the-gluten-threshold-in-celiac-disease .
 # --- END extractions/paper-dose-response-study-to-assess-the-gluten-threshold-in-celiac-disease.ttl ---
 
@@ -1399,6 +1374,7 @@ src:paper-follow-up-of-celiac-disease-in-adults a dcterms:BibliographicResource 
   dcterms:creator "Chris J. J. Mulder; Luca Elli; Benjamin Lebwohl; Govind K. Makharia; Kamran Rostami; Alberto Rubio-Tapia; Michael Schumann; Jason Tye-Din; Jonas Zeitz; Abdulbaqi Al-Toma"@en ;
   dcterms:date "2023"^^xsd:gYear ;
   dcterms:identifier "doi:10.3390/nu15092048"@en ;
+  cel:evidenceRole "Review"@en ;
   dcterms:source <raw/nutrients-15-02048.pdf> ;
   dcterms:description "Review focused on adult celiac follow-up, emphasizing multidisciplinary care, serology/lab monitoring, nutritional follow-up, and 12-24 month intervals for stable patients."@en .
 
@@ -1430,6 +1406,7 @@ src:paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease a dcterms:Bib
   dcterms:creator "Guoxian Wei; Eva J. Helmerhorst; Ghassan Darwish; Gabriel Blumenkranz; Detlef Schuppan"@en ;
   dcterms:date "2020"^^xsd:gYear ;
   dcterms:identifier "doi:10.3390/nu12072095"@en ;
+  cel:evidenceRole "Review"@en ;
   dcterms:source <raw/nutrients-12-02095.pdf> ;
   dcterms:description "Review paper extraction focused on gluten-degrading enzymes as adjunctive therapy for celiac disease."@en .
 
@@ -1509,6 +1486,7 @@ src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up 
   dcterms:creator "Anthony Kerbage; Claire Jansson-Knodell; Kendra Weekley; David Gardinier; Alberto Rubio-Tapia"@en ;
   dcterms:date "2025"^^xsd:gYear ;
   dcterms:identifier "doi:10.3390/nu17223530"@en ;
+  cel:evidenceRole "Review"@en ;
   dcterms:source <raw/nutrients-17-03530.pdf> ;
   dcterms:description "Narrative review on structured, multidisciplinary celiac follow-up, including nutrition, psychosocial burden, metabolic complications, and preventive care."@en .
 
@@ -1521,7 +1499,7 @@ kb:celiac-disease cel:monitoredBy kb:ttg-iga ;
 kb:celiac-disease cel:monitoredBy kb:osteoporosis ;
   dcterms:source src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up .
 
-kb:gluten-free-diet cel:associatedWith kb:cross-contamination ;
+kb:cross-contamination cel:complicates kb:gluten-free-diet ;
   dcterms:source src:paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up .
 
 kb:gluten-free-diet cel:attenuates kb:malabsorption ;
@@ -1540,6 +1518,7 @@ src:paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-
   dcterms:creator "Valentina Discepolo; Ciarán P. Kelly; Frits Koning; Detlef Schuppan"@en ;
   dcterms:date "2024"^^xsd:gYear ;
   dcterms:identifier "doi:10.1053/j.gastro.2024.02.050"@en ;
+  cel:evidenceRole "Review"@en ;
   dcterms:source <raw/PIIS0016508524004165.pdf> ;
   dcterms:description "Broad therapy-landscape review emphasizing that future pharmacologic therapies are most likely to complement, not replace, a gluten-free diet, especially for inadvertent exposure, nonresponsive disease, and refractory disease."@en .
 
@@ -1618,6 +1597,7 @@ src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease a
   dcterms:creator "A. Al-Toma"@en ;
   dcterms:date "2025"^^xsd:gYear ;
   dcterms:identifier "doi:10.3390/jcm14196934"@en ;
+  cel:evidenceRole "Review"@en ;
   dcterms:source <raw/jcm-14-06934.pdf> ;
   dcterms:description "Review article emphasizing a hierarchical diagnostic approach to NRCD and RCD, objective assessment of gluten exposure, and specialist-center management of RCD-II."@en .
 
@@ -1658,16 +1638,17 @@ src:paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet a dcterm
   dcterms:creator "Lindsey A. Russell; Paige Alliston; David Armstrong; Elena F. Verdu; Paul Moayyedi; Maria Ines Pinto-Sanchez"@en ;
   dcterms:date "2025"^^xsd:gYear ;
   dcterms:identifier "doi:10.3390/jcm14094848"@en ;
+  cel:evidenceRole "Review"@en ;
   dcterms:source <raw/jcm-14-04848-v3.pdf> ;
   dcterms:description "Systematic review and meta-analysis showing that micronutrient deficiency risk decreases for some nutrients after a gluten-free diet, but does not disappear completely."@en .
 
-kb:malabsorption cel:causes kb:iron-deficiency-anaemia ;
+kb:malabsorption cel:causes kb:iron-deficiency-anemia ;
   dcterms:source src:paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet .
 
 kb:gluten-free-diet cel:attenuates kb:malabsorption ;
   dcterms:source src:paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet .
 
-kb:gluten-free-diet cel:attenuates kb:iron-deficiency-anaemia ;
+kb:gluten-free-diet cel:attenuates kb:iron-deficiency-anemia ;
   dcterms:source src:paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet .
 
 kb:gluten-free-diet cel:attenuates kb:osteoporosis ;
@@ -1744,6 +1725,7 @@ src:paper-new-developments-in-celiac-disease-treatments a dcterms:BibliographicR
   dcterms:creator "Franziska Buriánek; Christian Gege; Petar Marinković"@en ;
   dcterms:date "2024"^^xsd:gYear ;
   dcterms:identifier "doi:10.1016/j.drudis.2024.104113"@en ;
+  cel:evidenceRole "Review"@en ;
   dcterms:source <raw/1-s2.0-S1359644624002381-main.pdf> ;
   dcterms:description "Short review of current and emerging celiac therapies, emphasizing adjunctive use beyond GFD, barrier-regeneration strategies, TG2 inhibition, tolerance approaches, IL-15 targeting, and microbiome-oriented directions."@en .
 
@@ -1837,6 +1819,7 @@ src:paper-newly-diagnosed-celiac-disease-and-bone-health-in-young-adults a dcter
   dcterms:creator "Caterina Mosca; Fanney Thorsteinsdottir; Bo Abrahamsen; Jüri Johannes Rumessen; Mina Nicole Händel"@en ;
   dcterms:date "2022"^^xsd:gYear ;
   dcterms:identifier "doi:10.1007/s00223-021-00938-w"@en ;
+  cel:evidenceRole "Review"@en ;
   dcterms:source <raw/223_2021_Article_938.pdf> ;
   dcterms:description "Systematic review focused on newly diagnosed adults aged roughly 20–35 years, finding low bone mineral density common at diagnosis, improvement with strict gluten-free diet over years, and little evidence that supplements or antiresorptive drugs add proven benefit in this age group."@en .
 
@@ -1923,6 +1906,7 @@ src:paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celi
   dcterms:creator "Marco Valvano; Stefano Fabiani; Sabrina Monaco; Mauro Calabrò; Antonio Mancusi; Sara Frassino; Claudia Rolandi; Marta Mosca; Susanna Faenza; Emanuele Sgamma; Nicola Cesaro; Giovanni Latella"@en ;
   dcterms:date "2023"^^xsd:gYear ;
   dcterms:identifier "doi:10.3390/ijms241612800"@en ;
+  cel:evidenceRole "Review"@en ;
   dcterms:source <raw/ijms-24-12800.pdf> ;
   dcterms:description "Review of older and emerging adjunctive therapies with unusually strong focus on refractory celiac disease management, reinforcing open-capsule budesonide as first-line for both RCD subtypes, selective use of thiopurines in RCD-I, cladribine/transplant escalation in RCD-II, and the still-preliminary status of most novel therapies."@en .
 
@@ -1974,6 +1958,7 @@ src:paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls a dcterms:
   dcterms:creator "Lisa Lungaro; Francesca Manza; Anna Costanzini; Marianna Barbalinardo; Denis Gentili; Fabio Caputo; Matteo Guarino; Giorgio Zoli; Umberto Volta; Roberto De Giorgio; Giacomo Caio"@en ;
   dcterms:date "2023"^^xsd:gYear ;
   dcterms:identifier "doi:10.3390/nu15051089"@en ;
+  cel:evidenceRole "Review"@en ;
   dcterms:source <raw/nutrients-15-01089.pdf> ;
   dcterms:description "Review of bone disease in celiac disease, emphasizing multifactorial bone loss, endocrine and microbiome factors, and DEXA-guided follow-up."@en .
 
@@ -2062,6 +2047,7 @@ src:paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-g
   dcterms:creator "Dimitris Kounatidis; Argyro Pavlou; Apostolos Evangelopoulos; Maria Psaroudaki; Evangelia Kotsi; Ioanna Petrakou; Panagiotis Paraskevopoulos; Vasileios Stamatopoulos; Eleni Mylona; Natalia G. Vallianou"@en ;
   dcterms:date "2026"^^xsd:gYear ;
   dcterms:identifier "doi:10.3390/biomedicines14010029"@en ;
+  cel:evidenceRole "Review"@en ;
   dcterms:source <raw/biomedicines-14-00029-v2.pdf> ;
   dcterms:description "Broad narrative review of beyond-GFD therapy classes, emphasizing persistent symptoms despite reported adherence, adjunctive positioning of most therapies, and growing interest in TG2 inhibition, tolerance-induction, IL-15 blockade, barrier modulation, microbiota interventions, and translational platforms."@en .
 
@@ -2119,19 +2105,17 @@ src:paper-risks-of-cross-contamination-and-strategies-for-gluten-removal-in-food
   dcterms:creator "Fabiana Magnabosco de Vargas; Louise Thomé Cardoso; Amanda Didoné; João P. M. Lima; Janaína Guimarães Venzke; Viviani Ruffo de Oliveira"@en ;
   dcterms:date "2024"^^xsd:gYear ;
   dcterms:identifier "doi:10.3390/ijerph21020124"@en ;
+  cel:evidenceRole "Review"@en ;
   dcterms:source <raw/ijerph-21-00124-v2.pdf> ;
   dcterms:description "Integrative review of gluten cross-contamination in food environments, emphasizing restaurant, school, hospital, and shared-kitchen risk, as well as the limited evidence base for validated gluten-removal methods from surfaces and utensils."@en .
 
-kb:cross-contamination cel:associatedWith kb:gluten-free-diet ;
+kb:cross-contamination cel:complicates kb:gluten-free-diet ;
   dcterms:source src:paper-risks-of-cross-contamination-and-strategies-for-gluten-removal-in-food-environments .
 
-kb:cross-contamination cel:associatedWith kb:non-responsive-celiac ;
+kb:cross-contamination cel:causes kb:non-responsive-celiac ;
   dcterms:source src:paper-risks-of-cross-contamination-and-strategies-for-gluten-removal-in-food-environments .
 
-kb:cross-contamination cel:associatedWith kb:oats ;
-  dcterms:source src:paper-risks-of-cross-contamination-and-strategies-for-gluten-removal-in-food-environments .
-
-kb:cross-contamination cel:associatedWith kb:gluten-threshold ;
+kb:cross-contamination cel:complicates kb:oats ;
   dcterms:source src:paper-risks-of-cross-contamination-and-strategies-for-gluten-removal-in-food-environments .
 # --- END extractions/paper-risks-of-cross-contamination-and-strategies-for-gluten-removal-in-food-environments.ttl ---
 
@@ -2181,16 +2165,14 @@ src:paper-safe-gluten-threshold-for-patients-with-celiac-disease a dcterms:Bibli
   dcterms:creator "Carlo Catassi; Elisabetta Fabiani; Giuseppe Iacono; Cinzia D’Agate; Ruggiero Francavilla; Federico Biagi; Umberto Volta; Salvatore Accomando; Antonio Picarelli; Italo De Vitis; Giovanna Pianelli; Rosaria Gesuita; Flavia Carle; Alessandra Mandolesi; Italo Bearzi; Alessio Fasano"@en ;
   dcterms:date "2007"^^xsd:gYear ;
   dcterms:identifier "doi:10.1093/ajcn/85.1.160"@en ;
+  cel:evidenceRole "Trial or Study"@en ;
   dcterms:source <raw/1-s2.0-S0002916523278806-main.pdf> ;
   dcterms:description "Prospective microchallenge trial suggesting that prolonged contaminating gluten exposure should remain below 50 mg/day, while 10 mg/day remains a gray zone and <20 ppm labeling provides a practical safety margin."@en .
 
-kb:gluten-threshold cel:associatedWith kb:gluten-free-diet ;
+kb:gluten-threshold cel:complicates kb:gluten-free-diet ;
   dcterms:source src:paper-safe-gluten-threshold-for-patients-with-celiac-disease .
 
-kb:gluten-threshold cel:associatedWith kb:cross-contamination ;
-  dcterms:source src:paper-safe-gluten-threshold-for-patients-with-celiac-disease .
-
-kb:gluten-threshold cel:associatedWith kb:oats ;
+kb:cross-contamination cel:complicates kb:gluten-free-diet ;
   dcterms:source src:paper-safe-gluten-threshold-for-patients-with-celiac-disease .
 
 kb:gluten-free-diet cel:attenuates kb:villous-atrophy ;
@@ -2400,6 +2382,7 @@ kb:celiac-disease cel:hasSubtype kb:refractory-celiac ;
 
 src:wiki-core a dcterms:BibliographicResource ;
   dcterms:title "Core assertions extracted from current celiac wiki"@en ;
+  cel:evidenceRole "Internal Synthesis"@en ;
   dcterms:source <raw/Celiac_disease.pdf> ;
   dcterms:description "Pilot graph extraction from the current wiki before paper-level ingestion begins."@en .
 
@@ -2412,7 +2395,7 @@ kb:zonulin cel:causes kb:intestinal-permeability ;
 kb:tissue-transglutaminase cel:modifies kb:gliadin ;
   dcterms:source src:wiki-core .
 
-kb:deamidation cel:associatedWith kb:hla-dq2-dq8 ;
+kb:deamidation cel:triggers kb:antigen-presentation ;
   dcterms:source src:wiki-core .
 
 kb:hla-dq2-dq8 cel:activates kb:cd4-t-cells ;
@@ -2434,10 +2417,12 @@ kb:celiac-disease cel:locatedIn kb:small-intestine ;
   dcterms:source src:wiki-core ;
   cel:diagnosedBy kb:serology, kb:endoscopy-biopsy, kb:marsh-classification ;
   cel:treatedBy kb:gluten-free-diet ;
-  cel:hasComplication kb:eatl, kb:osteoporosis, kb:iron-deficiency-anaemia ;
+  cel:hasComplication kb:eatl, kb:osteoporosis, kb:iron-deficiency-anemia ;
   cel:hasManifestation kb:dermatitis-herpetiformis, kb:gluten-ataxia ;
-  cel:hasSubtype kb:non-responsive-celiac ;
-  cel:associatedWith kb:hla-dq2-dq8 .
+  cel:hasSubtype kb:non-responsive-celiac .
+
+kb:hla-dq2-dq8 cel:predisposesTo kb:celiac-disease ;
+  dcterms:source src:wiki-core .
 
 kb:serology cel:usesBiomarker kb:ttg-iga ;
   dcterms:source src:wiki-core .
@@ -2449,7 +2434,7 @@ kb:non-responsive-celiac cel:hasSubtype kb:refractory-celiac ;
 kb:sibo cel:mimics kb:celiac-disease ;
   dcterms:source src:wiki-core .
 
-kb:wheat-allergy cel:associatedWith kb:gluten-related-disorders ;
+kb:celiac-disease cel:hasDifferentialDiagnosis kb:wheat-allergy ;
   dcterms:source src:wiki-core .
 
 kb:glutenases cel:targets kb:gliadin ;
@@ -2473,26 +2458,30 @@ kb:il-15-inhibitors cel:targets kb:il-15 ;
 
 src:wiki-diagnosis a dcterms:BibliographicResource ;
   dcterms:title "Extraction from wiki/diagnosis.md"@en ;
+  cel:evidenceRole "Internal Synthesis"@en ;
   dcterms:source <wiki/diagnosis.md> ;
   dcterms:isPartOf src:wiki-core ;
   dcterms:description "Page-level assertions for diagnosis, serology, biopsy, and differential logic."@en .
 
-kb:iga-deficiency cel:associatedWith kb:ttg-iga ;
+kb:iga-deficiency cel:complicates kb:ttg-iga ;
   dcterms:source src:wiki-diagnosis .
 
-kb:gluten-challenge cel:associatedWith kb:gluten-free-diet ;
+kb:gluten-free-diet cel:complicates kb:diagnosis ;
   dcterms:source src:wiki-diagnosis .
 
-kb:marsh-classification cel:associatedWith kb:intraepithelial-lymphocytes ;
+kb:celiac-disease cel:diagnosedBy kb:gluten-challenge ;
   dcterms:source src:wiki-diagnosis .
 
-kb:marsh-classification cel:associatedWith kb:crypt-hyperplasia ;
+kb:marsh-classification cel:usesBiomarker kb:intraepithelial-lymphocytes ;
   dcterms:source src:wiki-diagnosis .
 
-kb:marsh-classification cel:associatedWith kb:villous-atrophy ;
+kb:marsh-classification cel:usesBiomarker kb:crypt-hyperplasia ;
   dcterms:source src:wiki-diagnosis .
 
-kb:hla-dq2-dq8 cel:associatedWith kb:celiac-disease ;
+kb:marsh-classification cel:usesBiomarker kb:villous-atrophy ;
+  dcterms:source src:wiki-diagnosis .
+
+kb:hla-dq2-dq8 cel:predisposesTo kb:celiac-disease ;
   dcterms:source src:wiki-diagnosis .
 
 kb:ncgs cel:mimics kb:celiac-disease ;
@@ -2513,11 +2502,12 @@ kb:wheat-allergy cel:mimics kb:celiac-disease ;
 
 src:wiki-management a dcterms:BibliographicResource ;
   dcterms:title "Extraction from wiki/management.md"@en ;
+  cel:evidenceRole "Internal Synthesis"@en ;
   dcterms:source <wiki/management.md> ;
   dcterms:isPartOf src:wiki-core ;
   dcterms:description "Page-level assertions for treatment, monitoring, persistence, and complications."@en .
 
-kb:gluten-free-diet cel:associatedWith kb:oats ;
+kb:oats cel:complicates kb:gluten-free-diet ;
   dcterms:source src:wiki-management .
 
 kb:gluten-free-diet cel:monitoredBy kb:ttg-iga ;
@@ -2529,13 +2519,13 @@ kb:celiac-disease cel:monitoredBy kb:ttg-iga ;
 kb:celiac-disease cel:monitoredBy kb:osteoporosis ;
   dcterms:source src:wiki-management .
 
-kb:non-responsive-celiac cel:associatedWith kb:sibo ;
+kb:non-responsive-celiac cel:hasDifferentialDiagnosis kb:sibo ;
   dcterms:source src:wiki-management .
 
-kb:refractory-celiac cel:associatedWith kb:malabsorption ;
+kb:refractory-celiac cel:hasManifestation kb:malabsorption ;
   dcterms:source src:wiki-management .
 
-kb:refractory-celiac cel:associatedWith kb:villous-atrophy ;
+kb:refractory-celiac cel:hasManifestation kb:villous-atrophy ;
   dcterms:source src:wiki-management .
 
 kb:refractory-celiac cel:hasComplication kb:eatl ;
@@ -2550,11 +2540,12 @@ kb:refractory-celiac cel:hasComplication kb:eatl ;
 
 src:wiki-mechanism a dcterms:BibliographicResource ;
   dcterms:title "Extraction from wiki/mechanism.md"@en ;
+  cel:evidenceRole "Internal Synthesis"@en ;
   dcterms:source <wiki/mechanism.md> ;
   dcterms:isPartOf src:wiki-core ;
   dcterms:description "Page-level assertions for the pathogenesis and lesion-development pathway."@en .
 
-kb:prolamins cel:associatedWith kb:gliadin ;
+kb:prolamins cel:hasSubtype kb:gliadin ;
   dcterms:source src:wiki-mechanism .
 
 kb:prolamins cel:triggers kb:intestinal-permeability ;

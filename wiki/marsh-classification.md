@@ -35,7 +35,7 @@ A Marsh score must always be interpreted alongside [[ttg-iga-test|serology]] and
 
 ## Marsh Score and Diagnosis
 
-The ESPGHAN 2020 paediatric guideline allows [[endoscopy-biopsy|biopsy]] to be skipped (and therefore no Marsh score assigned) when [[ttg-iga-test|TTG IgA]] is ≥10× normal + EMA positive + symptoms present. For adults, biopsy remains standard.
+The ESPGHAN 2020 pediatric guideline allows [[endoscopy-biopsy|biopsy]] to be skipped (and therefore no Marsh score assigned) when [[ttg-iga-test|TTG IgA]] is ≥10× normal + EMA positive + symptoms present. For adults, biopsy remains standard.
 
 ## Marsh Score and Treatment Response
 

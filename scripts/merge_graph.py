@@ -8,7 +8,9 @@ SOURCES = [
     ROOT / "ontology" / "relation-vocabulary.ttl",
     ROOT / "ontology" / "domain-ontology.ttl",
 ]
-EXTRACTIONS = sorted((ROOT / "extractions").glob("*.ttl"))
+EXTRACTIONS = sorted(
+    path for path in (ROOT / "extractions").glob("*.ttl") if not path.name.startswith("TEMPLATE-")
+)
 
 
 def read_text(path: Path) -> str:

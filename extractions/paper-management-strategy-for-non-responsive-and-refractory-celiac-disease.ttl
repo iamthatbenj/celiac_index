@@ -9,6 +9,7 @@ src:paper-management-strategy-for-non-responsive-and-refractory-celiac-disease a
   dcterms:creator "A. Al-Toma"@en ;
   dcterms:date "2025"^^xsd:gYear ;
   dcterms:identifier "doi:10.3390/jcm14196934"@en ;
+  cel:evidenceRole "Review"@en ;
   dcterms:source <raw/jcm-14-06934.pdf> ;
   dcterms:description "Review article emphasizing a hierarchical diagnostic approach to NRCD and RCD, objective assessment of gluten exposure, and specialist-center management of RCD-II."@en .
 

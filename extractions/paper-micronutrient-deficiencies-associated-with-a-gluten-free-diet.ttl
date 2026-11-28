@@ -9,16 +9,17 @@ src:paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet a dcterm
   dcterms:creator "Lindsey A. Russell; Paige Alliston; David Armstrong; Elena F. Verdu; Paul Moayyedi; Maria Ines Pinto-Sanchez"@en ;
   dcterms:date "2025"^^xsd:gYear ;
   dcterms:identifier "doi:10.3390/jcm14094848"@en ;
+  cel:evidenceRole "Review"@en ;
   dcterms:source <raw/jcm-14-04848-v3.pdf> ;
   dcterms:description "Systematic review and meta-analysis showing that micronutrient deficiency risk decreases for some nutrients after a gluten-free diet, but does not disappear completely."@en .
 
-kb:malabsorption cel:causes kb:iron-deficiency-anaemia ;
+kb:malabsorption cel:causes kb:iron-deficiency-anemia ;
   dcterms:source src:paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet .
 
 kb:gluten-free-diet cel:attenuates kb:malabsorption ;
   dcterms:source src:paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet .
 
-kb:gluten-free-diet cel:attenuates kb:iron-deficiency-anaemia ;
+kb:gluten-free-diet cel:attenuates kb:iron-deficiency-anemia ;
   dcterms:source src:paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet .
 
 kb:gluten-free-diet cel:attenuates kb:osteoporosis ;

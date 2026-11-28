@@ -1,30 +1,28 @@
-# Web UI Scaffold
+# Celiac Index Web Explorer
 
-This is a minimal Next.js scaffold for the hybrid wiki + graph explorer.
-
-## What it already does
-- renders wiki pages from `../wiki/`
-- includes routes for pages, concepts, and sources
-- uses `app/page-concept-map.json`
-- provides placeholder panels for graph context and provenance
+Next.js web frontend for the hybrid wiki + graph explorer.
 
 ## What is wired now
-- Fuseki/SPARQL execution for concept, page-context, source-card, and source-detail queries
-- page/concept/source routes using the query layer
-- wiki-link conversion from Obsidian-style `[[links]]` to web links
-- heading anchors and glossary-term anchors for intra-page navigation
-- basic markdown styling for tables, blockquotes, code blocks, and long-form reading
+- renders wiki pages from `../wiki/` with Obsidian-style `[[wikilinks]]`, heading/glossary anchors, GFM tables, and Mermaid diagrams
+- page, concept, source, search, follow-up dashboard, and columnar ontology reference routes
+- `app/page-concept-map.json` mapping across all learner-facing wiki pages
+- Fuseki/SPARQL execution for concept summaries, grouped assertions, source cards, and local SVG neighborhood mini-graphs
+- light/dark theme toggle
 
-## What is not wired yet
-- local graph visualization
-- unified search index
-- broader query coverage across every screen
-- more advanced Obsidian feature support (callouts, embeds, backlinks rendering, etc.)
+## Known limitations / next improvements
+- **Fuseki runtime dependency:** graph panels fall back to empty/unavailable states if Fuseki is not running locally; pre-compiling `graph/merged.ttl` into a build-time JSON index would enable zero-dependency static hosting
+- **Mobile navigation:** sidebar is currently hidden below `800px` without a mobile nav drawer
+- **Full-text search:** `/search` currently inspects only the first paragraph of each wiki page
+- **Clickable graph edges:** concept references inside `ConceptSidebar` and `AssertionList` are currently plain text rather than links
+
 ## Routes
-- `/` — home
+- `/` — home & learning journeys
 - `/pages/[slug]` — wiki page view
 - `/concepts/[slug]` — concept view
 - `/sources/[id]` — source detail view
+- `/follow-up` — follow-up dashboard
+- `/ontology` — columnar ontology browser
+- `/search` — search across concepts, pages, and sources
 
 ## Start
 From repo root:
@@ -35,9 +33,3 @@ cp .env.example .env.local
 npm install
 npm run dev
 ```
-
-## Next steps
-1. wire `src/lib/sparql.ts` to local Fuseki
-2. wrap query files from `../graph/queries/`
-3. feed results into sidebar/source/assertion components
-4. add search and Cytoscape.js neighborhood rendering

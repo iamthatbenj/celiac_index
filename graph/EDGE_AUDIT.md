@@ -51,3 +51,8 @@ Reduce low-value graph edges that inflate concept views without improving educat
 - paper extractions that restate broad disease facts already captured in `wiki-core.ttl`
 - inverse duplicates where only one directional clinical edge is useful in the UI
 - vague paper edges added for navigational convenience rather than claim semantics
+
+## 2026-11-28 Maintenance Pass
+- Replaced all 33 remaining `cel:associatedWith` usages across 10 extraction files with stronger directional predicates (`cel:complicates`, `cel:predisposesTo`, `cel:hasDifferentialDiagnosis`, `cel:hasManifestation`, `cel:usesBiomarker`, `cel:hasSubtype`, `cel:targets`, `cel:triggers`, `cel:treatedBy`, `cel:causes`) or removed SKOS-redundant links.
+- Corrected `kb:refractory-celiac cel:hasSubtype kb:intraepithelial-lymphocytes` to `cel:diagnosedBy` in `extractions/paper-advances-in-nonresponsive-and-refractory-celiac-disease.ttl`.
+- Excluded `extractions/TEMPLATE-paper.ttl` from `scripts/merge_graph.py`.

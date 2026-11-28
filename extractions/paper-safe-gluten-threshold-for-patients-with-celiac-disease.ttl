@@ -9,16 +9,14 @@ src:paper-safe-gluten-threshold-for-patients-with-celiac-disease a dcterms:Bibli
   dcterms:creator "Carlo Catassi; Elisabetta Fabiani; Giuseppe Iacono; Cinzia D’Agate; Ruggiero Francavilla; Federico Biagi; Umberto Volta; Salvatore Accomando; Antonio Picarelli; Italo De Vitis; Giovanna Pianelli; Rosaria Gesuita; Flavia Carle; Alessandra Mandolesi; Italo Bearzi; Alessio Fasano"@en ;
   dcterms:date "2007"^^xsd:gYear ;
   dcterms:identifier "doi:10.1093/ajcn/85.1.160"@en ;
+  cel:evidenceRole "Trial or Study"@en ;
   dcterms:source <raw/1-s2.0-S0002916523278806-main.pdf> ;
   dcterms:description "Prospective microchallenge trial suggesting that prolonged contaminating gluten exposure should remain below 50 mg/day, while 10 mg/day remains a gray zone and <20 ppm labeling provides a practical safety margin."@en .
 
-kb:gluten-threshold cel:associatedWith kb:gluten-free-diet ;
+kb:gluten-threshold cel:complicates kb:gluten-free-diet ;
   dcterms:source src:paper-safe-gluten-threshold-for-patients-with-celiac-disease .
 
-kb:gluten-threshold cel:associatedWith kb:cross-contamination ;
-  dcterms:source src:paper-safe-gluten-threshold-for-patients-with-celiac-disease .
-
-kb:gluten-threshold cel:associatedWith kb:oats ;
+kb:cross-contamination cel:complicates kb:gluten-free-diet ;
   dcterms:source src:paper-safe-gluten-threshold-for-patients-with-celiac-disease .
 
 kb:gluten-free-diet cel:attenuates kb:villous-atrophy ;

@@ -6,6 +6,7 @@
 
 src:wiki-core a dcterms:BibliographicResource ;
   dcterms:title "Core assertions extracted from current celiac wiki"@en ;
+  cel:evidenceRole "Internal Synthesis"@en ;
   dcterms:source <raw/Celiac_disease.pdf> ;
   dcterms:description "Pilot graph extraction from the current wiki before paper-level ingestion begins."@en .
 
@@ -18,7 +19,7 @@ kb:zonulin cel:causes kb:intestinal-permeability ;
 kb:tissue-transglutaminase cel:modifies kb:gliadin ;
   dcterms:source src:wiki-core .
 
-kb:deamidation cel:associatedWith kb:hla-dq2-dq8 ;
+kb:deamidation cel:triggers kb:antigen-presentation ;
   dcterms:source src:wiki-core .
 
 kb:hla-dq2-dq8 cel:activates kb:cd4-t-cells ;
@@ -40,10 +41,12 @@ kb:celiac-disease cel:locatedIn kb:small-intestine ;
   dcterms:source src:wiki-core ;
   cel:diagnosedBy kb:serology, kb:endoscopy-biopsy, kb:marsh-classification ;
   cel:treatedBy kb:gluten-free-diet ;
-  cel:hasComplication kb:eatl, kb:osteoporosis, kb:iron-deficiency-anaemia ;
+  cel:hasComplication kb:eatl, kb:osteoporosis, kb:iron-deficiency-anemia ;
   cel:hasManifestation kb:dermatitis-herpetiformis, kb:gluten-ataxia ;
-  cel:hasSubtype kb:non-responsive-celiac ;
-  cel:associatedWith kb:hla-dq2-dq8 .
+  cel:hasSubtype kb:non-responsive-celiac .
+
+kb:hla-dq2-dq8 cel:predisposesTo kb:celiac-disease ;
+  dcterms:source src:wiki-core .
 
 kb:serology cel:usesBiomarker kb:ttg-iga ;
   dcterms:source src:wiki-core .
@@ -55,7 +58,7 @@ kb:non-responsive-celiac cel:hasSubtype kb:refractory-celiac ;
 kb:sibo cel:mimics kb:celiac-disease ;
   dcterms:source src:wiki-core .
 
-kb:wheat-allergy cel:associatedWith kb:gluten-related-disorders ;
+kb:celiac-disease cel:hasDifferentialDiagnosis kb:wheat-allergy ;
   dcterms:source src:wiki-core .
 
 kb:glutenases cel:targets kb:gliadin ;

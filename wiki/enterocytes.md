@@ -22,7 +22,7 @@ The [[marsh-classification]] counts [[intraepithelial-lymphocytes]] per 100 ente
 
 ## Recovery
 
-On a [[gluten-free-diet]], enterocyte function recovers as inflammation resolves and [[villi|villi]] regenerate. Brush border enzyme activity normalises, and secondary lactose intolerance often resolves.
+On a [[gluten-free-diet]], enterocyte function recovers as inflammation resolves and [[villi|villi]] regenerate. Brush border enzyme activity normalizes, and secondary lactose intolerance often resolves.
 
 ## Related Concepts
 [[villi]] | [[tight-junctions]] | [[tissue-transglutaminase]] | [[intraepithelial-lymphocytes]] | [[villous-atrophy]] | [[crypt-hyperplasia]] | [[malabsorption]]
