@@ -6,7 +6,6 @@ export function SourceCard({
   date,
   description,
 }: {
-  kicker?: string;
   title: string;
   identifier?: string;
   doiHref?: string;

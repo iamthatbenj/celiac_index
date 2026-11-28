@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { usePathname } from "next/navigation";
 
 export type ResolvedNavSection = {
   title: string;
@@ -17,6 +18,13 @@ export function MobileNavDrawer({
   const [open, setOpen] = useState(false);
   const triggerRef = useRef<HTMLButtonElement>(null);
   const closeRef = useRef<HTMLButtonElement>(null);
+  const pathname = usePathname() || "/";
+
+  function isActive(href: string) {
+    const normalizedPath = pathname.replace(/\/+$/, "") || "/";
+    const normalizedHref = href.replace(/\/+$/, "") || "/";
+    return normalizedPath === normalizedHref;
+  }
 
   useEffect(() => {
     if (!open) return;
@@ -123,18 +131,22 @@ export function MobileNavDrawer({
             <nav className="mobile-drawer-nav" aria-label="Mobile navigation">
               {sections.map((section) => (
                 <div key={section.title} className="mobile-drawer-section">
-                  <div className="kicker mobile-drawer-heading">{section.title}</div>
+                  <div className="sidebar-nav-heading mobile-drawer-heading">{section.title}</div>
                   <div className="mobile-drawer-links">
-                    {section.links.map((link) => (
-                      <a
-                        key={link.href}
-                        href={link.href}
-                        className="mobile-drawer-link"
-                        onClick={() => closeDrawer(false)}
-                      >
-                        {link.label}
-                      </a>
-                    ))}
+                    {section.links.map((link) => {
+                      const active = isActive(link.href);
+                      return (
+                        <a
+                          key={link.href}
+                          href={link.href}
+                          className={active ? "mobile-drawer-link nav-link-active" : "mobile-drawer-link"}
+                          aria-current={active ? "page" : undefined}
+                          onClick={() => closeDrawer(false)}
+                        >
+                          {link.label}
+                        </a>
+                      );
+                    })}
                   </div>
                 </div>
               ))}

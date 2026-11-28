@@ -1,6 +1,7 @@
 import { MobileNavDrawer, type ResolvedNavSection } from "@/components/MobileNavDrawer";
 import { SidebarNav } from "@/components/SidebarNav";
 import { ThemeToggle } from "@/components/ThemeToggle";
+import { TopbarSearch } from "@/components/TopbarSearch";
 import { sitePath } from "@/lib/sitePath";
 
 const navSections = [
@@ -95,24 +96,7 @@ export function Layout({
           {hideTopbarSearch ? (
             <div className="topbar-spacer" aria-hidden="true" />
           ) : (
-            <form
-              action={sitePath("/search")}
-              method="get"
-              className="topbar-search"
-              role="search"
-              aria-label="Site search"
-            >
-              <input
-                name="q"
-                type="search"
-                placeholder="Search symptoms, tests, diet, studies..."
-                aria-label="Search Celiac Index"
-                className="search-input topbar-search-input"
-              />
-              <button type="submit" className="search-button">
-                Search
-              </button>
-            </form>
+            <TopbarSearch action={sitePath("/search")} />
           )}
           <div className="topbar-actions">
             <ThemeToggle />
