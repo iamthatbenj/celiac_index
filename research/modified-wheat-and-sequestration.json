@@ -1,0 +1,39 @@
+{
+  "slug": "modified-wheat-and-sequestration",
+  "title": "Modified Low-Immunogenicity Wheat & Gluten Sequestration",
+  "perspectives": ["diet", "drug-candidates"],
+  "stage": "Early lab & pilot research",
+  "stageTone": "early",
+  "summary": "Instead of treating the immune system, these approaches try to disarm gluten before it ever reaches the gut wall — either by editing/processing wheat proteins so they lose their immune triggers or by binding gluten in the stomach with oral polymers or antibodies.",
+  "whatsKnown": [
+    "Gene-edited wheat lines (e.g., CRISPR reduction of immunogenic alpha-gliadin genes) and enzymatic/chemical flour treatments (transamidation) can sharply lower immunogenic peptide content in lab testing.",
+    "Oral gluten-binding agents — such as polymer binders (BL-7010) and egg-yolk anti-gliadin antibodies (AGY) — are being explored to trap small amounts of stray gluten inside the digestive tract."
+  ],
+  "openQuestions": [
+    "Modified wheat must remove nearly all immunogenic epitopes across multiple gluten protein families while keeping baking quality — none is approved or proven safe for everyday celiac diets yet.",
+    "Sequestration agents remain early-stage adjuncts and have not yet demonstrated consistent mucosal protection in large Phase 3 trials."
+  ],
+  "relatedPages": ["gluten-free-diet", "causes", "prolamins", "gliadin"],
+  "conceptSlug": "prolamins",
+  "graphAssertions": [
+    { "subject": "prolamins", "predicate": "hasSubtype", "object": "gliadin" }
+  ],
+  "lastReviewed": "2026-11-28",
+  "citations": [
+    {
+      "title": "Rethinking Celiac Disease Management: Treatment Approaches Beyond the Gluten-Free Diet",
+      "authors": "Kounatidis D, Pavlou A, Evangelopoulos A, et al.",
+      "year": "2026",
+      "type": "Review",
+      "doi": "10.3390/biomedicines14010029",
+      "sourceId": "paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet"
+    },
+    {
+      "title": "Upcoming Treatments in Celiac Disease: From Luminal Enzymes to Oral Immune Tolerance",
+      "authors": "Taavela J, Elli L, Bouma G, et al.",
+      "year": "2026",
+      "type": "Review",
+      "sourceId": "paper-upcoming-treatments-in-celiac-disease-from-luminal-enzymes-to-oral-immune-tolerance"
+    }
+  ]
+}

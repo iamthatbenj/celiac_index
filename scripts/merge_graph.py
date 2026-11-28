@@ -9,6 +9,7 @@ from rdflib import Graph, Namespace, RDF, RDFS
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "graph" / "merged.ttl"
 OUT_JSON = ROOT / "graph" / "graph-data.json"
+RESEARCH_DIR = ROOT / "research"
 
 SKOS = Namespace("http://www.w3.org/2004/02/skos/core#")
 DCTERMS = Namespace("http://purl.org/dc/terms/")
@@ -24,6 +25,7 @@ SOURCES = [
 EXTRACTIONS = sorted(
     path for path in (ROOT / "extractions").glob("*.ttl") if not path.name.startswith("TEMPLATE-")
 )
+RESEARCH_FILES = sorted(RESEARCH_DIR.glob("*.json")) if RESEARCH_DIR.exists() else []
 
 TOP_CONCEPT_ORDER = [
     "celiac-disease",
@@ -65,7 +67,34 @@ def normalize_locator(value: str) -> str:
     return value
 
 
-def build_graph_json() -> dict:
+def load_research_items() -> list[dict]:
+    items: list[dict] = []
+    for path in RESEARCH_FILES:
+        items.append(json.loads(path.read_text(encoding="utf-8")))
+    return items
+
+
+def build_research_ttl(research_items: list[dict]) -> str:
+    if not research_items:
+        return ""
+    lines = [
+        "@prefix cel: <https://benjosefson.net/ontology/celiac/> .",
+        "@prefix kb: <https://benjosefson.net/kb/celiac/> .",
+        "",
+        "# Concept assertions contributed by synoptic research dossiers (citations remain display-only in research/*.json)",
+    ]
+    seen: set[tuple[str, str, str]] = set()
+    for item in research_items:
+        for edge in item.get("graphAssertions", []):
+            key = (edge["subject"], edge["predicate"], edge["object"])
+            if key in seen:
+                continue
+            seen.add(key)
+            lines.append(f"kb:{edge['subject']} cel:{edge['predicate']} kb:{edge['object']} .")
+    return "\n".join(lines) + "\n"
+
+
+def build_graph_json(research_items: list[dict]) -> dict:
     base_graph = Graph()
     for path in SOURCES:
         base_graph.parse(path, format="turtle")
@@ -196,6 +225,28 @@ def build_graph_json() -> dict:
                 }
             )
 
+    # Fold concept-level assertions from research dossiers into the graph without adding bibliographic RDF nodes.
+    for item in research_items:
+        linked_source_ids = [c["sourceId"] for c in item.get("citations", []) if c.get("sourceId") in sources]
+        attribution_source = linked_source_ids[0] if linked_source_ids else ""
+        for edge in item.get("graphAssertions", []):
+            subj_slug = edge["subject"]
+            pred_slug = edge["predicate"]
+            obj_slug = edge["object"]
+            key = (subj_slug, pred_slug, obj_slug, attribution_source)
+            if key in seen_assertions:
+                continue
+            seen_assertions.add(key)
+            assertions.append(
+                {
+                    "subject": subj_slug,
+                    "predicate": pred_slug,
+                    "predicateLabel": predicate_labels.get(pred_slug, humanize_term(pred_slug)),
+                    "object": obj_slug,
+                    "sourceId": attribution_source,
+                }
+            )
+
     assertions.sort(key=lambda a: (a["subject"], a["predicate"], a["object"], a["sourceId"]))
 
     return {
@@ -204,10 +255,13 @@ def build_graph_json() -> dict:
         "sources": dict(sorted(sources.items())),
         "rawToSourceId": dict(sorted(raw_to_source.items())),
         "assertions": assertions,
+        "researchItems": research_items,
     }
 
 
 def main() -> None:
+    research_items = load_research_items()
+
     parts = []
     parts.append("# Auto-generated merged graph export\n")
     for path in SOURCES + EXTRACTIONS:
@@ -215,18 +269,28 @@ def main() -> None:
         parts.append(f"\n# --- BEGIN {rel} ---\n")
         parts.append(read_text(path))
         parts.append(f"# --- END {rel} ---\n")
+
+    research_ttl = build_research_ttl(research_items)
+    if research_ttl:
+        parts.append("\n# --- BEGIN research/*.json assertions ---\n")
+        parts.append(research_ttl)
+        parts.append("# --- END research/*.json assertions ---\n")
+
     OUT.write_text("".join(parts), encoding="utf-8")
 
-    graph_json = build_graph_json()
+    graph_json = build_graph_json(research_items)
     OUT_JSON.write_text(json.dumps(graph_json, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
     print(f"Wrote {OUT.relative_to(ROOT)}")
     print(
         f"Wrote {OUT_JSON.relative_to(ROOT)} "
         f"({len(graph_json['concepts'])} concepts, {len(graph_json['sources'])} sources, "
-        f"{len(graph_json['assertions'])} assertions)"
+        f"{len(graph_json['assertions'])} assertions, {len(research_items)} research dossiers)"
     )
-    print(f"Merged {len(SOURCES)} ontology/source files and {len(EXTRACTIONS)} extraction files.")
+    print(
+        f"Merged {len(SOURCES)} ontology/source files, {len(EXTRACTIONS)} extraction files, "
+        f"and {len(research_items)} research dossiers."
+    )
 
 
 if __name__ == "__main__":

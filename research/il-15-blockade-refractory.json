@@ -1,0 +1,50 @@
+{
+  "slug": "il-15-blockade-refractory",
+  "title": "IL-15 Blockade for Refractory & Persistent Disease",
+  "perspectives": ["drug-candidates", "complications"],
+  "stage": "Phase 2 trials",
+  "stageTone": "clinical-trials",
+  "summary": "Antibodies that block interleukin-15 (IL-15) target the innate immune alarm that keeps intestinal injury active in refractory celiac disease — even when gluten is completely removed. Early trials showed biologic activity, and newer next-generation IL-15 blockers are being evaluated.",
+  "whatsKnown": [
+    "AMG 714 (PRV-015) showed symptom-related signals in Phase 2 studies of refractory celiac disease type 2 and non-responsive celiac disease, though mucosal and aberrant-IEL endpoints were not cleanly met.",
+    "Newer candidates (such as CALY-002, TEV-53408, and dual IL-15/IL-21 approaches) keep this pathway active for severe, diet-unresponsive cases."
+  ],
+  "openQuestions": [
+    "Open-capsule budesonide and specialist immunomodulator protocols remain the real-world clinical backbone for refractory celiac disease today.",
+    "Because IL-15 supports normal immune surveillance, long-term infection and malignancy safety must be monitored carefully."
+  ],
+  "relatedPages": ["refractory-celiac", "non-responsive-celiac", "il-15", "il-15-inhibitors", "eatl"],
+  "deepDivePage": "/pages/il-15-inhibitors",
+  "conceptSlug": "il-15-inhibitors",
+  "graphAssertions": [
+    { "subject": "il-15-inhibitors", "predicate": "targets", "object": "il-15" },
+    { "subject": "refractory-celiac", "predicate": "treatedBy", "object": "il-15-inhibitors" }
+  ],
+  "lastReviewed": "2026-11-28",
+  "citations": [
+    {
+      "title": "Old and New Adjunctive Therapies in Celiac Disease and Refractory Celiac Disease: A Review",
+      "authors": "Valvano M, Fabiani S, Monaco S, et al.",
+      "year": "2023",
+      "type": "Review",
+      "doi": "10.3390/ijms241612800",
+      "sourceId": "paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease"
+    },
+    {
+      "title": "New developments in celiac disease treatments",
+      "authors": "Buriánek F, Gege C, Marinković P",
+      "year": "2024",
+      "type": "Review",
+      "doi": "10.1016/j.drudis.2024.104113",
+      "sourceId": "paper-new-developments-in-celiac-disease-treatments"
+    },
+    {
+      "title": "Rethinking Celiac Disease Management: Treatment Approaches Beyond the Gluten-Free Diet",
+      "authors": "Kounatidis D, Pavlou A, Evangelopoulos A, et al.",
+      "year": "2026",
+      "type": "Review",
+      "doi": "10.3390/biomedicines14010029",
+      "sourceId": "paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet"
+    }
+  ]
+}

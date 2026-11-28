@@ -35,6 +35,7 @@ Celiac Index is a **wiki + graph hybrid** built around a narrative-first, concep
   - `/concepts/[slug]` — Topic overview, aliases, linked articles, relationships, and local neighborhood view
   - `/sources/[id]` — Publication details, source type, DOI/external links, related articles, and extracted relationships
   - `/follow-up` — Post-diagnosis follow-up orientation checklist
+  - `/research` — Active research hub organizing synoptic items of study by perspective and maturity stage (with matching visually differentiated "What researchers are exploring" bands on relevant guides)
   - `/ontology` — Columnar topic atlas
   - `/search` — Full-text search across articles, topics/aliases, and sources
 - **Copyright and raw-source boundary:** Keep `raw/` PDFs strictly local-only for maintainer reference. Never publicly host or expose copyrighted PDF files through the web guide; public source views and citations must link only to DOIs, external identifiers, and bibliographic metadata.

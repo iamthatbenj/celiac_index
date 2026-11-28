@@ -34,6 +34,8 @@ export default async function HomePage() {
           <p className="home-corpus-meta">
             <span>{stats.pageCount} plain-language guides</span>
             <span aria-hidden="true">·</span>
+            <span>{stats.researchCount} active research areas</span>
+            <span aria-hidden="true">·</span>
             <span>{stats.conceptCount} connected topics</span>
             <span aria-hidden="true">·</span>
             <span>{stats.sourceCount} cited studies</span>
@@ -87,9 +89,14 @@ export default async function HomePage() {
         </section>
 
         <section className="home-section" aria-labelledby="recent-research-heading">
-          <div className="home-section-header">
-            <h2 id="recent-research-heading">Recent research in the library</h2>
-            <p className="muted">Published guidelines, reviews, and clinical studies cited across the guide.</p>
+          <div className="home-section-header home-section-header-inline">
+            <div>
+              <h2 id="recent-research-heading">Recent research in the library</h2>
+              <p className="muted">Published guidelines, reviews, and clinical studies cited across the guide.</p>
+            </div>
+            <a className="home-text-link" href={sitePath("/research")}>
+              Open Active Research Hub →
+            </a>
           </div>
           <ul className="research-list">
             {recentSources.slice(0, 4).map((source) => (

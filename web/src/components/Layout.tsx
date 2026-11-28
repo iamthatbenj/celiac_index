@@ -47,9 +47,9 @@ const navSections = [
     ],
   },
   {
-    title: "Emerging therapies & reference",
+    title: "Research & reference",
     links: [
-      { href: "/pages/research", label: "Research overview" },
+      { href: "/research", label: "Active research hub" },
       { href: "/pages/glutenases", label: "Gluten-digesting enzymes" },
       { href: "/pages/larazotide-acetate", label: "Larazotide (barrier)" },
       { href: "/pages/il-15-inhibitors", label: "IL-15 blockers (immune)" },

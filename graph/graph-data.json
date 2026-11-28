@@ -2099,6 +2099,13 @@
       "predicate": "activates",
       "predicateLabel": "activates",
       "object": "cytokines",
+      "sourceId": "paper-dose-response-study-to-assess-the-gluten-threshold-in-celiac-disease"
+    },
+    {
+      "subject": "cd4-t-cells",
+      "predicate": "activates",
+      "predicateLabel": "activates",
+      "object": "cytokines",
       "sourceId": "wiki-core"
     },
     {
@@ -2184,6 +2191,13 @@
       "predicateLabel": "diagnosed by",
       "object": "serology",
       "sourceId": "paper-diagnosis-and-management-of-celiac-disease-guidelines-from-the-american-college-of-gastroenterology"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "diagnosedBy",
+      "predicateLabel": "diagnosed by",
+      "object": "serology",
+      "sourceId": "paper-dose-response-study-to-assess-the-gluten-threshold-in-celiac-disease"
     },
     {
       "subject": "celiac-disease",
@@ -2553,8 +2567,29 @@
       "subject": "cross-contamination",
       "predicate": "causes",
       "predicateLabel": "causes",
+      "object": "non-responsive-celiac",
+      "sourceId": "paper-what-is-new-in-the-management-of-celiac-disease"
+    },
+    {
+      "subject": "cross-contamination",
+      "predicate": "causes",
+      "predicateLabel": "causes",
+      "object": "villous-atrophy",
+      "sourceId": "paper-dose-response-study-to-assess-the-gluten-threshold-in-celiac-disease"
+    },
+    {
+      "subject": "cross-contamination",
+      "predicate": "causes",
+      "predicateLabel": "causes",
       "object": "villous-atrophy",
       "sourceId": "paper-safe-gluten-threshold-for-patients-with-celiac-disease"
+    },
+    {
+      "subject": "cross-contamination",
+      "predicate": "complicates",
+      "predicateLabel": "complicates",
+      "object": "gluten-free-diet",
+      "sourceId": "paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease"
     },
     {
       "subject": "cross-contamination",
@@ -2896,6 +2931,13 @@
       "subject": "gluten-free-diet",
       "predicate": "monitoredBy",
       "predicateLabel": "monitored by",
+      "object": "serology",
+      "sourceId": "paper-what-is-new-in-the-management-of-celiac-disease"
+    },
+    {
+      "subject": "gluten-free-diet",
+      "predicate": "monitoredBy",
+      "predicateLabel": "monitored by",
       "object": "ttg-iga",
       "sourceId": "wiki-management"
     },
@@ -2926,6 +2968,13 @@
       "predicateLabel": "attenuates",
       "object": "gliadin",
       "sourceId": "paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet"
+    },
+    {
+      "subject": "glutenases",
+      "predicate": "degrades",
+      "predicateLabel": "degrades",
+      "object": "gliadin",
+      "sourceId": "paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury"
     },
     {
       "subject": "glutenases",
@@ -3114,6 +3163,13 @@
       "predicate": "targets",
       "predicateLabel": "targets",
       "object": "il-15",
+      "sourceId": "paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease"
+    },
+    {
+      "subject": "il-15-inhibitors",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "il-15",
       "sourceId": "wiki-core"
     },
     {
@@ -3170,6 +3226,13 @@
       "predicate": "targets",
       "predicateLabel": "targets",
       "object": "gliadin",
+      "sourceId": "paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury"
+    },
+    {
+      "subject": "kuma030",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "gliadin",
       "sourceId": "paper-new-developments-in-celiac-disease-treatments"
     },
     {
@@ -3220,6 +3283,13 @@
       "predicateLabel": "targets",
       "object": "zonulin",
       "sourceId": "paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet"
+    },
+    {
+      "subject": "larazotide-acetate",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "zonulin",
+      "sourceId": "paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet"
     },
     {
       "subject": "larazotide-acetate",
@@ -3737,7 +3807,21 @@
       "predicate": "hasSubtype",
       "predicateLabel": "has subtype",
       "object": "gliadin",
+      "sourceId": "paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet"
+    },
+    {
+      "subject": "prolamins",
+      "predicate": "hasSubtype",
+      "predicateLabel": "has subtype",
+      "object": "gliadin",
       "sourceId": "wiki-mechanism"
+    },
+    {
+      "subject": "prolamins",
+      "predicate": "triggers",
+      "predicateLabel": "triggers",
+      "object": "intestinal-permeability",
+      "sourceId": "paper-new-developments-in-celiac-disease-treatments"
     },
     {
       "subject": "prolamins",
@@ -3936,6 +4020,13 @@
       "sourceId": "paper-new-developments-in-celiac-disease-treatments"
     },
     {
+      "subject": "refractory-celiac",
+      "predicate": "treatedBy",
+      "predicateLabel": "treated by",
+      "object": "il-15-inhibitors",
+      "sourceId": "paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease"
+    },
+    {
       "subject": "sc-pep",
       "predicate": "degrades",
       "predicateLabel": "degrades",
@@ -4105,6 +4196,13 @@
     },
     {
       "subject": "zed1227",
+      "predicate": "attenuates",
+      "predicateLabel": "attenuates",
+      "object": "villous-atrophy",
+      "sourceId": "paper-new-developments-in-celiac-disease-treatments"
+    },
+    {
+      "subject": "zed1227",
       "predicate": "targets",
       "predicateLabel": "targets",
       "object": "tissue-transglutaminase",
@@ -4144,6 +4242,740 @@
       "predicateLabel": "causes",
       "object": "intestinal-permeability",
       "sourceId": "wiki-mechanism"
+    }
+  ],
+  "researchItems": [
+    {
+      "slug": "barrier-regeneration-and-microbiome",
+      "title": "Barrier Regeneration & Gut Microbiome Modulation",
+      "perspectives": [
+        "mechanism",
+        "complications"
+      ],
+      "stage": "Preclinical & early trials",
+      "stageTone": "early",
+      "summary": "Beyond blocking gluten or calming T cells, researchers are investigating how gut bacteria influence gluten digestion and inflammation — and whether probiotics, postbiotics, or epithelial-repair agents could help restore the intestinal lining.",
+      "whatsKnown": [
+        "People with celiac disease frequently show altered small-intestinal and stool microbiome patterns, some of which persist even after adopting a gluten-free diet.",
+        "Certain commensal bacteria carry enzymes that help degrade gluten peptides or dampen barrier inflammation in laboratory and early pilot studies."
+      ],
+      "openQuestions": [
+        "No specific probiotic or microbiome therapy is currently recommended by guidelines to treat celiac disease or prevent mucosal damage.",
+        "Researchers are still untangling which microbiome shifts help trigger disease versus which are simply downstream effects of intestinal inflammation and dietary change."
+      ],
+      "relatedPages": [
+        "mechanism",
+        "causes",
+        "intestinal-permeability",
+        "sibo",
+        "villi"
+      ],
+      "conceptSlug": "intestinal-permeability",
+      "graphAssertions": [
+        {
+          "subject": "prolamins",
+          "predicate": "triggers",
+          "object": "intestinal-permeability"
+        }
+      ],
+      "lastReviewed": "2026-11-28",
+      "citations": [
+        {
+          "title": "New developments in celiac disease treatments",
+          "authors": "Buriánek F, Gege C, Marinković P",
+          "year": "2024",
+          "type": "Review",
+          "doi": "10.1016/j.drudis.2024.104113",
+          "sourceId": "paper-new-developments-in-celiac-disease-treatments"
+        },
+        {
+          "title": "Rethinking Celiac Disease Management: Treatment Approaches Beyond the Gluten-Free Diet",
+          "authors": "Kounatidis D, Pavlou A, Evangelopoulos A, et al.",
+          "year": "2026",
+          "type": "Review",
+          "doi": "10.3390/biomedicines14010029",
+          "sourceId": "paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet"
+        }
+      ]
+    },
+    {
+      "slug": "consumer-gluten-sensors",
+      "title": "Portable Consumer Gluten Food Sensors",
+      "perspectives": [
+        "diet"
+      ],
+      "stage": "Consumer tool — evidence limited",
+      "stageTone": "emerging-tool",
+      "summary": "Handheld food testers (such as antibody-based portable sensors) aim to check restaurant meals for hidden gluten on the spot, but clinical guidelines warn they have major blind spots and can sometimes increase anxiety rather than safety.",
+      "whatsKnown": [
+        "Portable sensors can only test the tiny food sample placed inside the capsule, so uneven cross-contact on another part of the plate is easily missed.",
+        "Fermented or hydrolyzed gluten (as in soy sauce or beer) is difficult for rapid antibody strips to detect reliably."
+      ],
+      "openQuestions": [
+        "Major guidelines (including ACG 2023) do not recommend routine reliance on consumer gluten sensors over proven kitchen-safety practices and clear restaurant communication.",
+        "Researchers continue exploring whether faster, broader-spectrum point-of-use detection can be made reliable without promoting hypervigilance."
+      ],
+      "relatedPages": [
+        "gluten-free-diet",
+        "gluten-exposure-and-cross-contamination"
+      ],
+      "conceptSlug": "cross-contamination",
+      "graphAssertions": [
+        {
+          "subject": "cross-contamination",
+          "predicate": "complicates",
+          "object": "gluten-free-diet"
+        }
+      ],
+      "lastReviewed": "2026-11-28",
+      "citations": [
+        {
+          "title": "American College of Gastroenterology Guidelines Update: Diagnosis and Management of Celiac Disease",
+          "authors": "Rubio-Tapia A, Hill ID, Semrad C, et al.",
+          "year": "2023",
+          "type": "Guideline",
+          "doi": "10.14309/ajg.0000000000002075",
+          "sourceId": "paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease"
+        },
+        {
+          "title": "Understanding cross-contamination in a gluten-free diet: A scoping review",
+          "authors": "Studerus D, Lee AR, Hugo T, et al.",
+          "year": "2026",
+          "type": "Review",
+          "doi": "10.1016/j.clnesp.2025.102847",
+          "sourceId": "paper-understanding-cross-contamination-in-a-gluten-free-diet"
+        }
+      ]
+    },
+    {
+      "slug": "early-bone-health-screening",
+      "title": "Bone-Density Screening Timing in Newly Diagnosed Adults",
+      "perspectives": [
+        "complications"
+      ],
+      "stage": "Active clinical evidence",
+      "stageTone": "active-evidence",
+      "summary": "Recent systematic reviews and screening studies are clarifying when adults newly diagnosed with celiac disease — including young adults in their 20s and 30s — should receive a baseline DEXA bone scan and how much bone density recovers on a gluten-free diet alone.",
+      "whatsKnown": [
+        "Low bone mineral density is surprisingly common even in newly diagnosed young adults (ages ~20–35), driven by both nutrient malabsorption and inflammatory signaling.",
+        "Strict adherence to a gluten-free diet improves bone density substantially over several years, especially when mucosal healing occurs."
+      ],
+      "openQuestions": [
+        "Guidelines still vary on whether every newly diagnosed adult needs an immediate DEXA scan or whether screening should be prioritized by age and risk factors.",
+        "Evidence remains limited on whether routine antiresorptive medications add meaningful benefit beyond diet and vitamin D/calcium correction in young adults."
+      ],
+      "relatedPages": [
+        "osteoporosis-celiac",
+        "follow-up-after-diagnosis",
+        "malabsorption",
+        "management"
+      ],
+      "deepDivePage": "/pages/osteoporosis-celiac",
+      "conceptSlug": "osteoporosis",
+      "graphAssertions": [
+        {
+          "subject": "celiac-disease",
+          "predicate": "hasComplication",
+          "object": "osteoporosis"
+        },
+        {
+          "subject": "gluten-free-diet",
+          "predicate": "attenuates",
+          "object": "osteoporosis"
+        }
+      ],
+      "lastReviewed": "2026-11-28",
+      "citations": [
+        {
+          "title": "Newly Diagnosed Celiac Disease and Bone Health in Young Adults: A Systematic Literature Review",
+          "authors": "Mosca C, Thorsteinsdottir F, Abrahamsen B, Rumessen JJ, Händel MN",
+          "year": "2022",
+          "type": "Review",
+          "doi": "10.1007/s00223-021-00938-w",
+          "sourceId": "paper-newly-diagnosed-celiac-disease-and-bone-health-in-young-adults"
+        },
+        {
+          "title": "Optimal age for screening lumbar osteoporosis in celiac disease",
+          "authors": "Ganji A, Samadi S, Sadeghi M, et al.",
+          "year": "2025",
+          "type": "Trial or Study",
+          "sourceId": "paper-optimal-age-for-screening-lumbar-osteoporosis-in-celiac-disease"
+        }
+      ]
+    },
+    {
+      "slug": "gluten-digesting-enzymes",
+      "title": "Gluten-Digesting Enzymes (Latiglutenase, TAK-062, AN-PEP)",
+      "perspectives": [
+        "drug-candidates",
+        "diet"
+      ],
+      "stage": "Phase 2–3 trials",
+      "stageTone": "clinical-trials",
+      "summary": "Oral enzyme pills ('glutenases') are taken with meals to chop up tough gluten fragments in the stomach before they reach the small intestine. They are designed as a safety net against accidental cross-contact — not a replacement for the gluten-free diet.",
+      "whatsKnown": [
+        "Latiglutenase (ALV003, combining EP-B2 and SC-PEP) reduced gluten-induced mucosal injury in a 2014 Phase 2 challenge trial, though larger real-world symptom trials have shown mixed results.",
+        "TAK-062 (Kuma030), an engineered acid-active enzyme, degrades immunogenic gliadin rapidly in stomach acid and has advanced into Phase 2 clinical testing.",
+        "Over-the-counter AN-PEP supplements are sold in some regions, but lack robust clinical proof of mucosal protection in celiac disease."
+      ],
+      "openQuestions": [
+        "No glutenase is FDA- or EMA-approved for celiac disease yet; regulators typically look for both symptom improvement and biopsy-confirmed mucosal protection.",
+        "Enzymes cannot neutralize large gluten meals and depend heavily on timing and mixing with food in the stomach."
+      ],
+      "relatedPages": [
+        "management",
+        "gluten-free-diet",
+        "glutenases",
+        "gluten-exposure-and-cross-contamination"
+      ],
+      "deepDivePage": "/pages/glutenases",
+      "conceptSlug": "glutenases",
+      "graphAssertions": [
+        {
+          "subject": "glutenases",
+          "predicate": "degrades",
+          "object": "gliadin"
+        },
+        {
+          "subject": "latiglutenase",
+          "predicate": "attenuates",
+          "object": "villous-atrophy"
+        },
+        {
+          "subject": "kuma030",
+          "predicate": "targets",
+          "object": "gliadin"
+        }
+      ],
+      "lastReviewed": "2026-11-28",
+      "citations": [
+        {
+          "title": "Glutenase ALV003 Attenuates Gluten-Induced Mucosal Injury in Patients With Celiac Disease",
+          "authors": "Lähdeaho ML, Kaukinen K, Laurila K, et al.",
+          "year": "2014",
+          "type": "Trial or Study",
+          "doi": "10.1053/j.gastro.2014.02.031",
+          "sourceId": "paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury"
+        },
+        {
+          "title": "How Future Pharmacologic Therapies for Celiac Disease Will Complement the Gluten-Free Diet",
+          "authors": "Discepolo V, Kelly CP, Koning F, Schuppan D",
+          "year": "2024",
+          "type": "Review",
+          "doi": "10.1053/j.gastro.2024.02.050",
+          "sourceId": "paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet"
+        },
+        {
+          "title": "New therapies in celiac disease",
+          "authors": "Santonicola A, Soldaini C, et al.",
+          "year": "2025",
+          "type": "Review",
+          "doi": "10.1097/MOG.0000000000001080",
+          "sourceId": "paper-new-therapies-in-celiac-disease"
+        },
+        {
+          "title": "Rethinking Celiac Disease Management: Treatment Approaches Beyond the Gluten-Free Diet",
+          "authors": "Kounatidis D, Pavlou A, Evangelopoulos A, et al.",
+          "year": "2026",
+          "type": "Review",
+          "doi": "10.3390/biomedicines14010029",
+          "sourceId": "paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet"
+        }
+      ]
+    },
+    {
+      "slug": "gluten-peptide-adherence-monitoring",
+      "title": "Urine & Stool Gluten Peptide (GIP) Monitoring",
+      "perspectives": [
+        "diagnosis",
+        "diet"
+      ],
+      "stage": "Emerging clinical tool",
+      "stageTone": "emerging-tool",
+      "summary": "Tests that detect gluten immunogenic peptides (GIP) in urine or stool offer an objective snapshot of recent accidental gluten exposure — helping fill the blind spot left when blood antibodies look normal despite ongoing symptoms.",
+      "whatsKnown": [
+        "Standard blood antibodies (TTG IgA) often miss low-level or intermittent gluten exposure and do not reliably confirm full intestinal healing.",
+        "Urine and stool GIP tests directly detect gluten fragments passing through the body over the prior 1–4 days and are increasingly studied in follow-up and persistent-symptom workups."
+      ],
+      "openQuestions": [
+        "Guidelines remain cautious about routine GIP testing in every patient because optimal testing frequency and how results should alter day-to-day care are still being standardized.",
+        "A single negative test only reflects recent days and cannot rule out occasional exposures."
+      ],
+      "relatedPages": [
+        "follow-up-after-diagnosis",
+        "management",
+        "non-responsive-celiac",
+        "gluten-free-diet"
+      ],
+      "conceptSlug": "follow-up",
+      "graphAssertions": [
+        {
+          "subject": "gluten-free-diet",
+          "predicate": "monitoredBy",
+          "object": "serology"
+        },
+        {
+          "subject": "cross-contamination",
+          "predicate": "causes",
+          "object": "non-responsive-celiac"
+        }
+      ],
+      "lastReviewed": "2026-11-28",
+      "citations": [
+        {
+          "title": "What is new in the management of celiac disease?",
+          "authors": "Shiha MG, Sanders DS",
+          "year": "2025",
+          "type": "Review",
+          "doi": "10.1016/j.ejim.2025.01.028",
+          "sourceId": "paper-what-is-new-in-the-management-of-celiac-disease"
+        },
+        {
+          "title": "American College of Gastroenterology Guidelines Update: Diagnosis and Management of Celiac Disease",
+          "authors": "Rubio-Tapia A, Hill ID, Semrad C, et al.",
+          "year": "2023",
+          "type": "Guideline",
+          "doi": "10.14309/ajg.0000000000002075",
+          "sourceId": "paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease"
+        },
+        {
+          "title": "Management Strategy for Non-Responsive and Refractory Celiac Disease in Adults",
+          "authors": "Al-Toma A",
+          "year": "2025",
+          "type": "Review",
+          "doi": "10.3390/jcm14196934",
+          "sourceId": "paper-management-strategy-for-non-responsive-and-refractory-celiac-disease"
+        }
+      ]
+    },
+    {
+      "slug": "il-15-blockade-refractory",
+      "title": "IL-15 Blockade for Refractory & Persistent Disease",
+      "perspectives": [
+        "drug-candidates",
+        "complications"
+      ],
+      "stage": "Phase 2 trials",
+      "stageTone": "clinical-trials",
+      "summary": "Antibodies that block interleukin-15 (IL-15) target the innate immune alarm that keeps intestinal injury active in refractory celiac disease — even when gluten is completely removed. Early trials showed biologic activity, and newer next-generation IL-15 blockers are being evaluated.",
+      "whatsKnown": [
+        "AMG 714 (PRV-015) showed symptom-related signals in Phase 2 studies of refractory celiac disease type 2 and non-responsive celiac disease, though mucosal and aberrant-IEL endpoints were not cleanly met.",
+        "Newer candidates (such as CALY-002, TEV-53408, and dual IL-15/IL-21 approaches) keep this pathway active for severe, diet-unresponsive cases."
+      ],
+      "openQuestions": [
+        "Open-capsule budesonide and specialist immunomodulator protocols remain the real-world clinical backbone for refractory celiac disease today.",
+        "Because IL-15 supports normal immune surveillance, long-term infection and malignancy safety must be monitored carefully."
+      ],
+      "relatedPages": [
+        "refractory-celiac",
+        "non-responsive-celiac",
+        "il-15",
+        "il-15-inhibitors",
+        "eatl"
+      ],
+      "deepDivePage": "/pages/il-15-inhibitors",
+      "conceptSlug": "il-15-inhibitors",
+      "graphAssertions": [
+        {
+          "subject": "il-15-inhibitors",
+          "predicate": "targets",
+          "object": "il-15"
+        },
+        {
+          "subject": "refractory-celiac",
+          "predicate": "treatedBy",
+          "object": "il-15-inhibitors"
+        }
+      ],
+      "lastReviewed": "2026-11-28",
+      "citations": [
+        {
+          "title": "Old and New Adjunctive Therapies in Celiac Disease and Refractory Celiac Disease: A Review",
+          "authors": "Valvano M, Fabiani S, Monaco S, et al.",
+          "year": "2023",
+          "type": "Review",
+          "doi": "10.3390/ijms241612800",
+          "sourceId": "paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease"
+        },
+        {
+          "title": "New developments in celiac disease treatments",
+          "authors": "Buriánek F, Gege C, Marinković P",
+          "year": "2024",
+          "type": "Review",
+          "doi": "10.1016/j.drudis.2024.104113",
+          "sourceId": "paper-new-developments-in-celiac-disease-treatments"
+        },
+        {
+          "title": "Rethinking Celiac Disease Management: Treatment Approaches Beyond the Gluten-Free Diet",
+          "authors": "Kounatidis D, Pavlou A, Evangelopoulos A, et al.",
+          "year": "2026",
+          "type": "Review",
+          "doi": "10.3390/biomedicines14010029",
+          "sourceId": "paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet"
+        }
+      ]
+    },
+    {
+      "slug": "immune-tolerance-induction",
+      "title": "Immune Tolerance Induction (KAN-101, TAK-101, Nexvax2)",
+      "perspectives": [
+        "drug-candidates",
+        "mechanism"
+      ],
+      "stage": "Phase 1–2 trials",
+      "stageTone": "clinical-trials",
+      "summary": "The most ambitious strategy in celiac research aims to re-educate the immune system to ignore gluten — potentially modifying the disease itself rather than only buffering accidental exposure. Earlier vaccine attempts failed, but newer liver- and nanoparticle-targeted delivery platforms are in active Phase 1–2 trials.",
+      "whatsKnown": [
+        "Nexvax2 (an intradermal peptide vaccine) failed in Phase 2 after triggering more symptoms than placebo during gluten challenge, showing how finely balanced dosing and delivery must be.",
+        "TAK-101 (gliadin-loaded nanoparticles) reduced gliadin-specific inflammatory T-cell signals and showed mucosal protection signals in early challenge testing.",
+        "KAN-101 directs gluten peptides to the liver — an organ naturally tuned to promote immune tolerance — and has reported encouraging early safety and biomarker results."
+      ],
+      "openQuestions": [
+        "No tolerance therapy has yet demonstrated durable, long-term real-world gluten tolerance in large Phase 3 trials.",
+        "It remains uncertain how long induced tolerance lasts and whether periodic booster doses would be required."
+      ],
+      "relatedPages": [
+        "mechanism",
+        "management",
+        "tolerance-induction",
+        "cd4-t-cells",
+        "antigen-presentation"
+      ],
+      "deepDivePage": "/pages/tolerance-induction",
+      "conceptSlug": "tolerance-induction",
+      "graphAssertions": [
+        {
+          "subject": "tolerance-induction",
+          "predicate": "targets",
+          "object": "cd4-t-cells"
+        },
+        {
+          "subject": "kan-101",
+          "predicate": "targets",
+          "object": "cd4-t-cells"
+        }
+      ],
+      "lastReviewed": "2026-11-28",
+      "citations": [
+        {
+          "title": "How Future Pharmacologic Therapies for Celiac Disease Will Complement the Gluten-Free Diet",
+          "authors": "Discepolo V, Kelly CP, Koning F, Schuppan D",
+          "year": "2024",
+          "type": "Review",
+          "doi": "10.1053/j.gastro.2024.02.050",
+          "sourceId": "paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet"
+        },
+        {
+          "title": "Rethinking Celiac Disease Management: Treatment Approaches Beyond the Gluten-Free Diet",
+          "authors": "Kounatidis D, Pavlou A, Evangelopoulos A, et al.",
+          "year": "2026",
+          "type": "Review",
+          "doi": "10.3390/biomedicines14010029",
+          "sourceId": "paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet"
+        },
+        {
+          "title": "Upcoming Treatments in Celiac Disease: From Luminal Enzymes to Oral Immune Tolerance",
+          "authors": "Taavela J, Elli L, Bouma G, et al.",
+          "year": "2026",
+          "type": "Review",
+          "sourceId": "paper-upcoming-treatments-in-celiac-disease-from-luminal-enzymes-to-oral-immune-tolerance"
+        }
+      ]
+    },
+    {
+      "slug": "low-dose-gluten-immune-thresholds",
+      "title": "Low-Dose Gluten Thresholds & Acute Immune Signals",
+      "perspectives": [
+        "diet",
+        "mechanism"
+      ],
+      "stage": "Active clinical studies",
+      "stageTone": "active-evidence",
+      "summary": "Controlled dose-response studies are sharpening what 'trace gluten' means biologically: 50 mg/day can injure the intestinal lining over months, while newer blood-marker studies detect acute immune activation at much smaller single doses — even without noticeable symptoms.",
+      "whatsKnown": [
+        "In a landmark 90-day controlled microchallenge trial, 50 mg/day of gluten caused measurable worsening of intestinal villi, whereas 10 mg/day sat in an uncertain gray zone.",
+        "A 2026 adaptive dose-response trial using serum IL-2 showed measurable immune activation can happen below standard <20 ppm food-labeling levels, and symptoms are unreliable indicators at low doses."
+      ],
+      "openQuestions": [
+        "It is not yet clear whether a brief, isolated low-dose IL-2 immune signal translates into long-term intestinal damage when exposure is occasional rather than daily.",
+        "There is still no universally proven 'zero-risk' milligram threshold that applies identically to every person with celiac disease."
+      ],
+      "relatedPages": [
+        "gluten-thresholds",
+        "gluten-free-diet",
+        "gluten-exposure-and-cross-contamination"
+      ],
+      "deepDivePage": "/pages/gluten-thresholds",
+      "conceptSlug": "gluten-threshold",
+      "graphAssertions": [
+        {
+          "subject": "gluten-threshold",
+          "predicate": "triggers",
+          "object": "cytokines"
+        },
+        {
+          "subject": "cross-contamination",
+          "predicate": "causes",
+          "object": "villous-atrophy"
+        }
+      ],
+      "lastReviewed": "2026-11-28",
+      "citations": [
+        {
+          "title": "A Randomized Double-Blind, Placebo-Controlled Dose-Response Study to Assess the Gluten Threshold Dose in Celiac Disease",
+          "authors": "Daveson AJM, Craig E, Vitak A, et al.",
+          "year": "2026",
+          "type": "Trial or Study",
+          "doi": "10.1053/j.gastro.2026.02.647",
+          "sourceId": "paper-dose-response-study-to-assess-the-gluten-threshold-in-celiac-disease"
+        },
+        {
+          "title": "A prospective, double-blind, placebo-controlled trial to establish a safe gluten threshold for patients with celiac disease",
+          "authors": "Catassi C, Fabiani E, Iacono G, et al.",
+          "year": "2007",
+          "type": "Trial or Study",
+          "doi": "10.1093/ajcn/85.1.160",
+          "sourceId": "paper-safe-gluten-threshold-for-patients-with-celiac-disease"
+        }
+      ]
+    },
+    {
+      "slug": "modified-wheat-and-sequestration",
+      "title": "Modified Low-Immunogenicity Wheat & Gluten Sequestration",
+      "perspectives": [
+        "diet",
+        "drug-candidates"
+      ],
+      "stage": "Early lab & pilot research",
+      "stageTone": "early",
+      "summary": "Instead of treating the immune system, these approaches try to disarm gluten before it ever reaches the gut wall — either by editing/processing wheat proteins so they lose their immune triggers or by binding gluten in the stomach with oral polymers or antibodies.",
+      "whatsKnown": [
+        "Gene-edited wheat lines (e.g., CRISPR reduction of immunogenic alpha-gliadin genes) and enzymatic/chemical flour treatments (transamidation) can sharply lower immunogenic peptide content in lab testing.",
+        "Oral gluten-binding agents — such as polymer binders (BL-7010) and egg-yolk anti-gliadin antibodies (AGY) — are being explored to trap small amounts of stray gluten inside the digestive tract."
+      ],
+      "openQuestions": [
+        "Modified wheat must remove nearly all immunogenic epitopes across multiple gluten protein families while keeping baking quality — none is approved or proven safe for everyday celiac diets yet.",
+        "Sequestration agents remain early-stage adjuncts and have not yet demonstrated consistent mucosal protection in large Phase 3 trials."
+      ],
+      "relatedPages": [
+        "gluten-free-diet",
+        "causes",
+        "prolamins",
+        "gliadin"
+      ],
+      "conceptSlug": "prolamins",
+      "graphAssertions": [
+        {
+          "subject": "prolamins",
+          "predicate": "hasSubtype",
+          "object": "gliadin"
+        }
+      ],
+      "lastReviewed": "2026-11-28",
+      "citations": [
+        {
+          "title": "Rethinking Celiac Disease Management: Treatment Approaches Beyond the Gluten-Free Diet",
+          "authors": "Kounatidis D, Pavlou A, Evangelopoulos A, et al.",
+          "year": "2026",
+          "type": "Review",
+          "doi": "10.3390/biomedicines14010029",
+          "sourceId": "paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet"
+        },
+        {
+          "title": "Upcoming Treatments in Celiac Disease: From Luminal Enzymes to Oral Immune Tolerance",
+          "authors": "Taavela J, Elli L, Bouma G, et al.",
+          "year": "2026",
+          "type": "Review",
+          "sourceId": "paper-upcoming-treatments-in-celiac-disease-from-luminal-enzymes-to-oral-immune-tolerance"
+        }
+      ]
+    },
+    {
+      "slug": "no-challenge-blood-tests",
+      "title": "No-Gluten-Challenge Blood Tests (IL-2 & Tetramers)",
+      "perspectives": [
+        "diagnosis"
+      ],
+      "stage": "Clinical research",
+      "stageTone": "clinical-trials",
+      "summary": "Researchers are testing blood assays that detect gluten-reactive T cells or rapid immune signals (such as serum IL-2) so people already eating gluten-free might eventually be tested without weeks of painful gluten reintroduction.",
+      "whatsKnown": [
+        "HLA-DQ–gluten tetramer assays can identify gluten-specific CD4+ T cells directly in blood samples, even in patients following a strict gluten-free diet.",
+        "Serum interleukin-2 (IL-2) spikes within hours of a small gluten exposure, offering an objective acute immune readout that is far more sensitive than waiting for symptoms or antibody changes."
+      ],
+      "openQuestions": [
+        "Specialized tetramer and IL-2 assays are not yet widely available in routine commercial labs.",
+        "Standard guidelines still require eating gluten before conventional TTG IgA and duodenal biopsy testing."
+      ],
+      "relatedPages": [
+        "diagnosis",
+        "gluten-challenge",
+        "celiac-serology",
+        "ttg-iga-test"
+      ],
+      "conceptSlug": "serology",
+      "graphAssertions": [
+        {
+          "subject": "celiac-disease",
+          "predicate": "diagnosedBy",
+          "object": "serology"
+        },
+        {
+          "subject": "cd4-t-cells",
+          "predicate": "activates",
+          "object": "cytokines"
+        }
+      ],
+      "lastReviewed": "2026-11-28",
+      "citations": [
+        {
+          "title": "A Randomized Double-Blind, Placebo-Controlled Dose-Response Study to Assess the Gluten Threshold Dose in Celiac Disease",
+          "authors": "Daveson AJM, Craig E, Vitak A, et al.",
+          "year": "2026",
+          "type": "Trial or Study",
+          "doi": "10.1053/j.gastro.2026.02.647",
+          "sourceId": "paper-dose-response-study-to-assess-the-gluten-threshold-in-celiac-disease"
+        },
+        {
+          "title": "A Look Into the Future: Are We Ready for an Approved Therapy in Celiac Disease?",
+          "authors": "Anderson RP, Verma R, Schumann M",
+          "year": "2024",
+          "type": "Review",
+          "doi": "10.1053/j.gastro.2024.02.005",
+          "sourceId": "paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-disease"
+        },
+        {
+          "title": "American College of Gastroenterology Guidelines Update: Diagnosis and Management of Celiac Disease",
+          "authors": "Rubio-Tapia A, Hill ID, Semrad C, et al.",
+          "year": "2023",
+          "type": "Guideline",
+          "doi": "10.14309/ajg.0000000000002075",
+          "sourceId": "paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease"
+        }
+      ]
+    },
+    {
+      "slug": "tg2-inhibition-zed1227",
+      "title": "Transglutaminase-2 Inhibition (ZED1227)",
+      "perspectives": [
+        "drug-candidates",
+        "mechanism"
+      ],
+      "stage": "Phase 2 trials",
+      "stageTone": "clinical-trials",
+      "summary": "ZED1227 is a first-in-class oral pill that blocks tissue transglutaminase (tTG / TG2) inside the intestinal lining — stopping the chemical step that makes gluten fragments stick tightly to HLA-DQ2/DQ8 immune receptors.",
+      "whatsKnown": [
+        "In proof-of-concept Phase 2 gluten-challenge testing, ZED1227 significantly reduced gluten-induced intestinal mucosal injury compared with placebo.",
+        "Because it acts locally in the gut lining on the exact enzyme central to celiac pathogenesis, it is one of the most closely watched non-dietary candidates."
+      ],
+      "openQuestions": [
+        "Long-term safety of chronically inhibiting TG2 — an enzyme also involved in normal tissue repair — still needs confirmation in larger, longer trials.",
+        "Like other current drug candidates, it is being evaluated as an add-on to a gluten-free diet rather than a free pass to eat unrestricted gluten."
+      ],
+      "relatedPages": [
+        "mechanism",
+        "tissue-transglutaminase",
+        "deamidation",
+        "management"
+      ],
+      "conceptSlug": "zed1227",
+      "graphAssertions": [
+        {
+          "subject": "zed1227",
+          "predicate": "targets",
+          "object": "tissue-transglutaminase"
+        },
+        {
+          "subject": "zed1227",
+          "predicate": "attenuates",
+          "object": "villous-atrophy"
+        }
+      ],
+      "lastReviewed": "2026-11-28",
+      "citations": [
+        {
+          "title": "New developments in celiac disease treatments",
+          "authors": "Buriánek F, Gege C, Marinković P",
+          "year": "2024",
+          "type": "Review",
+          "doi": "10.1016/j.drudis.2024.104113",
+          "sourceId": "paper-new-developments-in-celiac-disease-treatments"
+        },
+        {
+          "title": "New therapies in celiac disease",
+          "authors": "Santonicola A, Soldaini C, et al.",
+          "year": "2025",
+          "type": "Review",
+          "doi": "10.1097/MOG.0000000000001080",
+          "sourceId": "paper-new-therapies-in-celiac-disease"
+        },
+        {
+          "title": "Upcoming Treatments in Celiac Disease: From Luminal Enzymes to Oral Immune Tolerance",
+          "authors": "Taavela J, Elli L, Bouma G, et al.",
+          "year": "2026",
+          "type": "Review",
+          "sourceId": "paper-upcoming-treatments-in-celiac-disease-from-luminal-enzymes-to-oral-immune-tolerance"
+        }
+      ]
+    },
+    {
+      "slug": "tight-junction-modulation-larazotide",
+      "title": "Tight-Junction Modulation (Larazotide Acetate)",
+      "perspectives": [
+        "drug-candidates",
+        "mechanism"
+      ],
+      "stage": "Did not meet Phase 3 goal",
+      "stageTone": "setback",
+      "summary": "Larazotide acetate (AT-1001) was designed to block zonulin signaling and keep the gut's microscopic cell seals tight so fewer gluten fragments cross the barrier. Although it reached Phase 3 testing with good safety, it did not meet its primary symptom endpoint.",
+      "whatsKnown": [
+        "Earlier Phase 2 studies showed favorable safety and symptom-reduction signals, often paradoxically stronger at lower doses.",
+        "The Phase 3 CeliacShield trial was discontinued after failing to meet its primary symptom endpoint against placebo."
+      ],
+      "openQuestions": [
+        "Researchers debate whether the setback reflects limits of barrier-only therapy or the difficulty of measuring subjective symptoms in patients already trying to stay gluten-free.",
+        "Interest in barrier protection has shifted toward broader epithelial regeneration or potential combination strategies rather than standalone larazotide."
+      ],
+      "relatedPages": [
+        "mechanism",
+        "intestinal-permeability",
+        "tight-junctions",
+        "zonulin",
+        "larazotide-acetate"
+      ],
+      "deepDivePage": "/pages/larazotide-acetate",
+      "conceptSlug": "larazotide-acetate",
+      "graphAssertions": [
+        {
+          "subject": "larazotide-acetate",
+          "predicate": "targets",
+          "object": "zonulin"
+        },
+        {
+          "subject": "larazotide-acetate",
+          "predicate": "attenuates",
+          "object": "intestinal-permeability"
+        }
+      ],
+      "lastReviewed": "2026-11-28",
+      "citations": [
+        {
+          "title": "Rethinking Celiac Disease Management: Treatment Approaches Beyond the Gluten-Free Diet",
+          "authors": "Kounatidis D, Pavlou A, Evangelopoulos A, et al.",
+          "year": "2026",
+          "type": "Review",
+          "doi": "10.3390/biomedicines14010029",
+          "sourceId": "paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet"
+        },
+        {
+          "title": "New therapies in celiac disease",
+          "authors": "Santonicola A, Soldaini C, et al.",
+          "year": "2025",
+          "type": "Review",
+          "doi": "10.1097/MOG.0000000000001080",
+          "sourceId": "paper-new-therapies-in-celiac-disease"
+        }
+      ]
     }
   ]
 }

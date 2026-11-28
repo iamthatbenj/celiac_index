@@ -1,0 +1,48 @@
+{
+  "slug": "tg2-inhibition-zed1227",
+  "title": "Transglutaminase-2 Inhibition (ZED1227)",
+  "perspectives": ["drug-candidates", "mechanism"],
+  "stage": "Phase 2 trials",
+  "stageTone": "clinical-trials",
+  "summary": "ZED1227 is a first-in-class oral pill that blocks tissue transglutaminase (tTG / TG2) inside the intestinal lining — stopping the chemical step that makes gluten fragments stick tightly to HLA-DQ2/DQ8 immune receptors.",
+  "whatsKnown": [
+    "In proof-of-concept Phase 2 gluten-challenge testing, ZED1227 significantly reduced gluten-induced intestinal mucosal injury compared with placebo.",
+    "Because it acts locally in the gut lining on the exact enzyme central to celiac pathogenesis, it is one of the most closely watched non-dietary candidates."
+  ],
+  "openQuestions": [
+    "Long-term safety of chronically inhibiting TG2 — an enzyme also involved in normal tissue repair — still needs confirmation in larger, longer trials.",
+    "Like other current drug candidates, it is being evaluated as an add-on to a gluten-free diet rather than a free pass to eat unrestricted gluten."
+  ],
+  "relatedPages": ["mechanism", "tissue-transglutaminase", "deamidation", "management"],
+  "conceptSlug": "zed1227",
+  "graphAssertions": [
+    { "subject": "zed1227", "predicate": "targets", "object": "tissue-transglutaminase" },
+    { "subject": "zed1227", "predicate": "attenuates", "object": "villous-atrophy" }
+  ],
+  "lastReviewed": "2026-11-28",
+  "citations": [
+    {
+      "title": "New developments in celiac disease treatments",
+      "authors": "Buriánek F, Gege C, Marinković P",
+      "year": "2024",
+      "type": "Review",
+      "doi": "10.1016/j.drudis.2024.104113",
+      "sourceId": "paper-new-developments-in-celiac-disease-treatments"
+    },
+    {
+      "title": "New therapies in celiac disease",
+      "authors": "Santonicola A, Soldaini C, et al.",
+      "year": "2025",
+      "type": "Review",
+      "doi": "10.1097/MOG.0000000000001080",
+      "sourceId": "paper-new-therapies-in-celiac-disease"
+    },
+    {
+      "title": "Upcoming Treatments in Celiac Disease: From Luminal Enzymes to Oral Immune Tolerance",
+      "authors": "Taavela J, Elli L, Bouma G, et al.",
+      "year": "2026",
+      "type": "Review",
+      "sourceId": "paper-upcoming-treatments-in-celiac-disease-from-luminal-enzymes-to-oral-immune-tolerance"
+    }
+  ]
+}

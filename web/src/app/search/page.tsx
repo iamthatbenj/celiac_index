@@ -10,6 +10,7 @@ export const metadata: Metadata = {
 
 const typeLabel: Record<string, string> = {
   page: "Guide",
+  research: "Active research",
   concept: "Topic",
   source: "Research paper",
 };

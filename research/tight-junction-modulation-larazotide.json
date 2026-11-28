@@ -1,0 +1,42 @@
+{
+  "slug": "tight-junction-modulation-larazotide",
+  "title": "Tight-Junction Modulation (Larazotide Acetate)",
+  "perspectives": ["drug-candidates", "mechanism"],
+  "stage": "Did not meet Phase 3 goal",
+  "stageTone": "setback",
+  "summary": "Larazotide acetate (AT-1001) was designed to block zonulin signaling and keep the gut's microscopic cell seals tight so fewer gluten fragments cross the barrier. Although it reached Phase 3 testing with good safety, it did not meet its primary symptom endpoint.",
+  "whatsKnown": [
+    "Earlier Phase 2 studies showed favorable safety and symptom-reduction signals, often paradoxically stronger at lower doses.",
+    "The Phase 3 CeliacShield trial was discontinued after failing to meet its primary symptom endpoint against placebo."
+  ],
+  "openQuestions": [
+    "Researchers debate whether the setback reflects limits of barrier-only therapy or the difficulty of measuring subjective symptoms in patients already trying to stay gluten-free.",
+    "Interest in barrier protection has shifted toward broader epithelial regeneration or potential combination strategies rather than standalone larazotide."
+  ],
+  "relatedPages": ["mechanism", "intestinal-permeability", "tight-junctions", "zonulin", "larazotide-acetate"],
+  "deepDivePage": "/pages/larazotide-acetate",
+  "conceptSlug": "larazotide-acetate",
+  "graphAssertions": [
+    { "subject": "larazotide-acetate", "predicate": "targets", "object": "zonulin" },
+    { "subject": "larazotide-acetate", "predicate": "attenuates", "object": "intestinal-permeability" }
+  ],
+  "lastReviewed": "2026-11-28",
+  "citations": [
+    {
+      "title": "Rethinking Celiac Disease Management: Treatment Approaches Beyond the Gluten-Free Diet",
+      "authors": "Kounatidis D, Pavlou A, Evangelopoulos A, et al.",
+      "year": "2026",
+      "type": "Review",
+      "doi": "10.3390/biomedicines14010029",
+      "sourceId": "paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet"
+    },
+    {
+      "title": "New therapies in celiac disease",
+      "authors": "Santonicola A, Soldaini C, et al.",
+      "year": "2025",
+      "type": "Review",
+      "doi": "10.1097/MOG.0000000000001080",
+      "sourceId": "paper-new-therapies-in-celiac-disease"
+    }
+  ]
+}
