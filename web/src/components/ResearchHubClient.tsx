@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import {
   RESEARCH_PERSPECTIVES,
   getPerspectiveMeta,
@@ -9,6 +9,8 @@ import {
   type ResearchStageTone,
 } from "@/lib/researchMeta";
 import { sitePath } from "@/lib/sitePath";
+
+const VALID_PERSPECTIVES = new Set<string>(RESEARCH_PERSPECTIVES.map((p) => p.id));
 
 const STAGE_FILTERS: Array<{ id: "all" | ResearchStageTone; label: string }> = [
   { id: "all", label: "All stages" },
@@ -28,6 +30,24 @@ export function ResearchHubClient({
 }) {
   const [perspective, setPerspective] = useState<"all" | ResearchPerspectiveId>("all");
   const [stageTone, setStageTone] = useState<"all" | ResearchStageTone>("all");
+
+  useEffect(() => {
+    const param = new URLSearchParams(window.location.search).get("perspective");
+    if (param && VALID_PERSPECTIVES.has(param)) {
+      setPerspective(param as ResearchPerspectiveId);
+    }
+  }, []);
+
+  function selectPerspective(next: "all" | ResearchPerspectiveId) {
+    setPerspective(next);
+    const url = new URL(window.location.href);
+    if (next === "all") {
+      url.searchParams.delete("perspective");
+    } else {
+      url.searchParams.set("perspective", next);
+    }
+    window.history.replaceState({}, "", url.pathname + url.search + url.hash);
+  }
 
   const perspectiveCounts = useMemo(() => {
     const counts: Record<string, number> = { all: items.length };
@@ -59,7 +79,7 @@ export function ResearchHubClient({
               role="tab"
               aria-selected={perspective === "all"}
               className={perspective === "all" ? "research-filter-btn active" : "research-filter-btn"}
-              onClick={() => setPerspective("all")}
+              onClick={() => selectPerspective("all")}
             >
               All ({perspectiveCounts.all})
             </button>
@@ -70,7 +90,7 @@ export function ResearchHubClient({
                 key={p.id}
                 aria-selected={perspective === p.id}
                 className={perspective === p.id ? "research-filter-btn active" : "research-filter-btn"}
-                onClick={() => setPerspective(p.id)}
+                onClick={() => selectPerspective(p.id)}
               >
                 {p.shortLabel} ({perspectiveCounts[p.id] ?? 0})
               </button>
@@ -119,7 +139,7 @@ export function ResearchHubClient({
                       key={p}
                       type="button"
                       className="research-perspective-chip research-perspective-chip-btn"
-                      onClick={() => setPerspective(p)}
+                      onClick={() => selectPerspective(p)}
                       title={`Filter by ${getPerspectiveMeta(p).label}`}
                     >
                       {getPerspectiveMeta(p).shortLabel}

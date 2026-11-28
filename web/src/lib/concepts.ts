@@ -282,7 +282,7 @@ const clusterPageMap: Record<string, string> = {
   manifestations: "/pages/symptoms",
   complications: "/pages/follow-up-after-diagnosis",
   "gluten-related-disorders": "/pages/gluten-related-disorders",
-  "therapeutics-research": "/pages/research",
+  "therapeutics-research": "/research",
 };
 
 export async function getHomeClusters() {

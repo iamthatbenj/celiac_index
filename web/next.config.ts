@@ -20,6 +20,11 @@ const nextConfig: NextConfig = {
         destination: "/concepts/iron-deficiency-anemia",
         permanent: true,
       },
+      {
+        source: "/pages/research",
+        destination: "/research",
+        permanent: true,
+      },
     ];
   },
 };
