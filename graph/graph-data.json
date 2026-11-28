@@ -1,0 +1,4149 @@
+{
+  "topConcepts": [
+    "celiac-disease",
+    "pathogenesis",
+    "diagnosis",
+    "management",
+    "manifestations",
+    "complications",
+    "gluten-related-disorders",
+    "therapeutics-research"
+  ],
+  "concepts": {
+    "an-pep": {
+      "slug": "an-pep",
+      "iri": "kb:an-pep",
+      "label": "AN-PEP",
+      "aliases": [
+        "Aspergillus niger prolyl endoprotease"
+      ],
+      "definition": "A fungal prolyl endopeptidase active under acidic gastric conditions.",
+      "types": [
+        "Therapy"
+      ],
+      "broader": [
+        "glutenases",
+        "therapeutics-research"
+      ],
+      "narrower": [],
+      "related": [
+        "gliadin",
+        "prolamins"
+      ]
+    },
+    "antigen-presentation": {
+      "slug": "antigen-presentation",
+      "iri": "kb:antigen-presentation",
+      "label": "antigen presentation",
+      "aliases": [],
+      "definition": "The adaptive immune bridge in which gluten-derived peptides are displayed on HLA molecules to T cells.",
+      "types": [],
+      "broader": [
+        "pathogenesis"
+      ],
+      "narrower": [],
+      "related": [
+        "cd4-t-cells",
+        "deamidation",
+        "hla-dq2-dq8"
+      ]
+    },
+    "autoantibodies": {
+      "slug": "autoantibodies",
+      "iri": "kb:autoantibodies",
+      "label": "autoantibodies",
+      "aliases": [
+        "anti-tTG antibodies"
+      ],
+      "definition": "Self-reactive antibodies generated in the celiac response, especially against tTG.",
+      "types": [
+        "Biomarker",
+        "Immune Entity"
+      ],
+      "broader": [
+        "pathogenesis"
+      ],
+      "narrower": [],
+      "related": [
+        "serology",
+        "tissue-transglutaminase",
+        "ttg-iga"
+      ]
+    },
+    "azathioprine": {
+      "slug": "azathioprine",
+      "iri": "kb:azathioprine",
+      "label": "azathioprine",
+      "aliases": [],
+      "definition": "An immunosuppressive thiopurine considered in selected refractory celiac disease management contexts.",
+      "types": [
+        "Therapy"
+      ],
+      "broader": [
+        "therapeutics-research"
+      ],
+      "narrower": [],
+      "related": [
+        "refractory-celiac"
+      ]
+    },
+    "budesonide": {
+      "slug": "budesonide",
+      "iri": "kb:budesonide",
+      "label": "budesonide",
+      "aliases": [],
+      "definition": "A corticosteroid used in some refractory celiac disease management contexts.",
+      "types": [
+        "Therapy"
+      ],
+      "broader": [
+        "therapeutics-research"
+      ],
+      "narrower": [],
+      "related": [
+        "refractory-celiac"
+      ]
+    },
+    "calcium-deficiency": {
+      "slug": "calcium-deficiency",
+      "iri": "kb:calcium-deficiency",
+      "label": "calcium deficiency",
+      "aliases": [],
+      "definition": "Low calcium status relevant to bone health and nutritional follow-up in celiac disease.",
+      "types": [],
+      "broader": [
+        "complications",
+        "micronutrient-deficiency"
+      ],
+      "narrower": [],
+      "related": [
+        "gluten-free-diet",
+        "malabsorption",
+        "osteoporosis"
+      ]
+    },
+    "cd4-t-cells": {
+      "slug": "cd4-t-cells",
+      "iri": "kb:cd4-t-cells",
+      "label": "CD4+ T cells",
+      "aliases": [],
+      "definition": "Adaptive immune cells activated by HLA-DQ2/DQ8-bound gluten epitopes.",
+      "types": [
+        "Immune Entity",
+        "Research Target"
+      ],
+      "broader": [
+        "pathogenesis"
+      ],
+      "narrower": [],
+      "related": [
+        "autoantibodies",
+        "cytokines"
+      ]
+    },
+    "celiac-disease": {
+      "slug": "celiac-disease",
+      "iri": "kb:celiac-disease",
+      "label": "celiac disease",
+      "aliases": [
+        "celiac sprue",
+        "gluten enteropathy"
+      ],
+      "definition": "A chronic autoimmune enteropathy triggered by dietary gluten in genetically predisposed individuals.",
+      "types": [
+        "Condition"
+      ],
+      "broader": [],
+      "narrower": [
+        "small-intestine"
+      ],
+      "related": [
+        "gluten-free-diet",
+        "hla-dq2-dq8",
+        "small-intestine"
+      ]
+    },
+    "cladribine": {
+      "slug": "cladribine",
+      "iri": "kb:cladribine",
+      "label": "cladribine",
+      "aliases": [],
+      "definition": "A purine analog considered in selected refractory celiac disease management contexts.",
+      "types": [
+        "Therapy"
+      ],
+      "broader": [
+        "therapeutics-research"
+      ],
+      "narrower": [],
+      "related": [
+        "refractory-celiac"
+      ]
+    },
+    "complications": {
+      "slug": "complications",
+      "iri": "kb:complications",
+      "label": "complications",
+      "aliases": [],
+      "definition": "Major downstream harms associated with celiac disease or its consequences.",
+      "types": [],
+      "broader": [],
+      "narrower": [
+        "calcium-deficiency",
+        "eatl",
+        "folate-deficiency",
+        "iron-deficiency-anemia",
+        "magnesium-deficiency",
+        "micronutrient-deficiency",
+        "osteoporosis",
+        "peripheral-neuropathy",
+        "vitamin-b12-deficiency",
+        "vitamin-d-deficiency",
+        "zinc-deficiency"
+      ],
+      "related": []
+    },
+    "cross-contamination": {
+      "slug": "cross-contamination",
+      "iri": "kb:cross-contamination",
+      "label": "gluten cross-contamination",
+      "aliases": [
+        "cross-contact",
+        "hidden gluten exposure"
+      ],
+      "definition": "The unintended transfer of gluten into foods that would otherwise be safe, creating a practical exposure risk in the gluten-free diet.",
+      "types": [
+        "Management Factor"
+      ],
+      "broader": [
+        "management"
+      ],
+      "narrower": [],
+      "related": [
+        "gluten-free-diet",
+        "gluten-threshold",
+        "non-responsive-celiac",
+        "oats"
+      ]
+    },
+    "crypt-hyperplasia": {
+      "slug": "crypt-hyperplasia",
+      "iri": "kb:crypt-hyperplasia",
+      "label": "crypt hyperplasia",
+      "aliases": [],
+      "definition": "Elongation of intestinal crypts as part of the injury-response pattern in celiac disease.",
+      "types": [
+        "Condition"
+      ],
+      "broader": [
+        "pathogenesis"
+      ],
+      "narrower": [],
+      "related": [
+        "marsh-classification",
+        "villous-atrophy"
+      ]
+    },
+    "cytokines": {
+      "slug": "cytokines",
+      "iri": "kb:cytokines",
+      "label": "cytokines",
+      "aliases": [],
+      "definition": "Signaling proteins coordinating inflammation in the celiac lesion.",
+      "types": [
+        "Immune Entity"
+      ],
+      "broader": [
+        "pathogenesis"
+      ],
+      "narrower": [
+        "il-15"
+      ],
+      "related": [
+        "cd4-t-cells",
+        "il-15",
+        "osteoporosis"
+      ]
+    },
+    "deamidation": {
+      "slug": "deamidation",
+      "iri": "kb:deamidation",
+      "label": "deamidation",
+      "aliases": [],
+      "definition": "tTG-mediated conversion that increases gluten peptide affinity for HLA-DQ2/DQ8.",
+      "types": [],
+      "broader": [
+        "pathogenesis"
+      ],
+      "narrower": [],
+      "related": [
+        "hla-dq2-dq8",
+        "tissue-transglutaminase"
+      ]
+    },
+    "dermatitis-herpetiformis": {
+      "slug": "dermatitis-herpetiformis",
+      "iri": "kb:dermatitis-herpetiformis",
+      "label": "dermatitis herpetiformis",
+      "aliases": [],
+      "definition": "Cutaneous manifestation of gluten sensitivity marked by IgA deposition in skin.",
+      "types": [
+        "Complication"
+      ],
+      "broader": [
+        "gluten-related-disorders",
+        "manifestations"
+      ],
+      "narrower": [],
+      "related": [
+        "autoantibodies",
+        "gluten-free-diet"
+      ]
+    },
+    "diagnosis": {
+      "slug": "diagnosis",
+      "iri": "kb:diagnosis",
+      "label": "diagnosis",
+      "aliases": [],
+      "definition": "Diagnostic workflow built from serology, biopsy, genetics, and gluten exposure context.",
+      "types": [],
+      "broader": [],
+      "narrower": [
+        "endoscopy-biopsy",
+        "gluten-challenge",
+        "iga-deficiency",
+        "marsh-classification",
+        "serology",
+        "ttg-iga"
+      ],
+      "related": []
+    },
+    "eatl": {
+      "slug": "eatl",
+      "iri": "kb:eatl",
+      "label": "enteropathy-associated T-cell lymphoma",
+      "aliases": [
+        "EATL"
+      ],
+      "definition": "Aggressive intestinal lymphoma associated especially with refractory celiac disease.",
+      "types": [
+        "Complication"
+      ],
+      "broader": [
+        "complications"
+      ],
+      "narrower": [],
+      "related": [
+        "il-15",
+        "refractory-celiac"
+      ]
+    },
+    "endoscopy-biopsy": {
+      "slug": "endoscopy-biopsy",
+      "iri": "kb:endoscopy-biopsy",
+      "label": "endoscopy and biopsy",
+      "aliases": [
+        "duodenal biopsy"
+      ],
+      "definition": "Upper endoscopy with multiple duodenal biopsies for histological confirmation.",
+      "types": [],
+      "broader": [
+        "diagnosis"
+      ],
+      "narrower": [],
+      "related": [
+        "marsh-classification",
+        "small-intestine"
+      ]
+    },
+    "enterocytes": {
+      "slug": "enterocytes",
+      "iri": "kb:enterocytes",
+      "label": "enterocytes",
+      "aliases": [],
+      "definition": "Absorptive epithelial cells lining the small intestine.",
+      "types": [
+        "Anatomical Structure"
+      ],
+      "broader": [
+        "pathogenesis"
+      ],
+      "narrower": [],
+      "related": [
+        "intraepithelial-lymphocytes",
+        "villi"
+      ]
+    },
+    "ep-b2": {
+      "slug": "ep-b2",
+      "iri": "kb:ep-b2",
+      "label": "EP-B2",
+      "aliases": [
+        "ALV001"
+      ],
+      "definition": "A barley-derived glutamine-specific cysteine endoprotease studied in glutenase combinations.",
+      "types": [
+        "Therapy"
+      ],
+      "broader": [
+        "glutenases",
+        "therapeutics-research"
+      ],
+      "narrower": [],
+      "related": [
+        "latiglutenase",
+        "prolamins"
+      ]
+    },
+    "folate-deficiency": {
+      "slug": "folate-deficiency",
+      "iri": "kb:folate-deficiency",
+      "label": "folate deficiency",
+      "aliases": [],
+      "definition": "Low folate status that can contribute to anemia and remains relevant during nutritional follow-up.",
+      "types": [],
+      "broader": [
+        "complications",
+        "micronutrient-deficiency"
+      ],
+      "narrower": [],
+      "related": [
+        "gluten-free-diet",
+        "malabsorption"
+      ]
+    },
+    "follow-up": {
+      "slug": "follow-up",
+      "iri": "kb:follow-up",
+      "label": "follow-up",
+      "aliases": [
+        "long-term monitoring",
+        "post-diagnosis monitoring"
+      ],
+      "definition": "Management subtopic for monitoring symptoms, serology, mucosal recovery, diet adherence, nutrient status, bone health, complications, and persistent symptoms after diagnosis.",
+      "types": [
+        "Management Factor"
+      ],
+      "broader": [
+        "management"
+      ],
+      "narrower": [],
+      "related": [
+        "endoscopy-biopsy",
+        "gluten-free-diet",
+        "micronutrient-deficiency",
+        "non-responsive-celiac",
+        "osteoporosis",
+        "serology"
+      ]
+    },
+    "gliadin": {
+      "slug": "gliadin",
+      "iri": "kb:gliadin",
+      "label": "gliadin",
+      "aliases": [],
+      "definition": "The most immunogenic wheat prolamin fraction in celiac disease.",
+      "types": [
+        "Protein",
+        "Research Target"
+      ],
+      "broader": [
+        "pathogenesis",
+        "prolamins"
+      ],
+      "narrower": [],
+      "related": [
+        "deamidation",
+        "tissue-transglutaminase",
+        "zonulin"
+      ]
+    },
+    "gluten-ataxia": {
+      "slug": "gluten-ataxia",
+      "iri": "kb:gluten-ataxia",
+      "label": "gluten ataxia",
+      "aliases": [],
+      "definition": "Cerebellar autoimmune manifestation associated with gluten sensitivity.",
+      "types": [
+        "Complication"
+      ],
+      "broader": [
+        "gluten-related-disorders",
+        "manifestations"
+      ],
+      "narrower": [],
+      "related": [
+        "gluten-related-disorders",
+        "peripheral-neuropathy"
+      ]
+    },
+    "gluten-challenge": {
+      "slug": "gluten-challenge",
+      "iri": "kb:gluten-challenge",
+      "label": "gluten challenge",
+      "aliases": [],
+      "definition": "Reintroduction of gluten before testing when a patient has already started a gluten-free diet.",
+      "types": [
+        "Diagnostic Method"
+      ],
+      "broader": [
+        "diagnosis"
+      ],
+      "narrower": [],
+      "related": [
+        "hla-dq2-dq8",
+        "ncgs",
+        "ttg-iga"
+      ]
+    },
+    "gluten-free-diet": {
+      "slug": "gluten-free-diet",
+      "iri": "kb:gluten-free-diet",
+      "label": "gluten-free diet",
+      "aliases": [
+        "GFD"
+      ],
+      "definition": "The only established treatment for celiac disease.",
+      "types": [
+        "Therapy"
+      ],
+      "broader": [
+        "management"
+      ],
+      "narrower": [],
+      "related": [
+        "cross-contamination",
+        "non-responsive-celiac",
+        "oats",
+        "ttg-iga"
+      ]
+    },
+    "gluten-related-disorders": {
+      "slug": "gluten-related-disorders",
+      "iri": "kb:gluten-related-disorders",
+      "label": "gluten-related disorders",
+      "aliases": [],
+      "definition": "A broad navigation category for conditions and manifestations near celiac disease, including mimics, adjacent disorders, and partial overlaps.",
+      "types": [],
+      "broader": [],
+      "narrower": [
+        "dermatitis-herpetiformis",
+        "gluten-ataxia",
+        "ncgs",
+        "sibo",
+        "wheat-allergy"
+      ],
+      "related": []
+    },
+    "gluten-threshold": {
+      "slug": "gluten-threshold",
+      "iri": "kb:gluten-threshold",
+      "label": "gluten threshold",
+      "aliases": [],
+      "definition": "The practical and biologic question of how much repeated gluten exposure is enough to cause harm in treated celiac disease.",
+      "types": [
+        "Management Factor"
+      ],
+      "broader": [
+        "management"
+      ],
+      "narrower": [],
+      "related": [
+        "cross-contamination",
+        "gluten-free-diet",
+        "oats",
+        "villous-atrophy"
+      ]
+    },
+    "glutenases": {
+      "slug": "glutenases",
+      "iri": "kb:glutenases",
+      "label": "glutenases",
+      "aliases": [],
+      "definition": "Exogenous enzymes designed to digest immunogenic gluten peptides before they trigger disease.",
+      "types": [
+        "Therapy"
+      ],
+      "broader": [
+        "therapeutics-research"
+      ],
+      "narrower": [
+        "an-pep",
+        "ep-b2",
+        "kuma030",
+        "latiglutenase",
+        "sc-pep"
+      ],
+      "related": [
+        "gliadin",
+        "prolamins"
+      ]
+    },
+    "hla-dq2-dq8": {
+      "slug": "hla-dq2-dq8",
+      "iri": "kb:hla-dq2-dq8",
+      "label": "HLA-DQ2 / HLA-DQ8",
+      "aliases": [
+        "HLA-DQ2",
+        "HLA-DQ8"
+      ],
+      "definition": "MHC class II variants that present deamidated gluten peptides to CD4+ T cells.",
+      "types": [
+        "Immune Entity",
+        "Research Target"
+      ],
+      "broader": [
+        "pathogenesis"
+      ],
+      "narrower": [],
+      "related": [
+        "antigen-presentation",
+        "cd4-t-cells",
+        "deamidation",
+        "gluten-challenge"
+      ]
+    },
+    "iga-deficiency": {
+      "slug": "iga-deficiency",
+      "iri": "kb:iga-deficiency",
+      "label": "IgA deficiency",
+      "aliases": [],
+      "definition": "An immunoglobulin deficiency that can produce false-negative IgA-based celiac serology.",
+      "types": [
+        "Condition"
+      ],
+      "broader": [
+        "diagnosis"
+      ],
+      "narrower": [],
+      "related": [
+        "serology",
+        "ttg-iga"
+      ]
+    },
+    "il-15": {
+      "slug": "il-15",
+      "iri": "kb:il-15",
+      "label": "IL-15",
+      "aliases": [],
+      "definition": "Innate immune cytokine central to epithelial stress, IEL activation, and refractory disease.",
+      "types": [
+        "Immune Entity",
+        "Research Target"
+      ],
+      "broader": [
+        "cytokines",
+        "pathogenesis"
+      ],
+      "narrower": [],
+      "related": [
+        "il-15-inhibitors",
+        "refractory-celiac"
+      ]
+    },
+    "il-15-inhibitors": {
+      "slug": "il-15-inhibitors",
+      "iri": "kb:il-15-inhibitors",
+      "label": "IL-15 inhibitors",
+      "aliases": [],
+      "definition": "Therapeutic approaches targeting the innate IL-15 axis, especially for refractory disease.",
+      "types": [
+        "Therapy"
+      ],
+      "broader": [
+        "therapeutics-research"
+      ],
+      "narrower": [],
+      "related": [
+        "il-15",
+        "refractory-celiac"
+      ]
+    },
+    "intestinal-permeability": {
+      "slug": "intestinal-permeability",
+      "iri": "kb:intestinal-permeability",
+      "label": "intestinal permeability",
+      "aliases": [
+        "leaky gut"
+      ],
+      "definition": "The degree to which the epithelial barrier permits passage of luminal contents into tissue.",
+      "types": [
+        "Condition"
+      ],
+      "broader": [
+        "pathogenesis"
+      ],
+      "narrower": [],
+      "related": [
+        "tight-junctions",
+        "zonulin"
+      ]
+    },
+    "intraepithelial-lymphocytes": {
+      "slug": "intraepithelial-lymphocytes",
+      "iri": "kb:intraepithelial-lymphocytes",
+      "label": "intraepithelial lymphocytes",
+      "aliases": [
+        "IEL",
+        "IELs"
+      ],
+      "definition": "Immune cells embedded in the epithelium; their expansion is an early histological marker.",
+      "types": [
+        "Immune Entity"
+      ],
+      "broader": [
+        "pathogenesis"
+      ],
+      "narrower": [],
+      "related": [
+        "il-15",
+        "marsh-classification",
+        "refractory-celiac"
+      ]
+    },
+    "iron-deficiency-anemia": {
+      "slug": "iron-deficiency-anemia",
+      "iri": "kb:iron-deficiency-anemia",
+      "label": "iron-deficiency anemia",
+      "aliases": [
+        "iron-deficiency anaemia"
+      ],
+      "definition": "Common extraintestinal presentation produced by proximal small-bowel malabsorption.",
+      "types": [
+        "Complication"
+      ],
+      "broader": [
+        "complications",
+        "micronutrient-deficiency"
+      ],
+      "narrower": [],
+      "related": [
+        "malabsorption",
+        "small-intestine"
+      ]
+    },
+    "kan-101": {
+      "slug": "kan-101",
+      "iri": "kb:kan-101",
+      "label": "KAN-101",
+      "aliases": [],
+      "definition": "Liver-targeted antigen-delivery therapy intended to induce immune tolerance to gluten.",
+      "types": [
+        "Therapy"
+      ],
+      "broader": [
+        "therapeutics-research",
+        "tolerance-induction"
+      ],
+      "narrower": [],
+      "related": [
+        "cd4-t-cells",
+        "gliadin"
+      ]
+    },
+    "kuma030": {
+      "slug": "kuma030",
+      "iri": "kb:kuma030",
+      "label": "Kuma030",
+      "aliases": [
+        "Kuma010",
+        "KumaMax",
+        "TAK-062"
+      ],
+      "definition": "An engineered acid-active synthetic glutenase designed to degrade key immunogenic gliadin peptides.",
+      "types": [
+        "Therapy"
+      ],
+      "broader": [
+        "glutenases",
+        "therapeutics-research"
+      ],
+      "narrower": [],
+      "related": [
+        "gliadin",
+        "prolamins"
+      ]
+    },
+    "larazotide-acetate": {
+      "slug": "larazotide-acetate",
+      "iri": "kb:larazotide-acetate",
+      "label": "larazotide acetate",
+      "aliases": [],
+      "definition": "Experimental tight-junction modulator targeting gliadin-driven barrier dysfunction.",
+      "types": [
+        "Therapy"
+      ],
+      "broader": [
+        "therapeutics-research"
+      ],
+      "narrower": [],
+      "related": [
+        "intestinal-permeability",
+        "tight-junctions",
+        "zonulin"
+      ]
+    },
+    "latiglutenase": {
+      "slug": "latiglutenase",
+      "iri": "kb:latiglutenase",
+      "label": "latiglutenase",
+      "aliases": [
+        "ALV003"
+      ],
+      "definition": "A clinically studied combination glutenase composed of EP-B2 and SC-PEP.",
+      "types": [
+        "Therapy"
+      ],
+      "broader": [
+        "glutenases",
+        "therapeutics-research"
+      ],
+      "narrower": [],
+      "related": [
+        "ep-b2",
+        "gliadin",
+        "sc-pep"
+      ]
+    },
+    "magnesium-deficiency": {
+      "slug": "magnesium-deficiency",
+      "iri": "kb:magnesium-deficiency",
+      "label": "magnesium deficiency",
+      "aliases": [],
+      "definition": "Low magnesium status considered as part of broader micronutrient follow-up in long-term gluten-free diet management.",
+      "types": [],
+      "broader": [
+        "complications",
+        "micronutrient-deficiency"
+      ],
+      "narrower": [],
+      "related": [
+        "gluten-free-diet",
+        "malabsorption"
+      ]
+    },
+    "malabsorption": {
+      "slug": "malabsorption",
+      "iri": "kb:malabsorption",
+      "label": "malabsorption",
+      "aliases": [],
+      "definition": "Failure of nutrient absorption secondary to mucosal injury.",
+      "types": [
+        "Condition"
+      ],
+      "broader": [
+        "pathogenesis"
+      ],
+      "narrower": [],
+      "related": [
+        "folate-deficiency",
+        "iron-deficiency-anemia",
+        "micronutrient-deficiency",
+        "osteoporosis",
+        "peripheral-neuropathy",
+        "vitamin-b12-deficiency",
+        "vitamin-d-deficiency"
+      ]
+    },
+    "management": {
+      "slug": "management",
+      "iri": "kb:management",
+      "label": "management",
+      "aliases": [],
+      "definition": "Clinical management anchored by a lifelong gluten-free diet plus monitoring for persistence, deficiency, and complications.",
+      "types": [],
+      "broader": [],
+      "narrower": [
+        "cross-contamination",
+        "follow-up",
+        "gluten-free-diet",
+        "gluten-threshold",
+        "non-responsive-celiac",
+        "refractory-celiac"
+      ],
+      "related": []
+    },
+    "manifestations": {
+      "slug": "manifestations",
+      "iri": "kb:manifestations",
+      "label": "manifestations",
+      "aliases": [],
+      "definition": "Clinical or biological ways celiac disease or gluten-related disease can present.",
+      "types": [],
+      "broader": [],
+      "narrower": [
+        "dermatitis-herpetiformis",
+        "gluten-ataxia"
+      ],
+      "related": []
+    },
+    "marsh-classification": {
+      "slug": "marsh-classification",
+      "iri": "kb:marsh-classification",
+      "label": "Marsh classification",
+      "aliases": [
+        "Marsh-Oberhuber classification"
+      ],
+      "definition": "Histological grading scheme for the celiac lesion.",
+      "types": [
+        "Diagnostic Method"
+      ],
+      "broader": [
+        "diagnosis"
+      ],
+      "narrower": [],
+      "related": [
+        "crypt-hyperplasia",
+        "intraepithelial-lymphocytes",
+        "villous-atrophy"
+      ]
+    },
+    "micronutrient-deficiency": {
+      "slug": "micronutrient-deficiency",
+      "iri": "kb:micronutrient-deficiency",
+      "label": "micronutrient deficiency",
+      "aliases": [],
+      "definition": "Insufficient vitamin or mineral status that can persist at diagnosis or during long-term gluten-free diet management.",
+      "types": [],
+      "broader": [
+        "complications"
+      ],
+      "narrower": [
+        "calcium-deficiency",
+        "folate-deficiency",
+        "iron-deficiency-anemia",
+        "magnesium-deficiency",
+        "vitamin-b12-deficiency",
+        "vitamin-d-deficiency",
+        "zinc-deficiency"
+      ],
+      "related": [
+        "calcium-deficiency",
+        "folate-deficiency",
+        "gluten-free-diet",
+        "magnesium-deficiency",
+        "malabsorption",
+        "vitamin-b12-deficiency",
+        "vitamin-d-deficiency",
+        "zinc-deficiency"
+      ]
+    },
+    "ncgs": {
+      "slug": "ncgs",
+      "iri": "kb:ncgs",
+      "label": "non-celiac gluten sensitivity",
+      "aliases": [
+        "NCGS"
+      ],
+      "definition": "Symptomatic response to gluten without the autoimmune and histological hallmarks of celiac disease.",
+      "types": [
+        "Condition"
+      ],
+      "broader": [
+        "gluten-related-disorders"
+      ],
+      "narrower": [],
+      "related": [
+        "gluten-challenge",
+        "gluten-free-diet",
+        "sibo",
+        "wheat-allergy"
+      ]
+    },
+    "nexvax2": {
+      "slug": "nexvax2",
+      "iri": "kb:nexvax2",
+      "label": "Nexvax2",
+      "aliases": [],
+      "definition": "Peptide-based antigen-specific immunotherapy designed to induce gluten tolerance in HLA-DQ2.5-positive celiac disease.",
+      "types": [
+        "Therapy"
+      ],
+      "broader": [
+        "therapeutics-research",
+        "tolerance-induction"
+      ],
+      "narrower": [],
+      "related": [
+        "cd4-t-cells",
+        "gliadin"
+      ]
+    },
+    "non-responsive-celiac": {
+      "slug": "non-responsive-celiac",
+      "iri": "kb:non-responsive-celiac",
+      "label": "non-responsive celiac disease",
+      "aliases": [
+        "NRCD"
+      ],
+      "definition": "Persistent symptoms despite an attempted gluten-free diet, usually due to causes other than refractory disease.",
+      "types": [
+        "Condition"
+      ],
+      "broader": [
+        "management"
+      ],
+      "narrower": [
+        "refractory-celiac"
+      ],
+      "related": [
+        "gluten-free-diet",
+        "refractory-celiac",
+        "sibo"
+      ]
+    },
+    "oats": {
+      "slug": "oats",
+      "iri": "kb:oats",
+      "label": "oats",
+      "aliases": [
+        "avenin-containing oats"
+      ],
+      "definition": "A clinically ambiguous grain: often tolerated if pure, but complicated by contamination and avenin immunoreactivity.",
+      "types": [],
+      "broader": [],
+      "narrower": [],
+      "related": [
+        "gluten-free-diet",
+        "ncgs",
+        "prolamins"
+      ]
+    },
+    "osteoporosis": {
+      "slug": "osteoporosis",
+      "iri": "kb:osteoporosis",
+      "label": "osteoporosis",
+      "aliases": [],
+      "definition": "Bone loss driven by malabsorption, endocrine disruption, and inflammation.",
+      "types": [
+        "Complication"
+      ],
+      "broader": [
+        "complications"
+      ],
+      "narrower": [],
+      "related": [
+        "cytokines",
+        "gluten-free-diet",
+        "malabsorption"
+      ]
+    },
+    "pathogenesis": {
+      "slug": "pathogenesis",
+      "iri": "kb:pathogenesis",
+      "label": "pathogenesis",
+      "aliases": [],
+      "definition": "The mechanistic chain from gluten exposure to intestinal injury and systemic manifestations.",
+      "types": [],
+      "broader": [],
+      "narrower": [
+        "antigen-presentation",
+        "autoantibodies",
+        "cd4-t-cells",
+        "crypt-hyperplasia",
+        "cytokines",
+        "deamidation",
+        "enterocytes",
+        "gliadin",
+        "hla-dq2-dq8",
+        "il-15",
+        "intestinal-permeability",
+        "intraepithelial-lymphocytes",
+        "malabsorption",
+        "prolamins",
+        "tight-junctions",
+        "tissue-transglutaminase",
+        "villi",
+        "villous-atrophy",
+        "zonulin"
+      ],
+      "related": []
+    },
+    "peripheral-neuropathy": {
+      "slug": "peripheral-neuropathy",
+      "iri": "kb:peripheral-neuropathy",
+      "label": "peripheral neuropathy",
+      "aliases": [],
+      "definition": "Neurological manifestation linked to deficiency and immune-mediated injury.",
+      "types": [],
+      "broader": [
+        "complications"
+      ],
+      "narrower": [],
+      "related": [
+        "gluten-ataxia",
+        "malabsorption"
+      ]
+    },
+    "prolamins": {
+      "slug": "prolamins",
+      "iri": "kb:prolamins",
+      "label": "prolamins",
+      "aliases": [],
+      "definition": "Proline- and glutamine-rich grain storage proteins that resist digestion.",
+      "types": [
+        "Protein",
+        "Research Target"
+      ],
+      "broader": [
+        "pathogenesis"
+      ],
+      "narrower": [
+        "gliadin"
+      ],
+      "related": [
+        "gliadin",
+        "glutenases"
+      ]
+    },
+    "refractory-celiac": {
+      "slug": "refractory-celiac",
+      "iri": "kb:refractory-celiac",
+      "label": "refractory celiac disease",
+      "aliases": [
+        "RCD"
+      ],
+      "definition": "Persistent villous atrophy and malabsorption despite a strict gluten-free diet.",
+      "types": [
+        "Condition"
+      ],
+      "broader": [
+        "management",
+        "non-responsive-celiac"
+      ],
+      "narrower": [],
+      "related": [
+        "eatl",
+        "il-15",
+        "intraepithelial-lymphocytes"
+      ]
+    },
+    "sc-pep": {
+      "slug": "sc-pep",
+      "iri": "kb:sc-pep",
+      "label": "SC-PEP",
+      "aliases": [
+        "ALV002"
+      ],
+      "definition": "A bacterial prolyl endopeptidase used as a component of latiglutenase.",
+      "types": [
+        "Therapy"
+      ],
+      "broader": [
+        "glutenases",
+        "therapeutics-research"
+      ],
+      "narrower": [],
+      "related": [
+        "gliadin",
+        "latiglutenase"
+      ]
+    },
+    "serology": {
+      "slug": "serology",
+      "iri": "kb:serology",
+      "label": "serology",
+      "aliases": [],
+      "definition": "Antibody-based blood testing used in celiac diagnosis and monitoring.",
+      "types": [
+        "Diagnostic Method"
+      ],
+      "broader": [
+        "diagnosis"
+      ],
+      "narrower": [],
+      "related": [
+        "autoantibodies",
+        "iga-deficiency",
+        "ttg-iga"
+      ]
+    },
+    "sibo": {
+      "slug": "sibo",
+      "iri": "kb:sibo",
+      "label": "small intestinal bacterial overgrowth",
+      "aliases": [
+        "SIBO"
+      ],
+      "definition": "Important mimic and common explanation for persistent symptoms after gluten withdrawal.",
+      "types": [
+        "Condition"
+      ],
+      "broader": [
+        "gluten-related-disorders"
+      ],
+      "narrower": [],
+      "related": [
+        "malabsorption",
+        "non-responsive-celiac"
+      ]
+    },
+    "small-intestine": {
+      "slug": "small-intestine",
+      "iri": "kb:small-intestine",
+      "label": "small intestine",
+      "aliases": [],
+      "definition": "Primary target organ, especially duodenum and jejunum.",
+      "types": [
+        "Anatomical Structure"
+      ],
+      "broader": [
+        "celiac-disease"
+      ],
+      "narrower": [],
+      "related": [
+        "endoscopy-biopsy",
+        "enterocytes",
+        "villi"
+      ]
+    },
+    "therapeutics-research": {
+      "slug": "therapeutics-research",
+      "iri": "kb:therapeutics-research",
+      "label": "therapeutics research",
+      "aliases": [],
+      "definition": "Experimental strategies intended to supplement or replace strict dietary treatment.",
+      "types": [],
+      "broader": [],
+      "narrower": [
+        "an-pep",
+        "azathioprine",
+        "budesonide",
+        "cladribine",
+        "ep-b2",
+        "glutenases",
+        "il-15-inhibitors",
+        "kan-101",
+        "kuma030",
+        "larazotide-acetate",
+        "latiglutenase",
+        "nexvax2",
+        "sc-pep",
+        "tolerance-induction",
+        "zed1227"
+      ],
+      "related": []
+    },
+    "tight-junctions": {
+      "slug": "tight-junctions",
+      "iri": "kb:tight-junctions",
+      "label": "tight junctions",
+      "aliases": [],
+      "definition": "Intercellular seals between epithelial cells that regulate paracellular passage.",
+      "types": [],
+      "broader": [
+        "pathogenesis"
+      ],
+      "narrower": [],
+      "related": [
+        "intestinal-permeability",
+        "larazotide-acetate",
+        "zonulin"
+      ]
+    },
+    "tissue-transglutaminase": {
+      "slug": "tissue-transglutaminase",
+      "iri": "kb:tissue-transglutaminase",
+      "label": "tissue transglutaminase",
+      "aliases": [
+        "TG2",
+        "tTG"
+      ],
+      "definition": "Host enzyme that modifies gluten peptides and becomes the dominant autoantigen.",
+      "types": [
+        "Protein",
+        "Research Target"
+      ],
+      "broader": [
+        "pathogenesis"
+      ],
+      "narrower": [],
+      "related": [
+        "autoantibodies",
+        "deamidation",
+        "ttg-iga"
+      ]
+    },
+    "tolerance-induction": {
+      "slug": "tolerance-induction",
+      "iri": "kb:tolerance-induction",
+      "label": "tolerance induction",
+      "aliases": [],
+      "definition": "Experimental effort to retrain the adaptive immune system to tolerate gluten epitopes.",
+      "types": [
+        "Therapy"
+      ],
+      "broader": [
+        "therapeutics-research"
+      ],
+      "narrower": [
+        "kan-101",
+        "nexvax2"
+      ],
+      "related": [
+        "cd4-t-cells",
+        "hla-dq2-dq8"
+      ]
+    },
+    "ttg-iga": {
+      "slug": "ttg-iga",
+      "iri": "kb:ttg-iga",
+      "label": "TTG IgA",
+      "aliases": [
+        "TG2 IgA"
+      ],
+      "definition": "First-line blood test for active celiac disease.",
+      "types": [
+        "Biomarker"
+      ],
+      "broader": [
+        "diagnosis"
+      ],
+      "narrower": [],
+      "related": [
+        "endoscopy-biopsy",
+        "gluten-free-diet",
+        "iga-deficiency"
+      ]
+    },
+    "villi": {
+      "slug": "villi",
+      "iri": "kb:villi",
+      "label": "villi",
+      "aliases": [],
+      "definition": "Finger-like absorptive projections of the small-intestinal mucosa.",
+      "types": [
+        "Anatomical Structure"
+      ],
+      "broader": [
+        "pathogenesis"
+      ],
+      "narrower": [],
+      "related": [
+        "malabsorption",
+        "villous-atrophy"
+      ]
+    },
+    "villous-atrophy": {
+      "slug": "villous-atrophy",
+      "iri": "kb:villous-atrophy",
+      "label": "villous atrophy",
+      "aliases": [],
+      "definition": "Flattening or loss of villi that drives malabsorption.",
+      "types": [
+        "Condition"
+      ],
+      "broader": [
+        "pathogenesis"
+      ],
+      "narrower": [],
+      "related": [
+        "crypt-hyperplasia",
+        "malabsorption",
+        "marsh-classification"
+      ]
+    },
+    "vitamin-b12-deficiency": {
+      "slug": "vitamin-b12-deficiency",
+      "iri": "kb:vitamin-b12-deficiency",
+      "label": "vitamin B12 deficiency",
+      "aliases": [],
+      "definition": "Low vitamin B12 status relevant to neurological symptoms and long-term nutritional follow-up in celiac disease.",
+      "types": [],
+      "broader": [
+        "complications",
+        "micronutrient-deficiency"
+      ],
+      "narrower": [],
+      "related": [
+        "gluten-free-diet",
+        "malabsorption",
+        "peripheral-neuropathy"
+      ]
+    },
+    "vitamin-d-deficiency": {
+      "slug": "vitamin-d-deficiency",
+      "iri": "kb:vitamin-d-deficiency",
+      "label": "vitamin D deficiency",
+      "aliases": [],
+      "definition": "Low vitamin D status relevant to bone health, calcium metabolism, and long-term celiac disease follow-up.",
+      "types": [],
+      "broader": [
+        "complications",
+        "micronutrient-deficiency"
+      ],
+      "narrower": [],
+      "related": [
+        "gluten-free-diet",
+        "malabsorption",
+        "osteoporosis"
+      ]
+    },
+    "wheat-allergy": {
+      "slug": "wheat-allergy",
+      "iri": "kb:wheat-allergy",
+      "label": "wheat allergy",
+      "aliases": [],
+      "definition": "An allergic, typically IgE-mediated response to wheat that can mimic dietary gluten sensitivity without autoimmune enteropathy.",
+      "types": [
+        "Condition"
+      ],
+      "broader": [
+        "gluten-related-disorders"
+      ],
+      "narrower": [],
+      "related": [
+        "celiac-disease",
+        "ncgs"
+      ]
+    },
+    "zed1227": {
+      "slug": "zed1227",
+      "iri": "kb:zed1227",
+      "label": "ZED1227",
+      "aliases": [],
+      "definition": "Experimental transglutaminase 2 inhibitor intended to reduce gluten peptide immunogenicity before full adaptive activation.",
+      "types": [
+        "Therapy"
+      ],
+      "broader": [
+        "therapeutics-research"
+      ],
+      "narrower": [],
+      "related": [
+        "deamidation",
+        "tissue-transglutaminase"
+      ]
+    },
+    "zinc-deficiency": {
+      "slug": "zinc-deficiency",
+      "iri": "kb:zinc-deficiency",
+      "label": "zinc deficiency",
+      "aliases": [],
+      "definition": "Low zinc status considered in nutritional assessment during celiac disease follow-up.",
+      "types": [],
+      "broader": [
+        "complications",
+        "micronutrient-deficiency"
+      ],
+      "narrower": [],
+      "related": [
+        "gluten-free-diet",
+        "malabsorption"
+      ]
+    },
+    "zonulin": {
+      "slug": "zonulin",
+      "iri": "kb:zonulin",
+      "label": "zonulin",
+      "aliases": [],
+      "definition": "Barrier-regulating protein implicated in gliadin-driven tight-junction opening.",
+      "types": [
+        "Protein",
+        "Research Target"
+      ],
+      "broader": [
+        "pathogenesis"
+      ],
+      "narrower": [],
+      "related": [
+        "intestinal-permeability",
+        "larazotide-acetate"
+      ]
+    }
+  },
+  "sources": {
+    "paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-disease": {
+      "id": "paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-disease",
+      "title": "A Look Into the Future: Are We Ready for an Approved Therapy in Celiac Disease?",
+      "creator": "Robert P. Anderson; Ritu Verma; Michael Schumann",
+      "date": "2024",
+      "identifier": "doi:10.1053/j.gastro.2024.02.005",
+      "evidenceRole": "Review",
+      "locator": "raw/PIIS0016508524001677.pdf",
+      "description": "Perspective article on whether celiac care is ready for approved adjunctive therapies, emphasizing FDA-style co-primary endpoints, persistent villous atrophy plus symptoms as likely initial target population, and the need for better diagnostics and monitoring.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-advances-in-nonresponsive-and-refractory-celiac-disease": {
+      "id": "paper-advances-in-nonresponsive-and-refractory-celiac-disease",
+      "title": "Advances in Nonresponsive and Refractory Celiac Disease",
+      "creator": "Georgia Malamut; Craig R. Soderquist; Govind Bhagat; Nadine Cerf-Bensussan",
+      "date": "2024",
+      "identifier": "doi:10.1053/j.gastro.2024.02.048",
+      "evidenceRole": "Review",
+      "locator": "raw/1-s2.0-S0016508524003603-main.pdf",
+      "description": "Gastroenterology review on nonresponsive and refractory celiac disease, emphasizing differential diagnosis, follow-up, OCB treatment, and RCeDII as a low-grade intraepithelial lymphoma.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease": {
+      "id": "paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease",
+      "title": "American College of Gastroenterology Guidelines Update: Diagnosis and Management of Celiac Disease",
+      "creator": "Alberto Rubio-Tapia; Ivor D. Hill; Carol Semrad; Ciarán P. Kelly; Katarina B. Greer; Berkeley N. Limketkai; Benjamin Lebwohl",
+      "date": "2023",
+      "identifier": "doi:10.14309/ajg.0000000000002075",
+      "evidenceRole": "Guideline",
+      "locator": "raw/american_college_of_gastroenterology_guidelines.17.pdf",
+      "description": "ACG guideline update covering celiac disease testing, biopsy and non-biopsy diagnostic strategies, gluten-free diet management, monitoring, preventive care, oats, and non-responsive/refractory celiac disease workup.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-approach-to-patients-with-refractory-celiac-disease": {
+      "id": "paper-approach-to-patients-with-refractory-celiac-disease",
+      "title": "Approach to patients with refractory celiac disease",
+      "creator": "Ikram Nasr; Iman Nasr; Hannah Campling; Paul J. Ciclitira",
+      "date": "2016",
+      "identifier": "raw:f1000research-5-9741.pdf",
+      "evidenceRole": "Review",
+      "locator": "raw/f1000research-5-9741.pdf",
+      "description": "Clinical review on approaching refractory celiac disease; parked as background because newer refractory and non-responsive celiac disease reviews are already integrated.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-avoiding-cross-contact-contamination-with-gluten": {
+      "id": "paper-avoiding-cross-contact-contamination-with-gluten",
+      "title": "Avoiding Cross-Contact (Contamination) with Gluten",
+      "creator": "BIDMC Celiac Center",
+      "date": "2026",
+      "identifier": "raw:bidmc-avoiding-cross-contact-with-gluten.pdf",
+      "evidenceRole": "Reputable Medical Resource",
+      "locator": "raw/bidmc-avoiding-cross-contact-with-gluten.pdf",
+      "description": "BIDMC Celiac Center practical guidance explaining gluten cross-contact across home, travel, restaurants, and shared food-preparation settings, with emphasis on risk reduction without unnecessary anxiety.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-celiac-disease-gluten-free-diet-and-bone-mass-density": {
+      "id": "paper-celiac-disease-gluten-free-diet-and-bone-mass-density",
+      "title": "Celiac Disease, Gluten-Free Diet, and Bone Mass Density",
+      "creator": "Vidat Mohammad Paras; Zamzam Paknahad",
+      "date": "2017",
+      "identifier": "raw:J_Nutr_Food_Secur_2017_2_1_127_134.pdf",
+      "evidenceRole": "Review",
+      "locator": "raw/J_Nutr_Food_Secur_2017_2_1_127_134.pdf",
+      "description": "Review on gluten-free diet and bone mass density in celiac disease; parked as bone-health background alongside newer bone-health reviews and practical guidance.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-characteristics-and-long-term-prognosis-of-celiac-disease-comparisons-between-patients-diagnosed-either-in-childhood-or-adulthood": {
+      "id": "paper-characteristics-and-long-term-prognosis-of-celiac-disease-comparisons-between-patients-diagnosed-either-in-childhood-or-adulthood",
+      "title": "Characteristics and Long-Term Prognosis of Celiac Disease: Comparisons between Patients Diagnosed either in Childhood or Adulthood",
+      "creator": "Sara Koskimaa; Samuli Nurminen; Teea Salmi; Heini Huhtala; Katri Kaukinen; Kalle Kurppa; Laura Kivelä",
+      "date": "2025",
+      "identifier": "doi:10.1159/000549568",
+      "evidenceRole": "Trial or Study",
+      "locator": "raw/000549568.pdf",
+      "description": "Long-term prognosis study comparing adults diagnosed with celiac disease in childhood versus adulthood, useful as background for timing of diagnosis, adherence, comorbidities, and quality-of-life framing.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-classification-and-management-of-refractory-celiac-disease": {
+      "id": "paper-classification-and-management-of-refractory-celiac-disease",
+      "title": "Classification and Management of Refractory Celiac Disease",
+      "creator": "Alberto Rubio-Tapia; Joseph A. Murray",
+      "date": "2010",
+      "identifier": "doi:10.1136/gut.2009.195131",
+      "evidenceRole": "Review",
+      "locator": "raw/nihms176819.pdf",
+      "description": "Review of refractory celiac disease classification and management, including type 1/type 2 distinction, abnormal intraepithelial lymphocytes, lymphoma risk, and treatment escalation.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-commercial-oats-and-patients-with-celiac-disease": {
+      "id": "paper-commercial-oats-and-patients-with-celiac-disease",
+      "title": "Commercial Oats and Patients With Celiac Disease",
+      "creator": "Letter to the editor",
+      "date": "2023",
+      "identifier": "raw:letter-commercial-oats-patients-with-celiac-disease.pdf",
+      "evidenceRole": "Reputable Medical Resource",
+      "locator": "raw/letter-commercial-oats-patients-with-celiac-disease.pdf",
+      "description": "Short letter on commercial oats and celiac disease; parked as oats-context background because stronger oats review and position-statement sources are integrated.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-consumption-of-pure-oats-by-individuals-with-celiac-disease-a-position-statement-by-the-canadian-celiac-association": {
+      "id": "paper-consumption-of-pure-oats-by-individuals-with-celiac-disease-a-position-statement-by-the-canadian-celiac-association",
+      "title": "Consumption of pure oats by individuals with celiac disease: A position statement by the Canadian Celiac Association",
+      "creator": "Mohsin Rashid; Decker Butzner; Vernon Burrows; Marion Zarkadas; Shelley Case; Mavis Molloy; Ralph Warren; Olga Pulido; Connie Switzer",
+      "date": "2007",
+      "identifier": "doi:10.1155/2007/340591",
+      "evidenceRole": "Guideline",
+      "locator": "raw/cjg21649.pdf",
+      "description": "Canadian Celiac Association position statement that pure, uncontaminated oats in limited quantities are safe for most people with celiac disease, while emphasizing purity requirements, contamination control, and monitoring for the minority who may react.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-current-guidelines-for-the-management-of-celiac-disease-a-systematic-review-with-comparative-analysis": {
+      "id": "paper-current-guidelines-for-the-management-of-celiac-disease-a-systematic-review-with-comparative-analysis",
+      "title": "Current guidelines for the management of celiac disease: A systematic review with comparative analysis",
+      "creator": "Alberto Raiteri; Alessandro Granito; Alice Giamperoli; Teresa Catenaro; Giulia Negrini; Francesco Tovoli",
+      "date": "2022",
+      "identifier": "doi:10.3748/wjg.v28.i1.154",
+      "evidenceRole": "Review",
+      "locator": "raw/WJG-28-154.pdf",
+      "description": "Systematic review comparing major celiac disease guidelines, emphasizing diagnostic pathways, HLA testing, follow-up, gluten-free diet monitoring, oats, and areas of guideline divergence.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-diagnosis-and-management-of-celiac-disease-guidelines-from-the-american-college-of-gastroenterology": {
+      "id": "paper-diagnosis-and-management-of-celiac-disease-guidelines-from-the-american-college-of-gastroenterology",
+      "title": "Diagnosis and Management of Celiac Disease: Guidelines From the American College of Gastroenterology",
+      "creator": "American Family Physician editors",
+      "date": "2024",
+      "identifier": "url:https://www.aafp.org/pubs/afp/issues/2024/0100/practice-guidelines-celiac-disease.html",
+      "evidenceRole": "Reputable Medical Resource",
+      "locator": "raw/practice-guidelines-celiac-disease.pdf",
+      "description": "Concise practice-guideline summary of the ACG diagnosis and management guideline, emphasizing serology, total IgA, biopsy when suspicion remains high, HLA exclusion when already gluten-free, gluten-free diet treatment, and follow-up.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-dose-response-study-to-assess-the-gluten-threshold-in-celiac-disease": {
+      "id": "paper-dose-response-study-to-assess-the-gluten-threshold-in-celiac-disease",
+      "title": "A Randomized Double-Blind, Placebo-Controlled Dose-Response Study to Assess the Gluten Threshold Dose in Celiac Disease",
+      "creator": "A. James M. Daveson; Emma Craig; Alina Vitak; Robert S. Ware; Jennifer Schafer; Anuj Sehgal; Utpal Bose; Michelle J. Colgrave; Melinda Y. Hardy; Jason A. Tye-Din; Robert P. Anderson",
+      "date": "2026",
+      "identifier": "doi:10.1053/j.gastro.2026.02.647",
+      "evidenceRole": "Trial or Study",
+      "locator": "raw/PIIS0016508526002647.pdf",
+      "description": "Adaptive dose-response trial using serum IL-2 as a biomarker of acute immune activation, suggesting that biologic responses can occur at gluten doses below current labeling thresholds and that symptoms are unreliable at low doses.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-follow-up-of-celiac-disease-in-adults": {
+      "id": "paper-follow-up-of-celiac-disease-in-adults",
+      "title": "Follow-Up of Celiac Disease in Adults: When, What, Who, and Where",
+      "creator": "Chris J. J. Mulder; Luca Elli; Benjamin Lebwohl; Govind K. Makharia; Kamran Rostami; Alberto Rubio-Tapia; Michael Schumann; Jason Tye-Din; Jonas Zeitz; Abdulbaqi Al-Toma",
+      "date": "2023",
+      "identifier": "doi:10.3390/nu15092048",
+      "evidenceRole": "Review",
+      "locator": "raw/nutrients-15-02048.pdf",
+      "description": "Review focused on adult celiac follow-up, emphasizing multidisciplinary care, serology/lab monitoring, nutritional follow-up, and 12-24 month intervals for stable patients.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease": {
+      "id": "paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease",
+      "title": "Gluten Degrading Enzymes for Treatment of Celiac Disease",
+      "creator": "Guoxian Wei; Eva J. Helmerhorst; Ghassan Darwish; Gabriel Blumenkranz; Detlef Schuppan",
+      "date": "2020",
+      "identifier": "doi:10.3390/nu12072095",
+      "evidenceRole": "Review",
+      "locator": "raw/nutrients-12-02095.pdf",
+      "description": "Review paper extraction focused on gluten-degrading enzymes as adjunctive therapy for celiac disease.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury": {
+      "id": "paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury",
+      "title": "Glutenase ALV003 Attenuates Gluten-Induced Mucosal Injury in Patients With Celiac Disease",
+      "creator": "Marja-Leena Lähdeaho; Katri Kaukinen; Kaija Laurila; Pekka Vuotikka; Olli-Pekka Koivurova; Tiina Kärjä-Lahdensuu; Annette Marcantonio; Daniel C. Adelman; Markku Mäki",
+      "date": "2014",
+      "identifier": "NCT00959114 | NCT01255696 | doi:10.1053/j.gastro.2014.02.031",
+      "evidenceRole": "Trial or Study",
+      "locator": "raw/PIIS001650851400242X.pdf",
+      "description": "Phase 2 gluten-challenge trial showing that ALV003 attenuated gluten-induced mucosal injury but did not significantly change symptoms over 6 weeks.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up": {
+      "id": "paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up",
+      "title": "High-Quality Nutritional and Medical Care in Celiac Disease Follow-Up",
+      "creator": "Anthony Kerbage; Claire Jansson-Knodell; Kendra Weekley; David Gardinier; Alberto Rubio-Tapia",
+      "date": "2025",
+      "identifier": "doi:10.3390/nu17223530",
+      "evidenceRole": "Review",
+      "locator": "raw/nutrients-17-03530.pdf",
+      "description": "Narrative review on structured, multidisciplinary celiac follow-up, including nutrition, psychosocial burden, metabolic complications, and preventive care.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet": {
+      "id": "paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet",
+      "title": "How Future Pharmacologic Therapies for Celiac Disease Will Complement the Gluten-Free Diet",
+      "creator": "Valentina Discepolo; Ciarán P. Kelly; Frits Koning; Detlef Schuppan",
+      "date": "2024",
+      "identifier": "doi:10.1053/j.gastro.2024.02.050",
+      "evidenceRole": "Review",
+      "locator": "raw/PIIS0016508524004165.pdf",
+      "description": "Broad therapy-landscape review emphasizing that future pharmacologic therapies are most likely to complement, not replace, a gluten-free diet, especially for inadvertent exposure, nonresponsive disease, and refractory disease.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-management-of-bone-health-in-patients-with-celiac-disease": {
+      "id": "paper-management-of-bone-health-in-patients-with-celiac-disease",
+      "title": "Management of bone health in patients with celiac disease",
+      "creator": "Donald Duerksen; Maria Ines Pinto-Sanchez; Alexandra Anca; Joyce Schnetzler; Shelley Case; Jenni Zelin; Adrianna Smallwood; Justine Turner; Elena Verdú; J. Decker Butzner; Mohsin Rashid",
+      "date": "2018",
+      "identifier": "raw:0640433.pdf",
+      "evidenceRole": "Guideline",
+      "locator": "raw/0640433.pdf",
+      "description": "Practical clinician guide to bone-health assessment and monitoring in celiac disease, emphasizing BMD testing, vitamin D monitoring, calcium/vitamin D optimization, and gluten-free diet adherence.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-management-strategy-for-non-responsive-and-refractory-celiac-disease": {
+      "id": "paper-management-strategy-for-non-responsive-and-refractory-celiac-disease",
+      "title": "Management Strategy for Non-Responsive and Refractory Celiac Disease in Adults",
+      "creator": "A. Al-Toma",
+      "date": "2025",
+      "identifier": "doi:10.3390/jcm14196934",
+      "evidenceRole": "Review",
+      "locator": "raw/jcm-14-06934.pdf",
+      "description": "Review article emphasizing a hierarchical diagnostic approach to NRCD and RCD, objective assessment of gluten exposure, and specialist-center management of RCD-II.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet": {
+      "id": "paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet",
+      "title": "Micronutrient Deficiencies Associated with a Gluten-Free Diet in Patients with Celiac Disease and Non-Celiac Gluten or Wheat Sensitivity",
+      "creator": "Lindsey A. Russell; Paige Alliston; David Armstrong; Elena F. Verdu; Paul Moayyedi; Maria Ines Pinto-Sanchez",
+      "date": "2025",
+      "identifier": "doi:10.3390/jcm14094848",
+      "evidenceRole": "Review",
+      "locator": "raw/jcm-14-04848-v3.pdf",
+      "description": "Systematic review and meta-analysis showing that micronutrient deficiency risk decreases for some nutrients after a gluten-free diet, but does not disappear completely.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-micronutrient-deficiencies-in-patients-with-celiac-disease-a-systematic-review-and-meta-analysis": {
+      "id": "paper-micronutrient-deficiencies-in-patients-with-celiac-disease-a-systematic-review-and-meta-analysis",
+      "title": "Micronutrient deficiencies in patients with celiac disease: A systematic review and meta-analysis",
+      "creator": "Saad Lamjadli; Ider Oujamaa; Ikram Souli; Fatima ezzohra Eddehbi; Nadia Lakhouaja; Bouchra M'raouni; Abdelmouine Salami; Morad Guennouni; Moulay Yassine Belghali; Raja Hazime; Brahim Admou",
+      "date": "2025",
+      "identifier": "doi:10.1177/03946320241313426",
+      "evidenceRole": "Review",
+      "locator": "raw/10.1177_03946320241313426.pdf",
+      "description": "Systematic review and meta-analysis of micronutrient deficiencies in celiac disease, reporting lower iron, ferritin, folate, vitamin D, and zinc levels compared with controls.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-micronutrients-dietary-supplementation-advices-for-celiac-patients-on-long-term-gluten-free-diet-with-good-compliance-a-review": {
+      "id": "paper-micronutrients-dietary-supplementation-advices-for-celiac-patients-on-long-term-gluten-free-diet-with-good-compliance-a-review",
+      "title": "Micronutrients Dietary Supplementation Advices for Celiac Patients on Long-Term Gluten-Free Diet with Good Compliance: A Review",
+      "creator": "Mariangela Rondanelli; Milena A. Faliva; Clara Gasparri; Gabriella Peroni; Maurizio Naso; Giulia Picciotto; Antonella Riva; Mara Nichetti; Vittoria Infantino; Tariq A. Alalwan; Simone Perna",
+      "date": "2019",
+      "identifier": "doi:10.3390/medicina55070337",
+      "evidenceRole": "Review",
+      "locator": "raw/medicina-55-00337.pdf",
+      "description": "Narrative review of micronutrient deficiencies reported in people with celiac disease on a long-term gluten-free diet with good compliance, focusing on vitamin B12, iron, folate, vitamin D, zinc, calcium, and magnesium.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-new-developments-in-celiac-disease-treatments": {
+      "id": "paper-new-developments-in-celiac-disease-treatments",
+      "title": "New developments in celiac disease treatments",
+      "creator": "Franziska Buriánek; Christian Gege; Petar Marinković",
+      "date": "2024",
+      "identifier": "doi:10.1016/j.drudis.2024.104113",
+      "evidenceRole": "Review",
+      "locator": "raw/1-s2.0-S1359644624002381-main.pdf",
+      "description": "Short review of current and emerging celiac therapies, emphasizing adjunctive use beyond GFD, barrier-regeneration strategies, TG2 inhibition, tolerance approaches, IL-15 targeting, and microbiome-oriented directions.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-new-therapies-in-celiac-disease": {
+      "id": "paper-new-therapies-in-celiac-disease",
+      "title": "New therapies in celiac disease",
+      "creator": "Antonella Santonicola; Carlo Soldaini; Carolina Ciacci",
+      "date": "2025",
+      "identifier": "doi:10.1097/MOG.0000000000001080",
+      "evidenceRole": "Review",
+      "locator": "raw/cogas-41-124.pdf",
+      "description": "Review of advanced and emerging non-dietary celiac therapies, organized around gluten digestion/sequestration, barrier modulation, transglutaminase inhibition, tolerance induction, lymphocyte trafficking, and IL-15 targeting.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-newly-diagnosed-celiac-disease-and-bone-health-in-young-adults": {
+      "id": "paper-newly-diagnosed-celiac-disease-and-bone-health-in-young-adults",
+      "title": "Newly Diagnosed Celiac Disease and Bone Health in Young Adults: A Systematic Literature Review",
+      "creator": "Caterina Mosca; Fanney Thorsteinsdottir; Bo Abrahamsen; Jüri Johannes Rumessen; Mina Nicole Händel",
+      "date": "2022",
+      "identifier": "doi:10.1007/s00223-021-00938-w",
+      "evidenceRole": "Review",
+      "locator": "raw/223_2021_Article_938.pdf",
+      "description": "Systematic review focused on newly diagnosed adults aged roughly 20–35 years, finding low bone mineral density common at diagnosis, improvement with strict gluten-free diet over years, and little evidence that supplements or antiresorptive drugs add proven benefit in this age group.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-non-responsive-celiac-disease": {
+      "id": "paper-non-responsive-celiac-disease",
+      "title": "Non Responsive Celiac Disease",
+      "creator": "BIDMC Celiac Center",
+      "date": "2026",
+      "identifier": "raw:bidmc-non-responsive-celiac-disease.pdf",
+      "evidenceRole": "Reputable Medical Resource",
+      "locator": "raw/bidmc-non-responsive-celiac-disease.pdf",
+      "description": "BIDMC Celiac Center practical guidance on non-responsive celiac disease, emphasizing review of the original diagnosis, dietitian-led assessment for gluten exposure, serology limits, repeat biopsy when appropriate, common alternative explanations such as SIBO, and the narrower role of refractory celiac disease.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-non-responsive-celiac-disease-a-comprehensive-review-from-the-nhs-england-national-centre-for-refractory-celiac-disease": {
+      "id": "paper-non-responsive-celiac-disease-a-comprehensive-review-from-the-nhs-england-national-centre-for-refractory-celiac-disease",
+      "title": "Non-Responsive Celiac Disease: A Comprehensive Review from the NHS England National Centre for Refractory Celiac Disease",
+      "creator": "Hugo A. Penny; Elisabeth M. R. Baggus; Anupam Rej; John A. Snowden; David S. Sanders",
+      "date": "2020",
+      "identifier": "doi:10.3390/nu12010216",
+      "evidenceRole": "Review",
+      "locator": "raw/nutrients-12-00216.pdf",
+      "description": "Comprehensive review of non-responsive celiac disease from a refractory celiac disease referral center, emphasizing diagnostic review, gluten exposure assessment, alternative causes, and refractory disease triage.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease": {
+      "id": "paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease",
+      "title": "Old and New Adjunctive Therapies in Celiac Disease and Refractory Celiac Disease: A Review",
+      "creator": "Marco Valvano; Stefano Fabiani; Sabrina Monaco; Mauro Calabrò; Antonio Mancusi; Sara Frassino; Claudia Rolandi; Marta Mosca; Susanna Faenza; Emanuele Sgamma; Nicola Cesaro; Giovanni Latella",
+      "date": "2023",
+      "identifier": "doi:10.3390/ijms241612800",
+      "evidenceRole": "Review",
+      "locator": "raw/ijms-24-12800.pdf",
+      "description": "Review of older and emerging adjunctive therapies with unusually strong focus on refractory celiac disease management, reinforcing open-capsule budesonide as first-line for both RCD subtypes, selective use of thiopurines in RCD-I, cladribine/transplant escalation in RCD-II, and the still-preliminary status of most novel therapies.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-optimal-age-for-screening-lumbar-osteoporosis-in-celiac-disease": {
+      "id": "paper-optimal-age-for-screening-lumbar-osteoporosis-in-celiac-disease",
+      "title": "Optimal age for screening lumbar osteoporosis in celiac disease",
+      "creator": "Azita Ganji; Sara Samadi; Masoumeh Sadeghi; Nikta Baniasadi; Vahid Ghavami; Reza Ganji",
+      "date": "2025",
+      "identifier": "raw:s41598-025-95438-4.pdf",
+      "evidenceRole": "Trial or Study",
+      "locator": "raw/s41598-025-95438-4.pdf",
+      "description": "Study on age and lumbar osteoporosis screening in celiac disease; parked as bone-health background pending deeper osteoporosis-page synthesis.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls": {
+      "id": "paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls",
+      "title": "Osteoporosis and Celiac Disease: Updates and Hidden Pitfalls",
+      "creator": "Lisa Lungaro; Francesca Manza; Anna Costanzini; Marianna Barbalinardo; Denis Gentili; Fabio Caputo; Matteo Guarino; Giorgio Zoli; Umberto Volta; Roberto De Giorgio; Giacomo Caio",
+      "date": "2023",
+      "identifier": "doi:10.3390/nu15051089",
+      "evidenceRole": "Review",
+      "locator": "raw/nutrients-15-01089.pdf",
+      "description": "Review of bone disease in celiac disease, emphasizing multifactorial bone loss, endocrine and microbiome factors, and DEXA-guided follow-up.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-patient-perspectives-on-the-long-term-management-of-celiac-disease": {
+      "id": "paper-patient-perspectives-on-the-long-term-management-of-celiac-disease",
+      "title": "Patient Perspectives on the Long-Term Management of Celiac Disease",
+      "creator": "Evan D. Elias; Jocelyn A. Silvester; Charles N. Bernstein; Lisa N. Rigaux; Lesley A. Graff; Donald R. Duerksen",
+      "date": "2022",
+      "identifier": "doi:10.1097/MCG.0000000000001584",
+      "evidenceRole": "Trial or Study",
+      "locator": "raw/nihms-1758545.pdf",
+      "description": "Qualitative patient-perspectives study on long-term celiac disease management; parked as future source for lived-experience and management-burden synthesis.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-prevalence-and-etiologies-of-non-responsive-celiac-disease-a-systematic-review-and-meta-analysis": {
+      "id": "paper-prevalence-and-etiologies-of-non-responsive-celiac-disease-a-systematic-review-and-meta-analysis",
+      "title": "Prevalence and etiologies of non-responsive celiac disease: A systematic review and meta-analysis",
+      "creator": "Nishant Aggarwal; Unnati Bhatia; Vignesh Dwarakanathan; Achintya Dinesh Singh; Prashant Singh; Vineet Ahuja; Govind K. Makharia",
+      "date": "2024",
+      "identifier": "doi:10.1111/jgh.16808",
+      "evidenceRole": "Review",
+      "locator": "raw/J of Gastro and Hepatol - 2024 - Aggarwal - Prevalence and etiologies of non‐responsive celiac disease A systematic review.pdf",
+      "description": "Systematic review and meta-analysis of the prevalence and causes of non-responsive celiac disease.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-prospects-of-clinical-trials-for-novel-therapeutic-approaches-in-celiac-disease": {
+      "id": "paper-prospects-of-clinical-trials-for-novel-therapeutic-approaches-in-celiac-disease",
+      "title": "Prospects of clinical trials for novel therapeutic approaches in celiac disease",
+      "creator": "Anmar AL-Taie",
+      "date": "2025",
+      "identifier": "raw:1-s2.0-S2949752325000615-main.pdf",
+      "evidenceRole": "Review",
+      "locator": "raw/1-s2.0-S2949752325000615-main.pdf",
+      "description": "Review of clinical-trial prospects for novel celiac disease therapies; parked as therapy-landscape background because Batch 3 already integrated stronger therapy review sources.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet": {
+      "id": "paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet",
+      "title": "Rethinking Celiac Disease Management: Treatment Approaches Beyond the Gluten-Free Diet",
+      "creator": "Dimitris Kounatidis; Argyro Pavlou; Apostolos Evangelopoulos; Maria Psaroudaki; Evangelia Kotsi; Ioanna Petrakou; Panagiotis Paraskevopoulos; Vasileios Stamatopoulos; Eleni Mylona; Natalia G. Vallianou",
+      "date": "2026",
+      "identifier": "doi:10.3390/biomedicines14010029",
+      "evidenceRole": "Review",
+      "locator": "raw/biomedicines-14-00029-v2.pdf",
+      "description": "Broad narrative review of beyond-GFD therapy classes, emphasizing persistent symptoms despite reported adherence, adjunctive positioning of most therapies, and growing interest in TG2 inhibition, tolerance-induction, IL-15 blockade, barrier modulation, microbiota interventions, and translational platforms.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-risk-of-gluten-cross-contamination-due-to-food-handling-practices-a-mini-review": {
+      "id": "paper-risk-of-gluten-cross-contamination-due-to-food-handling-practices-a-mini-review",
+      "title": "Risk of Gluten Cross-Contamination Due to Food Handling Practices: A Mini-Review",
+      "creator": "Renatta Pereira B. Damasceno; Renata Puppin Zandonadi; Marcela Mendes; Luis Carlos Cunha Junior; António Raposo; Edite Teixeira-Lemos; Cláudia Chaves; Priscila Farage",
+      "date": "2024",
+      "identifier": "doi:10.3390/nu16081198",
+      "evidenceRole": "Review",
+      "locator": "raw/nutrients-16-01198.pdf",
+      "description": "Mini-review of gluten cross-contamination risk from food-handling practices in domestic, food-service, and shared-preparation environments.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-risks-of-cross-contamination-and-strategies-for-gluten-removal-in-food-environments": {
+      "id": "paper-risks-of-cross-contamination-and-strategies-for-gluten-removal-in-food-environments",
+      "title": "Celiac Disease: Risks of Cross-Contamination and Strategies for Gluten Removal in Food Environments",
+      "creator": "Fabiana Magnabosco de Vargas; Louise Thomé Cardoso; Amanda Didoné; João P. M. Lima; Janaína Guimarães Venzke; Viviani Ruffo de Oliveira",
+      "date": "2024",
+      "identifier": "doi:10.3390/ijerph21020124",
+      "evidenceRole": "Review",
+      "locator": "raw/ijerph-21-00124-v2.pdf",
+      "description": "Integrative review of gluten cross-contamination in food environments, emphasizing restaurant, school, hospital, and shared-kitchen risk, as well as the limited evidence base for validated gluten-removal methods from surfaces and utensils.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-role-of-oats-in-celiac-disease": {
+      "id": "paper-role-of-oats-in-celiac-disease",
+      "title": "Role of oats in celiac disease",
+      "creator": "Isabel Comino; María de Lourdes Moreno; Carolina Sousa",
+      "date": "2015",
+      "identifier": "doi:10.3748/wjg.v21.i41.11825",
+      "evidenceRole": "Review",
+      "locator": "raw/WJG-21-11825.pdf",
+      "description": "Review on oats in celiac disease, emphasizing nutritional value, cultivar-dependent immunoreactivity, and contamination; parked as background alongside integrated oats position and meta-analysis sources.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-safe-gluten-threshold-for-patients-with-celiac-disease": {
+      "id": "paper-safe-gluten-threshold-for-patients-with-celiac-disease",
+      "title": "A prospective, double-blind, placebo-controlled trial to establish a safe gluten threshold for patients with celiac disease",
+      "creator": "Carlo Catassi; Elisabetta Fabiani; Giuseppe Iacono; Cinzia D’Agate; Ruggiero Francavilla; Federico Biagi; Umberto Volta; Salvatore Accomando; Antonio Picarelli; Italo De Vitis; Giovanna Pianelli; Rosaria Gesuita; Flavia Carle; Alessandra Mandolesi; Italo Bearzi; Alessio Fasano",
+      "date": "2007",
+      "identifier": "doi:10.1093/ajcn/85.1.160",
+      "evidenceRole": "Trial or Study",
+      "locator": "raw/1-s2.0-S0002916523278806-main.pdf",
+      "description": "Prospective microchallenge trial suggesting that prolonged contaminating gluten exposure should remain below 50 mg/day, while 10 mg/day remains a gray zone and <20 ppm labeling provides a practical safety margin.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-safe-gluten-threshold-for-patients-with-celiac-disease-some-patients-are-more-tolerant-than-others": {
+      "id": "paper-safe-gluten-threshold-for-patients-with-celiac-disease-some-patients-are-more-tolerant-than-others",
+      "title": "Safe gluten threshold for patients with celiac disease: some patients are more tolerant than others",
+      "creator": "Pekka Collin; Markku Mäki; Katri Kaukinen",
+      "date": "2023",
+      "identifier": "raw:PIIS0002916523274341.pdf",
+      "evidenceRole": "Reputable Medical Resource",
+      "locator": "raw/PIIS0002916523274341.pdf",
+      "description": "Letter discussing variability in gluten threshold tolerance; parked as contextual commentary alongside integrated gluten-threshold trial sources.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-safety-of-adding-oats-to-a-gluten-free-diet": {
+      "id": "paper-safety-of-adding-oats-to-a-gluten-free-diet",
+      "title": "Safety of Adding Oats to a Gluten-Free Diet for Patients With Celiac Disease",
+      "creator": "María Inés Pinto-Sánchez; Natalia Causada-Calo; Premysl Bercik; Alexander C. Ford; Joseph A. Murray; David Armstrong; Carol Semrad; Sonia S. Kupfer; Armin Alaedini; Paul Moayyedi; Daniel A. Leffler; Elena F. Verdú; Peter Green",
+      "date": "2017",
+      "identifier": "doi:10.1053/j.gastro.2017.04.009",
+      "evidenceRole": "Review",
+      "locator": "raw/PIIS0016508517354744.pdf",
+      "description": "Systematic review and meta-analysis concluding that pure/uncontaminated oats did not worsen symptoms, histology, IEL counts, or serology over 12 months, though evidence quality was low.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-the-follow-up-of-patients-with-celiac-disease": {
+      "id": "paper-the-follow-up-of-patients-with-celiac-disease",
+      "title": "The follow-up of patients with celiac disease",
+      "creator": "Marco Di Tola; Antonio Picarelli; Maria Teresa Bardella; Umberto Volta",
+      "date": "2025",
+      "identifier": "doi:10.1016/j.jtauto.2025.100278",
+      "evidenceRole": "Review",
+      "locator": "raw/1-s2.0-S2589909025000139-main.pdf",
+      "description": "Review focused on follow-up after celiac disease diagnosis, including diet adherence, symptoms, serology, mucosal recovery, nutritional status, complications, and long-term monitoring.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-the-pros-and-cons-of-using-oat-in-a-gluten-free-diet-for-celiac-patients": {
+      "id": "paper-the-pros-and-cons-of-using-oat-in-a-gluten-free-diet-for-celiac-patients",
+      "title": "The Pros and Cons of Using Oat in a Gluten-Free Diet for Celiac Patients",
+      "creator": "Iva Hoffmanová; Daniel Sánchez; Adéla Szczepanková; Helena Tlaskalová-Hogenová",
+      "date": "2019",
+      "identifier": "doi:10.3390/nu11102345",
+      "evidenceRole": "Review",
+      "locator": "raw/nutrients-11-02345.pdf",
+      "description": "Review discussing nutritional benefits, contamination risks, avenin biology, and patient heterogeneity around oats in the gluten-free diet.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-understanding-cross-contamination-in-a-gluten-free-diet": {
+      "id": "paper-understanding-cross-contamination-in-a-gluten-free-diet",
+      "title": "Understanding cross-contamination in a gluten-free diet: A scoping review",
+      "creator": "Diana Studerus; Anne Roland Lee; Tabea Hugo; Philippe Heim; Jacqueline Jossen; Michael Scharl; Jonas Zeitz",
+      "date": "2026",
+      "identifier": "doi:10.1016/j.clnesp.2025.102847",
+      "evidenceRole": "Review",
+      "locator": "raw/1-s2.0-S2405457725031602-main.pdf",
+      "description": "Scoping review of measured gluten cross-contamination in real-world foods, emphasizing that contamination above 20 ppm is not rare but clinically very high levels are uncommon.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-upcoming-treatments-in-celiac-disease-from-luminal-enzymes-to-oral-immune-tolerance": {
+      "id": "paper-upcoming-treatments-in-celiac-disease-from-luminal-enzymes-to-oral-immune-tolerance",
+      "title": "Upcoming Treatments in Celiac Disease: From Luminal Enzymes to Oral Immune Tolerance",
+      "creator": "Juha Taavela; Luca Elli; Gerd Bouma; Jason A. Tye-Din; Detlef Schuppan; Knut E. A. Lundin",
+      "date": "2026",
+      "identifier": "raw:UEG2-14-e70222.pdf",
+      "evidenceRole": "Review",
+      "locator": "raw/UEG2-14-e70222.pdf",
+      "description": "Review of upcoming celiac treatments from luminal enzymes through immune-tolerance approaches, emphasizing adjunctive therapies rather than replacement of the gluten-free diet.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-vitamin-and-trace-elements-imbalance-are-very-common-in-adult-patients-with-newly-diagnosed-celiac-disease": {
+      "id": "paper-vitamin-and-trace-elements-imbalance-are-very-common-in-adult-patients-with-newly-diagnosed-celiac-disease",
+      "title": "Vitamin and trace elements imbalance are very common in adult patients with newly diagnosed Celiac disease",
+      "creator": "Kailibinuer Nuermaimaiti; Ting Li; Na Li; Tian Shi; Weidong Liu; Paziliya Abulaiti",
+      "date": "2025",
+      "identifier": "raw:s41598-025-12631-1.pdf",
+      "evidenceRole": "Trial or Study",
+      "locator": "raw/s41598-025-12631-1.pdf",
+      "description": "Observational study reporting frequent vitamin and trace-element imbalance in adults newly diagnosed with celiac disease.",
+      "sourceClass": "PaperExtraction"
+    },
+    "paper-what-is-new-in-the-management-of-celiac-disease": {
+      "id": "paper-what-is-new-in-the-management-of-celiac-disease",
+      "title": "What is new in the management of celiac disease?",
+      "creator": "Mohamed G. Shiha; David S. Sanders",
+      "date": "2025",
+      "identifier": "doi:10.1016/j.ejim.2025.01.028",
+      "evidenceRole": "Review",
+      "locator": "raw/PIIS095362052500038X.pdf",
+      "description": "Invited review on modern celiac disease management, including persistent symptoms, monitoring limits of serology, and multidisciplinary care.",
+      "sourceClass": "PaperExtraction"
+    },
+    "wiki-core": {
+      "id": "wiki-core",
+      "title": "Core assertions extracted from current celiac wiki",
+      "creator": "",
+      "date": "",
+      "identifier": "",
+      "evidenceRole": "Internal Synthesis",
+      "locator": "raw/Celiac_disease.pdf",
+      "description": "Pilot graph extraction from the current wiki before paper-level ingestion begins.",
+      "sourceClass": "WikiExtraction"
+    },
+    "wiki-diagnosis": {
+      "id": "wiki-diagnosis",
+      "title": "Extraction from wiki/diagnosis.md",
+      "creator": "",
+      "date": "",
+      "identifier": "",
+      "evidenceRole": "Internal Synthesis",
+      "locator": "wiki/diagnosis.md",
+      "description": "Page-level assertions for diagnosis, serology, biopsy, and differential logic.",
+      "sourceClass": "WikiExtraction"
+    },
+    "wiki-management": {
+      "id": "wiki-management",
+      "title": "Extraction from wiki/management.md",
+      "creator": "",
+      "date": "",
+      "identifier": "",
+      "evidenceRole": "Internal Synthesis",
+      "locator": "wiki/management.md",
+      "description": "Page-level assertions for treatment, monitoring, persistence, and complications.",
+      "sourceClass": "WikiExtraction"
+    },
+    "wiki-mechanism": {
+      "id": "wiki-mechanism",
+      "title": "Extraction from wiki/mechanism.md",
+      "creator": "",
+      "date": "",
+      "identifier": "",
+      "evidenceRole": "Internal Synthesis",
+      "locator": "wiki/mechanism.md",
+      "description": "Page-level assertions for the pathogenesis and lesion-development pathway.",
+      "sourceClass": "WikiExtraction"
+    }
+  },
+  "rawToSourceId": {
+    "raw/000549568.pdf": "paper-characteristics-and-long-term-prognosis-of-celiac-disease-comparisons-between-patients-diagnosed-either-in-childhood-or-adulthood",
+    "raw/0640433.pdf": "paper-management-of-bone-health-in-patients-with-celiac-disease",
+    "raw/1-s2.0-S0002916523278806-main.pdf": "paper-safe-gluten-threshold-for-patients-with-celiac-disease",
+    "raw/1-s2.0-S0016508524003603-main.pdf": "paper-advances-in-nonresponsive-and-refractory-celiac-disease",
+    "raw/1-s2.0-S1359644624002381-main.pdf": "paper-new-developments-in-celiac-disease-treatments",
+    "raw/1-s2.0-S2405457725031602-main.pdf": "paper-understanding-cross-contamination-in-a-gluten-free-diet",
+    "raw/1-s2.0-S2589909025000139-main.pdf": "paper-the-follow-up-of-patients-with-celiac-disease",
+    "raw/1-s2.0-S2949752325000615-main.pdf": "paper-prospects-of-clinical-trials-for-novel-therapeutic-approaches-in-celiac-disease",
+    "raw/10.1177_03946320241313426.pdf": "paper-micronutrient-deficiencies-in-patients-with-celiac-disease-a-systematic-review-and-meta-analysis",
+    "raw/223_2021_Article_938.pdf": "paper-newly-diagnosed-celiac-disease-and-bone-health-in-young-adults",
+    "raw/Celiac_disease.pdf": "wiki-core",
+    "raw/J of Gastro and Hepatol - 2024 - Aggarwal - Prevalence and etiologies of non‐responsive celiac disease A systematic review.pdf": "paper-prevalence-and-etiologies-of-non-responsive-celiac-disease-a-systematic-review-and-meta-analysis",
+    "raw/J_Nutr_Food_Secur_2017_2_1_127_134.pdf": "paper-celiac-disease-gluten-free-diet-and-bone-mass-density",
+    "raw/PIIS0002916523274341.pdf": "paper-safe-gluten-threshold-for-patients-with-celiac-disease-some-patients-are-more-tolerant-than-others",
+    "raw/PIIS001650851400242X.pdf": "paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury",
+    "raw/PIIS0016508517354744.pdf": "paper-safety-of-adding-oats-to-a-gluten-free-diet",
+    "raw/PIIS0016508524001677.pdf": "paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-disease",
+    "raw/PIIS0016508524004165.pdf": "paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet",
+    "raw/PIIS0016508526002647.pdf": "paper-dose-response-study-to-assess-the-gluten-threshold-in-celiac-disease",
+    "raw/PIIS095362052500038X.pdf": "paper-what-is-new-in-the-management-of-celiac-disease",
+    "raw/UEG2-14-e70222.pdf": "paper-upcoming-treatments-in-celiac-disease-from-luminal-enzymes-to-oral-immune-tolerance",
+    "raw/WJG-21-11825.pdf": "paper-role-of-oats-in-celiac-disease",
+    "raw/WJG-28-154.pdf": "paper-current-guidelines-for-the-management-of-celiac-disease-a-systematic-review-with-comparative-analysis",
+    "raw/american_college_of_gastroenterology_guidelines.17.pdf": "paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease",
+    "raw/bidmc-avoiding-cross-contact-with-gluten.pdf": "paper-avoiding-cross-contact-contamination-with-gluten",
+    "raw/bidmc-non-responsive-celiac-disease.pdf": "paper-non-responsive-celiac-disease",
+    "raw/biomedicines-14-00029-v2.pdf": "paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet",
+    "raw/cjg21649.pdf": "paper-consumption-of-pure-oats-by-individuals-with-celiac-disease-a-position-statement-by-the-canadian-celiac-association",
+    "raw/cogas-41-124.pdf": "paper-new-therapies-in-celiac-disease",
+    "raw/f1000research-5-9741.pdf": "paper-approach-to-patients-with-refractory-celiac-disease",
+    "raw/ijerph-21-00124-v2.pdf": "paper-risks-of-cross-contamination-and-strategies-for-gluten-removal-in-food-environments",
+    "raw/ijms-24-12800.pdf": "paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease",
+    "raw/jcm-14-04848-v3.pdf": "paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet",
+    "raw/jcm-14-06934.pdf": "paper-management-strategy-for-non-responsive-and-refractory-celiac-disease",
+    "raw/letter-commercial-oats-patients-with-celiac-disease.pdf": "paper-commercial-oats-and-patients-with-celiac-disease",
+    "raw/medicina-55-00337.pdf": "paper-micronutrients-dietary-supplementation-advices-for-celiac-patients-on-long-term-gluten-free-diet-with-good-compliance-a-review",
+    "raw/nihms-1758545.pdf": "paper-patient-perspectives-on-the-long-term-management-of-celiac-disease",
+    "raw/nihms176819.pdf": "paper-classification-and-management-of-refractory-celiac-disease",
+    "raw/nutrients-11-02345.pdf": "paper-the-pros-and-cons-of-using-oat-in-a-gluten-free-diet-for-celiac-patients",
+    "raw/nutrients-12-00216.pdf": "paper-non-responsive-celiac-disease-a-comprehensive-review-from-the-nhs-england-national-centre-for-refractory-celiac-disease",
+    "raw/nutrients-12-02095.pdf": "paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease",
+    "raw/nutrients-15-01089.pdf": "paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls",
+    "raw/nutrients-15-02048.pdf": "paper-follow-up-of-celiac-disease-in-adults",
+    "raw/nutrients-16-01198.pdf": "paper-risk-of-gluten-cross-contamination-due-to-food-handling-practices-a-mini-review",
+    "raw/nutrients-17-03530.pdf": "paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up",
+    "raw/practice-guidelines-celiac-disease.pdf": "paper-diagnosis-and-management-of-celiac-disease-guidelines-from-the-american-college-of-gastroenterology",
+    "raw/s41598-025-12631-1.pdf": "paper-vitamin-and-trace-elements-imbalance-are-very-common-in-adult-patients-with-newly-diagnosed-celiac-disease",
+    "raw/s41598-025-95438-4.pdf": "paper-optimal-age-for-screening-lumbar-osteoporosis-in-celiac-disease"
+  },
+  "assertions": [
+    {
+      "subject": "an-pep",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "gliadin",
+      "sourceId": "paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease"
+    },
+    {
+      "subject": "antigen-presentation",
+      "predicate": "activates",
+      "predicateLabel": "activates",
+      "object": "cd4-t-cells",
+      "sourceId": "wiki-mechanism"
+    },
+    {
+      "subject": "calcium-deficiency",
+      "predicate": "complicates",
+      "predicateLabel": "complicates",
+      "object": "osteoporosis",
+      "sourceId": "paper-management-of-bone-health-in-patients-with-celiac-disease"
+    },
+    {
+      "subject": "calcium-deficiency",
+      "predicate": "complicates",
+      "predicateLabel": "complicates",
+      "object": "osteoporosis",
+      "sourceId": "paper-micronutrients-dietary-supplementation-advices-for-celiac-patients-on-long-term-gluten-free-diet-with-good-compliance-a-review"
+    },
+    {
+      "subject": "cd4-t-cells",
+      "predicate": "activates",
+      "predicateLabel": "activates",
+      "object": "cytokines",
+      "sourceId": "wiki-core"
+    },
+    {
+      "subject": "cd4-t-cells",
+      "predicate": "activates",
+      "predicateLabel": "activates",
+      "object": "cytokines",
+      "sourceId": "wiki-mechanism"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "diagnosedBy",
+      "predicateLabel": "diagnosed by",
+      "object": "endoscopy-biopsy",
+      "sourceId": "paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "diagnosedBy",
+      "predicateLabel": "diagnosed by",
+      "object": "endoscopy-biopsy",
+      "sourceId": "paper-current-guidelines-for-the-management-of-celiac-disease-a-systematic-review-with-comparative-analysis"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "diagnosedBy",
+      "predicateLabel": "diagnosed by",
+      "object": "endoscopy-biopsy",
+      "sourceId": "paper-diagnosis-and-management-of-celiac-disease-guidelines-from-the-american-college-of-gastroenterology"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "diagnosedBy",
+      "predicateLabel": "diagnosed by",
+      "object": "endoscopy-biopsy",
+      "sourceId": "wiki-core"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "diagnosedBy",
+      "predicateLabel": "diagnosed by",
+      "object": "gluten-challenge",
+      "sourceId": "wiki-diagnosis"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "diagnosedBy",
+      "predicateLabel": "diagnosed by",
+      "object": "hla-dq2-dq8",
+      "sourceId": "paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "diagnosedBy",
+      "predicateLabel": "diagnosed by",
+      "object": "hla-dq2-dq8",
+      "sourceId": "paper-diagnosis-and-management-of-celiac-disease-guidelines-from-the-american-college-of-gastroenterology"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "diagnosedBy",
+      "predicateLabel": "diagnosed by",
+      "object": "marsh-classification",
+      "sourceId": "wiki-core"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "diagnosedBy",
+      "predicateLabel": "diagnosed by",
+      "object": "serology",
+      "sourceId": "paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "diagnosedBy",
+      "predicateLabel": "diagnosed by",
+      "object": "serology",
+      "sourceId": "paper-current-guidelines-for-the-management-of-celiac-disease-a-systematic-review-with-comparative-analysis"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "diagnosedBy",
+      "predicateLabel": "diagnosed by",
+      "object": "serology",
+      "sourceId": "paper-diagnosis-and-management-of-celiac-disease-guidelines-from-the-american-college-of-gastroenterology"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "diagnosedBy",
+      "predicateLabel": "diagnosed by",
+      "object": "serology",
+      "sourceId": "wiki-core"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "hasComplication",
+      "predicateLabel": "has complication",
+      "object": "eatl",
+      "sourceId": "wiki-core"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "hasComplication",
+      "predicateLabel": "has complication",
+      "object": "iron-deficiency-anemia",
+      "sourceId": "wiki-core"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "hasComplication",
+      "predicateLabel": "has complication",
+      "object": "micronutrient-deficiency",
+      "sourceId": "paper-micronutrient-deficiencies-in-patients-with-celiac-disease-a-systematic-review-and-meta-analysis"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "hasComplication",
+      "predicateLabel": "has complication",
+      "object": "micronutrient-deficiency",
+      "sourceId": "paper-micronutrients-dietary-supplementation-advices-for-celiac-patients-on-long-term-gluten-free-diet-with-good-compliance-a-review"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "hasComplication",
+      "predicateLabel": "has complication",
+      "object": "micronutrient-deficiency",
+      "sourceId": "paper-vitamin-and-trace-elements-imbalance-are-very-common-in-adult-patients-with-newly-diagnosed-celiac-disease"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "hasComplication",
+      "predicateLabel": "has complication",
+      "object": "osteoporosis",
+      "sourceId": "paper-current-guidelines-for-the-management-of-celiac-disease-a-systematic-review-with-comparative-analysis"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "hasComplication",
+      "predicateLabel": "has complication",
+      "object": "osteoporosis",
+      "sourceId": "paper-management-of-bone-health-in-patients-with-celiac-disease"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "hasComplication",
+      "predicateLabel": "has complication",
+      "object": "osteoporosis",
+      "sourceId": "paper-newly-diagnosed-celiac-disease-and-bone-health-in-young-adults"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "hasComplication",
+      "predicateLabel": "has complication",
+      "object": "osteoporosis",
+      "sourceId": "paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "hasComplication",
+      "predicateLabel": "has complication",
+      "object": "osteoporosis",
+      "sourceId": "paper-what-is-new-in-the-management-of-celiac-disease"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "hasComplication",
+      "predicateLabel": "has complication",
+      "object": "osteoporosis",
+      "sourceId": "wiki-core"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "hasDifferentialDiagnosis",
+      "predicateLabel": "has differential diagnosis",
+      "object": "wheat-allergy",
+      "sourceId": "wiki-core"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "hasManifestation",
+      "predicateLabel": "has manifestation",
+      "object": "dermatitis-herpetiformis",
+      "sourceId": "wiki-core"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "hasManifestation",
+      "predicateLabel": "has manifestation",
+      "object": "gluten-ataxia",
+      "sourceId": "wiki-core"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "hasSubtype",
+      "predicateLabel": "has subtype",
+      "object": "non-responsive-celiac",
+      "sourceId": "paper-what-is-new-in-the-management-of-celiac-disease"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "hasSubtype",
+      "predicateLabel": "has subtype",
+      "object": "non-responsive-celiac",
+      "sourceId": "wiki-core"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "hasSubtype",
+      "predicateLabel": "has subtype",
+      "object": "refractory-celiac",
+      "sourceId": "paper-what-is-new-in-the-management-of-celiac-disease"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "locatedIn",
+      "predicateLabel": "located in",
+      "object": "small-intestine",
+      "sourceId": "wiki-core"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "monitoredBy",
+      "predicateLabel": "monitored by",
+      "object": "endoscopy-biopsy",
+      "sourceId": "paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-disease"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "monitoredBy",
+      "predicateLabel": "monitored by",
+      "object": "endoscopy-biopsy",
+      "sourceId": "paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "monitoredBy",
+      "predicateLabel": "monitored by",
+      "object": "endoscopy-biopsy",
+      "sourceId": "paper-current-guidelines-for-the-management-of-celiac-disease-a-systematic-review-with-comparative-analysis"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "monitoredBy",
+      "predicateLabel": "monitored by",
+      "object": "endoscopy-biopsy",
+      "sourceId": "paper-diagnosis-and-management-of-celiac-disease-guidelines-from-the-american-college-of-gastroenterology"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "monitoredBy",
+      "predicateLabel": "monitored by",
+      "object": "follow-up",
+      "sourceId": "paper-the-follow-up-of-patients-with-celiac-disease"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "monitoredBy",
+      "predicateLabel": "monitored by",
+      "object": "marsh-classification",
+      "sourceId": "paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-disease"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "monitoredBy",
+      "predicateLabel": "monitored by",
+      "object": "osteoporosis",
+      "sourceId": "paper-follow-up-of-celiac-disease-in-adults"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "monitoredBy",
+      "predicateLabel": "monitored by",
+      "object": "osteoporosis",
+      "sourceId": "paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "monitoredBy",
+      "predicateLabel": "monitored by",
+      "object": "osteoporosis",
+      "sourceId": "wiki-management"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "monitoredBy",
+      "predicateLabel": "monitored by",
+      "object": "serology",
+      "sourceId": "paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-disease"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "monitoredBy",
+      "predicateLabel": "monitored by",
+      "object": "serology",
+      "sourceId": "paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "monitoredBy",
+      "predicateLabel": "monitored by",
+      "object": "serology",
+      "sourceId": "paper-current-guidelines-for-the-management-of-celiac-disease-a-systematic-review-with-comparative-analysis"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "monitoredBy",
+      "predicateLabel": "monitored by",
+      "object": "serology",
+      "sourceId": "paper-diagnosis-and-management-of-celiac-disease-guidelines-from-the-american-college-of-gastroenterology"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "monitoredBy",
+      "predicateLabel": "monitored by",
+      "object": "serology",
+      "sourceId": "paper-follow-up-of-celiac-disease-in-adults"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "monitoredBy",
+      "predicateLabel": "monitored by",
+      "object": "serology",
+      "sourceId": "paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "monitoredBy",
+      "predicateLabel": "monitored by",
+      "object": "serology",
+      "sourceId": "paper-what-is-new-in-the-management-of-celiac-disease"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "monitoredBy",
+      "predicateLabel": "monitored by",
+      "object": "ttg-iga",
+      "sourceId": "paper-dose-response-study-to-assess-the-gluten-threshold-in-celiac-disease"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "monitoredBy",
+      "predicateLabel": "monitored by",
+      "object": "ttg-iga",
+      "sourceId": "paper-follow-up-of-celiac-disease-in-adults"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "monitoredBy",
+      "predicateLabel": "monitored by",
+      "object": "ttg-iga",
+      "sourceId": "paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "monitoredBy",
+      "predicateLabel": "monitored by",
+      "object": "ttg-iga",
+      "sourceId": "paper-what-is-new-in-the-management-of-celiac-disease"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "monitoredBy",
+      "predicateLabel": "monitored by",
+      "object": "ttg-iga",
+      "sourceId": "wiki-management"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "treatedBy",
+      "predicateLabel": "treated by",
+      "object": "gluten-free-diet",
+      "sourceId": "paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-disease"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "treatedBy",
+      "predicateLabel": "treated by",
+      "object": "gluten-free-diet",
+      "sourceId": "paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "treatedBy",
+      "predicateLabel": "treated by",
+      "object": "gluten-free-diet",
+      "sourceId": "paper-current-guidelines-for-the-management-of-celiac-disease-a-systematic-review-with-comparative-analysis"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "treatedBy",
+      "predicateLabel": "treated by",
+      "object": "gluten-free-diet",
+      "sourceId": "paper-diagnosis-and-management-of-celiac-disease-guidelines-from-the-american-college-of-gastroenterology"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "treatedBy",
+      "predicateLabel": "treated by",
+      "object": "gluten-free-diet",
+      "sourceId": "paper-follow-up-of-celiac-disease-in-adults"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "treatedBy",
+      "predicateLabel": "treated by",
+      "object": "gluten-free-diet",
+      "sourceId": "paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "treatedBy",
+      "predicateLabel": "treated by",
+      "object": "gluten-free-diet",
+      "sourceId": "paper-what-is-new-in-the-management-of-celiac-disease"
+    },
+    {
+      "subject": "celiac-disease",
+      "predicate": "treatedBy",
+      "predicateLabel": "treated by",
+      "object": "gluten-free-diet",
+      "sourceId": "wiki-core"
+    },
+    {
+      "subject": "cross-contamination",
+      "predicate": "causes",
+      "predicateLabel": "causes",
+      "object": "non-responsive-celiac",
+      "sourceId": "paper-non-responsive-celiac-disease"
+    },
+    {
+      "subject": "cross-contamination",
+      "predicate": "causes",
+      "predicateLabel": "causes",
+      "object": "non-responsive-celiac",
+      "sourceId": "paper-non-responsive-celiac-disease-a-comprehensive-review-from-the-nhs-england-national-centre-for-refractory-celiac-disease"
+    },
+    {
+      "subject": "cross-contamination",
+      "predicate": "causes",
+      "predicateLabel": "causes",
+      "object": "non-responsive-celiac",
+      "sourceId": "paper-prevalence-and-etiologies-of-non-responsive-celiac-disease-a-systematic-review-and-meta-analysis"
+    },
+    {
+      "subject": "cross-contamination",
+      "predicate": "causes",
+      "predicateLabel": "causes",
+      "object": "non-responsive-celiac",
+      "sourceId": "paper-risks-of-cross-contamination-and-strategies-for-gluten-removal-in-food-environments"
+    },
+    {
+      "subject": "cross-contamination",
+      "predicate": "causes",
+      "predicateLabel": "causes",
+      "object": "villous-atrophy",
+      "sourceId": "paper-safe-gluten-threshold-for-patients-with-celiac-disease"
+    },
+    {
+      "subject": "cross-contamination",
+      "predicate": "complicates",
+      "predicateLabel": "complicates",
+      "object": "gluten-free-diet",
+      "sourceId": "paper-avoiding-cross-contact-contamination-with-gluten"
+    },
+    {
+      "subject": "cross-contamination",
+      "predicate": "complicates",
+      "predicateLabel": "complicates",
+      "object": "gluten-free-diet",
+      "sourceId": "paper-current-guidelines-for-the-management-of-celiac-disease-a-systematic-review-with-comparative-analysis"
+    },
+    {
+      "subject": "cross-contamination",
+      "predicate": "complicates",
+      "predicateLabel": "complicates",
+      "object": "gluten-free-diet",
+      "sourceId": "paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up"
+    },
+    {
+      "subject": "cross-contamination",
+      "predicate": "complicates",
+      "predicateLabel": "complicates",
+      "object": "gluten-free-diet",
+      "sourceId": "paper-risk-of-gluten-cross-contamination-due-to-food-handling-practices-a-mini-review"
+    },
+    {
+      "subject": "cross-contamination",
+      "predicate": "complicates",
+      "predicateLabel": "complicates",
+      "object": "gluten-free-diet",
+      "sourceId": "paper-risks-of-cross-contamination-and-strategies-for-gluten-removal-in-food-environments"
+    },
+    {
+      "subject": "cross-contamination",
+      "predicate": "complicates",
+      "predicateLabel": "complicates",
+      "object": "gluten-free-diet",
+      "sourceId": "paper-safe-gluten-threshold-for-patients-with-celiac-disease"
+    },
+    {
+      "subject": "cross-contamination",
+      "predicate": "complicates",
+      "predicateLabel": "complicates",
+      "object": "gluten-free-diet",
+      "sourceId": "paper-understanding-cross-contamination-in-a-gluten-free-diet"
+    },
+    {
+      "subject": "cross-contamination",
+      "predicate": "complicates",
+      "predicateLabel": "complicates",
+      "object": "non-responsive-celiac",
+      "sourceId": "paper-avoiding-cross-contact-contamination-with-gluten"
+    },
+    {
+      "subject": "cross-contamination",
+      "predicate": "complicates",
+      "predicateLabel": "complicates",
+      "object": "non-responsive-celiac",
+      "sourceId": "paper-risk-of-gluten-cross-contamination-due-to-food-handling-practices-a-mini-review"
+    },
+    {
+      "subject": "cross-contamination",
+      "predicate": "complicates",
+      "predicateLabel": "complicates",
+      "object": "non-responsive-celiac",
+      "sourceId": "paper-understanding-cross-contamination-in-a-gluten-free-diet"
+    },
+    {
+      "subject": "cross-contamination",
+      "predicate": "complicates",
+      "predicateLabel": "complicates",
+      "object": "oats",
+      "sourceId": "paper-consumption-of-pure-oats-by-individuals-with-celiac-disease-a-position-statement-by-the-canadian-celiac-association"
+    },
+    {
+      "subject": "cross-contamination",
+      "predicate": "complicates",
+      "predicateLabel": "complicates",
+      "object": "oats",
+      "sourceId": "paper-risks-of-cross-contamination-and-strategies-for-gluten-removal-in-food-environments"
+    },
+    {
+      "subject": "cross-contamination",
+      "predicate": "complicates",
+      "predicateLabel": "complicates",
+      "object": "oats",
+      "sourceId": "paper-safety-of-adding-oats-to-a-gluten-free-diet"
+    },
+    {
+      "subject": "cross-contamination",
+      "predicate": "complicates",
+      "predicateLabel": "complicates",
+      "object": "oats",
+      "sourceId": "paper-the-pros-and-cons-of-using-oat-in-a-gluten-free-diet-for-celiac-patients"
+    },
+    {
+      "subject": "cross-contamination",
+      "predicate": "complicates",
+      "predicateLabel": "complicates",
+      "object": "oats",
+      "sourceId": "paper-understanding-cross-contamination-in-a-gluten-free-diet"
+    },
+    {
+      "subject": "cross-contamination",
+      "predicate": "triggers",
+      "predicateLabel": "triggers",
+      "object": "villous-atrophy",
+      "sourceId": "paper-avoiding-cross-contact-contamination-with-gluten"
+    },
+    {
+      "subject": "cross-contamination",
+      "predicate": "triggers",
+      "predicateLabel": "triggers",
+      "object": "villous-atrophy",
+      "sourceId": "paper-dose-response-study-to-assess-the-gluten-threshold-in-celiac-disease"
+    },
+    {
+      "subject": "cytokines",
+      "predicate": "causes",
+      "predicateLabel": "causes",
+      "object": "osteoporosis",
+      "sourceId": "paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls"
+    },
+    {
+      "subject": "cytokines",
+      "predicate": "causes",
+      "predicateLabel": "causes",
+      "object": "villous-atrophy",
+      "sourceId": "wiki-core"
+    },
+    {
+      "subject": "cytokines",
+      "predicate": "causes",
+      "predicateLabel": "causes",
+      "object": "villous-atrophy",
+      "sourceId": "wiki-mechanism"
+    },
+    {
+      "subject": "deamidation",
+      "predicate": "bindsTo",
+      "predicateLabel": "binds to",
+      "object": "hla-dq2-dq8",
+      "sourceId": "wiki-mechanism"
+    },
+    {
+      "subject": "deamidation",
+      "predicate": "triggers",
+      "predicateLabel": "triggers",
+      "object": "antigen-presentation",
+      "sourceId": "wiki-core"
+    },
+    {
+      "subject": "diagnosis",
+      "predicate": "diagnosedBy",
+      "predicateLabel": "diagnosed by",
+      "object": "hla-dq2-dq8",
+      "sourceId": "paper-current-guidelines-for-the-management-of-celiac-disease-a-systematic-review-with-comparative-analysis"
+    },
+    {
+      "subject": "ep-b2",
+      "predicate": "degrades",
+      "predicateLabel": "degrades",
+      "object": "prolamins",
+      "sourceId": "paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury"
+    },
+    {
+      "subject": "ep-b2",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "prolamins",
+      "sourceId": "paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease"
+    },
+    {
+      "subject": "follow-up",
+      "predicate": "monitoredBy",
+      "predicateLabel": "monitored by",
+      "object": "endoscopy-biopsy",
+      "sourceId": "paper-management-of-bone-health-in-patients-with-celiac-disease"
+    },
+    {
+      "subject": "follow-up",
+      "predicate": "monitoredBy",
+      "predicateLabel": "monitored by",
+      "object": "endoscopy-biopsy",
+      "sourceId": "paper-the-follow-up-of-patients-with-celiac-disease"
+    },
+    {
+      "subject": "follow-up",
+      "predicate": "monitoredBy",
+      "predicateLabel": "monitored by",
+      "object": "serology",
+      "sourceId": "paper-the-follow-up-of-patients-with-celiac-disease"
+    },
+    {
+      "subject": "follow-up",
+      "predicate": "monitoredBy",
+      "predicateLabel": "monitored by",
+      "object": "ttg-iga",
+      "sourceId": "paper-the-follow-up-of-patients-with-celiac-disease"
+    },
+    {
+      "subject": "follow-up",
+      "predicate": "relatedConcept",
+      "predicateLabel": "related concept",
+      "object": "micronutrient-deficiency",
+      "sourceId": "paper-the-follow-up-of-patients-with-celiac-disease"
+    },
+    {
+      "subject": "follow-up",
+      "predicate": "relatedConcept",
+      "predicateLabel": "related concept",
+      "object": "non-responsive-celiac",
+      "sourceId": "paper-the-follow-up-of-patients-with-celiac-disease"
+    },
+    {
+      "subject": "follow-up",
+      "predicate": "relatedConcept",
+      "predicateLabel": "related concept",
+      "object": "osteoporosis",
+      "sourceId": "paper-the-follow-up-of-patients-with-celiac-disease"
+    },
+    {
+      "subject": "gliadin",
+      "predicate": "triggers",
+      "predicateLabel": "triggers",
+      "object": "zonulin",
+      "sourceId": "wiki-core"
+    },
+    {
+      "subject": "gliadin",
+      "predicate": "triggers",
+      "predicateLabel": "triggers",
+      "object": "zonulin",
+      "sourceId": "wiki-mechanism"
+    },
+    {
+      "subject": "gluten-free-diet",
+      "predicate": "attenuates",
+      "predicateLabel": "attenuates",
+      "object": "iron-deficiency-anemia",
+      "sourceId": "paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet"
+    },
+    {
+      "subject": "gluten-free-diet",
+      "predicate": "attenuates",
+      "predicateLabel": "attenuates",
+      "object": "malabsorption",
+      "sourceId": "paper-follow-up-of-celiac-disease-in-adults"
+    },
+    {
+      "subject": "gluten-free-diet",
+      "predicate": "attenuates",
+      "predicateLabel": "attenuates",
+      "object": "malabsorption",
+      "sourceId": "paper-high-quality-nutritional-and-medical-care-in-celiac-disease-follow-up"
+    },
+    {
+      "subject": "gluten-free-diet",
+      "predicate": "attenuates",
+      "predicateLabel": "attenuates",
+      "object": "malabsorption",
+      "sourceId": "paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet"
+    },
+    {
+      "subject": "gluten-free-diet",
+      "predicate": "attenuates",
+      "predicateLabel": "attenuates",
+      "object": "osteoporosis",
+      "sourceId": "paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet"
+    },
+    {
+      "subject": "gluten-free-diet",
+      "predicate": "attenuates",
+      "predicateLabel": "attenuates",
+      "object": "osteoporosis",
+      "sourceId": "paper-newly-diagnosed-celiac-disease-and-bone-health-in-young-adults"
+    },
+    {
+      "subject": "gluten-free-diet",
+      "predicate": "attenuates",
+      "predicateLabel": "attenuates",
+      "object": "osteoporosis",
+      "sourceId": "paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls"
+    },
+    {
+      "subject": "gluten-free-diet",
+      "predicate": "attenuates",
+      "predicateLabel": "attenuates",
+      "object": "villous-atrophy",
+      "sourceId": "paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-disease"
+    },
+    {
+      "subject": "gluten-free-diet",
+      "predicate": "attenuates",
+      "predicateLabel": "attenuates",
+      "object": "villous-atrophy",
+      "sourceId": "paper-advances-in-nonresponsive-and-refractory-celiac-disease"
+    },
+    {
+      "subject": "gluten-free-diet",
+      "predicate": "attenuates",
+      "predicateLabel": "attenuates",
+      "object": "villous-atrophy",
+      "sourceId": "paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease"
+    },
+    {
+      "subject": "gluten-free-diet",
+      "predicate": "attenuates",
+      "predicateLabel": "attenuates",
+      "object": "villous-atrophy",
+      "sourceId": "paper-current-guidelines-for-the-management-of-celiac-disease-a-systematic-review-with-comparative-analysis"
+    },
+    {
+      "subject": "gluten-free-diet",
+      "predicate": "attenuates",
+      "predicateLabel": "attenuates",
+      "object": "villous-atrophy",
+      "sourceId": "paper-new-developments-in-celiac-disease-treatments"
+    },
+    {
+      "subject": "gluten-free-diet",
+      "predicate": "attenuates",
+      "predicateLabel": "attenuates",
+      "object": "villous-atrophy",
+      "sourceId": "paper-safe-gluten-threshold-for-patients-with-celiac-disease"
+    },
+    {
+      "subject": "gluten-free-diet",
+      "predicate": "complicates",
+      "predicateLabel": "complicates",
+      "object": "diagnosis",
+      "sourceId": "wiki-diagnosis"
+    },
+    {
+      "subject": "gluten-free-diet",
+      "predicate": "monitoredBy",
+      "predicateLabel": "monitored by",
+      "object": "ttg-iga",
+      "sourceId": "wiki-management"
+    },
+    {
+      "subject": "gluten-threshold",
+      "predicate": "complicates",
+      "predicateLabel": "complicates",
+      "object": "gluten-free-diet",
+      "sourceId": "paper-dose-response-study-to-assess-the-gluten-threshold-in-celiac-disease"
+    },
+    {
+      "subject": "gluten-threshold",
+      "predicate": "complicates",
+      "predicateLabel": "complicates",
+      "object": "gluten-free-diet",
+      "sourceId": "paper-safe-gluten-threshold-for-patients-with-celiac-disease"
+    },
+    {
+      "subject": "gluten-threshold",
+      "predicate": "triggers",
+      "predicateLabel": "triggers",
+      "object": "cytokines",
+      "sourceId": "paper-dose-response-study-to-assess-the-gluten-threshold-in-celiac-disease"
+    },
+    {
+      "subject": "glutenases",
+      "predicate": "attenuates",
+      "predicateLabel": "attenuates",
+      "object": "gliadin",
+      "sourceId": "paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet"
+    },
+    {
+      "subject": "glutenases",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "gliadin",
+      "sourceId": "paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-disease"
+    },
+    {
+      "subject": "glutenases",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "gliadin",
+      "sourceId": "paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease"
+    },
+    {
+      "subject": "glutenases",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "gliadin",
+      "sourceId": "paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet"
+    },
+    {
+      "subject": "glutenases",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "gliadin",
+      "sourceId": "paper-new-developments-in-celiac-disease-treatments"
+    },
+    {
+      "subject": "glutenases",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "gliadin",
+      "sourceId": "paper-upcoming-treatments-in-celiac-disease-from-luminal-enzymes-to-oral-immune-tolerance"
+    },
+    {
+      "subject": "glutenases",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "gliadin",
+      "sourceId": "wiki-core"
+    },
+    {
+      "subject": "glutenases",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "prolamins",
+      "sourceId": "paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease"
+    },
+    {
+      "subject": "glutenases",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "prolamins",
+      "sourceId": "paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet"
+    },
+    {
+      "subject": "glutenases",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "prolamins",
+      "sourceId": "paper-upcoming-treatments-in-celiac-disease-from-luminal-enzymes-to-oral-immune-tolerance"
+    },
+    {
+      "subject": "hla-dq2-dq8",
+      "predicate": "activates",
+      "predicateLabel": "activates",
+      "object": "cd4-t-cells",
+      "sourceId": "wiki-core"
+    },
+    {
+      "subject": "hla-dq2-dq8",
+      "predicate": "bindsTo",
+      "predicateLabel": "binds to",
+      "object": "gliadin",
+      "sourceId": "wiki-mechanism"
+    },
+    {
+      "subject": "hla-dq2-dq8",
+      "predicate": "predisposesTo",
+      "predicateLabel": "predisposes to",
+      "object": "celiac-disease",
+      "sourceId": "wiki-core"
+    },
+    {
+      "subject": "hla-dq2-dq8",
+      "predicate": "predisposesTo",
+      "predicateLabel": "predisposes to",
+      "object": "celiac-disease",
+      "sourceId": "wiki-diagnosis"
+    },
+    {
+      "subject": "hla-dq2-dq8",
+      "predicate": "predisposesTo",
+      "predicateLabel": "predisposes to",
+      "object": "refractory-celiac",
+      "sourceId": "paper-advances-in-nonresponsive-and-refractory-celiac-disease"
+    },
+    {
+      "subject": "iga-deficiency",
+      "predicate": "complicates",
+      "predicateLabel": "complicates",
+      "object": "ttg-iga",
+      "sourceId": "wiki-diagnosis"
+    },
+    {
+      "subject": "il-15",
+      "predicate": "activates",
+      "predicateLabel": "activates",
+      "object": "intraepithelial-lymphocytes",
+      "sourceId": "paper-advances-in-nonresponsive-and-refractory-celiac-disease"
+    },
+    {
+      "subject": "il-15",
+      "predicate": "activates",
+      "predicateLabel": "activates",
+      "object": "intraepithelial-lymphocytes",
+      "sourceId": "wiki-core"
+    },
+    {
+      "subject": "il-15",
+      "predicate": "activates",
+      "predicateLabel": "activates",
+      "object": "intraepithelial-lymphocytes",
+      "sourceId": "wiki-mechanism"
+    },
+    {
+      "subject": "il-15",
+      "predicate": "causes",
+      "predicateLabel": "causes",
+      "object": "crypt-hyperplasia",
+      "sourceId": "wiki-mechanism"
+    },
+    {
+      "subject": "il-15-inhibitors",
+      "predicate": "attenuates",
+      "predicateLabel": "attenuates",
+      "object": "il-15",
+      "sourceId": "paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease"
+    },
+    {
+      "subject": "il-15-inhibitors",
+      "predicate": "attenuates",
+      "predicateLabel": "attenuates",
+      "object": "il-15",
+      "sourceId": "paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet"
+    },
+    {
+      "subject": "il-15-inhibitors",
+      "predicate": "attenuates",
+      "predicateLabel": "attenuates",
+      "object": "intraepithelial-lymphocytes",
+      "sourceId": "paper-new-therapies-in-celiac-disease"
+    },
+    {
+      "subject": "il-15-inhibitors",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "il-15",
+      "sourceId": "paper-advances-in-nonresponsive-and-refractory-celiac-disease"
+    },
+    {
+      "subject": "il-15-inhibitors",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "il-15",
+      "sourceId": "paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet"
+    },
+    {
+      "subject": "il-15-inhibitors",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "il-15",
+      "sourceId": "paper-new-developments-in-celiac-disease-treatments"
+    },
+    {
+      "subject": "il-15-inhibitors",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "il-15",
+      "sourceId": "paper-new-therapies-in-celiac-disease"
+    },
+    {
+      "subject": "il-15-inhibitors",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "il-15",
+      "sourceId": "wiki-core"
+    },
+    {
+      "subject": "kan-101",
+      "predicate": "attenuates",
+      "predicateLabel": "attenuates",
+      "object": "cd4-t-cells",
+      "sourceId": "paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet"
+    },
+    {
+      "subject": "kan-101",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "cd4-t-cells",
+      "sourceId": "paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet"
+    },
+    {
+      "subject": "kan-101",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "cd4-t-cells",
+      "sourceId": "paper-new-developments-in-celiac-disease-treatments"
+    },
+    {
+      "subject": "kan-101",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "cd4-t-cells",
+      "sourceId": "paper-new-therapies-in-celiac-disease"
+    },
+    {
+      "subject": "kuma030",
+      "predicate": "degrades",
+      "predicateLabel": "degrades",
+      "object": "gliadin",
+      "sourceId": "paper-new-therapies-in-celiac-disease"
+    },
+    {
+      "subject": "kuma030",
+      "predicate": "degrades",
+      "predicateLabel": "degrades",
+      "object": "prolamins",
+      "sourceId": "paper-new-therapies-in-celiac-disease"
+    },
+    {
+      "subject": "kuma030",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "gliadin",
+      "sourceId": "paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease"
+    },
+    {
+      "subject": "kuma030",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "gliadin",
+      "sourceId": "paper-new-developments-in-celiac-disease-treatments"
+    },
+    {
+      "subject": "larazotide-acetate",
+      "predicate": "attenuates",
+      "predicateLabel": "attenuates",
+      "object": "intestinal-permeability",
+      "sourceId": "paper-new-therapies-in-celiac-disease"
+    },
+    {
+      "subject": "larazotide-acetate",
+      "predicate": "attenuates",
+      "predicateLabel": "attenuates",
+      "object": "intestinal-permeability",
+      "sourceId": "paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet"
+    },
+    {
+      "subject": "larazotide-acetate",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "tight-junctions",
+      "sourceId": "paper-new-developments-in-celiac-disease-treatments"
+    },
+    {
+      "subject": "larazotide-acetate",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "tight-junctions",
+      "sourceId": "paper-new-therapies-in-celiac-disease"
+    },
+    {
+      "subject": "larazotide-acetate",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "tight-junctions",
+      "sourceId": "paper-upcoming-treatments-in-celiac-disease-from-luminal-enzymes-to-oral-immune-tolerance"
+    },
+    {
+      "subject": "larazotide-acetate",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "zonulin",
+      "sourceId": "paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-disease"
+    },
+    {
+      "subject": "larazotide-acetate",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "zonulin",
+      "sourceId": "paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet"
+    },
+    {
+      "subject": "larazotide-acetate",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "zonulin",
+      "sourceId": "wiki-core"
+    },
+    {
+      "subject": "latiglutenase",
+      "predicate": "attenuates",
+      "predicateLabel": "attenuates",
+      "object": "gliadin",
+      "sourceId": "paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease"
+    },
+    {
+      "subject": "latiglutenase",
+      "predicate": "attenuates",
+      "predicateLabel": "attenuates",
+      "object": "intraepithelial-lymphocytes",
+      "sourceId": "paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury"
+    },
+    {
+      "subject": "latiglutenase",
+      "predicate": "attenuates",
+      "predicateLabel": "attenuates",
+      "object": "intraepithelial-lymphocytes",
+      "sourceId": "paper-new-therapies-in-celiac-disease"
+    },
+    {
+      "subject": "latiglutenase",
+      "predicate": "attenuates",
+      "predicateLabel": "attenuates",
+      "object": "villous-atrophy",
+      "sourceId": "paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury"
+    },
+    {
+      "subject": "latiglutenase",
+      "predicate": "attenuates",
+      "predicateLabel": "attenuates",
+      "object": "villous-atrophy",
+      "sourceId": "paper-new-therapies-in-celiac-disease"
+    },
+    {
+      "subject": "latiglutenase",
+      "predicate": "degrades",
+      "predicateLabel": "degrades",
+      "object": "gliadin",
+      "sourceId": "paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury"
+    },
+    {
+      "subject": "latiglutenase",
+      "predicate": "degrades",
+      "predicateLabel": "degrades",
+      "object": "gliadin",
+      "sourceId": "paper-new-therapies-in-celiac-disease"
+    },
+    {
+      "subject": "latiglutenase",
+      "predicate": "degrades",
+      "predicateLabel": "degrades",
+      "object": "prolamins",
+      "sourceId": "paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury"
+    },
+    {
+      "subject": "latiglutenase",
+      "predicate": "degrades",
+      "predicateLabel": "degrades",
+      "object": "prolamins",
+      "sourceId": "paper-new-therapies-in-celiac-disease"
+    },
+    {
+      "subject": "latiglutenase",
+      "predicate": "hasComponent",
+      "predicateLabel": "has component",
+      "object": "ep-b2",
+      "sourceId": "paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease"
+    },
+    {
+      "subject": "latiglutenase",
+      "predicate": "hasComponent",
+      "predicateLabel": "has component",
+      "object": "ep-b2",
+      "sourceId": "paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury"
+    },
+    {
+      "subject": "latiglutenase",
+      "predicate": "hasComponent",
+      "predicateLabel": "has component",
+      "object": "sc-pep",
+      "sourceId": "paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease"
+    },
+    {
+      "subject": "latiglutenase",
+      "predicate": "hasComponent",
+      "predicateLabel": "has component",
+      "object": "sc-pep",
+      "sourceId": "paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury"
+    },
+    {
+      "subject": "latiglutenase",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "gliadin",
+      "sourceId": "paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease"
+    },
+    {
+      "subject": "malabsorption",
+      "predicate": "causes",
+      "predicateLabel": "causes",
+      "object": "calcium-deficiency",
+      "sourceId": "paper-micronutrients-dietary-supplementation-advices-for-celiac-patients-on-long-term-gluten-free-diet-with-good-compliance-a-review"
+    },
+    {
+      "subject": "malabsorption",
+      "predicate": "causes",
+      "predicateLabel": "causes",
+      "object": "folate-deficiency",
+      "sourceId": "paper-micronutrient-deficiencies-in-patients-with-celiac-disease-a-systematic-review-and-meta-analysis"
+    },
+    {
+      "subject": "malabsorption",
+      "predicate": "causes",
+      "predicateLabel": "causes",
+      "object": "folate-deficiency",
+      "sourceId": "paper-micronutrients-dietary-supplementation-advices-for-celiac-patients-on-long-term-gluten-free-diet-with-good-compliance-a-review"
+    },
+    {
+      "subject": "malabsorption",
+      "predicate": "causes",
+      "predicateLabel": "causes",
+      "object": "iron-deficiency-anemia",
+      "sourceId": "paper-micronutrient-deficiencies-associated-with-a-gluten-free-diet"
+    },
+    {
+      "subject": "malabsorption",
+      "predicate": "causes",
+      "predicateLabel": "causes",
+      "object": "magnesium-deficiency",
+      "sourceId": "paper-micronutrients-dietary-supplementation-advices-for-celiac-patients-on-long-term-gluten-free-diet-with-good-compliance-a-review"
+    },
+    {
+      "subject": "malabsorption",
+      "predicate": "causes",
+      "predicateLabel": "causes",
+      "object": "micronutrient-deficiency",
+      "sourceId": "paper-micronutrient-deficiencies-in-patients-with-celiac-disease-a-systematic-review-and-meta-analysis"
+    },
+    {
+      "subject": "malabsorption",
+      "predicate": "causes",
+      "predicateLabel": "causes",
+      "object": "osteoporosis",
+      "sourceId": "paper-newly-diagnosed-celiac-disease-and-bone-health-in-young-adults"
+    },
+    {
+      "subject": "malabsorption",
+      "predicate": "causes",
+      "predicateLabel": "causes",
+      "object": "osteoporosis",
+      "sourceId": "paper-osteoporosis-and-celiac-disease-updates-and-hidden-pitfalls"
+    },
+    {
+      "subject": "malabsorption",
+      "predicate": "causes",
+      "predicateLabel": "causes",
+      "object": "vitamin-b12-deficiency",
+      "sourceId": "paper-micronutrients-dietary-supplementation-advices-for-celiac-patients-on-long-term-gluten-free-diet-with-good-compliance-a-review"
+    },
+    {
+      "subject": "malabsorption",
+      "predicate": "causes",
+      "predicateLabel": "causes",
+      "object": "vitamin-b12-deficiency",
+      "sourceId": "paper-vitamin-and-trace-elements-imbalance-are-very-common-in-adult-patients-with-newly-diagnosed-celiac-disease"
+    },
+    {
+      "subject": "malabsorption",
+      "predicate": "causes",
+      "predicateLabel": "causes",
+      "object": "vitamin-d-deficiency",
+      "sourceId": "paper-micronutrient-deficiencies-in-patients-with-celiac-disease-a-systematic-review-and-meta-analysis"
+    },
+    {
+      "subject": "malabsorption",
+      "predicate": "causes",
+      "predicateLabel": "causes",
+      "object": "vitamin-d-deficiency",
+      "sourceId": "paper-micronutrients-dietary-supplementation-advices-for-celiac-patients-on-long-term-gluten-free-diet-with-good-compliance-a-review"
+    },
+    {
+      "subject": "malabsorption",
+      "predicate": "causes",
+      "predicateLabel": "causes",
+      "object": "vitamin-d-deficiency",
+      "sourceId": "paper-vitamin-and-trace-elements-imbalance-are-very-common-in-adult-patients-with-newly-diagnosed-celiac-disease"
+    },
+    {
+      "subject": "malabsorption",
+      "predicate": "causes",
+      "predicateLabel": "causes",
+      "object": "zinc-deficiency",
+      "sourceId": "paper-micronutrient-deficiencies-in-patients-with-celiac-disease-a-systematic-review-and-meta-analysis"
+    },
+    {
+      "subject": "malabsorption",
+      "predicate": "causes",
+      "predicateLabel": "causes",
+      "object": "zinc-deficiency",
+      "sourceId": "paper-micronutrients-dietary-supplementation-advices-for-celiac-patients-on-long-term-gluten-free-diet-with-good-compliance-a-review"
+    },
+    {
+      "subject": "malabsorption",
+      "predicate": "causes",
+      "predicateLabel": "causes",
+      "object": "zinc-deficiency",
+      "sourceId": "paper-vitamin-and-trace-elements-imbalance-are-very-common-in-adult-patients-with-newly-diagnosed-celiac-disease"
+    },
+    {
+      "subject": "malabsorption",
+      "predicate": "hasComplication",
+      "predicateLabel": "has complication",
+      "object": "osteoporosis",
+      "sourceId": "wiki-mechanism"
+    },
+    {
+      "subject": "marsh-classification",
+      "predicate": "usesBiomarker",
+      "predicateLabel": "uses biomarker",
+      "object": "crypt-hyperplasia",
+      "sourceId": "wiki-diagnosis"
+    },
+    {
+      "subject": "marsh-classification",
+      "predicate": "usesBiomarker",
+      "predicateLabel": "uses biomarker",
+      "object": "intraepithelial-lymphocytes",
+      "sourceId": "wiki-diagnosis"
+    },
+    {
+      "subject": "marsh-classification",
+      "predicate": "usesBiomarker",
+      "predicateLabel": "uses biomarker",
+      "object": "villous-atrophy",
+      "sourceId": "wiki-diagnosis"
+    },
+    {
+      "subject": "micronutrient-deficiency",
+      "predicate": "relatedConcept",
+      "predicateLabel": "related concept",
+      "object": "gluten-free-diet",
+      "sourceId": "paper-micronutrients-dietary-supplementation-advices-for-celiac-patients-on-long-term-gluten-free-diet-with-good-compliance-a-review"
+    },
+    {
+      "subject": "ncgs",
+      "predicate": "mimics",
+      "predicateLabel": "mimics",
+      "object": "celiac-disease",
+      "sourceId": "wiki-diagnosis"
+    },
+    {
+      "subject": "nexvax2",
+      "predicate": "attenuates",
+      "predicateLabel": "attenuates",
+      "object": "cd4-t-cells",
+      "sourceId": "paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet"
+    },
+    {
+      "subject": "nexvax2",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "cd4-t-cells",
+      "sourceId": "paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet"
+    },
+    {
+      "subject": "nexvax2",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "cd4-t-cells",
+      "sourceId": "paper-new-therapies-in-celiac-disease"
+    },
+    {
+      "subject": "non-responsive-celiac",
+      "predicate": "diagnosedBy",
+      "predicateLabel": "diagnosed by",
+      "object": "endoscopy-biopsy",
+      "sourceId": "paper-management-strategy-for-non-responsive-and-refractory-celiac-disease"
+    },
+    {
+      "subject": "non-responsive-celiac",
+      "predicate": "diagnosedBy",
+      "predicateLabel": "diagnosed by",
+      "object": "endoscopy-biopsy",
+      "sourceId": "paper-non-responsive-celiac-disease"
+    },
+    {
+      "subject": "non-responsive-celiac",
+      "predicate": "diagnosedBy",
+      "predicateLabel": "diagnosed by",
+      "object": "endoscopy-biopsy",
+      "sourceId": "paper-non-responsive-celiac-disease-a-comprehensive-review-from-the-nhs-england-national-centre-for-refractory-celiac-disease"
+    },
+    {
+      "subject": "non-responsive-celiac",
+      "predicate": "diagnosedBy",
+      "predicateLabel": "diagnosed by",
+      "object": "serology",
+      "sourceId": "paper-non-responsive-celiac-disease"
+    },
+    {
+      "subject": "non-responsive-celiac",
+      "predicate": "diagnosedBy",
+      "predicateLabel": "diagnosed by",
+      "object": "serology",
+      "sourceId": "paper-non-responsive-celiac-disease-a-comprehensive-review-from-the-nhs-england-national-centre-for-refractory-celiac-disease"
+    },
+    {
+      "subject": "non-responsive-celiac",
+      "predicate": "hasDifferentialDiagnosis",
+      "predicateLabel": "has differential diagnosis",
+      "object": "sibo",
+      "sourceId": "paper-advances-in-nonresponsive-and-refractory-celiac-disease"
+    },
+    {
+      "subject": "non-responsive-celiac",
+      "predicate": "hasDifferentialDiagnosis",
+      "predicateLabel": "has differential diagnosis",
+      "object": "sibo",
+      "sourceId": "paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease"
+    },
+    {
+      "subject": "non-responsive-celiac",
+      "predicate": "hasDifferentialDiagnosis",
+      "predicateLabel": "has differential diagnosis",
+      "object": "sibo",
+      "sourceId": "paper-non-responsive-celiac-disease"
+    },
+    {
+      "subject": "non-responsive-celiac",
+      "predicate": "hasDifferentialDiagnosis",
+      "predicateLabel": "has differential diagnosis",
+      "object": "sibo",
+      "sourceId": "paper-non-responsive-celiac-disease-a-comprehensive-review-from-the-nhs-england-national-centre-for-refractory-celiac-disease"
+    },
+    {
+      "subject": "non-responsive-celiac",
+      "predicate": "hasDifferentialDiagnosis",
+      "predicateLabel": "has differential diagnosis",
+      "object": "sibo",
+      "sourceId": "paper-prevalence-and-etiologies-of-non-responsive-celiac-disease-a-systematic-review-and-meta-analysis"
+    },
+    {
+      "subject": "non-responsive-celiac",
+      "predicate": "hasDifferentialDiagnosis",
+      "predicateLabel": "has differential diagnosis",
+      "object": "sibo",
+      "sourceId": "wiki-management"
+    },
+    {
+      "subject": "non-responsive-celiac",
+      "predicate": "hasManifestation",
+      "predicateLabel": "has manifestation",
+      "object": "villous-atrophy",
+      "sourceId": "paper-advances-in-nonresponsive-and-refractory-celiac-disease"
+    },
+    {
+      "subject": "non-responsive-celiac",
+      "predicate": "hasSubtype",
+      "predicateLabel": "has subtype",
+      "object": "refractory-celiac",
+      "sourceId": "paper-advances-in-nonresponsive-and-refractory-celiac-disease"
+    },
+    {
+      "subject": "non-responsive-celiac",
+      "predicate": "hasSubtype",
+      "predicateLabel": "has subtype",
+      "object": "refractory-celiac",
+      "sourceId": "paper-classification-and-management-of-refractory-celiac-disease"
+    },
+    {
+      "subject": "non-responsive-celiac",
+      "predicate": "hasSubtype",
+      "predicateLabel": "has subtype",
+      "object": "refractory-celiac",
+      "sourceId": "paper-current-guidelines-for-the-management-of-celiac-disease-a-systematic-review-with-comparative-analysis"
+    },
+    {
+      "subject": "non-responsive-celiac",
+      "predicate": "hasSubtype",
+      "predicateLabel": "has subtype",
+      "object": "refractory-celiac",
+      "sourceId": "paper-management-strategy-for-non-responsive-and-refractory-celiac-disease"
+    },
+    {
+      "subject": "non-responsive-celiac",
+      "predicate": "hasSubtype",
+      "predicateLabel": "has subtype",
+      "object": "refractory-celiac",
+      "sourceId": "paper-non-responsive-celiac-disease"
+    },
+    {
+      "subject": "non-responsive-celiac",
+      "predicate": "hasSubtype",
+      "predicateLabel": "has subtype",
+      "object": "refractory-celiac",
+      "sourceId": "paper-non-responsive-celiac-disease-a-comprehensive-review-from-the-nhs-england-national-centre-for-refractory-celiac-disease"
+    },
+    {
+      "subject": "non-responsive-celiac",
+      "predicate": "hasSubtype",
+      "predicateLabel": "has subtype",
+      "object": "refractory-celiac",
+      "sourceId": "paper-prevalence-and-etiologies-of-non-responsive-celiac-disease-a-systematic-review-and-meta-analysis"
+    },
+    {
+      "subject": "non-responsive-celiac",
+      "predicate": "hasSubtype",
+      "predicateLabel": "has subtype",
+      "object": "refractory-celiac",
+      "sourceId": "wiki-core"
+    },
+    {
+      "subject": "non-responsive-celiac",
+      "predicate": "monitoredBy",
+      "predicateLabel": "monitored by",
+      "object": "ttg-iga",
+      "sourceId": "paper-advances-in-nonresponsive-and-refractory-celiac-disease"
+    },
+    {
+      "subject": "non-responsive-celiac",
+      "predicate": "monitoredBy",
+      "predicateLabel": "monitored by",
+      "object": "ttg-iga",
+      "sourceId": "paper-management-strategy-for-non-responsive-and-refractory-celiac-disease"
+    },
+    {
+      "subject": "non-responsive-celiac",
+      "predicate": "treatedBy",
+      "predicateLabel": "treated by",
+      "object": "gluten-free-diet",
+      "sourceId": "paper-advances-in-nonresponsive-and-refractory-celiac-disease"
+    },
+    {
+      "subject": "non-responsive-celiac",
+      "predicate": "treatedBy",
+      "predicateLabel": "treated by",
+      "object": "gluten-free-diet",
+      "sourceId": "paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet"
+    },
+    {
+      "subject": "non-responsive-celiac",
+      "predicate": "treatedBy",
+      "predicateLabel": "treated by",
+      "object": "gluten-free-diet",
+      "sourceId": "paper-management-strategy-for-non-responsive-and-refractory-celiac-disease"
+    },
+    {
+      "subject": "oats",
+      "predicate": "complicates",
+      "predicateLabel": "complicates",
+      "object": "gluten-free-diet",
+      "sourceId": "paper-consumption-of-pure-oats-by-individuals-with-celiac-disease-a-position-statement-by-the-canadian-celiac-association"
+    },
+    {
+      "subject": "oats",
+      "predicate": "complicates",
+      "predicateLabel": "complicates",
+      "object": "gluten-free-diet",
+      "sourceId": "paper-safety-of-adding-oats-to-a-gluten-free-diet"
+    },
+    {
+      "subject": "oats",
+      "predicate": "complicates",
+      "predicateLabel": "complicates",
+      "object": "gluten-free-diet",
+      "sourceId": "paper-the-pros-and-cons-of-using-oat-in-a-gluten-free-diet-for-celiac-patients"
+    },
+    {
+      "subject": "oats",
+      "predicate": "complicates",
+      "predicateLabel": "complicates",
+      "object": "gluten-free-diet",
+      "sourceId": "wiki-management"
+    },
+    {
+      "subject": "oats",
+      "predicate": "hasComponent",
+      "predicateLabel": "has component",
+      "object": "prolamins",
+      "sourceId": "paper-consumption-of-pure-oats-by-individuals-with-celiac-disease-a-position-statement-by-the-canadian-celiac-association"
+    },
+    {
+      "subject": "oats",
+      "predicate": "hasComponent",
+      "predicateLabel": "has component",
+      "object": "prolamins",
+      "sourceId": "paper-safety-of-adding-oats-to-a-gluten-free-diet"
+    },
+    {
+      "subject": "oats",
+      "predicate": "hasComponent",
+      "predicateLabel": "has component",
+      "object": "prolamins",
+      "sourceId": "paper-the-pros-and-cons-of-using-oat-in-a-gluten-free-diet-for-celiac-patients"
+    },
+    {
+      "subject": "osteoporosis",
+      "predicate": "complicates",
+      "predicateLabel": "complicates",
+      "object": "celiac-disease",
+      "sourceId": "paper-management-of-bone-health-in-patients-with-celiac-disease"
+    },
+    {
+      "subject": "prolamins",
+      "predicate": "hasSubtype",
+      "predicateLabel": "has subtype",
+      "object": "gliadin",
+      "sourceId": "wiki-mechanism"
+    },
+    {
+      "subject": "prolamins",
+      "predicate": "triggers",
+      "predicateLabel": "triggers",
+      "object": "intestinal-permeability",
+      "sourceId": "wiki-mechanism"
+    },
+    {
+      "subject": "refractory-celiac",
+      "predicate": "diagnosedBy",
+      "predicateLabel": "diagnosed by",
+      "object": "intraepithelial-lymphocytes",
+      "sourceId": "paper-advances-in-nonresponsive-and-refractory-celiac-disease"
+    },
+    {
+      "subject": "refractory-celiac",
+      "predicate": "diagnosedBy",
+      "predicateLabel": "diagnosed by",
+      "object": "intraepithelial-lymphocytes",
+      "sourceId": "paper-management-strategy-for-non-responsive-and-refractory-celiac-disease"
+    },
+    {
+      "subject": "refractory-celiac",
+      "predicate": "hasComplication",
+      "predicateLabel": "has complication",
+      "object": "eatl",
+      "sourceId": "paper-advances-in-nonresponsive-and-refractory-celiac-disease"
+    },
+    {
+      "subject": "refractory-celiac",
+      "predicate": "hasComplication",
+      "predicateLabel": "has complication",
+      "object": "eatl",
+      "sourceId": "paper-classification-and-management-of-refractory-celiac-disease"
+    },
+    {
+      "subject": "refractory-celiac",
+      "predicate": "hasComplication",
+      "predicateLabel": "has complication",
+      "object": "eatl",
+      "sourceId": "paper-management-strategy-for-non-responsive-and-refractory-celiac-disease"
+    },
+    {
+      "subject": "refractory-celiac",
+      "predicate": "hasComplication",
+      "predicateLabel": "has complication",
+      "object": "eatl",
+      "sourceId": "paper-non-responsive-celiac-disease"
+    },
+    {
+      "subject": "refractory-celiac",
+      "predicate": "hasComplication",
+      "predicateLabel": "has complication",
+      "object": "eatl",
+      "sourceId": "wiki-management"
+    },
+    {
+      "subject": "refractory-celiac",
+      "predicate": "hasComplication",
+      "predicateLabel": "has complication",
+      "object": "malabsorption",
+      "sourceId": "paper-advances-in-nonresponsive-and-refractory-celiac-disease"
+    },
+    {
+      "subject": "refractory-celiac",
+      "predicate": "hasManifestation",
+      "predicateLabel": "has manifestation",
+      "object": "malabsorption",
+      "sourceId": "wiki-management"
+    },
+    {
+      "subject": "refractory-celiac",
+      "predicate": "hasManifestation",
+      "predicateLabel": "has manifestation",
+      "object": "villous-atrophy",
+      "sourceId": "wiki-management"
+    },
+    {
+      "subject": "refractory-celiac",
+      "predicate": "predisposesTo",
+      "predicateLabel": "predisposes to",
+      "object": "eatl",
+      "sourceId": "paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease"
+    },
+    {
+      "subject": "refractory-celiac",
+      "predicate": "relatedConcept",
+      "predicateLabel": "related concept",
+      "object": "intraepithelial-lymphocytes",
+      "sourceId": "paper-classification-and-management-of-refractory-celiac-disease"
+    },
+    {
+      "subject": "refractory-celiac",
+      "predicate": "treatedBy",
+      "predicateLabel": "treated by",
+      "object": "azathioprine",
+      "sourceId": "paper-classification-and-management-of-refractory-celiac-disease"
+    },
+    {
+      "subject": "refractory-celiac",
+      "predicate": "treatedBy",
+      "predicateLabel": "treated by",
+      "object": "azathioprine",
+      "sourceId": "paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease"
+    },
+    {
+      "subject": "refractory-celiac",
+      "predicate": "treatedBy",
+      "predicateLabel": "treated by",
+      "object": "budesonide",
+      "sourceId": "paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease"
+    },
+    {
+      "subject": "refractory-celiac",
+      "predicate": "treatedBy",
+      "predicateLabel": "treated by",
+      "object": "budesonide",
+      "sourceId": "paper-classification-and-management-of-refractory-celiac-disease"
+    },
+    {
+      "subject": "refractory-celiac",
+      "predicate": "treatedBy",
+      "predicateLabel": "treated by",
+      "object": "budesonide",
+      "sourceId": "paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease"
+    },
+    {
+      "subject": "refractory-celiac",
+      "predicate": "treatedBy",
+      "predicateLabel": "treated by",
+      "object": "cladribine",
+      "sourceId": "paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease"
+    },
+    {
+      "subject": "refractory-celiac",
+      "predicate": "treatedBy",
+      "predicateLabel": "treated by",
+      "object": "cladribine",
+      "sourceId": "paper-classification-and-management-of-refractory-celiac-disease"
+    },
+    {
+      "subject": "refractory-celiac",
+      "predicate": "treatedBy",
+      "predicateLabel": "treated by",
+      "object": "cladribine",
+      "sourceId": "paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease"
+    },
+    {
+      "subject": "refractory-celiac",
+      "predicate": "treatedBy",
+      "predicateLabel": "treated by",
+      "object": "gluten-free-diet",
+      "sourceId": "paper-advances-in-nonresponsive-and-refractory-celiac-disease"
+    },
+    {
+      "subject": "refractory-celiac",
+      "predicate": "treatedBy",
+      "predicateLabel": "treated by",
+      "object": "gluten-free-diet",
+      "sourceId": "paper-management-strategy-for-non-responsive-and-refractory-celiac-disease"
+    },
+    {
+      "subject": "refractory-celiac",
+      "predicate": "treatedBy",
+      "predicateLabel": "treated by",
+      "object": "il-15-inhibitors",
+      "sourceId": "paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-disease"
+    },
+    {
+      "subject": "refractory-celiac",
+      "predicate": "treatedBy",
+      "predicateLabel": "treated by",
+      "object": "il-15-inhibitors",
+      "sourceId": "paper-advances-in-nonresponsive-and-refractory-celiac-disease"
+    },
+    {
+      "subject": "refractory-celiac",
+      "predicate": "treatedBy",
+      "predicateLabel": "treated by",
+      "object": "il-15-inhibitors",
+      "sourceId": "paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet"
+    },
+    {
+      "subject": "refractory-celiac",
+      "predicate": "treatedBy",
+      "predicateLabel": "treated by",
+      "object": "il-15-inhibitors",
+      "sourceId": "paper-management-strategy-for-non-responsive-and-refractory-celiac-disease"
+    },
+    {
+      "subject": "refractory-celiac",
+      "predicate": "treatedBy",
+      "predicateLabel": "treated by",
+      "object": "il-15-inhibitors",
+      "sourceId": "paper-new-developments-in-celiac-disease-treatments"
+    },
+    {
+      "subject": "sc-pep",
+      "predicate": "degrades",
+      "predicateLabel": "degrades",
+      "object": "gliadin",
+      "sourceId": "paper-glutenase-alv003-attenuates-gluten-induced-mucosal-injury"
+    },
+    {
+      "subject": "sc-pep",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "gliadin",
+      "sourceId": "paper-gluten-degrading-enzymes-for-treatment-of-celiac-disease"
+    },
+    {
+      "subject": "serology",
+      "predicate": "usesBiomarker",
+      "predicateLabel": "uses biomarker",
+      "object": "ttg-iga",
+      "sourceId": "paper-american-college-of-gastroenterology-guidelines-update-diagnosis-and-management-of-celiac-disease"
+    },
+    {
+      "subject": "serology",
+      "predicate": "usesBiomarker",
+      "predicateLabel": "uses biomarker",
+      "object": "ttg-iga",
+      "sourceId": "paper-current-guidelines-for-the-management-of-celiac-disease-a-systematic-review-with-comparative-analysis"
+    },
+    {
+      "subject": "serology",
+      "predicate": "usesBiomarker",
+      "predicateLabel": "uses biomarker",
+      "object": "ttg-iga",
+      "sourceId": "paper-diagnosis-and-management-of-celiac-disease-guidelines-from-the-american-college-of-gastroenterology"
+    },
+    {
+      "subject": "serology",
+      "predicate": "usesBiomarker",
+      "predicateLabel": "uses biomarker",
+      "object": "ttg-iga",
+      "sourceId": "wiki-core"
+    },
+    {
+      "subject": "sibo",
+      "predicate": "mimics",
+      "predicateLabel": "mimics",
+      "object": "celiac-disease",
+      "sourceId": "wiki-core"
+    },
+    {
+      "subject": "sibo",
+      "predicate": "mimics",
+      "predicateLabel": "mimics",
+      "object": "celiac-disease",
+      "sourceId": "wiki-diagnosis"
+    },
+    {
+      "subject": "tissue-transglutaminase",
+      "predicate": "modifies",
+      "predicateLabel": "modifies",
+      "object": "gliadin",
+      "sourceId": "wiki-core"
+    },
+    {
+      "subject": "tissue-transglutaminase",
+      "predicate": "modifies",
+      "predicateLabel": "modifies",
+      "object": "gliadin",
+      "sourceId": "wiki-mechanism"
+    },
+    {
+      "subject": "tolerance-induction",
+      "predicate": "attenuates",
+      "predicateLabel": "attenuates",
+      "object": "cd4-t-cells",
+      "sourceId": "paper-new-therapies-in-celiac-disease"
+    },
+    {
+      "subject": "tolerance-induction",
+      "predicate": "attenuates",
+      "predicateLabel": "attenuates",
+      "object": "cd4-t-cells",
+      "sourceId": "paper-upcoming-treatments-in-celiac-disease-from-luminal-enzymes-to-oral-immune-tolerance"
+    },
+    {
+      "subject": "tolerance-induction",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "cd4-t-cells",
+      "sourceId": "paper-a-look-into-the-future-are-we-ready-for-an-approved-therapy-in-celiac-disease"
+    },
+    {
+      "subject": "tolerance-induction",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "cd4-t-cells",
+      "sourceId": "paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet"
+    },
+    {
+      "subject": "tolerance-induction",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "cd4-t-cells",
+      "sourceId": "wiki-core"
+    },
+    {
+      "subject": "villous-atrophy",
+      "predicate": "causes",
+      "predicateLabel": "causes",
+      "object": "malabsorption",
+      "sourceId": "wiki-core"
+    },
+    {
+      "subject": "villous-atrophy",
+      "predicate": "causes",
+      "predicateLabel": "causes",
+      "object": "malabsorption",
+      "sourceId": "wiki-mechanism"
+    },
+    {
+      "subject": "vitamin-b12-deficiency",
+      "predicate": "hasManifestation",
+      "predicateLabel": "has manifestation",
+      "object": "peripheral-neuropathy",
+      "sourceId": "paper-micronutrients-dietary-supplementation-advices-for-celiac-patients-on-long-term-gluten-free-diet-with-good-compliance-a-review"
+    },
+    {
+      "subject": "vitamin-d-deficiency",
+      "predicate": "complicates",
+      "predicateLabel": "complicates",
+      "object": "osteoporosis",
+      "sourceId": "paper-management-of-bone-health-in-patients-with-celiac-disease"
+    },
+    {
+      "subject": "vitamin-d-deficiency",
+      "predicate": "complicates",
+      "predicateLabel": "complicates",
+      "object": "osteoporosis",
+      "sourceId": "paper-micronutrients-dietary-supplementation-advices-for-celiac-patients-on-long-term-gluten-free-diet-with-good-compliance-a-review"
+    },
+    {
+      "subject": "wheat-allergy",
+      "predicate": "mimics",
+      "predicateLabel": "mimics",
+      "object": "celiac-disease",
+      "sourceId": "wiki-diagnosis"
+    },
+    {
+      "subject": "zed1227",
+      "predicate": "attenuates",
+      "predicateLabel": "attenuates",
+      "object": "deamidation",
+      "sourceId": "paper-new-therapies-in-celiac-disease"
+    },
+    {
+      "subject": "zed1227",
+      "predicate": "attenuates",
+      "predicateLabel": "attenuates",
+      "object": "deamidation",
+      "sourceId": "paper-old-and-new-adjunctive-therapies-in-celiac-disease-and-refractory-celiac-disease"
+    },
+    {
+      "subject": "zed1227",
+      "predicate": "attenuates",
+      "predicateLabel": "attenuates",
+      "object": "deamidation",
+      "sourceId": "paper-rethinking-celiac-disease-management-treatment-approaches-beyond-the-gluten-free-diet"
+    },
+    {
+      "subject": "zed1227",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "tissue-transglutaminase",
+      "sourceId": "paper-how-future-pharmacologic-therapies-for-celiac-disease-will-complement-the-gluten-free-diet"
+    },
+    {
+      "subject": "zed1227",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "tissue-transglutaminase",
+      "sourceId": "paper-new-developments-in-celiac-disease-treatments"
+    },
+    {
+      "subject": "zed1227",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "tissue-transglutaminase",
+      "sourceId": "paper-new-therapies-in-celiac-disease"
+    },
+    {
+      "subject": "zed1227",
+      "predicate": "targets",
+      "predicateLabel": "targets",
+      "object": "tissue-transglutaminase",
+      "sourceId": "paper-upcoming-treatments-in-celiac-disease-from-luminal-enzymes-to-oral-immune-tolerance"
+    },
+    {
+      "subject": "zonulin",
+      "predicate": "causes",
+      "predicateLabel": "causes",
+      "object": "intestinal-permeability",
+      "sourceId": "wiki-core"
+    },
+    {
+      "subject": "zonulin",
+      "predicate": "causes",
+      "predicateLabel": "causes",
+      "object": "intestinal-permeability",
+      "sourceId": "wiki-mechanism"
+    }
+  ]
+}

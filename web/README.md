@@ -1,35 +1,37 @@
-# Celiac Index Web Explorer
+# Celiac Index Web App
 
-Next.js web frontend for the hybrid wiki + graph explorer.
+Next.js frontend for Celiac Index — a plain-language, research-backed guide to celiac disease.
 
-## What is wired now
-- renders wiki pages from `../wiki/` with Obsidian-style `[[wikilinks]]`, heading/glossary anchors, GFM tables, and Mermaid diagrams
-- page, concept, source, search, follow-up dashboard, and columnar ontology reference routes
-- `app/page-concept-map.json` mapping across all learner-facing wiki pages
-- Fuseki/SPARQL execution for concept summaries, grouped assertions, source cards, and local SVG neighborhood mini-graphs
-- light/dark theme toggle
-
-## Known limitations / next improvements
-- **Fuseki runtime dependency:** graph panels fall back to empty/unavailable states if Fuseki is not running locally; pre-compiling `graph/merged.ttl` into a build-time JSON index would enable zero-dependency static hosting
-- **Mobile navigation:** sidebar is currently hidden below `800px` without a mobile nav drawer
-- **Full-text search:** `/search` currently inspects only the first paragraph of each wiki page
-- **Clickable graph edges:** concept references inside `ConceptSidebar` and `AssertionList` are currently plain text rather than links
+## How it works
+- **Zero runtime database required:** reads `../graph/graph-data.json` (generated alongside `graph/merged.ttl` by `python scripts/merge_graph.py`), `../wiki/*.md`, and `../app/page-concept-map.json` directly.
+- Renders markdown articles with Obsidian-style `[[wikilinks]]`, heading/glossary anchors, GFM tables, Mermaid diagrams, and clickable `View source` links for cited `raw/` PDFs.
+- Provides full-text search across articles, topics (including aliases), and research papers.
+- Includes responsive desktop and mobile navigation, clickable topic/source relationships, local SVG neighborhood maps, a follow-up checklist, a columnar topic atlas, and light/dark themes.
 
 ## Routes
-- `/` — home & learning journeys
-- `/pages/[slug]` — wiki page view
-- `/concepts/[slug]` — concept view
-- `/sources/[id]` — source detail view
-- `/follow-up` — follow-up dashboard
-- `/ontology` — columnar ontology browser
-- `/search` — search across concepts, pages, and sources
+- `/` — home, guided reading paths, subject areas, and recent research
+- `/pages/[slug]` — readable article with topic/source sidebar
+- `/concepts/[slug]` — topic overview, linked articles, and relationships
+- `/sources/[id]` — research paper details, DOI link, related articles, and extracted relationships
+- `/follow-up` — post-diagnosis follow-up checklist
+- `/ontology` — columnar topic atlas
+- `/search` — full-text search
 
-## Start
-From repo root:
+## Local development
+From the repository root:
+
+```bash
+python3 scripts/merge_graph.py
+cd web
+npm install
+npm run dev
+```
+
+## Production build
 
 ```bash
 cd web
-cp .env.example .env.local
-npm install
-npm run dev
+npm run lint
+npm run build
+npm run start
 ```

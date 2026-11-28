@@ -51,13 +51,13 @@ export function OntologyBrowser({
 
   return (
     <div className="ontology-browser card">
-      <div className="kicker">Reference view</div>
-      <h2 className="title">Ontology browser</h2>
-      <p className="muted">A columnar reference for how the ontology is organized, without graph-style layout.</p>
+      <div className="kicker">Topic browser</div>
+      <h2 className="title">Browse by subject</h2>
+      <p className="muted">Pick a subject area on the left to explore its subtopics and jump straight to the matching articles.</p>
 
       <div className="ontology-columns">
         <section className="ontology-column">
-          <div className="kicker">1. Top clusters</div>
+          <div className="kicker">1. Subject areas</div>
           <div className="list">
             {clusters.map((cluster) => (
               <button
@@ -74,7 +74,7 @@ export function OntologyBrowser({
         </section>
 
         <section className="ontology-column">
-          <div className="kicker">2. Concepts in cluster</div>
+          <div className="kicker">2. Topics in subject</div>
           <div className="list">
             {visibleConcepts.map((concept) => (
               <button
@@ -90,13 +90,13 @@ export function OntologyBrowser({
         </section>
 
         <section className="ontology-column">
-          <div className="kicker">3. Structure around focus</div>
+          <div className="kicker">3. Topic details</div>
           {selectedConceptData ? (
             <div className="list">
               <div className="ontology-panel">
                 <h3 className="title">{selectedConceptData.label}</h3>
                 {selectedConceptData.definition ? <p className="muted">{selectedConceptData.definition}</p> : null}
-                <a href={sitePath(`/concepts/${selectedConceptData.slug}`)}>Open concept page</a>
+                <a href={sitePath(`/concepts/${selectedConceptData.slug}`)}>Open topic page →</a>
               </div>
 
               {selectedConceptData.broader.length ? (
@@ -127,21 +127,21 @@ export function OntologyBrowser({
         </section>
 
         <section className="ontology-column">
-          <div className="kicker">4. Wiki landing points</div>
+          <div className="kicker">4. Matching articles</div>
           {selectedConceptData ? (
             <div className="list">
               <div className="ontology-panel">
-                <div className="kicker">Mapped pages</div>
+                <div className="kicker">Articles</div>
                 <div className="list">
                   {selectedConceptData.pages.length ? selectedConceptData.pages.map((page) => (
                     <a key={page.slug} href={sitePath(`/pages/${page.slug}`)}>{page.title}</a>
-                  )) : <div className="muted">No direct mapped pages yet.</div>}
+                  )) : <div className="muted">No dedicated article yet.</div>}
                 </div>
               </div>
 
               {selectedConceptData.relatedConcepts.length ? (
                 <div className="ontology-panel">
-                  <div className="kicker">Related mapped concepts</div>
+                  <div className="kicker">Related topics</div>
                   <div className="tag-list">
                     {selectedConceptData.relatedConcepts.map((item) => (
                       <button type="button" key={item.slug} className="tag ontology-tag-button" onClick={() => setSelectedConcept(item.slug)}>{item.label}</button>

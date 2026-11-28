@@ -32,7 +32,7 @@ export function MiniGraph({
   const neighbors = Array.from(new Map<string, string>(neighborEntries).entries())
     .slice(0, 6)
     .map(([slug, label], index, arr) => {
-      const angle = (-Math.PI / 2) + (index * 2 * Math.PI) / Math.max(arr.length, 1);
+      const angle = -Math.PI / 2 + (index * 2 * Math.PI) / Math.max(arr.length, 1);
       const radius = 68;
       return {
         slug,
@@ -59,10 +59,10 @@ export function MiniGraph({
 
   return (
     <div className="card">
-      <div className="kicker">Mini graph</div>
+      <div className="kicker">Nearby topics</div>
       {edges.length ? (
         <>
-          <svg viewBox="0 0 280 200" className="mini-graph" role="img" aria-label={`Neighborhood around ${conceptLabel}`}>
+          <svg viewBox="0 0 280 205" className="mini-graph" role="img" aria-label={`Connected topics around ${conceptLabel}`}>
             {renderedEdges.map((edge, i) => (
               <g key={`${edge.from?.slug}-${edge.to?.slug}-${i}`}>
                 <line x1={edge.from!.x} y1={edge.from!.y} x2={edge.to!.x} y2={edge.to!.y} stroke="var(--graph-edge)" strokeWidth="1.5" />
@@ -71,24 +71,33 @@ export function MiniGraph({
             {nodes.map((node) => (
               <g key={node.slug}>
                 <a href={sitePath(`/concepts/${node.slug}`)}>
-                  <circle cx={node.x} cy={node.y} r={node.central ? 20 : 14} fill={node.central ? "var(--graph-center)" : "var(--graph-node)"} stroke={node.central ? "var(--graph-center-stroke)" : "var(--graph-node-stroke)"} strokeWidth="2" />
+                  <circle
+                    cx={node.x}
+                    cy={node.y}
+                    r={node.central ? 20 : 14}
+                    fill={node.central ? "var(--graph-center)" : "var(--graph-node)"}
+                    stroke={node.central ? "var(--graph-center-stroke)" : "var(--graph-node-stroke)"}
+                    strokeWidth="2"
+                  />
+                  <text x={node.x} y={node.y + (node.central ? 34 : 26)} textAnchor="middle" fontSize="10" fill="var(--text)">
+                    {truncate(node.label)}
+                  </text>
                 </a>
-                <text x={node.x} y={node.y + (node.central ? 34 : 26)} textAnchor="middle" fontSize="10" fill="var(--text)">
-                  {truncate(node.label)}
-                </text>
               </g>
             ))}
           </svg>
           <div className="list" style={{ gap: "0.4rem" }}>
             {renderedEdges.slice(0, 4).map((edge, i) => (
-              <div key={i} className="muted">
-                {edge.from?.label} → {edge.predicate} → {edge.to?.label}
+              <div key={i} className="muted small-meta">
+                <a href={sitePath(`/concepts/${edge.from!.slug}`)} className="muted-link">{edge.from!.label}</a>{" "}
+                → {edge.predicate} →{" "}
+                <a href={sitePath(`/concepts/${edge.to!.slug}`)} className="muted-link">{edge.to!.label}</a>
               </div>
             ))}
           </div>
         </>
       ) : (
-        <div className="muted">No local graph neighborhood found.</div>
+        <div className="muted">No nearby topic map for this entry yet.</div>
       )}
     </div>
   );

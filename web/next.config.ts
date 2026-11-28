@@ -6,7 +6,7 @@ const nextConfig: NextConfig = {
   typedRoutes: true,
   basePath,
   outputFileTracingIncludes: {
-    "/*": ["../wiki/**/*", "../extractions/**/*", "../graph/queries/**/*", "../app/page-concept-map.json"],
+    "/*": ["../wiki/**/*", "../extractions/**/*", "../graph/graph-data.json", "../graph/queries/**/*", "../app/page-concept-map.json"],
   },
   async redirects() {
     return [

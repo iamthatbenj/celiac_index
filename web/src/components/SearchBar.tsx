@@ -2,15 +2,19 @@ import { sitePath } from "@/lib/sitePath";
 
 export function SearchBar({ initialQuery = "" }: { initialQuery?: string }) {
   return (
-    <form action={sitePath("/search")} method="get" className="card">
-      <div className="kicker">Search</div>
-      <input
-        name="q"
-        type="text"
-        defaultValue={initialQuery}
-        placeholder="Search pages, concepts, sources..."
-        style={{ width: "100%", padding: "0.75rem", border: "1px solid #d1d5db", borderRadius: 6 }}
-      />
+    <form action={sitePath("/search")} method="get" className="card search-card" role="search">
+      <label htmlFor="site-search-input" className="kicker">Search</label>
+      <div className="search-row">
+        <input
+          id="site-search-input"
+          name="q"
+          type="search"
+          defaultValue={initialQuery}
+          placeholder="Search symptoms, tests, diet, studies..."
+          className="search-input"
+        />
+        <button type="submit" className="search-button">Go</button>
+      </div>
     </form>
   );
 }

@@ -1,4 +1,7 @@
-import { getBinding, humanizeTerm, runNamedQuery, shortForm, unique } from "@/lib/sparql";
+import { loadGraphData, type GraphData } from "@/lib/graphData";
+import { loadPageConceptMap } from "@/lib/pageConceptMap";
+import { listWikiPages } from "@/lib/catalog";
+import { humanizeTerm } from "@/lib/sparql";
 
 export type ConceptSummary = {
   slug: string;
@@ -7,13 +10,15 @@ export type ConceptSummary = {
   definition?: string;
   aliases: string[];
   types: string[];
+  pages: Array<{ slug: string; title: string; isPrimary: boolean }>;
 };
 
 export type ContextRow = {
-  section: string;
+  section: "outgoing" | "incoming";
   predicate: string;
   neighbor: string;
-  neighborLabel?: string;
+  neighborLabel: string;
+  sourceId?: string;
   sourceTitle?: string;
   identifier?: string;
   sourceClass?: string;
@@ -43,6 +48,7 @@ export type AssertionGroup = {
   target: string;
   targetLabel?: string;
   sourceTitles: string[];
+  sourceIds: string[];
   sourceCount: number;
 };
 
@@ -52,163 +58,201 @@ export type TaxonomyLink = {
   label: string;
 };
 
-function kbCurie(slug: string) {
-  return `kb:${slug}`;
+function conceptLabel(graph: GraphData, slug: string) {
+  return graph.concepts[slug]?.label ?? humanizeTerm(slug);
 }
 
 function sourcePriority(sourceClass?: string) {
-  if (sourceClass?.endsWith("PaperExtraction")) return 0;
-  if (sourceClass?.endsWith("WikiExtraction")) return 1;
+  if (sourceClass === "PaperExtraction") return 0;
+  if (sourceClass === "WikiExtraction") return 1;
   return 2;
 }
 
 function preferPaperRows<T extends { sourceClass?: string }>(items: T[]) {
-  const hasPaper = items.some((item) => item.sourceClass?.endsWith("PaperExtraction"));
-  return hasPaper ? items.filter((item) => item.sourceClass?.endsWith("PaperExtraction")) : items;
+  const hasPaper = items.some((item) => item.sourceClass === "PaperExtraction");
+  return hasPaper ? items.filter((item) => item.sourceClass === "PaperExtraction") : items;
+}
+
+export async function getPagesForConcept(slug: string) {
+  const [pageMap, pages] = await Promise.all([loadPageConceptMap(), listWikiPages()]);
+  const titleBySlug = new Map(pages.map((p) => [p.slug, p.title]));
+  const targetCurie = `kb:${slug}`;
+  const matches: Array<{ slug: string; title: string; isPrimary: boolean }> = [];
+
+  for (const [pageSlug, entry] of Object.entries(pageMap)) {
+    const isPrimary = (entry.primaryConcepts ?? []).includes(targetCurie);
+    const isSecondary = (entry.secondaryConcepts ?? []).includes(targetCurie);
+    if (isPrimary || isSecondary) {
+      matches.push({
+        slug: pageSlug,
+        title: titleBySlug.get(pageSlug) ?? humanizeTerm(pageSlug),
+        isPrimary,
+      });
+    }
+  }
+
+  return matches.sort((a, b) => Number(b.isPrimary) - Number(a.isPrimary) || a.title.localeCompare(b.title));
 }
 
 export async function getConceptSummary(slug: string): Promise<ConceptSummary> {
-  try {
-    const data = await runNamedQuery("ui-concept-summary.rq", { concept: kbCurie(slug) });
-    const rows = data.results.bindings;
-    const label = rows.map((r) => getBinding(r, "label")).find(Boolean) ?? humanizeTerm(slug);
-    const definition = rows.map((r) => getBinding(r, "definition")).find(Boolean);
-    const aliases = unique(rows.map((r) => getBinding(r, "altLabel")).filter(Boolean) as string[]);
-    const types = unique(rows.map((r) => getBinding(r, "type")).filter(Boolean).map(humanizeTerm));
-    return { slug, iri: kbCurie(slug), label, definition, aliases, types };
-  } catch {
+  const [graph, pages] = await Promise.all([loadGraphData(), getPagesForConcept(slug)]);
+  const concept = graph.concepts[slug];
+  if (!concept) {
     return {
       slug,
-      iri: kbCurie(slug),
+      iri: `kb:${slug}`,
       label: humanizeTerm(slug),
-      definition: "Fuseki not connected or no concept summary found.",
+      definition: undefined,
       aliases: [],
       types: [],
+      pages,
     };
   }
+  return {
+    slug: concept.slug,
+    iri: concept.iri,
+    label: concept.label,
+    definition: concept.definition || undefined,
+    aliases: concept.aliases,
+    types: concept.types,
+    pages,
+  };
 }
 
 export async function getConceptContext(slug: string): Promise<ContextRow[]> {
-  try {
-    const data = await runNamedQuery("ui-page-context.rq", { concept: kbCurie(slug) });
-    const rows = data.results.bindings.map((r) => ({
-      section: getBinding(r, "section") ?? "related",
-      predicate: humanizeTerm(getBinding(r, "predicate") ?? "relatedConcept"),
-      neighbor: shortForm(getBinding(r, "neighbor") ?? ""),
-      neighborLabel: getBinding(r, "neighborLabel") ?? undefined,
-      sourceTitle: getBinding(r, "sourceTitle") ?? undefined,
-      identifier: getBinding(r, "identifier") ?? undefined,
-      sourceClass: getBinding(r, "sourceClass") ?? undefined,
-    }));
-    return preferPaperRows(rows).sort((a, b) => sourcePriority(a.sourceClass) - sourcePriority(b.sourceClass));
-  } catch {
-    return [];
+  const graph = await loadGraphData();
+  const rows: ContextRow[] = [];
+
+  for (const assertion of graph.assertions) {
+    if (assertion.subject !== slug && assertion.object !== slug) continue;
+    const isOutgoing = assertion.subject === slug;
+    const neighbor = isOutgoing ? assertion.object : assertion.subject;
+    const source = graph.sources[assertion.sourceId];
+    rows.push({
+      section: isOutgoing ? "outgoing" : "incoming",
+      predicate: assertion.predicateLabel,
+      neighbor,
+      neighborLabel: conceptLabel(graph, neighbor),
+      sourceId: assertion.sourceId,
+      sourceTitle: source?.title,
+      identifier: source?.identifier || undefined,
+      sourceClass: source?.sourceClass,
+    });
   }
+
+  return preferPaperRows(rows).sort((a, b) => {
+    const prio = sourcePriority(a.sourceClass) - sourcePriority(b.sourceClass);
+    if (prio !== 0) return prio;
+    if (a.section !== b.section) return a.section === "outgoing" ? -1 : 1;
+    return `${a.predicate} ${a.neighborLabel}`.localeCompare(`${b.predicate} ${b.neighborLabel}`);
+  });
 }
 
 export async function getConceptSources(slug: string): Promise<SourceCardData[]> {
-  try {
-    const data = await runNamedQuery("ui-source-cards-for-concept.rq", { concept: kbCurie(slug) });
-    const bySource = new Map<string, SourceCardData>();
-    for (const row of data.results.bindings) {
-      const source = getBinding(row, "source") ?? "unknown";
-      if (!bySource.has(source)) {
-        bySource.set(source, {
-          source: shortForm(source),
-          title: getBinding(row, "sourceTitle") ?? shortForm(source),
-          identifier: getBinding(row, "identifier") ?? undefined,
-          date: getBinding(row, "date") ?? undefined,
-          evidenceRole: getBinding(row, "evidenceRole") ?? undefined,
-          description: getBinding(row, "description") ?? undefined,
-          sourceClass: getBinding(row, "sourceClass") ?? undefined,
-        });
-      }
-    }
-    return preferPaperRows(Array.from(bySource.values())).sort((a, b) => {
-      const sourceCmp = sourcePriority(a.sourceClass) - sourcePriority(b.sourceClass);
-      if (sourceCmp !== 0) return sourceCmp;
-      return (b.date ?? "").localeCompare(a.date ?? "");
+  const graph = await loadGraphData();
+  const bySource = new Map<string, SourceCardData>();
+
+  for (const assertion of graph.assertions) {
+    if (assertion.subject !== slug && assertion.object !== slug) continue;
+    if (bySource.has(assertion.sourceId)) continue;
+    const source = graph.sources[assertion.sourceId];
+    if (!source) continue;
+    bySource.set(assertion.sourceId, {
+      source: source.id,
+      title: source.title,
+      identifier: source.identifier || undefined,
+      date: source.date || undefined,
+      evidenceRole: source.evidenceRole || undefined,
+      description: source.description || undefined,
+      sourceClass: source.sourceClass,
     });
-  } catch {
-    return [];
   }
+
+  return preferPaperRows(Array.from(bySource.values())).sort((a, b) => {
+    const sourceCmp = sourcePriority(a.sourceClass) - sourcePriority(b.sourceClass);
+    if (sourceCmp !== 0) return sourceCmp;
+    return (b.date ?? "").localeCompare(a.date ?? "") || a.title.localeCompare(b.title);
+  });
 }
 
 export async function getConceptAssertions(slug: string): Promise<AssertionGroup[]> {
-  try {
-    const data = await runNamedQuery("concept-assertions.rq", { concept: kbCurie(slug) });
-    const filteredRows = preferPaperRows(
-      data.results.bindings.map((r) => ({ binding: r, sourceClass: getBinding(r, "sourceClass") ?? undefined }))
-    ).map((item) => item.binding);
-    const groups = new Map<string, AssertionGroup>();
-    for (const r of filteredRows) {
-      const predicate = humanizeTerm(getBinding(r, "predicate") ?? "relatedConcept");
-      const target = shortForm(getBinding(r, "target") ?? "");
-      const targetLabel = getBinding(r, "targetLabel") ?? undefined;
-      const sourceTitle = getBinding(r, "sourceTitle") ?? undefined;
-      const key = `${predicate}|${target}`;
-      if (!groups.has(key)) {
-        groups.set(key, {
-          predicate,
-          target,
-          targetLabel,
-          sourceTitles: [],
-          sourceCount: 0,
-        });
-      }
-      const item = groups.get(key)!;
-      if (sourceTitle && !item.sourceTitles.includes(sourceTitle)) item.sourceTitles.push(sourceTitle);
-      item.sourceCount = item.sourceTitles.length;
-    }
+  const graph = await loadGraphData();
+  const matching = graph.assertions
+    .filter((a) => a.subject === slug)
+    .map((a) => ({ assertion: a, sourceClass: graph.sources[a.sourceId]?.sourceClass }));
 
-    const items = Array.from(groups.values());
-    items.sort((a, b) => {
-      const aAssociated = a.predicate.toLowerCase() === "associated with" ? 1 : 0;
-      const bAssociated = b.predicate.toLowerCase() === "associated with" ? 1 : 0;
-      if (aAssociated !== bAssociated) return aAssociated - bAssociated;
-      if (b.sourceCount !== a.sourceCount) return b.sourceCount - a.sourceCount;
-      return `${a.predicate} ${a.targetLabel ?? a.target}`.localeCompare(`${b.predicate} ${b.targetLabel ?? b.target}`);
-    });
-    return items;
-  } catch {
-    return [];
+  const preferred = preferPaperRows(matching);
+  const groups = new Map<string, AssertionGroup>();
+
+  for (const { assertion } of preferred) {
+    const key = `${assertion.predicateLabel}|${assertion.object}`;
+    const source = graph.sources[assertion.sourceId];
+    if (!groups.has(key)) {
+      groups.set(key, {
+        predicate: assertion.predicateLabel,
+        target: assertion.object,
+        targetLabel: conceptLabel(graph, assertion.object),
+        sourceTitles: [],
+        sourceIds: [],
+        sourceCount: 0,
+      });
+    }
+    const item = groups.get(key)!;
+    if (source && !item.sourceIds.includes(source.id)) {
+      item.sourceIds.push(source.id);
+      item.sourceTitles.push(source.title);
+    }
+    item.sourceCount = item.sourceIds.length;
   }
+
+  return Array.from(groups.values()).sort((a, b) => {
+    const aAssociated = a.predicate.toLowerCase() === "associated with" ? 1 : 0;
+    const bAssociated = b.predicate.toLowerCase() === "associated with" ? 1 : 0;
+    if (aAssociated !== bAssociated) return aAssociated - bAssociated;
+    if (b.sourceCount !== a.sourceCount) return b.sourceCount - a.sourceCount;
+    return `${a.predicate} ${a.targetLabel ?? a.target}`.localeCompare(`${b.predicate} ${b.targetLabel ?? b.target}`);
+  });
 }
 
 export async function getConceptTaxonomy(slug: string): Promise<TaxonomyLink[]> {
-  try {
-    const data = await runNamedQuery("ui-concept-taxonomy.rq", { concept: kbCurie(slug) });
-    return data.results.bindings.map((r) => {
-      const neighbor = shortForm(getBinding(r, "neighbor") ?? "");
-      return {
-        relation: (getBinding(r, "relation") as "broader" | "narrower") ?? "narrower",
-        slug: neighbor,
-        label: getBinding(r, "label") ?? humanizeTerm(neighbor),
-      };
-    });
-  } catch {
-    return [];
+  const graph = await loadGraphData();
+  const concept = graph.concepts[slug];
+  if (!concept) return [];
+  const links: TaxonomyLink[] = [];
+
+  for (const broader of concept.broader) {
+    links.push({ relation: "broader", slug: broader, label: conceptLabel(graph, broader) });
   }
+  for (const narrower of concept.narrower) {
+    links.push({ relation: "narrower", slug: narrower, label: conceptLabel(graph, narrower) });
+  }
+  return links;
 }
 
 export async function getNeighborhoodEdges(slug: string): Promise<NeighborhoodEdge[]> {
-  try {
-    const data = await runNamedQuery("ui-neighborhood-edges.rq", { concept: kbCurie(slug) });
-    return data.results.bindings.map((r) => {
-      const from = shortForm(getBinding(r, "from") ?? "");
-      const to = shortForm(getBinding(r, "to") ?? "");
-      return {
-        from,
-        fromLabel: humanizeTerm(from),
-        predicate: humanizeTerm(getBinding(r, "predicate") ?? "relatedConcept"),
-        to,
-        toLabel: humanizeTerm(to),
-        sourceTitle: getBinding(r, "sourceTitle") ?? undefined,
-      };
+  const graph = await loadGraphData();
+  const seen = new Set<string>();
+  const edges: NeighborhoodEdge[] = [];
+
+  const matching = graph.assertions
+    .filter((a) => a.subject === slug || a.object === slug)
+    .map((a) => ({ assertion: a, sourceClass: graph.sources[a.sourceId]?.sourceClass }));
+
+  for (const { assertion } of preferPaperRows(matching)) {
+    const key = `${assertion.subject}|${assertion.predicateLabel}|${assertion.object}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    edges.push({
+      from: assertion.subject,
+      fromLabel: conceptLabel(graph, assertion.subject),
+      predicate: assertion.predicateLabel,
+      to: assertion.object,
+      toLabel: conceptLabel(graph, assertion.object),
+      sourceTitle: graph.sources[assertion.sourceId]?.title,
     });
-  } catch {
-    return [];
   }
+
+  return edges;
 }
 
 const clusterPageMap: Record<string, string> = {
@@ -216,31 +260,28 @@ const clusterPageMap: Record<string, string> = {
   pathogenesis: "/pages/mechanism",
   diagnosis: "/pages/diagnosis",
   management: "/pages/management",
+  manifestations: "/pages/symptoms",
   complications: "/pages/follow-up-after-diagnosis",
   "gluten-related-disorders": "/pages/gluten-related-disorders",
-  "therapeutics-research": "/pages/glutenases",
+  "therapeutics-research": "/pages/research",
 };
 
 export async function getHomeClusters() {
-  try {
-    const data = await runNamedQuery("ui-home-clusters.rq");
-    const base = data.results.bindings.map((r) => ({
-      slug: shortForm(getBinding(r, "topConcept") ?? ""),
-      label: getBinding(r, "label") ?? humanizeTerm(getBinding(r, "topConcept") ?? "concept"),
-      definition: getBinding(r, "definition") ?? "",
-    }));
-
-    const taxonomies = await Promise.all(base.map((cluster) => getConceptTaxonomy(cluster.slug)));
-    return base.map((cluster, index) => ({
-      ...cluster,
-      href: clusterPageMap[cluster.slug] ?? `/concepts/${cluster.slug}`,
-      subtopics: taxonomies[index].filter((item) => item.relation === "narrower").slice(0, 5),
-    }));
-  } catch {
-    return [
-      { slug: "celiac-disease", label: "Celiac disease", definition: "Core condition and overview.", href: "/pages/overview", subtopics: [] },
-      { slug: "diagnosis", label: "Diagnosis", definition: "Serology, biopsy, and diagnostic framing.", href: "/pages/diagnosis", subtopics: [] },
-      { slug: "management", label: "Management", definition: "Diet, follow-up, persistent symptoms, and complications.", href: "/pages/management", subtopics: [] },
-    ];
-  }
+  const graph = await loadGraphData();
+  return graph.topConcepts
+    .map((slug) => {
+      const concept = graph.concepts[slug];
+      if (!concept) return null;
+      return {
+        slug,
+        label: concept.label,
+        definition: concept.definition,
+        href: clusterPageMap[slug] ?? `/concepts/${slug}`,
+        subtopics: concept.narrower.slice(0, 5).map((child) => ({
+          slug: child,
+          label: conceptLabel(graph, child),
+        })),
+      };
+    })
+    .filter((item): item is NonNullable<typeof item> => item !== null);
 }

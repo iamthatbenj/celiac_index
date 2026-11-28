@@ -14,15 +14,16 @@ function slugifyAnchor(text: string) {
     .replace(/-+/g, "-");
 }
 
-function convertWikiLinks(content: string) {
+function convertWikiLinks(content: string, pageTitles: Record<string, string>) {
   return content.replace(/\[\[([^\]]+)\]\]/g, (_match, inner: string) => {
     const normalizedInner = inner.replace(/\\\|/g, "|");
     const normalizedParts = normalizedInner.split("|");
     const normalizedTargetRaw = normalizedParts[0] ?? "";
     const normalizedLabelRaw = normalizedParts.slice(1).join("|");
     const target = normalizedTargetRaw.trim();
-    const label = (normalizedLabelRaw || target).trim();
     const [slug, anchor] = target.split("#");
+    const fallbackLabel = slug ? (pageTitles[slug] ?? slug.replace(/[-_]+/g, " ")) : target;
+    const label = (normalizedLabelRaw || (anchor ? anchor : fallbackLabel)).trim();
     const href = slug ? `/pages/${slug}${anchor ? `#${slugifyAnchor(anchor)}` : ""}` : "#";
     return `[${label}](${href})`;
   });
@@ -49,7 +50,15 @@ function termAnchor(children: React.ReactNode) {
   return undefined;
 }
 
-export function MarkdownPage({ content }: { content: string }) {
+export function MarkdownPage({
+  content,
+  rawToSourceId = {},
+  pageTitles = {},
+}: {
+  content: string;
+  rawToSourceId?: Record<string, string>;
+  pageTitles?: Record<string, string>;
+}) {
   return (
     <div className="markdown-body">
       <ReactMarkdown
@@ -81,11 +90,19 @@ export function MarkdownPage({ content }: { content: string }) {
             if (className?.includes("language-mermaid")) {
               return <MermaidBlock chart={value} />;
             }
+            const sourceId = rawToSourceId[value];
+            if (sourceId) {
+              return (
+                <a className="tag source-inline-link" href={sitePath(`/sources/${sourceId}`)}>
+                  View source
+                </a>
+              );
+            }
             return <code className={className}>{children}</code>;
           },
         }}
       >
-        {convertWikiLinks(content)}
+        {convertWikiLinks(content, pageTitles)}
       </ReactMarkdown>
     </div>
   );

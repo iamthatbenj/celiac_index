@@ -1,68 +1,77 @@
+import type { Metadata } from "next";
 import { Layout } from "@/components/Layout";
 import { sitePath } from "@/lib/sitePath";
-import { SearchBar } from "@/components/SearchBar";
+
+export const metadata: Metadata = {
+  title: "Follow-up Checklist",
+};
 
 const sections = [
   {
-    title: "Serology and recovery",
+    title: "Blood tests & healing",
     href: "/pages/follow-up-after-diagnosis",
     points: [
-      "Track symptoms together with TTG-IgA or related serology.",
-      "Remember that normal serology does not prove full mucosal healing.",
+      "Clinicians usually track both symptoms and antibody levels (such as TTG-IgA) over time.",
+      "Normal blood tests are encouraging, but they do not always prove the intestinal lining has fully healed.",
     ],
   },
   {
-    title: "Micronutrients",
+    title: "Vitamins & minerals",
     href: "/pages/malabsorption",
     points: [
-      "Recheck iron, folate, B12, vitamin D, and calcium as clinically indicated.",
-      "A gluten-free diet improves many deficiencies, but not always completely.",
+      "Commonly checked nutrients include iron, folate, vitamin B12, vitamin D, and calcium.",
+      "A gluten-free diet improves many deficiencies, though some people still need targeted follow-up.",
     ],
   },
   {
     title: "Bone health",
     href: "/pages/osteoporosis-celiac",
     points: [
-      "Use DEXA and bone-risk follow-up where appropriate.",
-      "Bone disease is multifactorial, not just calcium/vitamin D malabsorption.",
+      "Low bone density can show up early, even in newly diagnosed young adults.",
+      "Bone loss in celiac disease comes from both nutrient malabsorption and chronic inflammation.",
     ],
   },
   {
-    title: "Persistent symptoms",
+    title: "If symptoms continue",
     href: "/pages/non-responsive-celiac",
     points: [
-      "Do not jump straight to refractory disease.",
-      "Reassess gluten exposure, diet quality, and alternative explanations.",
+      "Ongoing symptoms are common and usually stem from accidental gluten exposure or overlap issues (like SIBO or lactose intolerance).",
+      "True refractory celiac disease is rare and only considered after simpler causes are ruled out.",
     ],
   },
   {
-    title: "Diet quality",
+    title: "Overall diet quality",
     href: "/pages/management",
     points: [
-      "A strict GFD can still be nutritionally incomplete.",
-      "Low fortification, cost, and processed substitutes matter in long-term care.",
+      "A strictly gluten-free diet can still run low on fiber, iron, and B vitamins.",
+      "Working with a celiac-experienced dietitian helps balance safety, nutrition, and sustainability.",
     ],
   },
   {
-    title: "Contamination and oats",
+    title: "Cross-contact & oats",
     href: "/pages/gluten-exposure-and-cross-contamination",
     points: [
-      "Calibrate contamination risk without drifting into hypervigilance.",
-      "Oats remain a special case: often tolerated if pure, but not always simple.",
+      "Focus on repeated or high-risk sources of exposure (shared fryers, restaurant prep) rather than perfectionism.",
+      "Pure, uncontaminated oats are tolerated by most people, though commercial oat contamination is common.",
     ],
   },
 ];
 
 export default function FollowUpDashboardPage() {
   return (
-    <Layout aside={<SearchBar />}>
-      <div className="kicker">Dashboard</div>
-      <h1 className="title">Follow-up dashboard</h1>
-      <p>A practical orientation screen for what to monitor after diagnosis.</p>
+    <Layout>
+      <a className="tag" href={sitePath("/")} style={{ display: "inline-flex", marginBottom: "0.85rem" }}>
+        ← Home
+      </a>
+      <div className="kicker">Practical guide</div>
+      <h1 className="title">Follow-up after diagnosis</h1>
+      <p className="lead">
+        A quick overview of the main areas people and their care teams typically revisit after a celiac diagnosis.
+      </p>
       <div className="card-grid">
         {sections.map((section) => (
           <div className="card" key={section.title}>
-            <div className="kicker">Follow-up area</div>
+            <div className="kicker">Key area</div>
             <h3 className="title"><a href={sitePath(section.href)}>{section.title}</a></h3>
             <ul>
               {section.points.map((point) => (

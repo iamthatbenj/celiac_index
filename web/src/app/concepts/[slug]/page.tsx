@@ -1,9 +1,27 @@
+import type { Metadata } from "next";
 import { Layout } from "@/components/Layout";
 import { ConceptSidebar } from "@/components/ConceptSidebar";
 import { AssertionList } from "@/components/AssertionList";
 import { MiniGraph } from "@/components/MiniGraph";
-import { getConceptAssertions, getConceptContext, getConceptSources, getConceptSummary, getNeighborhoodEdges, getConceptTaxonomy } from "@/lib/concepts";
+import {
+  getConceptAssertions,
+  getConceptContext,
+  getConceptSources,
+  getConceptSummary,
+  getNeighborhoodEdges,
+  getConceptTaxonomy,
+} from "@/lib/concepts";
 import { sitePath } from "@/lib/sitePath";
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+  const concept = await getConceptSummary(slug);
+  return { title: concept.label };
+}
 
 export default async function ConceptPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
@@ -16,36 +34,75 @@ export default async function ConceptPage({ params }: { params: Promise<{ slug: 
     getConceptTaxonomy(slug),
   ]);
 
+  const broader = taxonomy.filter((item) => item.relation === "broader");
+  const narrower = taxonomy.filter((item) => item.relation === "narrower");
+
   return (
     <Layout
       aside={
         <>
-          <ConceptSidebar title={concept.label} summary={concept.definition} rows={rows} sources={sources} />
+          <ConceptSidebar
+            conceptSlug={slug}
+            title={concept.label}
+            summary={concept.definition}
+            rows={rows}
+            sources={sources}
+          />
           <MiniGraph conceptSlug={slug} conceptLabel={concept.label} edges={edges} />
         </>
       }
     >
-      <div className="kicker">Concept</div>
+      <a className="tag" href={sitePath("/")} style={{ display: "inline-flex", marginBottom: "0.85rem" }}>
+        ← Home
+      </a>
+      <div className="kicker">Topic overview</div>
       <h1 className="title">{concept.label}</h1>
-      <div className="card">
-        <div className="kicker">Concept role</div>
-        <p>Concept pages collect graph assertions and source-backed context around one learning unit. They are a drill-down layer around wiki prose, not a replacement for the article narrative.</p>
-      </div>
-      <p>{concept.definition}</p>
-      {concept.aliases.length ? <p className="muted">Aliases: {concept.aliases.join("; ")}</p> : null}
-      {concept.types.length ? <p className="muted">Types: {concept.types.join(", ")}</p> : null}
-      {taxonomy.some((item) => item.relation === "narrower") ? (
+      {concept.definition ? <p className="lead">{concept.definition}</p> : null}
+      {concept.aliases.length ? (
+        <p className="muted small-meta">Also known as: {concept.aliases.join(", ")}</p>
+      ) : null}
+
+      {concept.pages.length ? (
         <div className="card">
-          <div className="kicker">Cluster contents</div>
-          <div className="tag-list">
-            {taxonomy.filter((item) => item.relation === "narrower").map((item) => (
+          <div className="kicker">Read in plain English</div>
+          <div className="tag-list" style={{ marginTop: "0.45rem" }}>
+            {concept.pages.map((page) => (
+              <a className="tag" key={page.slug} href={sitePath(`/pages/${page.slug}`)}>
+                {page.title}
+              </a>
+            ))}
+          </div>
+        </div>
+      ) : null}
+
+      {broader.length ? (
+        <div className="card">
+          <div className="kicker">Part of</div>
+          <div className="tag-list" style={{ marginTop: "0.45rem" }}>
+            {broader.map((item) => (
               <a className="tag" key={item.slug} href={sitePath(`/concepts/${item.slug}`)}>{item.label}</a>
             ))}
           </div>
         </div>
       ) : null}
-      {assertions.length ? <AssertionList items={assertions} /> : (
-        <div className="card"><div className="muted">No direct graph assertions for this concept yet.</div></div>
+
+      {narrower.length ? (
+        <div className="card">
+          <div className="kicker">Subtopics</div>
+          <div className="tag-list" style={{ marginTop: "0.45rem" }}>
+            {narrower.map((item) => (
+              <a className="tag" key={item.slug} href={sitePath(`/concepts/${item.slug}`)}>{item.label}</a>
+            ))}
+          </div>
+        </div>
+      ) : null}
+
+      {assertions.length ? (
+        <AssertionList items={assertions} />
+      ) : (
+        <div className="card">
+          <div className="muted">See the sidebar for incoming connections and linked research papers on this topic.</div>
+        </div>
       )}
     </Layout>
   );

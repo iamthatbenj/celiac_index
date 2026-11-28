@@ -68,7 +68,7 @@ def iter_files() -> list[Path]:
         if not path.is_file():
             continue
         rel_parts = path.relative_to(ROOT).parts
-        if any(part in EXCLUDED_DIRS for part in rel_parts):
+        if any(part in EXCLUDED_DIRS or part.startswith(".") for part in rel_parts):
             continue
         if path.name == "check_terminology.py":
             continue
