@@ -8,7 +8,7 @@ web
 
 ## Users
 
-- **Primary audience:** External curious non-specialist readers with only superficial familiarity with celiac disease — such as newly diagnosed individuals, family members, or caregivers — using Celiac Index as a public web guide to build genuine, research-backed understanding.
+- **Primary audience:** External curious non-specialist readers of all ages — including young patients as well as newly diagnosed adults, parents, family members, and caregivers — using Celiac Index as a public web guide to build genuine, research-backed understanding.
 - **Maintainer:** The repository owner, who curates sources, compiles articles, maintains the ontology and extractions with LLM assistance, and reviews the knowledge base locally.
 
 ## Product Purpose
@@ -52,7 +52,7 @@ Celiac Index is a **wiki + graph hybrid** built around a narrative-first, concep
 ## Brand Commitments
 
 - **Canonical name:** **Celiac Index** everywhere. Retire the secondary `"Celiac Guide"` label currently used in the sidebar (`web/src/components/Layout.tsx`).
-- **Voice:** Plain, warm, jargon-light, educational, and evidence-grounded — written for someone with superficial familiarity without oversimplifying the underlying science or adopting a clinical/prescriptive tone.
+- **Voice & tone:** Credible yet non-clinical, welcoming to users of all ages (including young patients), plain, warm, jargon-light, and evidence-grounded — approachable for someone with superficial familiarity without oversimplifying the underlying science or feeling sterile.
 
 ## Evidence on Hand
 

@@ -1,5 +1,4 @@
 import { Layout } from "@/components/Layout";
-import { SourceCard } from "@/components/SourceCard";
 import { getHomeClusters } from "@/lib/concepts";
 import { getHomeStats, listExtractionSources } from "@/lib/catalog";
 import { sitePath } from "@/lib/sitePath";
@@ -7,6 +6,7 @@ import { sitePath } from "@/lib/sitePath";
 const learningJourneys = [
   {
     title: "Understand Celiac Disease",
+    href: "/pages/overview",
     description: "Start with what celiac disease is, why it develops, and how gluten triggers intestinal injury.",
     links: [
       { href: "/pages/overview", label: "Overview" },
@@ -17,6 +17,7 @@ const learningJourneys = [
   },
   {
     title: "Get Oriented After Diagnosis",
+    href: "/pages/diagnosis",
     description: "Walk through testing, starting a gluten-free diet, and what ongoing follow-up looks like.",
     links: [
       { href: "/pages/diagnosis", label: "Diagnosis" },
@@ -27,6 +28,7 @@ const learningJourneys = [
   },
   {
     title: "Navigate Gluten Exposure",
+    href: "/pages/gluten-exposure-and-cross-contamination",
     description: "Make sense of cross-contact, 20 ppm labels, oats, and what to look at if symptoms linger.",
     links: [
       { href: "/pages/gluten-exposure-and-cross-contamination", label: "Cross-contact" },
@@ -37,6 +39,7 @@ const learningJourneys = [
   },
   {
     title: "Track Complications & Recovery",
+    href: "/pages/malabsorption",
     description: "Understand nutrient deficiencies, iron-deficiency anemia, bone health, and long-term healing.",
     links: [
       { href: "/pages/malabsorption", label: "Malabsorption" },
@@ -47,6 +50,7 @@ const learningJourneys = [
   },
   {
     title: "Explore Emerging Therapies",
+    href: "/pages/research",
     description: "See which experimental treatments are being studied alongside the gluten-free diet — and where the evidence stands.",
     links: [
       { href: "/pages/research", label: "Research overview" },
@@ -57,6 +61,11 @@ const learningJourneys = [
   },
 ];
 
+function formatSubjectLabel(label: string) {
+  if (!label) return label;
+  return label.charAt(0).toUpperCase() + label.slice(1);
+}
+
 export default async function HomePage() {
   const [clusters, stats, recentSources] = await Promise.all([
     getHomeClusters(),
@@ -65,104 +74,101 @@ export default async function HomePage() {
   ]);
 
   return (
-    <Layout
-      aside={
-        <>
-          <SourceCard
-            kicker="New here?"
-            title="Start with the basics"
-            description="Read What is celiac disease? for a 2-minute summary, or open the Plain-English glossary whenever medical terms show up."
-          />
-          <div className="card">
-            <div className="kicker">Quick links</div>
-            <div className="list" style={{ marginTop: "0.45rem" }}>
-              <a href={sitePath("/pages/overview")}>What is celiac disease?</a>
-              <a href={sitePath("/pages/gluten-related-disorders")}>Celiac vs. gluten sensitivity & wheat allergy</a>
-              <a href={sitePath("/pages/glossary")}>Plain-English glossary</a>
-              <a href={sitePath("/follow-up")}>Post-diagnosis follow-up checklist</a>
+    <Layout>
+      <div className="home-shell">
+        <header className="home-hero">
+          <h1 className="home-title">Celiac Index</h1>
+          <p className="lead home-lead">
+            A plain-language, research-backed guide to celiac disease. Start with clear, welcoming overviews, then
+            follow any topic as deep as you want into mechanisms, testing, daily life, and published studies.
+          </p>
+          <div className="home-actions">
+            <a className="button-primary" href={sitePath("/pages/overview")}>
+              Start with What is celiac disease?
+            </a>
+            <a className="button-secondary" href={sitePath("/follow-up")}>
+              Follow-up checklist
+            </a>
+            <a className="home-text-link" href={sitePath("/pages/glossary")}>
+              Plain-English glossary
+            </a>
+          </div>
+          <p className="home-corpus-meta">
+            <span>{stats.pageCount} plain-language guides</span>
+            <span aria-hidden="true">·</span>
+            <span>{stats.conceptCount} connected topics</span>
+            <span aria-hidden="true">·</span>
+            <span>{stats.sourceCount} cited studies</span>
+          </p>
+        </header>
+
+        <section className="home-section" aria-labelledby="reading-paths-heading">
+          <div className="home-section-header">
+            <h2 id="reading-paths-heading">Guided reading paths</h2>
+            <p className="muted">Choose a starting point based on what you want to understand next.</p>
+          </div>
+          <ol className="path-list">
+            {learningJourneys.map((journey) => (
+              <li className="path-item" key={journey.title}>
+                <div className="path-body">
+                  <h3 className="path-title">
+                    <a href={sitePath(journey.href)}>{journey.title}</a>
+                  </h3>
+                  <p className="path-description">{journey.description}</p>
+                </div>
+                <div className="tag-list path-stops">
+                  {journey.links.map((link) => (
+                    <a className="tag" key={link.href} href={sitePath(link.href)}>
+                      {link.label}
+                    </a>
+                  ))}
+                </div>
+              </li>
+            ))}
+          </ol>
+        </section>
+
+        <section className="home-section" aria-labelledby="subjects-heading">
+          <div className="home-section-header home-section-header-inline">
+            <div>
+              <h2 id="subjects-heading">Browse by subject</h2>
+              <p className="muted">Jump straight to a major topic area, or explore all subtopics in the Topic Atlas.</p>
             </div>
+            <a className="home-text-link" href={sitePath("/ontology")}>
+              Open Topic Atlas →
+            </a>
           </div>
-        </>
-      }
-    >
-      <div className="kicker">Welcome</div>
-      <h1 className="title">Celiac Index</h1>
-      <p className="lead">
-        A plain-language, research-backed guide to celiac disease. Start with approachable overviews, then follow any
-        topic as deep as you want into mechanisms, testing, daily life, and the published studies behind them.
-      </p>
-
-      <div className="card-grid">
-        <div className="card">
-          <div className="kicker">1. Start simple</div>
-          <h3 className="title">Readable articles first</h3>
-          <p>Every guide aims to orient you in plain English before diving into medical or molecular detail.</p>
-        </div>
-        <div className="card">
-          <div className="kicker">2. Go deeper</div>
-          <h3 className="title">See how topics connect</h3>
-          <p>Sidebars and topic pages map how symptoms, tests, diet challenges, and complications relate to one another.</p>
-        </div>
-        <div className="card">
-          <div className="kicker">3. Check the evidence</div>
-          <h3 className="title">Trace back to studies</h3>
-          <p>Follow linked clinical guidelines, systematic reviews, and trials to see where specific findings come from.</p>
-        </div>
-      </div>
-
-      <div className="stats-grid">
-        <div className="card"><div className="kicker">Articles</div><h3 className="title">{stats.pageCount}</h3></div>
-        <div className="card"><div className="kicker">Mapped topics</div><h3 className="title">{stats.conceptCount}</h3></div>
-        <div className="card"><div className="kicker">Research papers</div><h3 className="title">{stats.sourceCount}</h3></div>
-      </div>
-
-      <h2>Guided reading paths</h2>
-      <p className="muted">Choose a starting point based on what you want to understand next.</p>
-      <div className="card-grid">
-        {learningJourneys.map((journey) => (
-          <div className="card" key={journey.title}>
-            <div className="kicker">Reading path</div>
-            <h3 className="title">{journey.title}</h3>
-            <p>{journey.description}</p>
-            <div className="tag-list">
-              {journey.links.map((link) => (
-                <a className="tag" key={link.href} href={sitePath(link.href)}>{link.label}</a>
-              ))}
-            </div>
+          <div className="subject-grid">
+            {clusters.map((cluster) => (
+              <a className="subject-row" key={cluster.slug} href={sitePath(cluster.href)}>
+                <h3 className="subject-title">{formatSubjectLabel(cluster.label)}</h3>
+                {cluster.definition ? <p className="subject-summary">{cluster.definition}</p> : null}
+              </a>
+            ))}
           </div>
-        ))}
-      </div>
+        </section>
 
-      <h2>Browse by subject</h2>
-      <div className="card-grid">
-        {clusters.map((cluster) => (
-          <div className="card" key={cluster.slug}>
-            <div className="kicker">Subject area</div>
-            <h3 className="title">
-              <a href={sitePath(cluster.href)}>{cluster.label}</a>
-            </h3>
-            {cluster.definition ? <p>{cluster.definition}</p> : null}
-            {cluster.subtopics?.length ? (
-              <div className="tag-list">
-                {cluster.subtopics.map((item) => (
-                  <a className="tag" key={item.slug} href={sitePath(`/concepts/${item.slug}`)}>{item.label}</a>
-                ))}
-              </div>
-            ) : null}
+        <section className="home-section" aria-labelledby="recent-research-heading">
+          <div className="home-section-header">
+            <h2 id="recent-research-heading">Recent research in the library</h2>
+            <p className="muted">Published guidelines, reviews, and clinical studies cited across the guide.</p>
           </div>
-        ))}
-      </div>
-
-      <h2>Recent research in the library</h2>
-      <div className="card-grid">
-        {recentSources.slice(0, 4).map((source) => (
-          <div className="card" key={source.id}>
-            <div className="kicker">{source.evidenceRole || "Research"}</div>
-            <h3 className="title"><a href={sitePath(`/sources/${source.id}`)}>{source.title}</a></h3>
-            {source.date ? <div className="muted small-meta">Published {source.date}</div> : null}
-            {source.description ? <p>{source.description}</p> : null}
-          </div>
-        ))}
+          <ul className="research-list">
+            {recentSources.slice(0, 4).map((source) => (
+              <li className="research-item" key={source.id}>
+                <h3 className="research-title">
+                  <a href={sitePath(`/sources/${source.id}`)}>{source.title}</a>
+                </h3>
+                <div className="research-meta muted small-meta">
+                  {[source.evidenceRole || "Research", source.date ? `Published ${source.date}` : null]
+                    .filter(Boolean)
+                    .join(" · ")}
+                </div>
+                {source.description ? <p className="research-summary">{source.description}</p> : null}
+              </li>
+            ))}
+          </ul>
+        </section>
       </div>
     </Layout>
   );
